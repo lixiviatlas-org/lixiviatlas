@@ -238,3 +238,23 @@ C0091,"Dhapa closed dumpsite study 2016, Procedia Environmental Sciences 35",10.
 C0092,"Propp et al. 2021, Environmental Pollution, organic contaminants of emerging concern in leachate of historic municipal landfills",10.1016/j.envpol.2021.116474,CA,"queued: open access, fetch blocked",old Ontario landfills; ScienceDirect asks for a human check,2026-12-21
 C0093,"Evaluation of mature landfill leachate treatment systems, Curva de Rodas landfill, Medellin, 2014",10.17533/udea.redin.18157,CO,"queued: open access, fetch blocked",closed landfill in Medellin,2026-12-21
 C0094,"Characterization and pollution potential of leachate from urban landfills in arid regions 2021, Water Supply",10.2166/ws.2021.392,,"queued: open access, fetch blocked",dry and wet period leachate; the publisher refuses scripts,2026-12-21
+S0147,"WSP Canada 2023, Halton Region Closed Burlington North Service Road Landfill Site, 2022 Annual Monitoring Report",,CA,included,raw leachate with units; 149 samples entered,2026-12-21
+S0148,"Waste Management of Canada 2021, Richmond Landfill Historical Results (Leachate), 30 July 2021",,CA,included,raw leachate with units; 58 samples entered,2026-12-21
+S0149,"BluMetric Environmental 2024, Spring 2024 Semi-Annual Monitoring Report, Richmond Landfill, for Waste Management of Canada",,CA,included,raw leachate with units; 1 sample entered,2026-12-21
+S0150,"Pinchin 2025, 2025 Annual Monitoring Report, Fullarton Landfill, for the Municipality of West Perth",,CA,included,raw leachate with units; 18 samples entered,2026-12-21
+S0151,"GHD 2024, 2023 Annual Monitoring Report, Kincardine Ward 1 Landfill Site, for the Municipality of Kincardine",,CA,included,raw leachate with units; 29 samples entered,2026-12-21
+S0152,"Municipality of Kincardine 2026, 2025 Annual Performance Report for the Kincardine Wastewater Treatment and Collection System",,CA,included,raw leachate with units; 2 samples entered,2026-12-21
+S0153,"WSP Canada 2018, 2017 Annual Progress Report, Green Lane Landfill, for the City of Toronto",,CA,included,raw leachate with units; 12 samples entered,2026-12-21
+S0154,"Valoris 2021, Demande de soustraction, lieu d'enfouissement technique de Bury, project file 3216-23-002, Ministere de l'Environnement du Quebec",,CA,included,raw leachate with units; 9 samples entered,2026-12-21
+S0155,"City of Winnipeg 2025, Brady Road Resource Management Facility Annual Report 2024",,CA,included,raw leachate with units; 5 samples entered,2026-12-21
+S0156,"RWDI 2026, Twin Creeks Environmental Centre, 2025 Fourth Quarter and Annual Monitoring Report, Volume 1, for Waste Management of Canada",,CA,included,raw leachate with units; 3 samples entered,2026-12-21
+S0157,"City of Guelph 2022, 2021 Annual Report, Waste Resource Innovation Centre",,CA,included,raw leachate with units; 1 sample entered,2026-12-21
+C0095,"City of Rome, New York 2022, Tannery Road Landfill 2021 Annual Report",,US,excluded,groundwater wells only; the leachate pumps are not sampled for chemistry,2026-12-21
+C0096,"Al Turi Landfill 2025, 2024 Post Closure Annual Report, New York",,US,held out,"closed in 2003, but the 2024 sample of the main leachate line is close to clean water, and the report calls it lower than before",2026-12-21
+C0097,"Northfleet Landfill Annual Monitoring Report 2019, England",,GB,held out,closed in 2006; the results table mixes units from one date to the next,2026-12-21
+C0098,"Nammoona Landfill monitoring results 2018, Richmond Valley Council, New South Wales",,AU,queued: status needed,quarterly results from the leachate pond; the page does not say whether the landfill was active,2026-12-21
+C0099,"West Coast Landfill 2024 Monitoring Report, Alberni-Clayoquot Regional District, British Columbia",,CA,held out,open ditches and a lagoon that carry mostly rain,2026-12-21
+C0100,"Mitchell Industrial Landfill 2025 Annual Monitoring Report, Ontario",,CA,excluded,"industrial waste, groundwater wells only",2026-12-21
+C0101,"Kincardine Waste Management Centre 2023 Annual Monitoring Report, Ontario",,CA,queued: not yet entered,active landfill; leachate holding tank sampled since 2012,2026-12-21
+C0102,"Fullarton Landfill, well MW4 (in the same report as MW8)",,CA,excluded,the well sits in the waste but its water is close to clean: ammonia below 1 mg/L,2026-12-21
+C0103,"Richmond Landfill, north pumping chamber 2000 to 2021 (in the same file as the south chamber)",,CA,held out,"218 dates, but shallow groundwater is collected in this chamber and dilutes the leachate",2026-12-21

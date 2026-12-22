@@ -47,7 +47,7 @@
    <p class="proto" id="proto">Prototype · pilot data from open access papers · single extraction, not yet verified · not for citation</p>
   </div>
   <dl class="kf" id="kf">
-   <div><dt>Papers</dt><dd id="k-src">·</dd></div>
+   <div><dt>Sources</dt><dd id="k-src">·</dd></div>
    <div><dt>Landfills</dt><dd id="k-site">·</dd></div>
    <div><dt>Samples</dt><dd id="k-smp">·</dd></div>
    <div><dt>Values</dt><dd id="k-val">·</dd></div>
@@ -101,7 +101,7 @@
    <span><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="6" fill="var(--mute)"/><path d="M4 7H10" stroke="var(--bg)" stroke-width="2"/></svg>Inactive when sampled</span>
    <span id="lgt" hidden><svg width="22" height="10" aria-hidden="true"><path d="M2 5H18M14 1L19 5L14 9" fill="none" stroke="var(--mute)" stroke-width="1.5"/></svg>Age is a lower bound</span>
   </div>
-  <p class="note">Colour shows the continent; hover or tap a point for its country, sample and source. Each point is one sample's central value as reported: a median, a mean or a single measurement. Bars span the reported minimum to maximum, across sampling sets or analytical replicates. Small marks are landfills from regulators' records, one per landfill at its median.</p>
+  <p class="note">Colour shows the continent; hover or tap a point for its country, sample and source. Each point is one sample's central value as reported: a median, a mean or a single measurement. Bars span the reported minimum to maximum, across sampling sets or analytical replicates. Small pale marks are landfills from regulators' records, one per landfill at its median. A landfill sampled more than 20 times gets smaller points, so that one long record does not hide the others.</p>
   <p class="note"><b>Why two clocks?</b> Years since opening is only the age of the oldest waste. A landfill that opened 50 years ago and is still active, meaning that it still takes waste, keeps making fresh leachate, or a blend of fresh and old. So the chart counts from the last waste: active landfills stand together on the left, one column each with the longest running to the right, and inactive ones follow by years since their last load. Switch the clock to see years since opening.</p>
   <p class="note"><b>Read the gap with care.</b> An active landfill can still look old: where new waste goes on top of old, the old waste treats the fresh leachate on its way down (<a href="https://doi.org/10.1177/0734242X8300100125">Stegmann 1983</a>). Inactive landfills with a known last-waste date are still few, and about a third of them are small English ones with weak, diluted leachate, so part of the gap is dilution and not age. Samples whose paper does not say whether the landfill was active stay in the table but are not plotted.</p>
  </div>
@@ -308,7 +308,7 @@ const ORDER = Object.keys(P), STAT = ['median','mean','single','not stated','min
 // North America, the fifth slot, also gets a square marker so it never rests on colour alone
 const CONT = ['Europe','Asia','South America','Africa','North America','Oceania'], CCOL = {'Europe':'var(--c-eu)','Asia':'var(--c-as)','South America':'var(--c-sa)','Africa':'var(--c-af)','North America':'var(--c-na)','Oceania':'var(--c-oc)'};
 // North America is a square and Oceania a diamond, so colour never stands alone where two hues come close
-const mark = (cont, x, y, attrs) => cont === 'Oceania' ? `<path d="M${x} ${y - 7}L${x + 7} ${y}L${x} ${y + 7}L${x - 7} ${y}Z" stroke-linejoin="round" ${attrs}/>` : cont === 'North America' ? `<rect x="${x - 5}" y="${y - 5}" width="10" height="10" rx="1" ${attrs}/>` : `<circle cx="${x}" cy="${y}" r="5.5" ${attrs}/>`;
+const mark = (cont, x, y, attrs, z = 1) => cont === 'Oceania' ? `<path d="M${x} ${y - 7 * z}L${x + 7 * z} ${y}L${x} ${y + 7 * z}L${x - 7 * z} ${y}Z" stroke-linejoin="round" ${attrs}/>` : cont === 'North America' ? `<rect x="${x - 5 * z}" y="${y - 5 * z}" width="${10 * z}" height="${10 * z}" rx="1" ${attrs}/>` : `<circle cx="${x}" cy="${y}" r="${5.5 * z}" ${attrs}/>`;
 let M = [], META = null, SITE = {}, SMP = {}, SRC = {}, CTY = {}, page = 0;
 const fmt = v => v == null ? '' : (Math.abs(v) >= 100 ? Math.round(v).toLocaleString('en-US') : (+v.toPrecision(3)).toLocaleString('en-US', {maximumFractionDigits: 6}));
 const short = n => String(n).replace(/\s*\(.*\)$/, '');
@@ -423,13 +423,16 @@ function draw() {
   if (d.below) g += `<path d="M${x.toFixed(1)} ${(y + 4).toFixed(1)}v6m-2.5 -2.5l2.5 2.5l2.5 -2.5" fill="none" stroke="${c}" stroke-width="1.3"/>`;
   screen.push({x, y, r: d});
  }
- const sorted = [...pts].sort((a, b) => a.flag - b.flag);
+ // a landfill sampled dozens of times gets smaller points, drawn first, so one long record does not hide the others
+ const per = {}; for (const d of pts) per[d.site.site_id] = (per[d.site.site_id] || 0) + 1;
+ const long = d => per[d.site.site_id] > 20;
+ const sorted = [...pts].sort((a, b) => long(b) - long(a) || a.flag - b.flag);
  for (const d of sorted) {
-  const x = px(d), y = Y(d.v), c = ccol(d.site.country);
+  const x = px(d), y = Y(d.v), c = ccol(d.site.country), z = long(d) ? .52 : 1;
   if (d.lo != null && d.hi != null && (lin || d.lo > 0)) g += `<path d="M${x} ${Y(d.lo)}V${Y(d.hi)}M${x - 4} ${Y(d.lo)}H${x + 4}M${x - 4} ${Y(d.hi)}H${x + 4}" stroke="${c}" stroke-width="1.5" opacity=".8" fill="none"/>`;
   if (!last && d.s.age_qual === '>') g += `<path d="M${x + 8} ${y}H${x + 22}M${x + 18} ${y - 4}L${x + 23} ${y}L${x + 18} ${y + 4}" stroke="var(--mute)" stroke-width="1.5" fill="none"/>`;
-  g += mark((CTY[d.site.country] || {}).continent, x, y, d.flag ? `fill="var(--bg)" stroke="${c}" stroke-width="2"` : `fill="${c}" stroke="var(--bg)" stroke-width="2"`);
-  if (d.s.waste_status === 'inactive') g += `<path d="M${x - 2.8} ${y}H${x + 2.8}" stroke="${d.flag ? c : 'var(--bg)'}" stroke-width="2"/>`;
+  g += mark((CTY[d.site.country] || {}).continent, x, y, d.flag ? `fill="var(--bg)" stroke="${c}" stroke-width="${z < 1 ? 1.2 : 2}"` : `fill="${c}" stroke="var(--bg)" stroke-width="${z < 1 ? .6 : 2}"`, z);
+  if (d.s.waste_status === 'inactive' && z === 1) g += `<path d="M${x - 2.8} ${y}H${x + 2.8}" stroke="${d.flag ? c : 'var(--bg)'}" stroke-width="2"/>`;
   screen.push({x, y, d});
  }
  // the middle landfill of each side: every landfill counts once; what is flagged, not raw leachate or from hazardous waste stays out

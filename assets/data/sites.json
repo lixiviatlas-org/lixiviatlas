@@ -1,13 +1,13 @@
 {
- "version": "0.0.9",
- "generated": "2026-12-21",
+ "version": "0.0.10",
+ "generated": "2026-12-22",
  "counts": {
-  "sources": 145,
-  "sites": 157,
-  "samples": 316,
-  "measurements": 6392,
+  "sources": 156,
+  "sites": 166,
+  "samples": 603,
+  "measurements": 13588,
   "parameters": 67,
-  "screening_log": 239
+  "screening_log": 259
  },
  "countries": [
   {
@@ -255,8 +255,8 @@
    "iso_n3": "124",
    "name": "Canada",
    "continent": "North America",
-   "sites": 3,
-   "values": 220,
+   "sites": 12,
+   "values": 7416,
    "regs": 25,
    "results": 69893
   },
@@ -1556,6 +1556,83 @@
    "doi": "",
    "url": "https://www.hepburn.vic.gov.au/files/assets/public/v/1/residents/documents/ter447_daylesford_monitoring_report_rev1.1_reduced.pdf",
    "year": 2026
+  },
+  "S0147": {
+   "short": "WSP 2023 (Burlington)",
+   "citation": "WSP Canada 2023, Halton Region Closed Burlington North Service Road Landfill Site, 2022 Annual Monitoring Report",
+   "doi": "",
+   "url": "https://www.burlington.ca/media/x05bswxf/2022-burlington-closed-landfill-report-2024-09-13_1.pdf",
+   "year": 2023
+  },
+  "S0148": {
+   "short": "WM Canada 2021 (Richmond)",
+   "citation": "Waste Management of Canada 2021, Richmond Landfill Historical Results (Leachate), 30 July 2021",
+   "doi": "",
+   "url": "https://www.wm.com/content/dam/wm/assets/facilities/brec-currentops/documents/Richmond_LF_Historical_Leachate_20210730.pdf",
+   "year": 2021
+  },
+  "S0149": {
+   "short": "BluMetric 2024 (Richmond)",
+   "citation": "BluMetric Environmental 2024, Spring 2024 Semi-Annual Monitoring Report, Richmond Landfill, for Waste Management of Canada",
+   "doi": "",
+   "url": "https://www.wm.com/content/dam/wm/assets/facilities/brec-currentops/documents/annual-semi/WMRichmond2024SpringSAR_FINAL.pdf",
+   "year": 2024
+  },
+  "S0150": {
+   "short": "Pinchin 2025 (Fullarton)",
+   "citation": "Pinchin 2025, 2025 Annual Monitoring Report, Fullarton Landfill, for the Municipality of West Perth",
+   "doi": "",
+   "url": "https://www.westperth.com/media/apwaseaq/final-2025-annual-reportfullarton.pdf",
+   "year": 2025
+  },
+  "S0151": {
+   "short": "GHD 2024 (Kincardine)",
+   "citation": "GHD 2024, 2023 Annual Monitoring Report, Kincardine Ward 1 Landfill Site, for the Municipality of Kincardine",
+   "doi": "",
+   "url": "https://kincardine-005-ca.govstack.com/media/bksjf1yc/004074-rpt-121-ward-1-2023-annual-monitoring-report.pdf",
+   "year": 2024
+  },
+  "S0152": {
+   "short": "Kincardine 2026",
+   "citation": "Municipality of Kincardine 2026, 2025 Annual Performance Report for the Kincardine Wastewater Treatment and Collection System",
+   "doi": "",
+   "url": "https://www.kincardine.ca/media/tfkohtlt/2025-annual-report-for-the-kincardine-wastewater-treatment-and-collection-system-mok-final.pdf",
+   "year": 2026
+  },
+  "S0153": {
+   "short": "WSP 2018 (Green Lane)",
+   "citation": "WSP Canada 2018, 2017 Annual Progress Report, Green Lane Landfill, for the City of Toronto",
+   "doi": "",
+   "url": "https://www.toronto.ca/wp-content/uploads/2018/05/9825-2017-annual-progress-report-green-lane-landfill.pdf",
+   "year": 2018
+  },
+  "S0154": {
+   "short": "Valoris 2021 (Bury)",
+   "citation": "Valoris 2021, Demande de soustraction, lieu d'enfouissement technique de Bury, project file 3216-23-002, Ministere de l'Environnement du Quebec",
+   "doi": "",
+   "url": "https://www.ree.environnement.gouv.qc.ca/dossiers/3216-23-002/3216-23-002-1.pdf",
+   "year": 2021
+  },
+  "S0155": {
+   "short": "City of Winnipeg 2025",
+   "citation": "City of Winnipeg 2025, Brady Road Resource Management Facility Annual Report 2024",
+   "doi": "",
+   "url": "https://legacy.winnipeg.ca/waterandwaste/pdfs/garbage/reports/BRRMF/2024_annual_report.pdf",
+   "year": 2025
+  },
+  "S0156": {
+   "short": "RWDI 2026 (Twin Creeks)",
+   "citation": "RWDI 2026, Twin Creeks Environmental Centre, 2025 Fourth Quarter and Annual Monitoring Report, Volume 1, for Waste Management of Canada",
+   "doi": "",
+   "url": "https://www.wm.com/content/dam/wm/assets/landfills/twin-creeks/2025-q4-annual-monitoring-report-vol1-compliance-report.pdf",
+   "year": 2026
+  },
+  "S0157": {
+   "short": "City of Guelph 2022",
+   "citation": "City of Guelph 2022, 2021 Annual Report, Waste Resource Innovation Centre",
+   "doi": "",
+   "url": "https://guelph.ca/wp-content/uploads/Waste-Resource-Innovation-Centre-2021-Annual-Report.pdf",
+   "year": 2022
   }
  },
  "sites": [
@@ -13977,7 +14054,7 @@
    }
   },
   {
-   "id": "-0001",
+   "id": "US-XX-0005",
    "name": "Northeastern US landfill (anonymous)",
    "country": "US",
    "region": "Northeastern United States",
@@ -20383,6 +20460,1538 @@
      "med": 19.0,
      "lo": 19.0,
      "hi": 19.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-ON-0003",
+   "name": "Burlington North Service Road",
+   "country": "CA",
+   "region": "Ontario",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1971,
+   "closed": 1988,
+   "waste": "municipal",
+   "operation": "clay till under the northern part, refuse directly on shale in the southern part; leachate collected and piped to the sewer",
+   "lat": 43.33,
+   "lon": -79.86,
+   "coord": "locality",
+   "samples": 149,
+   "values": 4052,
+   "flagged": 16,
+   "first": "1985-05",
+   "last": "2022-12",
+   "state": "mixed",
+   "first_waste": {
+    "min": 14,
+    "max": 51,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 0.2,
+    "max": 34
+   },
+   "sources": [
+    "S0147"
+   ],
+   "key": {
+    "ph": {
+     "n": 148,
+     "med": 7.545,
+     "lo": 5.88,
+     "hi": 8.32,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 10,
+     "med": 4222.0,
+     "lo": 290.0,
+     "hi": 16330.0,
+     "u": "mg/L",
+     "left_out": 2,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 142,
+     "med": 37.5,
+     "lo": 2.6,
+     "hi": 9860.0,
+     "u": "mg/L",
+     "left_out": 2,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 143,
+     "med": 139.0,
+     "lo": 1.36,
+     "hi": 420.0,
+     "u": "mg/L",
+     "left_out": 4,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 145,
+     "med": 511.0,
+     "lo": 35.0,
+     "hi": 1457.0,
+     "u": "mg/L",
+     "left_out": 2,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 147,
+     "med": 5013.0,
+     "lo": 1094.0,
+     "hi": 11130.0,
+     "u": "uS/cm",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 146,
+     "med": 1930.0,
+     "lo": 293.0,
+     "hi": 4058.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 96,
+     "med": 38.7,
+     "lo": 1.0,
+     "hi": 650.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 133,
+     "med": 330.0,
+     "lo": 7.49,
+     "hi": 710.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 131,
+     "med": 180.0,
+     "lo": 0.02,
+     "hi": 440.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 129,
+     "med": 210.0,
+     "lo": 0.0021,
+     "hi": 669.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 129,
+     "med": 183.0,
+     "lo": 0.0048,
+     "hi": 316.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 145,
+     "med": 24.0,
+     "lo": 0.73,
+     "hi": 2300.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 128,
+     "med": 0.73,
+     "lo": 0.03,
+     "hi": 16.8,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 142,
+     "med": 87.5,
+     "lo": 1.4,
+     "hi": 34200.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 117,
+     "med": 3400.0,
+     "lo": 200.0,
+     "hi": 8000.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 130,
+     "med": 137.5,
+     "lo": 10.0,
+     "hi": 17100.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 127,
+     "med": 31.0,
+     "lo": 3.0,
+     "hi": 200.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 106,
+     "med": 5.7,
+     "lo": 1.0,
+     "hi": 530.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 97,
+     "med": 4.0,
+     "lo": 0.5,
+     "hi": 490.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 114,
+     "med": 23.5,
+     "lo": 4.0,
+     "hi": 760.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 71,
+     "med": 0.4,
+     "lo": 0.1,
+     "hi": 50.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-ON-0004",
+   "name": "Richmond Landfill, Napanee",
+   "country": "CA",
+   "region": "Ontario",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1954,
+   "closed": 2011,
+   "waste": "municipal and other solid non-hazardous waste",
+   "operation": "older waste without a liner, clay base for the phases filled from December 1990; leachate drains to two pumping chambers",
+   "lat": 44.27,
+   "lon": -77.09,
+   "coord": "locality",
+   "samples": 59,
+   "values": 1363,
+   "flagged": 0,
+   "first": "1997-05-01",
+   "last": "2024-05-15",
+   "state": "mixed",
+   "first_waste": {
+    "min": 43,
+    "max": 70,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 0.3,
+    "max": 12.9
+   },
+   "sources": [
+    "S0148",
+    "S0149"
+   ],
+   "key": {
+    "ph": {
+     "n": 56,
+     "med": 7.69,
+     "lo": 6.96,
+     "hi": 8.0,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 51,
+     "med": 1750.0,
+     "lo": 80.0,
+     "hi": 10000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 52,
+     "med": 160.0,
+     "lo": 7.0,
+     "hi": 4600.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 58,
+     "med": 879.5,
+     "lo": 46.6,
+     "hi": 1750.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 56,
+     "med": 2150.0,
+     "lo": 110.0,
+     "hi": 3200.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 56,
+     "med": 15750.0,
+     "lo": 1500.0,
+     "hi": 24400.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 58,
+     "med": 6100.0,
+     "lo": 590.0,
+     "hi": 9360.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 34,
+     "med": 38.5,
+     "lo": 1.0,
+     "hi": 330.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 58,
+     "med": 1800.0,
+     "lo": 110.0,
+     "hi": 4300.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 57,
+     "med": 510.0,
+     "lo": 27.0,
+     "hi": 1200.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 57,
+     "med": 98.0,
+     "lo": 48.0,
+     "hi": 734.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 57,
+     "med": 130.0,
+     "lo": 32.0,
+     "hi": 417.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 54,
+     "med": 3.925,
+     "lo": 0.93,
+     "hi": 25.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 35,
+     "med": 0.22,
+     "lo": 0.04,
+     "hi": 0.54,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 36,
+     "med": 7975.0,
+     "lo": 690.0,
+     "hi": 15000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 34,
+     "med": 11500.0,
+     "lo": 530.0,
+     "hi": 22000.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 16,
+     "med": 61.0,
+     "lo": 10.0,
+     "hi": 560.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 30,
+     "med": 230.0,
+     "lo": 9.0,
+     "hi": 670.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 13,
+     "med": 13.0,
+     "lo": 2.0,
+     "hi": 500.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 20,
+     "med": 7.0,
+     "lo": 0.88,
+     "hi": 500.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 50,
+     "med": 124.0,
+     "lo": 15.0,
+     "hi": 640.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 5,
+     "med": 2.0,
+     "lo": 0.5,
+     "hi": 520.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-ON-0005",
+   "name": "Fullarton, West Perth",
+   "country": "CA",
+   "region": "Ontario",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": 2008,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 43.37,
+   "lon": -81.2,
+   "coord": "locality",
+   "samples": 18,
+   "values": 448,
+   "flagged": 4,
+   "first": "2008-05",
+   "last": "2025-05",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": {
+    "min": 0.1,
+    "max": 17.1
+   },
+   "sources": [
+    "S0150"
+   ],
+   "key": {
+    "ph": {
+     "n": 18,
+     "med": 7.695,
+     "lo": 7.27,
+     "hi": 8.31,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 17,
+     "med": 135.0,
+     "lo": 115.0,
+     "hi": 182.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 18,
+     "med": 995.5,
+     "lo": 312.0,
+     "hi": 1480.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 17,
+     "med": 5750.0,
+     "lo": 3714.0,
+     "hi": 7640.0,
+     "u": "uS/cm",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 17,
+     "med": 1410.0,
+     "lo": 1030.0,
+     "hi": 2330.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 18,
+     "med": 445.5,
+     "lo": 27.6,
+     "hi": 1220.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 18,
+     "med": 657.0,
+     "lo": 353.0,
+     "hi": 847.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 18,
+     "med": 264.0,
+     "lo": 153.0,
+     "hi": 329.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 18,
+     "med": 178.5,
+     "lo": 142.0,
+     "hi": 349.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 18,
+     "med": 161.5,
+     "lo": 95.2,
+     "hi": 209.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 17,
+     "med": 0.808,
+     "lo": 0.084,
+     "hi": 22.8,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 18,
+     "med": 0.3265,
+     "lo": 0.224,
+     "hi": 1.47,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 17,
+     "med": 3540.0,
+     "lo": 1900.0,
+     "hi": 4440.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 18,
+     "med": 4825.0,
+     "lo": 3030.0,
+     "hi": 5370.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 5,
+     "med": 10.0,
+     "lo": 3.1,
+     "hi": 32.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 4,
+     "med": 3.8,
+     "lo": 3.0,
+     "hi": 4.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 2.0,
+     "lo": 2.0,
+     "hi": 2.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 15,
+     "med": 9.6,
+     "lo": 5.11,
+     "hi": 44.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "as": {
+     "n": 16,
+     "med": 5.9,
+     "lo": 2.7,
+     "hi": 17.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-ON-0006",
+   "name": "Kincardine Ward 1 (Valentine Avenue)",
+   "country": "CA",
+   "region": "Ontario",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1977,
+   "closed": 2011,
+   "waste": "municipal and other solid non-hazardous waste",
+   "operation": "leachate collection system under the last cells, groundwater collection beside the oldest area; both pumped to the sewage plant",
+   "lat": 44.17,
+   "lon": -81.63,
+   "coord": "locality",
+   "samples": 31,
+   "values": 786,
+   "flagged": 9,
+   "first": "2019-05-22",
+   "last": "2025-07-22",
+   "state": "inactive",
+   "first_waste": {
+    "min": 42,
+    "max": 48,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 7.5,
+    "max": 13.6
+   },
+   "sources": [
+    "S0151",
+    "S0152"
+   ],
+   "key": {
+    "ph": {
+     "n": 24,
+     "med": 6.8,
+     "lo": 5.99,
+     "hi": 7.61,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 31,
+     "med": 142.0,
+     "lo": 47.0,
+     "hi": 1320.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 28,
+     "med": 20.0,
+     "lo": 7.0,
+     "hi": 261.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 30,
+     "med": 140.5,
+     "lo": 15.1,
+     "hi": 250.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 29,
+     "med": 170.0,
+     "lo": 42.0,
+     "hi": 410.0,
+     "u": "mg/L",
+     "left_out": 2,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 21,
+     "med": 3800.0,
+     "lo": 1710.0,
+     "hi": 5120.0,
+     "u": "uS/cm",
+     "left_out": 3,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 29,
+     "med": 1820.0,
+     "lo": 762.0,
+     "hi": 2350.0,
+     "u": "mg/L",
+     "left_out": 2,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 2,
+     "med": 80.75,
+     "lo": 74.1,
+     "hi": 87.4,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 2,
+     "med": 33.45,
+     "lo": 31.0,
+     "hi": 35.9,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 25,
+     "med": 277.0,
+     "lo": 134.0,
+     "hi": 355.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 31,
+     "med": 106.0,
+     "lo": 46.0,
+     "hi": 165.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 31,
+     "med": 26.4,
+     "lo": 2.98,
+     "hi": 242.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 31,
+     "med": 0.869,
+     "lo": 0.183,
+     "hi": 2.25,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 12,
+     "med": 40.0,
+     "lo": 17.0,
+     "hi": 93.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 31,
+     "med": 1080.0,
+     "lo": 247.0,
+     "hi": 2010.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 28,
+     "med": 22.5,
+     "lo": 4.0,
+     "hi": 1030.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 31,
+     "med": 9.6,
+     "lo": 1.4,
+     "hi": 90.8,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 31,
+     "med": 7.4,
+     "lo": 0.6,
+     "hi": 105.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 31,
+     "med": 2.07,
+     "lo": 0.16,
+     "hi": 29.3,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 31,
+     "med": 5.26,
+     "lo": 1.56,
+     "hi": 67.7,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 30,
+     "med": 0.4665,
+     "lo": 0.013,
+     "hi": 9.91,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "as": {
+     "n": 2,
+     "med": 2.6,
+     "lo": 1.8,
+     "hi": 3.4,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-ON-0007",
+   "name": "Green Lane, Southwold",
+   "country": "CA",
+   "region": "Ontario",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "four areas of different age drain to one holding tank; leachate treated on site",
+   "lat": 42.87,
+   "lon": -81.33,
+   "coord": "locality",
+   "samples": 12,
+   "values": 216,
+   "flagged": 0,
+   "first": "2017-01-05",
+   "last": "2017-12-06",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0153"
+   ],
+   "key": {
+    "ph": {
+     "n": 12,
+     "med": 7.59,
+     "lo": 7.43,
+     "hi": 7.99,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 12,
+     "med": 1470.0,
+     "lo": 572.0,
+     "hi": 2050.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 12,
+     "med": 205.0,
+     "lo": 81.0,
+     "hi": 493.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 12,
+     "med": 523.5,
+     "lo": 311.0,
+     "hi": 682.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 12,
+     "med": 1225.0,
+     "lo": 597.0,
+     "hi": 1490.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 12,
+     "med": 9315.0,
+     "lo": 7030.0,
+     "hi": 11920.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 12,
+     "med": 3595.0,
+     "lo": 2230.0,
+     "hi": 4760.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 11,
+     "med": 35.0,
+     "lo": 13.0,
+     "hi": 218.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 12,
+     "med": 1125.0,
+     "lo": 599.0,
+     "hi": 1290.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 12,
+     "med": 83.0,
+     "lo": 63.3,
+     "hi": 114.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 12,
+     "med": 109.0,
+     "lo": 76.4,
+     "hi": 123.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 12,
+     "med": 1.44,
+     "lo": 0.82,
+     "hi": 8.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 12,
+     "med": 68.5,
+     "lo": 39.0,
+     "hi": 90.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-QC-0002",
+   "name": "Bury (Valoris)",
+   "country": "CA",
+   "region": "Quebec",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "leachate stored and treated on site by aerated ponds, season from spring to fall",
+   "lat": 45.47,
+   "lon": -71.5,
+   "coord": "locality",
+   "samples": 9,
+   "values": 50,
+   "flagged": 1,
+   "first": "2012",
+   "last": "2020",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0154"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.62,
+     "lo": 7.62,
+     "hi": 7.62,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 9,
+     "med": 3160.0,
+     "lo": 1330.0,
+     "hi": 5640.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 8,
+     "med": 1867.0,
+     "lo": 515.0,
+     "hi": 2620.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 9,
+     "med": 446.7,
+     "lo": 313.0,
+     "hi": 1190.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 9,
+     "med": 80.0,
+     "lo": 22.0,
+     "hi": 225.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 59.0,
+     "lo": 59.0,
+     "hi": 59.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-MB-0001",
+   "name": "Brady Road, Winnipeg",
+   "country": "CA",
+   "region": "Manitoba",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1973,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "leachate collected from the cells and hauled to a sewage plant",
+   "lat": 49.76,
+   "lon": -97.2,
+   "coord": "locality",
+   "samples": 5,
+   "values": 152,
+   "flagged": 4,
+   "first": "2020",
+   "last": "2024",
+   "state": "active",
+   "first_waste": {
+    "min": 47,
+    "max": 51,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0155"
+   ],
+   "key": {
+    "ph": {
+     "n": 4,
+     "med": 7.265,
+     "lo": 7.16,
+     "hi": 7.33,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 3,
+     "med": 3793.0,
+     "lo": 2049.0,
+     "hi": 7832.0,
+     "u": "mg/L",
+     "left_out": 2,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 3,
+     "med": 2483.0,
+     "lo": 1340.0,
+     "hi": 2572.0,
+     "u": "mg/L",
+     "left_out": 2,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 5,
+     "med": 522.0,
+     "lo": 459.0,
+     "hi": 718.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 5,
+     "med": 1611.0,
+     "lo": 1355.0,
+     "hi": 1639.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 5,
+     "med": 12100.0,
+     "lo": 9482.0,
+     "hi": 13660.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 5,
+     "med": 5438.0,
+     "lo": 4549.0,
+     "hi": 11740.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 5,
+     "med": 190.0,
+     "lo": 97.0,
+     "hi": 339.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 5,
+     "med": 1155.0,
+     "lo": 1103.0,
+     "hi": 1262.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 5,
+     "med": 408.0,
+     "lo": 392.0,
+     "hi": 464.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 5,
+     "med": 490.0,
+     "lo": 297.0,
+     "hi": 634.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 5,
+     "med": 325.0,
+     "lo": 322.0,
+     "hi": 359.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 4,
+     "med": 47.3,
+     "lo": 24.3,
+     "hi": 68.3,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 4,
+     "med": 1.997,
+     "lo": 1.723,
+     "hi": 2.55,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 5,
+     "med": 621.0,
+     "lo": 374.0,
+     "hi": 1495.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 5,
+     "med": 10070.0,
+     "lo": 7315.0,
+     "hi": 12550.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 4,
+     "med": 394.5,
+     "lo": 263.0,
+     "hi": 1127.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 4,
+     "med": 288.7,
+     "lo": 248.1,
+     "hi": 318.9,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 4,
+     "med": 28.4,
+     "lo": 14.7,
+     "hi": 64.7,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 4,
+     "med": 9.14,
+     "lo": 3.45,
+     "hi": 21.7,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 4,
+     "med": 138.9,
+     "lo": 125.3,
+     "hi": 167.3,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 3,
+     "med": 0.582,
+     "lo": 0.156,
+     "hi": 0.59,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "as": {
+     "n": 4,
+     "med": 19.85,
+     "lo": 17.1,
+     "hi": 28.3,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-ON-0008",
+   "name": "Twin Creeks, Watford",
+   "country": "CA",
+   "region": "Ontario",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal and other solid non-hazardous waste",
+   "operation": "an old landfill of trenches and clay-lined cells beside a lined expansion with leachate pumping stations",
+   "lat": 42.97,
+   "lon": -81.87,
+   "coord": "locality",
+   "samples": 3,
+   "values": 90,
+   "flagged": 0,
+   "first": "2008",
+   "last": "2025",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0156"
+   ],
+   "key": {}
+  },
+  {
+   "id": "CA-ON-0009",
+   "name": "Eastview Road, Guelph",
+   "country": "CA",
+   "region": "Ontario",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": 2003,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 43.58,
+   "lon": -80.22,
+   "coord": "locality",
+   "samples": 1,
+   "values": 39,
+   "flagged": 0,
+   "first": "1997",
+   "last": "2009",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0157"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.68,
+     "lo": 7.09,
+     "hi": 8.63,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 583.0,
+     "lo": 0.05,
+     "hi": 1200.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 1841.0,
+     "lo": 101.0,
+     "hi": 2660.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 14360.0,
+     "lo": 3880.0,
+     "hi": 21500.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 6195.0,
+     "lo": 2900.0,
+     "hi": 9050.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 1468.0,
+     "lo": 424.0,
+     "hi": 2300.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 794.0,
+     "lo": 149.0,
+     "hi": 1410.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 96.0,
+     "lo": 33.0,
+     "hi": 221.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 1,
+     "med": 468.0,
+     "lo": 144.0,
+     "hi": 661.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 11.0,
+     "lo": 1.1,
+     "hi": 41.4,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 0.1,
+     "lo": 0.027,
+     "hi": 0.688,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 1,
+     "med": 22800.0,
+     "lo": 6220.0,
+     "hi": 47000.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false

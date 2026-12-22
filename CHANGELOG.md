@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.0.10 (2026-12-22)
+
+Closed landfills, watched for decades. Public monitoring reports from Ontario, Quebec and Manitoba carry what papers rarely do: the same sampling point before and after the last load, and the date of that load.
+
+Data
+
+- New: 11 reports, 9 landfills, 287 samples and 7,196 values, for 156 sources, 166 landfills in 52 countries, 603 samples and 13,588 values.
+- New: Burlington, Ontario: one maintenance hole on the leachate collector, 149 dates from 1985 to 2022. The landfill closed in December 1988, so the record runs from 3 years before the last waste to 34 years after it.
+- New: Richmond Landfill, Napanee, Ontario: 59 samples from 1997 to 2024, across its closing on 30 June 2011, from a pumping chamber and from two wells in the waste.
+- New: Fullarton, Ontario: one well in the waste, once a year from the spring it closed (2008) to 2025.
+- New: Kincardine Ward 1, Ontario, closed in November 2011; Green Lane, Ontario, month by month in 2017; Bury, Quebec, nine years; Brady Road, Winnipeg, five years; ranges for Twin Creeks and Eastview, Ontario.
+- Left out, with reasons in the screening log: Richmond's other pumping chamber, which takes in shallow groundwater, and a Fullarton well whose water is close to clean.
+- Fixed: an anonymous landfill in the northeastern United States had an incomplete code. It is now US-XX-0005.
+
+Website
+
+- New: a landfill sampled more than 20 times gets smaller points in the explorer's chart, so that one long record does not hide the others.
+- Changed: the pages say sources, or papers and reports, now that both are in.
+
+Tools
+
+- New: the data check refuses a site code that is not a country, a subdivision and four digits.
+
+Checked: Burlington's table was read twice by different methods and every difference was settled on the page itself. Richmond's file agrees with the May 2019 report on all 88 values that both print. A second person has not yet looked at the values.
+
 ## 0.0.9 (2026-12-21)
 
 A long search for more papers, with an eye on landfills that no longer take waste. The atlas more than doubles.

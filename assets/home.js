@@ -735,7 +735,7 @@ function panelHome() {
   const L = RG.filter(r => r.program === k);
   h += `<details class="rgl"><summary>${esc(x.region === 'location withheld by the program' ? 'Canada, federal program' : x.region)} <span>${L.length} landfills, ${esc(x.owner.replace(/^Province of British Columbia, /, ''))}</span></summary><div>${L.map(chip).join('')}</div></details>`;
  }
- h += `<details class="rgl"${innerWidth < 900 ? '' : ' open'}><summary>Published papers <span>${S.length} landfills in ${new Set(S.map(s => s.country)).size} countries</span></summary>`;
+ h += `<details class="rgl"${innerWidth < 900 ? '' : ' open'}><summary>Papers and reports <span>${S.length} landfills in ${new Set(S.map(s => s.country)).size} countries</span></summary>`;
  for (const cont of CONTINENTS) if (groups[cont]) for (const name of Object.keys(groups[cont]).sort()) h += `<div class="grp"><p>${esc(name)}</p>${groups[cont][name].map(chip).join('')}</div>`;
  $('#panel').innerHTML = h + '</details></div>'; $('#panel').scrollTop = 0;
 }
@@ -791,11 +791,11 @@ function panelSite(s) {
    <dt>Last waste</dt><dd>${esc(cap(lastTxt(s)))}</dd>
    <dt>Sampled</dt><dd>${esc(dates)}</dd>
    <dt>Leachate handling</dt><dd>${esc(s.operation)}</dd>
-   <dt>Data</dt><dd>${s.samples} sample${s.samples === 1 ? '' : 's'}, ${s.values} values${s.flagged ? `, <span class="fl">${s.flagged} flagged</span>` : ''}</dd>
+   <dt>Data</dt><dd>${s.samples} sample${s.samples === 1 ? '' : 's'}, ${s.values.toLocaleString('en-US')} values${s.flagged ? `, <span class="fl">${s.flagged} flagged</span>` : ''}</dd>
   </dl>
   ${rows ? `<table class="vt"><caption>Typical values${s.samples > 1 ? ' across ' + s.samples + ' samples' : ''}</caption><thead><tr><th>Parameter</th><th class="num">Typical</th><th class="num">Reported range</th><th>Unit</th></tr></thead><tbody>${rows}</tbody></table>` : '<p class="pp">None of the headline parameters is reported for this site.</p>'}
   <p class="srcl">Source: ${srcs}</p>
-  <a class="go" href="explore.html#${esc(s.id.toLowerCase())}">See all ${s.values} values with their tables</a>
+  <a class="go" href="explore.html#${esc(s.id.toLowerCase())}">See all ${s.values.toLocaleString('en-US')} values with their tables</a>
   <p class="fine">Typical is the median of the samples' central values (the median, mean or single value each reports), leaving out values flagged by the checks unless every value is flagged; the range runs from the lowest to the highest value used. Map position ${esc(PREC[s.coord] || 'approximate')}.</p>
  </div>`;
  $('#panel').scrollTop = 0;
@@ -858,7 +858,7 @@ function sections() {
  const have = new Set(D.countries.map(c => c.continent)), miss = CONTINENTS.filter(c => !have.has(c));
  const list = miss.length < 2 ? miss.join('') : miss.slice(0, -1).join(', ') + ' or ' + miss[miss.length - 1];
  $('#covh').textContent = `${cap(nw(D.countries.length))} countries so far` + (miss.length ? `, none yet in ${list}` : ', on every inhabited continent');
- $('#covp').textContent = `Landfills by country, from ${D.counts.sources} papers${nR ? ` and the open records of regulators in British Columbia, Canada and England` : ''}. The gaps show where the next searches go.`;
+ $('#covp').textContent = `Landfills by country, from ${D.counts.sources} papers and reports${nR ? ` and the open records of regulators in British Columbia, Canada and England` : ''}. The gaps show where the next searches go.`;
  // data and citation
  $('#dlrows').innerHTML = TABLES.map(([t, what]) => `<tr><td><code>${t}.csv</code></td><td class="num">${(D.counts[t] ?? 0).toLocaleString('en-US')}</td><td class="hold">${esc(what)}</td><td class="act">${inPreview ? '' : `<a class="btn" href="data/${t}.csv" download>Download</a>`}<button class="btn" type="button" data-copy="data/${t}.csv">Copy</button></td></tr>`).join('');
  if (REG) $('#dlrows').insertAdjacentHTML('beforeend', RTABLES.map(([f, what, n]) => `<tr><td><code>${esc(f.replace('regulators/', '')).replace(/_/g, '_<wbr>')}</code></td><td class="num">${n ? esc(n()) : ''}</td><td class="hold">${esc(what)}</td><td class="act">${inPreview ? (f.endsWith('.gz') ? '<span class="small mute">in the repository</span>' : '') : `<a class="btn" href="data/${f}" download>Download</a>`}${f.endsWith('.gz') ? '' : `<button class="btn" type="button" data-copy="data/${f}">Copy</button>`}</td></tr>`).join(''));

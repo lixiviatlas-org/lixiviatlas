@@ -98,6 +98,8 @@ def check(t):
     cty = {c["code"] for c in t["countries"]}
     for s in t["sites"]:
         sid = s["site_id"]
+        if not re.fullmatch(r"[A-Z]{2}-[A-Z0-9]{1,3}-\d{4}", sid):
+            errs.append(f"sites: {sid} is not a country, a subdivision and four digits, such as CA-QC-0001")
         if s["country"] not in cty:
             errs.append(f"sites: {sid} has country {s['country']}, which is not in countries.csv")
         if s.get("coord_precision") == "withheld":
@@ -279,7 +281,7 @@ def documents(t, cfg, files):
     flagged = sum(m["qa"] == "flagged" for m in t["measurements"])
     reg = files.get("regulators.json")
     v, day = cfg["version"], cfg["released"]
-    status = (f"**Status: {cfg['stage']} {v} ({day}).** Pilot data from {n['sources']} papers: {n['sites']} landfills and dumpsites in "
+    status = (f"**Status: {cfg['stage']} {v} ({day}).** Pilot data from {n['sources']} papers and reports: {n['sites']} landfills and dumpsites in "
               f"{len({s['country'] for s in t['sites']})} countries, {n['samples']} samples and {n['measurements']:,} values, of which {flagged} are flagged by the plausibility checks.")
     if reg:
         who = {"BC": "British Columbia", "EA": "England", "ECCC": "Canada's federal program"}

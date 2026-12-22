@@ -16,6 +16,5 @@ keywords:
   - solid waste
   - open data
 abstract: "Landfill leachate quality from published studies and from regulators' open records, in long format. Each value is kept as reported beside a standardized value, with its source and its quality-check status."
-# Add these lines once they exist:
-# repository-code: "https://github.com/lixiviatlas/lixiviatlas"
-# url: "https://lixiviatlas.org"
+repository-code: "https://github.com/lixiviatlas-org/lixiviatlas"
+url: "https://lixiviatlas-org.github.io/lixiviatlas/"

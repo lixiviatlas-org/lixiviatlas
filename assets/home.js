@@ -718,7 +718,7 @@ function sections() {
   catch (err) { $('#dlnote').textContent = 'Could not read ' + b.dataset.copy + ' here.'; }
  });
  // contribute and team
- $('#contrib').innerHTML = CFG.repo_url ? `<a class="btn" href="${esc(CFG.repo_url)}/issues/new">Send a study or report an error on GitHub</a>` : 'Submissions open on GitHub when the repository goes public.';
+ $('#contrib').innerHTML = CFG.repo_url ? `<a class="btn" href="${esc(CFG.repo_url)}/issues/new/choose">Send a study or report an error on GitHub</a>` : 'Submissions open on GitHub when the repository goes public.';
  $('#team').innerHTML = `Led by ${esc(CFG.lead)}${CFG.lead_post ? ', ' + esc(CFG.lead_post) : ''}, ${esc(CFG.lead_affiliation)}${CFG.lead_orcid ? ` (<a href="https://orcid.org/${esc(CFG.lead_orcid)}">ORCID ${esc(CFG.lead_orcid)}</a>)` : ''}. Collaborators welcome.`;
  if (CFG.plan_url) { $('#plan').innerHTML = `<a href="${esc(CFG.plan_url)}">Project plan</a> (private to the project team)`; $('#plan').hidden = false; }
 }

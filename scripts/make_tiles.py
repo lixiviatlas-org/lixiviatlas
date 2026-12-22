@@ -5,8 +5,7 @@
 
 SOURCE is a whole-world image in plate carree (equirectangular) projection: twice
 as wide as it is tall, west edge at 180 W, top edge at 90 N. NASA's Blue Marble
-Next Generation and Tom Patterson's shaded relief come this way. LOOK is the
-globe look it feeds: marble or relief.
+Next Generation comes this way. LOOK is the globe look it feeds: marble.
 
 It writes, for that look:
   assets/img/earth-LOOK-2k.jpg and -4k.jpg   the whole globe, loaded first
@@ -41,7 +40,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("source", type=pathlib.Path)
-    ap.add_argument("look", choices=["marble", "relief"])
+    ap.add_argument("look", choices=["marble"])
     ap.add_argument("--credit", required=True, help="credit line stored in tiles.json")
     ap.add_argument("--quality", type=int, default=84, help="JPEG quality of the tiles (default 84)")
     a = ap.parse_args()

@@ -57,7 +57,7 @@ It keeps the papers that mention leachate, skips what the atlas already holds or
 
 The globe starts with a whole-globe image (`assets/img/`, 2,048 px, then 4,096 px when the globe is big enough to use it). Once someone zooms past what that image holds, it loads sharper 675 px tiles for the patch in view only (`assets/tiles/<look>/<width>/`), plus finer 1:50m country outlines. Nothing extra loads for people who never zoom.
 
-Today's sources are NASA Blue Marble Next Generation at 5,400 px and Tom Patterson's shaded relief at 10,800 px (both public domain). To go sharper, download a bigger whole-world image and re-cut, for example NASA's 21,600 px Blue Marble from NASA Visible Earth:
+Today's source is NASA Blue Marble Next Generation at 5,400 px (public domain). To go sharper, download a bigger whole-world image and re-cut, for example NASA's 21,600 px Blue Marble from NASA Visible Earth:
 
 ```
 pip install pillow
@@ -87,7 +87,7 @@ Send a study, report an error or offer to verify values through the issue forms 
 
 - Data (`data/`, `assets/data/`): Creative Commons Attribution 4.0 (CC BY 4.0), except the regulators' records, which stay under the open government licences of British Columbia, Canada and the United Kingdom. `DATA-LICENSE.md` has the lines to keep when you reuse them.
 - Code: MIT, see `LICENSE`.
-- Third-party files keep their own licences: `assets/vendor/` (d3, topojson-client and world-atlas under ISC; country outlines from Natural Earth, public domain), `assets/fonts/` (Literata and Rajdhani, SIL Open Font License), and `assets/img/` with `assets/tiles/` (NASA Blue Marble Next Generation and Tom Patterson's shaded relief, both public domain, by way of the MIT-licensed basemap-data package).
+- Third-party files keep their own licences: `assets/vendor/` (d3, topojson-client and world-atlas under ISC; country outlines from Natural Earth, public domain), `assets/fonts/` (Literata and Rajdhani, SIL Open Font License), and `assets/img/` with `assets/tiles/` (NASA Blue Marble Next Generation, public domain, by way of the MIT-licensed basemap-data package).
 
 ## Team
 

@@ -54,17 +54,14 @@
 .gctl button{width:44px;height:44px;border-radius:8px;border:1px solid var(--nrule);background:var(--glass,rgba(8,26,46,.86));color:var(--nink);cursor:pointer;display:grid;place-items:center;padding:0}
 .gctl button:hover{border-color:var(--amber)}
 .gbar{grid-area:stage;align-self:end;justify-self:start;z-index:2;margin:0 0 14px 6px;max-width:min(400px,calc(100% - 90px));background:var(--glass,rgba(8,26,46,.86));border:1px solid var(--nrule);border-radius:10px;padding:10px 12px}
-.looks{grid-area:stage;align-self:start;justify-self:start;z-index:2;margin:12px 0 0 6px;display:flex;align-items:center;gap:4px;padding:4px;border-radius:999px;background:var(--glass,rgba(8,26,46,.86));border:1px solid var(--nrule)}
-.looks span{font-size:13.5px;color:var(--nmute);padding:0 6px 0 8px}
-.looks button{min-height:44px;padding:4px 13px;border-radius:999px;border:0;background:transparent;color:var(--nink);cursor:pointer;font-size:14.5px}
-.looks button:hover{background:var(--nrule)}
-.looks button[aria-pressed=true]{background:var(--nink);color:#0a1220}
-.atlas[data-look=hud]{--nink:#f3e7cc;--nmute:#c4ab7c;--nlink:#ffcf6b;--nrule:rgba(201,138,43,.32);--night2:#16100a;--hudc:rgba(201,138,43,.65);font-family:Rajdhani,"Arial Narrow",sans-serif;letter-spacing:.01em}
-.atlas[data-look=hud] h1{text-transform:uppercase;letter-spacing:.05em;font-weight:600}
-.atlas[data-look=hud] :is(h2,h3,.kf dd,.proto){letter-spacing:.04em}
-.atlas[data-look=hud] .lede{font-size:19px}
-.atlas[data-look=hud] .looks button[aria-pressed=true]{color:#120d06}
-.atlas[data-look=hud] .stage::after{content:"";position:absolute;inset:8px;z-index:1;pointer-events:none;background:linear-gradient(var(--hudc),var(--hudc)) left top/26px 1.5px no-repeat,linear-gradient(var(--hudc),var(--hudc)) left top/1.5px 26px no-repeat,linear-gradient(var(--hudc),var(--hudc)) right top/26px 1.5px no-repeat,linear-gradient(var(--hudc),var(--hudc)) right top/1.5px 26px no-repeat,linear-gradient(var(--hudc),var(--hudc)) left bottom/26px 1.5px no-repeat,linear-gradient(var(--hudc),var(--hudc)) left bottom/1.5px 26px no-repeat,linear-gradient(var(--hudc),var(--hudc)) right bottom/26px 1.5px no-repeat,linear-gradient(var(--hudc),var(--hudc)) right bottom/1.5px 26px no-repeat}
+.brand{touch-action:manipulation}.brand img:hover{filter:drop-shadow(0 0 5px var(--amber))}
+.augx{position:absolute;top:14px;left:14px;z-index:2;min-height:44px;padding:4px 16px;border-radius:999px;border:1px solid var(--nrule);background:var(--glass);color:var(--nink);cursor:pointer;font-size:15px}
+.augx:hover{border-color:var(--amber)}
+.atlas[data-look=augmented]{--nink:#f3e7cc;--nmute:#c4ab7c;--nlink:#ffcf6b;--nrule:rgba(201,138,43,.32);--night2:#16100a;--hudc:rgba(201,138,43,.65);font-family:Rajdhani,"Arial Narrow",sans-serif;letter-spacing:.01em}
+.atlas[data-look=augmented] h1{text-transform:uppercase;letter-spacing:.05em;font-weight:600}
+.atlas[data-look=augmented] :is(h2,h3,.kf dd,.proto){letter-spacing:.04em}
+.atlas[data-look=augmented] .lede{font-size:19px}
+.atlas[data-look=augmented] .stage::after{content:"";position:absolute;inset:8px;z-index:1;pointer-events:none;background:linear-gradient(var(--hudc),var(--hudc)) left top/26px 1.5px no-repeat,linear-gradient(var(--hudc),var(--hudc)) left top/1.5px 26px no-repeat,linear-gradient(var(--hudc),var(--hudc)) right top/26px 1.5px no-repeat,linear-gradient(var(--hudc),var(--hudc)) right top/1.5px 26px no-repeat,linear-gradient(var(--hudc),var(--hudc)) left bottom/26px 1.5px no-repeat,linear-gradient(var(--hudc),var(--hudc)) left bottom/1.5px 26px no-repeat,linear-gradient(var(--hudc),var(--hudc)) right bottom/26px 1.5px no-repeat,linear-gradient(var(--hudc),var(--hudc)) right bottom/1.5px 26px no-repeat}
 .cb{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--nmute)}
 .cb select{min-height:44px;padding:6px 10px;border-radius:6px;border:1px solid var(--nrule);background:var(--night2);color:var(--nink);flex:1}
 .lay{display:flex;flex-wrap:wrap;gap:0 18px;font-size:14px;margin-top:4px}
@@ -81,8 +78,7 @@
 .ramp i{flex:1;height:10px;border-radius:5px;background:linear-gradient(90deg,#d9822a,#f7b34b,#ffe7a3)}
 .glegend .note{width:100%;color:var(--nmute);font-size:12.5px}
 @media(max-width:899px){
- .agrid{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "stage" "looks" "bar" "panel";grid-template-rows:auto auto auto auto auto;height:auto;min-height:0}
- .looks{grid-area:looks;margin:6px 0 0;flex-wrap:wrap}
+ .agrid{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "stage" "bar" "panel";grid-template-rows:auto auto auto auto;height:auto;min-height:0}
  .stage{height:min(100vw,68vh);min-height:300px}
  .gbar{grid-area:bar;justify-self:stretch;max-width:none;margin:4px 0 0}
  .panel{overflow:visible;margin-top:14px}
@@ -112,6 +108,7 @@
    <div class="gtip" id="gtip" hidden></div>
    <p class="ghint" id="ghint">Drag to turn · Ctrl or ⌘ and scroll to zoom</p>
    <div class="gsay" id="gsay" hidden></div>
+   <button type="button" class="augx" id="augx" hidden>Leave augmented mode</button>
    <div class="gctl">
     <button type="button" id="zin" aria-label="Zoom in" title="Zoom in"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v12M3 9h12" stroke="currentColor" stroke-width="2"/></svg></button>
     <button type="button" id="zout" aria-label="Zoom out" title="Zoom out"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12" stroke="currentColor" stroke-width="2"/></svg></button>
@@ -119,7 +116,6 @@
     <button type="button" id="home" aria-label="Reset the view" title="Reset the view"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="9" r="2" fill="currentColor"/></svg></button>
    </div>
   </div>
-  <div class="looks" role="group" aria-label="Globe look"><span>Look</span><button type="button" data-look="marble" aria-pressed="true">Blue Marble</button><button type="button" data-look="relief" aria-pressed="false">Relief</button><button type="button" data-look="atlas" aria-pressed="false">Night Atlas</button><button type="button" data-look="hud" aria-pressed="false">Amber HUD</button></div>
   <div class="gbar">
    <label class="cb" for="colorby">Colour by <select id="colorby"></select></label>
    <div class="lay" role="group" aria-label="Landfills shown"><label><input type="checkbox" id="layS" checked><i class="big" aria-hidden="true"></i>Papers <span id="nS"></span></label><label><input type="checkbox" id="layR" checked><i class="small" aria-hidden="true"></i>Regulators <span id="nR"></span></label></div>
@@ -270,7 +266,7 @@
 
 <footer class="band foot"><div class="wrap">
  <p><b>LixiviATLAS</b> <span id="fver"></span> · <span id="fstage">prototype: values not yet verified, please do not cite</span></p>
- <p>Data <span id="flic">CC BY 4.0</span> · code MIT · country outlines from Natural Earth via world-atlas · Earth imagery: NASA Blue Marble Next Generation and shaded relief by Tom Patterson, shadedrelief.com (both public domain, via basemap-data) · type: Literata and Rajdhani (SIL Open Font License)</p>
+ <p>Data <span id="flic">CC BY 4.0</span> · code MIT · country outlines from Natural Earth via world-atlas · Earth imagery: NASA Blue Marble Next Generation (public domain, via basemap-data) · type: Literata and Rajdhani (SIL Open Font License)</p>
 </div></footer>
 
 <script src="assets/vendor/d3-array.min.js"></script>

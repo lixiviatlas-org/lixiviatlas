@@ -29,13 +29,11 @@ const PREC = {withheld: 'withheld by the source', paper: 'from the paper', local
 const TABLES = [['sources', 'Papers and reports, with DOI and citation'], ['sites', 'Landfills and dumpsites, with ISO codes and map positions'], ['samples', 'Sampling events, dates, and years since the first and last waste'], ['measurements', 'Every reported value, as printed and standardized'], ['parameters', 'Every parameter, with the one unit it is kept in'], ['screening_log', 'Every paper screened, with the decision and the reason']];
 const RTABLES = [['regulators/landfills.csv', 'Regulator landfills, with waste, dates and position', () => RG.length.toLocaleString('en-US')], ['regulators/status.csv', 'Opening and closing dates looked up by hand'], ['regulators/summary.csv', 'Percentiles for each landfill and parameter'], ['regulators/points.csv', 'Every sampling point looked at, kept or not, and why', () => REG.points.seen.toLocaleString('en-US')], ['regulators/results_british_columbia.csv.gz', 'Every BC result used', () => REG.programs.BC.results.toLocaleString('en-US')], ['regulators/results_england.csv.gz', 'Every English result used', () => REG.programs.EA.results.toLocaleString('en-US')], ['regulators/results_canada_federal.csv.gz', 'Every federal Canadian result used', () => REG.programs.ECCC.results.toLocaleString('en-US')]];
 const HOME = [-35, -12, 0];
-// Looks for the globe. Imagery: NASA Blue Marble Next Generation and Tom Patterson's shaded relief,
-// both public domain (resized copies in assets/img). Night Atlas is the flat vector globe.
+// The globe's look: NASA Blue Marble Next Generation (public domain, resized copies in assets/img), a touch
+// darker than the original so the dots stand out. The second one is hidden: see the drop in start().
 const LOOKS = {
- marble: {band: '#02040a', rgb: '2,4,10', glass: 'rgba(6,10,20,.84)', stars: true, img: 'marble', gain: 1.1, halo: '110,170,255', borders: 'rgba(255,255,255,.24)', dataLine: 'rgba(255,231,163,.65)', approx: 'rgba(255,255,255,.8)'},
- relief: {band: '#02040a', rgb: '2,4,10', glass: 'rgba(6,10,20,.84)', stars: true, img: 'relief', gain: 1.0, halo: '110,170,255', borders: 'rgba(40,40,40,.3)', dataLine: 'rgba(140,70,0,.75)', approx: 'rgba(25,25,25,.75)'},
- atlas: {band: '#081a2e', rgb: '8,26,46', glass: 'rgba(8,26,46,.86)', stars: false, img: '', halo: '90,150,230', approx: 'rgba(255,255,255,.7)'},
- hud: {band: '#060504', rgb: '6,5,4', glass: 'rgba(14,11,7,.88)', stars: false, grid: true, img: 'marble', gain: 1.0, tint: 1, halo: '247,179,75', borders: 'rgba(247,179,75,.42)', dataLine: 'rgba(255,224,150,.9)', approx: 'rgba(255,231,163,.9)', grat: 'rgba(201,138,43,.2)', rim: 'rgba(247,179,75,.6)', edge: '#060504'}
+ marble: {band: '#02040a', rgb: '2,4,10', glass: 'rgba(6,10,20,.84)', stars: true, img: 'marble', gain: .8, halo: '110,170,255', borders: 'rgba(255,255,255,.24)', dataLine: 'rgba(255,231,163,.65)', approx: 'rgba(255,255,255,.8)'},
+ augmented: {band: '#060504', rgb: '6,5,4', glass: 'rgba(14,11,7,.88)', stars: false, grid: true, img: 'marble', gain: 1.0, tint: 1, halo: '247,179,75', borders: 'rgba(247,179,75,.42)', dataLine: 'rgba(255,224,150,.9)', approx: 'rgba(255,231,163,.9)', grat: 'rgba(201,138,43,.2)', rim: 'rgba(247,179,75,.6)', edge: '#060504'}
 };
 const VS = `#version 300 es
 in vec2 p;
@@ -155,7 +153,7 @@ function stars() {
  band.addColorStop(0, 'rgba(140,155,210,0)'); band.addColorStop(.45, 'rgba(140,155,210,.07)'); band.addColorStop(.55, 'rgba(160,150,200,.08)'); band.addColorStop(1, 'rgba(140,155,210,0)');
  sctx.fillStyle = band; sctx.fillRect(0, 0, w, h);
  const n = Math.round(w * h / 1700);
- const keep = [...document.querySelectorAll('.intro, .panel, .gbar, .looks')].map(el => el.getBoundingClientRect()).filter(q => q.width).map(q => [q.left - box.left - 10, q.top - box.top - 10, q.right - box.left + 10, q.bottom - box.top + 10]);
+ const keep = [...document.querySelectorAll('.intro, .panel, .gbar')].map(el => el.getBoundingClientRect()).filter(q => q.width).map(q => [q.left - box.left - 10, q.top - box.top - 10, q.right - box.left + 10, q.bottom - box.top + 10]);
  for (let i = 0; i < n; i++) {
   const x = rnd() * w, y = rnd() * h, m = rnd(), a = .3 + rnd() * .7, t = rnd();
   if (keep.some(([x0, y0, x1, y1]) => x > x0 && x < x1 && y > y0 && y < y1)) continue;
@@ -298,13 +296,11 @@ function drawGL() {
  gl.uniform4f(U.box, on ? det.lon0 * R : 0, on ? det.lat0 * R : 0, on ? (det.lon1 - det.lon0) * R : 1, on ? (det.lat1 - det.lat0) * R : 1);
  gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
 }
-function setLook(k, keep = true) {
- if (!LOOKS[k]) k = 'marble';
+function setLook(k) {
  look = k;
  const L = LOOKS[k], a = $('.atlas');
  a.style.setProperty('--band', L.band); a.style.setProperty('--glass', L.glass); a.dataset.look = k;
- for (const b of document.querySelectorAll('.looks button')) b.setAttribute('aria-pressed', String(b.dataset.look === k));
- if (keep) try { localStorage.setItem('lixiviatlas.look', k); } catch (e) { /* storage off: the choice lasts this visit */ }
+ $('#augx').hidden = k !== 'augmented';
  stars();
  det = null;
  if (L.img && gl) { if (!texKey.startsWith(L.img + '-')) texKey = ''; loadTex(L.img, '2k').then(sharpen); tileset(L.img).then(ts => { if (LOOKS[look].img === L.img) zoomLimit(ts); }); }
@@ -752,10 +748,20 @@ function start(topo) {
  proj = d3.geoOrthographic().clipAngle(90).precision(.4); bpath = d3.geoPath(proj, bctx); grat = d3.geoGraticule10();
  try { glInit(); } catch (e) { gl = null; }
  size();
- let saved = 'marble';
- try { saved = localStorage.getItem('lixiviatlas.look') || 'marble'; } catch (e) { /* no storage: start on the default look */ }
- setLook(saved, false);
- for (const b of document.querySelectorAll('.looks button')) b.addEventListener('click', () => { setLook(b.dataset.look); input(); });
+ setLook('marble');
+ try { localStorage.removeItem('lixiviatlas.look'); } catch (e) { /* the look menu is gone, and so is its saved choice */ }
+ // Three quick clicks on the drop in the logo switch the hidden look on or off; Esc or the button leaves it.
+ // It is never remembered, so a reload always brings back the plain globe.
+ const drop = $('.brand img'), swap = () => { setLook(look === 'augmented' ? 'marble' : 'augmented'); if (look === 'augmented') say('Augmented mode on'); input(); };
+ let clicks = [];
+ $('.brand').addEventListener('click', e => {
+  if (e.target !== drop || e.ctrlKey || e.metaKey || e.shiftKey) return;   // the name beside it is still a normal link
+  e.preventDefault(); scrollTo(0, 0);
+  const t = performance.now(); clicks = clicks.filter(c => t - c < 1200).concat(t);
+  if (clicks.length > 2) { clicks = []; swap(); }
+ });
+ $('#augx').addEventListener('click', swap);
+ addEventListener('keydown', e => { if (e.key === 'Escape' && look === 'augmented') swap(); });
  const so = new ResizeObserver(stars); so.observe($('.atlas'));
  const ro = new ResizeObserver(size); ro.observe($('#stage'));
  const io = new IntersectionObserver(es => { onScreen = es[0].isIntersecting; }); io.observe($('#stage'));

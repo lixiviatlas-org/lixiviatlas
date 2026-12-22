@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.0.9 (2026-12-21)
+
+A long search for more papers, with an eye on landfills that no longer take waste. The atlas more than doubles.
+
+Data
+
+- New: 102 papers and reports, 102 landfills and dumpsites, 213 samples and 3,636 values, for 145 papers and reports, 157 landfills in 52 countries, 316 samples and 6,392 values.
+- New: first landfills in 25 countries: Algeria, Australia, Colombia, Czechia, Ethiopia, Greece, Indonesia, Iraq, Italy, Jamaica, Japan, Jordan, Kazakhstan, Mexico, Morocco, Nepal, New Zealand, Niger, Portugal, Sri Lanka, Tanzania, Tunisia, Ukraine, Yemen and Zambia. Every inhabited continent now has at least one.
+- New: 34 inactive landfills, up from 12. For 19 of them, up from 6, the time since the last waste is known. Several were sampled on both sides of the closing date or for years after it: Morro do Ceu (Brazil), Alhendin (Spain), Zubri (Czechia) and Colson Road (New Zealand).
+- New kind of source: monitoring reports that councils publish for their closed landfills, which often print the closing date that papers leave out.
+- New: 144 more entries in the screening log, with the reason for every paper left out, held back or still to get.
+- 154 of the new values are flagged, most of them because two numbers in the same table cannot both be right, or because a metal is far above the usual range.
+
+Website
+
+- New: Oceania has a colour and a shape of its own in the explorer, a violet diamond.
+- New: a search box and pages for the list of landfills, and a short list of sources that opens in full, now that both are long.
+- Changed: a landfill reported by several papers links to all of them.
+- Fixed: the About text still said that the public version was to come.
+
+Checked: the values were matched by script against the text of the paper they came from, and one table printed only as a picture was checked against its own sums. A second person has not yet looked at them.
+
 ## 0.0.8 (2026-12-21)
 
 One pair of words for one question: was waste still going in when the leachate was sampled? Active means yes, inactive means no, capped or not.

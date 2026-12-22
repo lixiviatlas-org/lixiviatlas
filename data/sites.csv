@@ -54,3 +54,105 @@ US-XX-0004,"Site D, Mid-Atlantic",US,,Mid-Atlantic,lined landfill,active,1982,,"
 PK-PB-0001,"Lakhodair, Lahore",PK,PK-PB,Punjab,sanitary landfill,active,,,municipal,bottom liner and leachate collection to two ponds,"52 ha; about 5,300 t/d; the text says fully operated in 2006, the title says newly constructed, so no opening year is recorded",31.62683,74.41878,paper,printed coordinates
 ES-SO-0001,"Golmayo, Soria",ES,ES-SO,Castile and Leon,landfill,active,1997,,municipal,,,41.765,-2.525,locality,"Golmayo, Soria"
 IN-JH-0001,"Jhiri, Ranchi",IN,IN-JH,Jharkhand,dumpsite,active,,,mixed municipal,"open dumping, no liner, waste not compacted",about 700 t/d,23.4,85.25,paper,"printed as 23 deg 24 min N, 85 deg 15 min E"
+CA-QC-0001,Sainte-Sophie,CA,CA-QC,Quebec,landfill,active,,,municipal,engineered landfill; willow filter on a clay-capped inactive cell,leachate pumped from inactive cells; the clay cap under the willows was grassed in the early 1980s,45.7842,-73.9034,paper,coordinates printed in the source
+PL-32-0001,North-western Poland landfill (not named),PL,PL-32,North-western Poland,landfill,active,1983,,municipal,"cell A 1983 to 2011, cell B since 2012",25.5 ha,53.6,16.0,area,the authors give only the region
+PL-02-0006,Lower Silesia former ravine landfill (city not named),PL,PL-02,Lower Silesian Voivodeship,landfill,inactive,1974,2001,municipal,former ravine; leachate collected in a pond,12 ha,50.8143,16.3102,paper,coordinates printed in the source
+PL-22-0001,"Eko Dolina, Lezyce",PL,PL-22,Pomeranian Voivodeship,landfill,active,2003,,municipal,drained landfill prism; reverse osmosis concentrate returned,"serves about 440,000 people",54.53,18.37,locality,"Lezyce, near Gdynia"
+PL-24-0001,Southern Poland landfill (not named),PL,PL-24,Southern Poland,landfill,not stated,,,municipal,drainage pipes to a reservoir,over 10 years old,50.1,19.0,area,the authors give only the region
+PL-24-0002,Zabrze,PL,PL-24,Silesian Voivodeship,landfill,active,,,municipal,"an old, reclaimed section and a new section in use since 2007",,50.32,18.78,locality,Zabrze city
+ES-MD-0001,Madrid landfill (not named),ES,ES-MD,Community of Madrid,landfill,active,,,municipal,,,40.35,-3.65,area,the authors give only the city
+IR-07-0001,"Barmshoor, Shiraz",IR,IR-07,Fars Province,sanitary landfill,active,,,municipal,leachate drain,,29.5,52.65,locality,Shiraz; Barmshoor is south-east of the city
+IR-23-0001,"Aradkouh (Kahrizak), Tehran",IR,IR-23,Tehran Province,landfill,active,1969,,municipal,"old landfill of 278.8 ha used 1969 to 1999, newer cells since",25 km south of Tehran; opening and old section dates from Rasolevandi et al. 2026,35.46,51.32,locality,"Aradkouh, Kahrizak, south of Tehran"
+IR-02-0001,"Anjilsi, Babol",IR,IR-02,Mazandaran Province,landfill,not stated,,,municipal,leachate pond,about 250 t/d in the 2024 paper; called a former disposal site in the 2026 paper,36.36,52.5475,paper,coordinates printed in the source
+IR-02-0002,Qaem-Shahr,IR,IR-02,Mazandaran Province,unsanitary landfill,active,,,municipal,,"about 250 t/d, beside the Tellar River; described as old",36.46,52.86,locality,Qaem-Shahr city
+IR-13-0001,Hamadan,IR,IR-13,Hamadan Province,landfill,active,,,municipal,,,34.9644,48.6189,paper,coordinates printed in Kermani et al. 2021
+IN-TN-0001,"Vendipalayam, Erode",IN,IN-TN,Tamil Nadu,dumpsite,active,1963,,municipal,non-engineered dumping,,11.34,77.72,locality,Erode city
+IN-TN-0002,"Semur, Erode",IN,IN-TN,Tamil Nadu,dumpsite,active,2001,,municipal,non-engineered dumping,,11.34,77.72,locality,Erode city
+IN-TN-0003,"Vairapalayam, Erode",IN,IN-TN,Tamil Nadu,dumpsite,active,2001,,municipal,non-engineered dumping,,11.34,77.72,locality,Erode city
+IN-TN-0004,"Perungudi, Chennai",IN,IN-TN,Tamil Nadu,dumpsite,not stated,,,municipal,dump yard,,12.9538,80.2349,paper,coordinates printed in the source
+IN-DL-0002,"Bhalswa, New Delhi",IN,IN-DL,Delhi,landfill,active,,,municipal,,,28.74,77.16,locality,"Bhalswa, north Delhi"
+IN-DL-0003,"Okhla, New Delhi",IN,IN-DL,Delhi,landfill,active,,,municipal,,,28.51,77.28,locality,"Okhla, south Delhi"
+IN-TN-0005,"Avaniyapuram, Madurai",IN,IN-TN,Tamil Nadu,landfill,not stated,,,municipal,compost and landfill yard,,9.87,78.12,locality,"Avaniyapuram, Madurai"
+IN-TN-0006,"Ariyamangalam, Tiruchirappalli",IN,IN-TN,Tamil Nadu,dumpsite,active,1967,,municipal,open dumping,47.5 acres; about 400 t/d,10.8,78.7167,paper,coordinates printed in the source
+CN-HB-0001,"Chenjiachong, Wuhan",CN,CN-HB,Hubei,landfill,active,,,municipal,,,30.72,114.6,locality,"Wuhan, Xinzhou district"
+CN-ZJ-0001,Jiaxing,CN,CN-ZJ,Zhejiang,landfill,active,,,municipal,new and old leachate mixed at the site,,30.75,120.75,locality,Jiaxing city
+CN-ZJ-0002,"Yuhang, Hangzhou",CN,CN-ZJ,Zhejiang,landfill,active,,,municipal,treatment plant running since 1996,,30.42,120.3,locality,"Yuhang district, Hangzhou"
+CN-SD-0002,Qingdao,CN,CN-SD,Shandong,landfill,active,2002,,municipal,some bottom ash from waste incinerators,,36.3,120.4,locality,Qingdao city
+CN-HA-0001,Nanyang,CN,CN-HA,Henan,landfill,active,,,municipal,,,33.0,112.53,locality,Nanyang city
+TR-34-0001,"Odayeri, Istanbul",TR,TR-34,Istanbul,sanitary landfill,active,,,municipal,European side of Istanbul,,41.23,28.86,locality,"Odayeri, Istanbul"
+TR-51-0001,Nigde,TR,TR-51,Nigde,landfill,active,,,municipal,controlled landfill with leachate collection to a pond,in use for more than a decade,37.97,34.68,locality,Nigde city
+SA-02-0001,"Wadi Al-Asla, Jeddah",SA,SA-02,Makkah Region,landfill,active,,,municipal,leachate accumulates on site,,21.45,39.45,locality,east of Jeddah
+KZ-71-0001,Nur-Sultan (Astana),KZ,KZ-71,Astana,landfill,not stated,,,municipal,leachate held in reservoirs,over 10 years old,51.1,71.4,locality,Astana city
+JP-13-0001,Tokyo completed landfill (not named),JP,JP-13,Tokyo,landfill,inactive,,,municipal,activated sludge treatment still running,in use for several decades,35.62,139.8,area,the authors give only the city
+MY-01-0001,Simpang Renggam,MY,MY-01,Johor,landfill,active,,,municipal,,,1.8949,103.3763,paper,coordinates printed in Detho et al. 2024 (10.1038/s41598-024-61392-w)
+MY-04-0001,Sungai Udang,MY,MY-04,Melaka,landfill,active,,,municipal,detention pond,,2.29,102.15,locality,"Sungai Udang, Melaka"
+ID-JI-0001,"Griyomulyo, Jabon, Sidoarjo",ID,ID-JI,East Java,landfill,active,,,municipal,leachate holding pond,,-7.54,112.76,locality,"Jabon, Sidoarjo"
+MA-06-0001,Mohammedia-Benslimane,MA,MA-06,Casablanca-Settat,controlled landfill,active,2012,,municipal,"lined cells, five raw leachate ponds",47 ha; replaced the Mesbahiat dump; opening taken from the first year of the tonnage record,33.62,-7.3,locality,between Mohammedia and Benslimane
+MA-09-0001,"Tamellast, Agadir",MA,MA-09,Souss-Massa,controlled landfill,active,2010,,municipal,,"41 ha; about 300,000 t/yr",30.46,-9.55,locality,6 km north-east of Agadir
+ZM-09-0001,"Chunga, Lusaka",ZM,ZM-09,Lusaka Province,landfill,active,2007,,municipal,leachate pond; waste has outgrown the lined cells,built from 2005,-15.3482,28.2666,paper,coordinates printed in the source
+ET-SW-0001,Tepi town,ET,ET-SW,South West Ethiopia,dumpsite,active,,,municipal,open dump,,7.2,35.45,locality,Tepi town
+GR-K-0001,Chios,GR,GR-K,North Aegean,sanitary landfill,active,2012,,municipal,leachate treatment on site,"opened October 2012; 188,000 m3 of waste by February 2019; serves about 50,500 people",38.2629,26.0042,paper,coordinates printed in the source
+IT-75-0001,Conversano landfill district,IT,IT-75,Apulia,landfill,active,,,municipal,,"five landfills on karst, two still operating in 2017",40.95,17.08,locality,"Conversano, province of Bari"
+CZ-72-0001,Zubri,CZ,CZ-72,Zlin Region,landfill,inactive,1990,1996,municipal,"terrain depression, clay and soil cover, drained to a biological pond","7436 m2, about 30,000 m3; reclaimed 2000 to 2004",49.47,18.09,locality,Zubri town
+PT-15-0001,Amarsul landfill,PT,PT-15,Setubal Peninsula,landfill,active,,,municipal,run by Amarsul,,38.58,-9.0,area,Setubal Peninsula; the map in the paper gives the place
+UA-46-0001,"Hrybovychi, Lviv",UA,UA-46,Lviv Region,landfill,inactive,1958,2016,municipal,storage ponds; under remediation since 2020,"main landfill of Lviv; about 50,000 m3 of leachate in ponds at the end of 2021",49.9,24.04,paper,coordinates printed in the source
+BR-PR-0002,Londrina,BR,BR-PR,Parana,landfill,inactive,1974,2010,municipal,,,-23.31,-51.16,locality,Londrina city
+BR-RJ-0003,Belford Roxo,BR,BR-RJ,Rio de Janeiro,sanitary landfill,not stated,,,municipal,,,-22.76,-43.4,locality,Belford Roxo city
+BR-SP-0002,Delta A,BR,BR-SP,Sao Paulo,sanitary landfill,inactive,,,municipal,,"no longer takes waste; the paper says Sorocaba, the printed coordinates fall at Campinas",-22.9132,-47.1432,paper,coordinates printed in the source
+CO-CAL-0001,Caldas landfill (town not named),CO,CO-CAL,Caldas,landfill,active,,,municipal,,,5.3,-75.3,area,the authors give only the department
+JM-02-0001,"Riverton City, Kingston",JM,JM-02,Saint Andrew,dumpsite,active,,,municipal,a standing leachate pond,,18.01052,-76.85667,paper,coordinates printed in the source
+MX-MEX-0001,"Bordo Poniente (section used 1991 to 1994), Mexico City",MX,MX-MEX,State of Mexico,sanitary landfill,inactive,1991,1994,municipal,,6.9 million t,19.43,-99.0,paper,coordinates printed in the source
+-0001,Northeastern US landfill (anonymous),US,,Northeastern United States,lined landfill,active,,,municipal,six cells with separate leachate collection,name withheld at the request of the site engineers,,,withheld,the authors give only the region
+US-VA-0001,Virginia landfill A (not named),US,US-VA,Virginia,landfill,not stated,,,municipal,,,37.5,-78.5,area,the authors give only the state
+US-VA-0002,Virginia landfill B (not named),US,US-VA,Virginia,landfill,not stated,,,municipal,,,37.5,-78.5,area,the authors give only the state
+US-VA-0003,Virginia landfill C (not named),US,US-VA,Virginia,landfill,not stated,,,municipal,,"may be the same as landfill A or B: same laboratory, other batch",37.5,-78.5,area,the authors give only the state
+GR-B-0001,"Tagarades, Thessaloniki",GR,GR-B,Central Macedonia,sanitary landfill,inactive,1982,2008,"municipal, industrial, hospital and inert",,"100 ha; closed August 2008; 620,000 t/yr at the end",40.463094,23.041876,paper,coordinates printed in the source
+GR-B-0002,"Mavrorachi, Thessaloniki",GR,GR-B,Central Macedonia,sanitary landfill,active,2008,,municipal,four cells; daily soil cover,75.7 ha; replaced Tagarades in 2008,40.638056,22.989167,paper,coordinates printed in the source
+BR-RJ-0004,"Morro do Ceu (Sky Hill), Niteroi",BR,BR-RJ,Rio de Janeiro,dumpsite,inactive,1983,2013,municipal,"open dump, controlled landfill from 2008",about 18 ha,-22.8908,-43.0665,paper,coordinates printed in the source
+LK-1-0001,Karadiyana,LK,LK-1,Western Province,dumpsite,active,,,mixed municipal,"open, unregulated dumping for nearly 20 years",beside the Weras Ganga marsh,6.816,79.903,locality,"Karadiyana, south of Colombo"
+ES-GR-0001,Alhendin,ES,ES-GR,Granada,landfill,active,1999,,municipal rejects after sorting and composting,leachate recirculated from ponds,the sampled zone took waste from early 2003 to mid 2004,37.1,-3.68,locality,"Alhendin, Granada"
+IT-21-0001,"Piedmont landfill, three lots (not named)",IT,IT-21,Piedmont,landfill,active,1988,,municipal,HDPE liner,"about 25,000 t/yr; lot 1 used 1988 to 1994, lot 2 1994 to 2000, lot 3 in use",45.0,7.9,area,the authors give only the region
+JO-AZ-0001,Russeifah,JO,JO-AZ,Zarqa,unsanitary landfill,inactive,1987,2003,"municipal, medical and industrial","no liner, no leachate collection",closed when Ghabawi opened in 2003,32.02,36.04,locality,Russeifah
+JO-IR-0001,Al Akaider,JO,JO-IR,Irbid,unsanitary landfill,active,1981,,municipal,no liner; liquid industrial waste in evaporation ponds,,32.51,36.12,locality,Al Akaider
+JO-AM-0001,Ghabawi,JO,JO-AM,Amman,sanitary landfill,active,2003,,municipal,"lined, with leachate collection",,31.93,36.19,locality,Ghabawi
+PT-XX-0001,Portugal landfill TF1 (not named),PT,PT-XX,Portugal,landfill,active,,,municipal,,name withheld in the thesis,39.6,-8.2,area,the author gives only the country
+PT-XX-0002,Portugal landfill TF6 (not named),PT,PT-XX,Portugal,landfill,active,,,municipal,,name withheld in the thesis,39.6,-8.2,area,the author gives only the country
+PT-06-0001,Central Portugal landfill (not named),PT,PT-06,Centro Region,landfill,active,,,municipal,,,40.2,-8.3,area,the authors give only the region
+YE-SN-0001,"Al Azraqain, Sanaa",YE,YE-SN,Sanaa,landfill,active,1980,,municipal,no liner; one main pond at the foot of the waste,the only active landfill for Sanaa; waste up to about 90 m deep,15.5,44.13,locality,"Al Azraqain, north of Sanaa"
+IQ-KI-0001,Kirkuk (Tazakhurmatu),IQ,IQ-KI,Kirkuk,sanitary landfill,active,2008,,municipal,leachate treatment basin,"19.3 ha, about 1000 t/d",35.3045,44.3723,paper,coordinates printed in the source
+IQ-AR-0001,"Kani Qirzhala, Erbil",IQ,IQ-AR,Erbil,landfill,active,2001,,municipal,,50 ha,36.2,43.9,locality,west of Erbil
+DZ-44-0001,Ain Defla,DZ,DZ-44,Ain Defla,controlled landfill,active,,,municipal,technical landfill centre,,36.26,1.97,locality,Ain Defla
+DZ-20-0001,"Ben Adouan, Saida",DZ,DZ-20,Saida,controlled landfill,active,2008,,municipal,technical landfill centre,"4 ha, about 44,000 t/yr",34.83,0.05,locality,9 km west of Saida
+TN-11-0001,"Jebel Chekir, Tunis",TN,TN-11,Tunis,sanitary landfill,active,,,municipal,active and closed areas,,36.72,10.08,locality,"Jebel Chekir, south-west of Tunis"
+MA-07-0001,"Ouled Dlim, Marrakech",MA,MA-07,Marrakech-Safi,controlled landfill,active,2016,,"municipal, with industrial and hospital",,"182 ha, 1000 t/d",31.84,-8.03,locality,"Ouled Dlim, Marrakech"
+MA-07-0002,"Harbil, Marrakech",MA,MA-07,Marrakech-Safi,dumpsite,inactive,1966,2016,"municipal, with industrial and hospital",abandoned open dump; leachate soaks into the ground,8 ha,31.76,-8.08,locality,"Harbil, Marrakech"
+MA-07-0003,Sidi Ezzouine,MA,MA-07,Marrakech-Safi,dumpsite,active,2010,,"municipal, with industrial and hospital",open dump,"20 ha, 15 t/d",31.67,-8.33,locality,Sidi Ezzouine
+MA-03-0001,Fez controlled landfill,MA,MA-03,Fez-Meknes,controlled landfill,active,2004,,municipal,,,33.99,-4.93,locality,Fez
+MA-01-0001,Tangier public landfill,MA,MA-01,Tangier-Tetouan-Al Hoceima,dumpsite,active,,,municipal and industrial,uncontrolled,"30 ha, 5 km from the city centre",35.74,-5.77,locality,"Tangier, road to Tetouan"
+MA-04-0001,"Oulad Berjal, Kenitra",MA,MA-04,Rabat-Sale-Kenitra,dumpsite,active,,,municipal,,"over 15 ha; 170,000 t/yr in 2020",34.27,-6.6,locality,"Oulad Berjal, Kenitra"
+MA-06-0002,Settat,MA,MA-06,Casablanca-Settat,dumpsite,active,1984,,municipal,uncontrolled,,33.0,-7.62,locality,Settat town
+MA-04-0002,Dar El Gueddari,MA,MA-04,Rabat-Sale-Kenitra,dumpsite,active,,,municipal,open dump,,34.42,-6.08,locality,Dar El Gueddari
+MA-03-0002,Meknes public landfill,MA,MA-03,Fez-Meknes,dumpsite,active,,,municipal,open dump; leachate soaks in,17 ha; 554 t/d in 2015,33.88,-5.62,locality,"Meknes, 10 km from the centre"
+MA-03-0003,Sefrou,MA,MA-03,Fez-Meknes,dumpsite,active,1996,,municipal,open dump,,33.84,-4.83,locality,Sefrou town
+TZ-04-0001,Iringa (Kihesa-Kilolo),TZ,TZ-04,Iringa Region,dumpsite,active,,,municipal,"no liner, no leachate collection",over 16 years old,-7.72,35.73,locality,"Kihesa-Kilolo, Iringa"
+TZ-02-0001,Pugu Kinyamwezi,TZ,TZ-02,Dar es Salaam,dumpsite,active,2002,,municipal,,2000 to 2500 t/d,-6.9333,39.1333,paper,coordinates printed in the source
+NG-DE-0001,"Okuvo, Warri",NG,NG-DE,Delta State,dumpsite,active,2010,,municipal,open dump,,5.55,5.78,locality,Warri
+NG-DE-0002,"NPA Expressway, Warri",NG,NG-DE,Delta State,dumpsite,active,2004,,municipal,open dump,,5.55,5.78,locality,Warri
+NG-LA-0001,"Soluos 2, Lagos",NG,NG-LA,Lagos State,dumpsite,inactive,,,municipal and industrial,,closed; about 7.8 ha,6.57,3.25,locality,"Soluos 2, Lagos"
+NG-LA-0002,"Soluos 3, Lagos",NG,NG-LA,Lagos State,dumpsite,active,,,municipal and industrial,,about 5 ha,6.57,3.25,locality,"Soluos 3, Lagos"
+NG-LA-0003,"Abule-Egba, Lagos",NG,NG-LA,Lagos State,dumpsite,inactive,1992,2008,municipal and industrial,,10.2 ha,6.64,3.29,locality,"Abule-Egba, Lagos"
+NG-LA-0004,"Olusosun, Lagos",NG,NG-LA,Lagos State,dumpsite,active,1992,,municipal and industrial,,42.7 ha; takes about 40% of the waste of Lagos,6.597,3.38,locality,"Olusosun, Lagos"
+NE-8-0001,Niamey 2000,NE,NE-8,Niamey,dumpsite,active,,,municipal,uncontrolled,,13.55,2.16,locality,Niamey 2000 district
+PE-LMA-0001,"Zapallal, Lima",PE,PE-LMA,Lima,sanitary landfill,active,1980,,municipal and hospital,no base liner; lined ponds; leachate recirculated,"203 ha of waste, about 2500 t/d; 8 mm of rain a year",-11.8228,-77.0594,paper,coordinates printed in the source
+PE-LMA-0002,"Portillo Grande, Lima",PE,PE-LMA,Lima,sanitary landfill,active,1993,,"municipal, industrial and hospital",no base liner; lined ponds; leachate recirculated,"48 ha of waste, about 3000 t/d; 8 mm of rain a year",-12.2406,-76.7928,paper,coordinates printed in the source
+NP-P3-0001,"Sisdole, Nuwakot",NP,NP-P3,Bagmati Province,sanitary landfill,active,2005,,municipal,,2 of 15 ha used; about 500 t/d from Kathmandu and Lalitpur,27.78,85.24,locality,"Sisdole, Okharpauwa"
+CO-CES-0001,"Los Corazones, Valledupar",CO,CO-CES,Cesar,sanitary landfill,active,,,municipal,,120 ha,10.42,-73.28,locality,6 km from Valledupar
+CZ-32-0001,Stepanovice,CZ,CZ-32,Plzen Region,landfill,active,,,municipal,"three sections; section A closed 2003, section B used since 2003","section A 0.9 ha, section B 2.6 ha",49.43,13.3,locality,"Stepanovice, near Klatovy"
+PL-20-0002,Podlasie landfill (not named),PL,PL-20,Podlaskie Voivodeship,landfill,active,,,municipal,,,53.1,23.1,area,the authors give only the region
+PL-24-0003,Tychy-Urbanowice,PL,PL-24,Silesian Voivodeship,landfill,active,,,municipal,"lined, with leachate drainage",,50.11,19.05,locality,Tychy-Urbanowice
+PL-24-0004,Swietochlowice,PL,PL-24,Silesian Voivodeship,landfill,active,2001,,municipal,"lined, with leachate drainage",planned to run until 2031,50.29,18.93,locality,Swietochlowice
+UA-46-0002,Chervonohrad (Sheptytskyi),UA,UA-46,Lviv Region,landfill,active,,,municipal,,,50.38,24.23,locality,Chervonohrad
+CA-ON-0002,Casselman area landfill (not named),CA,CA-ON,Ontario,landfill,not stated,,,municipal,,"the thesis says only a local landfill in Casselman, Ontario",45.31,-75.09,locality,"Casselman, Ontario"
+NZ-TKI-0001,"Colson Road, New Plymouth",NZ,NZ-TKI,Taranaki,landfill,inactive,,2020,municipal; special waste only from August 2019 to October 2020,"three stages; stages 1 and 2 closed and reinstated, stage 3 lined and being capped; leachate piped to the city treatment plant","in use from the 1970s; stage 3 holds about 800,000 m3",-39.07,174.12,locality,"Colson Road, New Plymouth"
+NZ-TKI-0002,Hawera (Matangara Road),NZ,NZ-TKI,Taranaki,landfill,inactive,,1998,municipal,"gully fill over a piped stream, no engineered liner; leachate lines to a sump, pumped to the town treatment plant",closed September 1998,-39.575,174.29,locality,"Matangara Road, Hawera"
+AU-VIC-0001,Daylesford,AU,AU-VIC,Victoria,landfill,inactive,,2004,municipal (putrescible),one leachate pond; a transfer station stands on the site now,,-37.35,144.13,locality,Daylesford

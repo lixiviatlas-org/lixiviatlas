@@ -1,5 +1,5 @@
 {
- "version": "0.0.10",
+ "version": "0.0.11",
  "generated": "2026-12-22",
  "counts": {
   "sources": 156,
@@ -1633,6 +1633,313 @@
    "doi": "",
    "url": "https://guelph.ca/wp-content/uploads/Waste-Resource-Innovation-Centre-2021-Annual-Report.pdf",
    "year": 2022
+  }
+ },
+ "typical": {
+  "zn": {
+   "unit": "ug/L",
+   "all": [
+    155,
+    10,
+    725.9,
+    200.0,
+    false
+   ],
+   "active": [
+    74,
+    5,
+    1059.0,
+    370.5,
+    false
+   ],
+   "inactive": [
+    20,
+    4,
+    223.9,
+    76.0,
+    false
+   ]
+  },
+  "cu": {
+   "unit": "ug/L",
+   "all": [
+    162,
+    14,
+    289.9,
+    26.05,
+    false
+   ],
+   "active": [
+    81,
+    8,
+    416.0,
+    50.0,
+    false
+   ],
+   "inactive": [
+    21,
+    2,
+    284.1,
+    10.0,
+    false
+   ]
+  },
+  "ni": {
+   "unit": "ug/L",
+   "all": [
+    152,
+    9,
+    328.1,
+    105.0,
+    false
+   ],
+   "active": [
+    75,
+    2,
+    461.8,
+    200.0,
+    false
+   ],
+   "inactive": [
+    18,
+    1,
+    381.4,
+    20.0,
+    false
+   ]
+  },
+  "hg": {
+   "unit": "ug/L",
+   "all": [
+    87,
+    31,
+    0.3826,
+    0.05,
+    true
+   ],
+   "active": [
+    34,
+    12,
+    0.5057,
+    0.1,
+    true
+   ],
+   "inactive": [
+    10,
+    6,
+    1.236,
+    0.056,
+    false
+   ]
+  },
+  "cd": {
+   "unit": "ug/L",
+   "all": [
+    145,
+    55,
+    23.78,
+    1.0,
+    true
+   ],
+   "active": [
+    67,
+    24,
+    42.39,
+    3.5,
+    false
+   ],
+   "inactive": [
+    20,
+    4,
+    26.0,
+    0.55,
+    false
+   ]
+  },
+  "tkn": {
+   "unit": "mg/L",
+   "all": [
+    41,
+    0,
+    1028.0,
+    389.6,
+    false
+   ],
+   "active": [
+    20,
+    0,
+    1571.0,
+    895.2,
+    false
+   ],
+   "inactive": [
+    13,
+    0,
+    285.6,
+    141.5,
+    false
+   ]
+  },
+  "nh3n": {
+   "unit": "mg/L",
+   "all": [
+    262,
+    3,
+    660.9,
+    350.8,
+    false
+   ],
+   "active": [
+    125,
+    0,
+    988.2,
+    746.8,
+    false
+   ],
+   "inactive": [
+    35,
+    0,
+    413.2,
+    130.0,
+    false
+   ]
+  },
+  "bod5": {
+   "unit": "mg/L",
+   "all": [
+    253,
+    21,
+    1456.0,
+    113.0,
+    false
+   ],
+   "active": [
+    134,
+    4,
+    2537.0,
+    443.2,
+    false
+   ],
+   "inactive": [
+    25,
+    3,
+    256.5,
+    33.0,
+    false
+   ]
+  },
+  "cod": {
+   "unit": "mg/L",
+   "all": [
+    235,
+    0,
+    5922.0,
+    2140.0,
+    false
+   ],
+   "active": [
+    137,
+    0,
+    8398.0,
+    3805.0,
+    false
+   ],
+   "inactive": [
+    34,
+    0,
+    2211.0,
+    1002.0,
+    false
+   ]
+  },
+  "pfos": {
+   "unit": "ng/L",
+   "all": [
+    11,
+    0,
+    120.9,
+    97.0,
+    false
+   ],
+   "active": [
+    4,
+    0,
+    126.8,
+    125.0,
+    false
+   ],
+   "inactive": [
+    1,
+    0,
+    73.5,
+    73.5,
+    false
+   ]
+  },
+  "pfoa": {
+   "unit": "ng/L",
+   "all": [
+    11,
+    0,
+    540.0,
+    490.0,
+    false
+   ],
+   "active": [
+    4,
+    0,
+    777.5,
+    810.0,
+    false
+   ],
+   "inactive": [
+    1,
+    0,
+    435.0,
+    435.0,
+    false
+   ]
+  },
+  "s2": {
+   "unit": "ug/L",
+   "all": [
+    7,
+    0,
+    5793.0,
+    6180.0,
+    false
+   ],
+   "active": [
+    6,
+    0,
+    6258.0,
+    6290.0,
+    false
+   ]
+  },
+  "ph": {
+   "unit": "pH units",
+   "all": [
+    292,
+    0,
+    7.603,
+    7.6,
+    false
+   ],
+   "active": [
+    154,
+    0,
+    7.623,
+    7.615,
+    false
+   ],
+   "inactive": [
+    41,
+    0,
+    7.815,
+    7.9,
+    false
+   ]
   }
  },
  "sites": [

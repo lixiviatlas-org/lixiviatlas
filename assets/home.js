@@ -838,6 +838,29 @@ async function copyText(text, label, note) {
  try { await navigator.clipboard.writeText(text); note.textContent = label + ' copied to the clipboard.'; box.hidden = true; }
  catch (e) { box.value = text; box.hidden = false; box.focus(); box.select(); note.textContent = 'Copying was blocked here, so the text is in the box below the tables: select it all and copy it.'; }
 }
+// The mean and the median landfill, in the order that treatment plant decision makers ranked what matters when they
+// accept leachate (D'Aoust et al. 2026, https://engrxiv.org/preprint/view/9033, Table 2). The numbers come worked out
+// from scripts/build_site_data.py: [landfills, how many below detection, mean, median, is the median below detection].
+const RANKED = [
+ ['Metals', '1st', 'µg/L', [['zn', 'Zinc'], ['cu', 'Copper'], ['ni', 'Nickel'], ['hg', 'Mercury'], ['cd', 'Cadmium']]],
+ ['Nitrogen', '2nd', 'mg/L as N', [['tkn', 'Total Kjeldahl nitrogen'], ['nh3n', 'Ammonia nitrogen']]],
+ ['Organic strength', '3rd', 'mg/L as O₂', [['bod5', 'BOD5'], ['cod', 'COD']]],
+ ['PFAS', '6th', 'ng/L', [['pfos', 'PFOS'], ['pfoa', 'PFOA']]],
+ ['Hydrogen sulfide', '8th', 'mg/L, measured as sulfide', [['s2', 'Sulfide']], .001],
+ ['pH', '9th', 'as pH control by the hauler; bars run from 0 to 14', [['ph', 'pH']], 1, 14]
+];
+function synopsis(side) {
+ const T = D.typical || {}, FEW = 3;
+ $('#syn').innerHTML = RANKED.map(([name, rank, unit, ps, k = 1, top]) => {
+  // one scale for the group, the same for every choice of landfills, so that switching shows a real change
+  const max = top || Math.max(...ps.flatMap(([p]) => ['all', 'active', 'inactive'].flatMap(s => T[p] && T[p][s] && T[p][s][0] >= FEW ? T[p][s].slice(2, 4) : [0]))) * k;
+  const bar = (cls, word, v, below) => `<span><i class="${cls}" style="width:max(3px,calc((100% - 5em)*${(v * k / max).toFixed(4)}))"></i><span class="vh">${word} </span>${below ? '&lt;' : ''}${esc(fmt(v * k))}</span>`;
+  return `<section><h3>${esc(name)} <span>ranked ${rank} of 9 · ${esc(unit)}</span></h3>${ps.map(([p, label]) => {
+   const t = T[p] && T[p][side], n = t ? t[0] : 0;
+   return `<div class="r"><span>${esc(label)}<small>${n ? `${n} landfill${n === 1 ? '' : 's'}` : 'none yet'}</small></span><div class="p">${n >= FEW ? bar('md', 'median', t[3], t[4]) + bar('mn', 'mean', t[2]) : `<span class="o">${n ? 'Too few for a mean' : 'No landfill here reports it'}</span>`}</div></div>`;
+  }).join('')}</section>`;
+ }).join('');
+}
 function sections() {
  const v = 'v' + CFG.version, proto = CFG.stage === 'prototype';
  const nR = RG.length, res = RG.reduce((a, r) => a + r.values, 0), th = n => n >= 1e4 ? Math.round(n / 1e3) + 'k' : n.toLocaleString('en-US');
@@ -849,6 +872,8 @@ function sections() {
  $('#fver').textContent = `${v} · ${CFG.released}`;
  $('#fstage').textContent = proto ? 'prototype: values not yet verified, please do not cite' : 'cite the version you use';
  $('#flic').textContent = CFG.license_data;
+ synopsis('all');
+ $('#synseg').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; for (const x of e.currentTarget.children) x.setAttribute('aria-pressed', x === b); synopsis(b.dataset.s); });
  // coverage
  const cnt = r => r.sites + (r.regs || 0), rows = D.countries.slice().sort((a, b) => cnt(b) - cnt(a) || a.name.localeCompare(b.name)), max = Math.max(...rows.map(cnt));
  const TOP = 10;

@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.0.11 (2026-12-22)
+
+Website
+
+- New: right under the globe, the mean and the median landfill for 13 parameters, for all landfills or only the active or inactive ones. They follow the order in which 32 treatment plant decision makers ranked what matters when they accept leachate ([D'Aoust et al. 2026](https://engrxiv.org/preprint/view/9033)): metals, nitrogen, organic strength, PFAS, sulfide and pH.
+- Fixed: the medians in the explorer counted three English landfills that took only hazardous waste, against their own rule. They are out.
+- Changed: in those medians a result below detection now counts at its limit for papers too, as it already did for regulators' records.
+
+Tools
+
+- `scripts/build_site_data.py` works out the means and medians, and `scripts/compare_active_inactive.py` follows the same two rules.
+
 ## 0.0.10 (2026-12-22)
 
 Closed landfills, watched for decades. Public monitoring reports from Ontario, Quebec and Manitoba carry what papers rarely do: the same sampling point before and after the last load, and the date of that load.

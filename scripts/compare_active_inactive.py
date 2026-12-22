@@ -37,11 +37,12 @@ def landfills():
     site = {s["site_id"]: s for s in read("sites.csv")}
     central = {}
     for m in read("measurements.csv"):
-        if m["qa"] != "flagged" and m["value_std"] and m["statistic"] in CENTRAL:
+        value = m["value_std"] or (m["dl_std"] if m["censored"] == "<" else "")
+        if m["qa"] != "flagged" and value and m["statistic"] in CENTRAL:
             k = (m["sample_id"], m["parameter"])
             rank = CENTRAL.index(m["statistic"])
             if k not in central or rank < central[k][0]:
-                central[k] = (rank, float(m["value_std"]))
+                central[k] = (rank, float(value))
     sides = {}
     for s in read("samples.csv"):
         if not s["tier"].startswith("C") and not site[s["site_id"]]["site_type"].startswith("hazardous"):
@@ -60,6 +61,8 @@ def landfills():
         if r["parameter"] in ("bod5", "cod", "nh3n", "cl"):
             reg.setdefault(r["landfill_id"], {})[r["parameter"]] = float(r["median"].lstrip("<"))
     for f in read("regulators/landfills.csv"):
+        if f["waste"] == "special (hazardous)":
+            continue
         mid = int(f["middle"][:4])
         first = max(0, mid - int(f["opened"])) if f["opened"] else None
         last = max(0, mid - int(f["closed"])) if f["closed"] and f["waste_status"] == "inactive" else None

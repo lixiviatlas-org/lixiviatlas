@@ -324,6 +324,7 @@ const isLin = p => !!(P[p] && P[p][2]);
 const valTxt = m => m.censored === '<' || m.censored === '>' ? m.censored + fmt(m.dl_std) : m.censored === 'ND' ? 'ND' : fmt(m.value_std);
 
 function central(sid, p) { for (const st of CENTRAL) { const m = M.find(x => x.sample_id === sid && x.parameter === p && x.statistic === st && x.value_std != null); if (m) return m; } return null; }
+const atLimit = (sid, p) => { const m = M.find(x => x.sample_id === sid && x.parameter === p && x.censored === '<' && x.value_std == null && x.dl_std != null && x.qa !== 'flagged' && CENTRAL.includes(x.statistic)); return m ? m.dl_std : null; };
 function stat(sid, p, st) { const m = M.find(x => x.sample_id === sid && x.parameter === p && x.statistic === st); return m ? m.value_std : null; }
 let noAge = 0;
 const isLast = () => $('#clk').value === 'last', plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
@@ -437,7 +438,10 @@ function draw() {
  }
  // the middle landfill of each side: every landfill counts once; what is flagged, not raw leachate or from hazardous waste stays out
  const mid = v => { const s = v.slice().sort((a, b) => a - b), n = s.length; return n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2; };
- const side = active => { const by = {}; for (const d of pts) if (isActive(d) === active && !d.flag && !String(d.s.tier).startsWith('C') && !d.site.site_type.startsWith('hazardous')) (by[d.s.site_id] ||= []).push(d.v); const v = Object.values(by).map(mid).concat(rp.filter(d => d.active === active).map(d => d.v)); return {n: v.length, m: v.length ? mid(v) : null}; };
+ const side = active => { const by = {}; for (const d of pts) if (isActive(d) === active && !d.flag && !String(d.s.tier).startsWith('C') && !d.site.site_type.startsWith('hazardous')) (by[d.s.site_id] ||= []).push(d.v);
+  // a result below detection is not drawn, but it counts at its limit, as in the regulators' records
+  if (p !== 'bodcod') for (const s of META.samples) if (s.waste_status === (active ? 'active' : 'inactive') && !String(s.tier).startsWith('C') && !SITE[s.site_id].site_type.startsWith('hazardous') && !central(s.sample_id, p)) { const v = atLimit(s.sample_id, p); if (v != null) (by[s.site_id] ||= []).push(v); }
+  const v = Object.values(by).map(mid).concat(rp.filter(d => d.active === active && d.f.waste !== 'special (hazardous)').map(d => d.v)); return {n: v.length, m: v.length ? mid(v) : null}; };
  const mo = last ? side(true) : null, mc = last ? side(false) : null;
  if (last) for (const [q, x0, x1] of [[mo, mg.l, mg.l + band], [mc, bx, W - mg.r]]) if (q.n > 2 && (lin || q.m > 0)) g += `<line x1="${x0}" x2="${x1}" y1="${Y(q.m)}" y2="${Y(q.m)}" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="5 4"/><path d="M${x0 + 8} ${mg.t + 11}h18" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="5 4"/><text class="lab" x="${x0 + 32}" y="${mg.t + 15}">median ${esc(fmt(q.m))}</text>`;
  const firm = pts.some(d => !d.flag) ? pts.filter(d => !d.flag) : pts, hiP = firm.reduce((a, b) => b.v > a.v ? b : a), loP = firm.reduce((a, b) => b.v < a.v ? b : a);

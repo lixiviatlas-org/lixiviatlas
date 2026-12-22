@@ -218,6 +218,60 @@ def site_summaries(t):
     return out
 
 
+TYPICAL = ["zn", "cu", "ni", "hg", "cd", "tkn", "nh3n", "bod5", "cod", "pfos", "pfoa", "s2", "ph"]
+
+
+def typical(t):
+    """The mean and the median landfill for the home page: {parameter: {unit, all, active, inactive}}, each side as
+    [landfills, how many sit below detection, mean, median, is the median below detection].
+
+    Every landfill counts once on a side, at the median of its samples' central values. Left out: flagged values, samples
+    that are not raw leachate (tier C) and hazardous waste landfills. A result below detection counts at its limit."""
+    def middle(rows):   # rows of (value, below detection)
+        rows = sorted(rows)
+        a, b = rows[(len(rows) - 1) // 2], rows[len(rows) // 2]
+        return (a[0] + b[0]) / 2, a[1] and b[1]
+    kind = {s["site_id"]: s["site_type"] for s in t["sites"]}
+    central = {}
+    for m in t["measurements"]:
+        if m["qa"] == "flagged" or m["statistic"] not in CENTRAL or m["parameter"] not in TYPICAL:
+            continue
+        below = m["value_std"] is None and m["censored"] == "<" and m["dl_std"] is not None
+        if m["value_std"] is None and not below:
+            continue
+        k, rank = (m["sample_id"], m["parameter"]), CENTRAL.index(m["statistic"])
+        if k not in central or rank < central[k][0]:
+            central[k] = (rank, m["dl_std"] if below else m["value_std"], below)
+    pool = {p: {"all": {}, "active": {}, "inactive": {}} for p in TYPICAL}
+    for s in t["samples"]:
+        if s["tier"].startswith("C") or kind[s["site_id"]].startswith("hazardous"):
+            continue
+        for p in TYPICAL:
+            if (s["sample_id"], p) in central:
+                for side in ("all", s["waste_status"]):
+                    if side in pool[p]:
+                        pool[p][side].setdefault(s["site_id"], []).append(central[s["sample_id"], p][1:])
+    if (DATA / "regulators" / "landfills.csv").exists():
+        fills = {f["landfill_id"]: f for f in read("regulators/landfills.csv")}
+        codes = {"PFOS": "pfos", "PFOA": "pfoa"}
+        for r in read("regulators/summary.csv"):
+            p, f = r["parameter"] or codes.get(r["label"]), fills[r["landfill_id"]]
+            if p in pool and f["waste"] != "special (hazardous)":
+                for side in ("all", f["waste_status"]):
+                    if side in pool[p]:
+                        pool[p][side][r["landfill_id"]] = [(float(r["median"].lstrip("<")), r["median"].startswith("<"))]
+    unit = {p["parameter"]: p["unit_std"] for p in t["parameters"]}
+    out = {}
+    for p, sides in pool.items():
+        out[p] = {"unit": unit[p]}
+        for side, fills in sides.items():
+            mids = [middle(v) for v in fills.values()]
+            if mids:
+                m, below = middle(mids)
+                out[p][side] = [len(mids), sum(b for _, b in mids), sig(statistics.mean(v for v, _ in mids)), sig(m), below]
+    return out
+
+
 def regulators(cfg):
     """One line per regulator landfill with its percentiles, from data/regulators/. None when that folder is missing."""
     folder = DATA / "regulators"
@@ -268,7 +322,7 @@ def build(t, cfg):
                             for c in countries if c["code"] in used],
                  sources={s["source_id"]: {k: s[k] for k in ("short", "citation", "doi", "url", "year")}
                           for s in t["sources"]},
-                 sites=sites)
+                 typical=typical(t), sites=sites)
     files = {"meta.json": meta, "measurements.json": t["measurements"], "sites.json": globe}
     if reg:
         files["regulators.json"] = reg

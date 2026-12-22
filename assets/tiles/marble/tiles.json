@@ -1,0 +1,12 @@
+{
+ "tile": 675,
+ "source": "NASA Blue Marble Next Generation, Reto St\u00f6ckli, NASA Earth Observatory (public domain); 5,400 px copy from the basemap-data 2.0.0 package",
+ "levels": [
+  {
+   "w": 5400,
+   "h": 2700,
+   "cols": 8,
+   "rows": 4
+  }
+ ]
+}

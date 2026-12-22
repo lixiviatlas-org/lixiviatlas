@@ -1,0 +1,26 @@
+name: Send a study
+description: Suggest a paper, thesis or report with landfill leachate data
+title: "Study: "
+labels: ["study"]
+body:
+  - type: input
+    id: doi
+    attributes:
+      label: DOI or link
+      placeholder: 10.xxxx/xxxxx or https://
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Country of the landfill or landfills
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it report?
+      description: For example COD, ammonia, metals or PFAS; one sampling event or several.
+  - type: textarea
+    id: age
+    attributes:
+      label: How old is the waste?
+      description: The year the first waste went in; whether the landfill still took waste when sampled, or the date of the last waste; which cell or area drains to the sampling point; and whether new waste goes into a new cell or on top of old waste. Leave out what the source does not say.

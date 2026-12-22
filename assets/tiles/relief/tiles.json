@@ -1,0 +1,12 @@
+{
+ "tile": 675,
+ "source": "Shaded relief by Tom Patterson, shadedrelief.com (public domain); 10,800 px copy from the basemap-data 2.0.0 package",
+ "levels": [
+  {
+   "w": 10800,
+   "h": 5400,
+   "cols": 16,
+   "rows": 8
+  }
+ ]
+}

@@ -1,0 +1,353 @@
+#!/usr/bin/env python3
+"""Check the tables, then bring the website's data files and the documents up to date.
+
+Reads the dataset in data/*.csv, the regulators' tables in data/regulators/ (made by
+scripts/import_regulators.py) and the release details in atlas.json, then writes the
+files the web pages load:
+
+    assets/data/meta.json          sources, sites, samples and countries
+    assets/data/measurements.json  every reported value
+    assets/data/sites.json         one summary per site, for the globe
+    assets/data/regulators.json    one summary per regulator landfill, for the globe and the compare page
+
+and the version, dates and counts in README.md, data/README.md, datapackage.json and
+CITATION.cff. In the two README files only the parts between <!-- name --> and
+<!-- end name --> are rewritten; the rest is yours to edit.
+
+Run it from anywhere after changing anything in data/ (standard library only,
+Python 3.8 or later):
+
+    python3 scripts/build_site_data.py           # check, then write the files
+    python3 scripts/build_site_data.py --check   # check only; fails if the files are stale
+
+It stops with a list of problems if an ID repeats, a link between tables is broken, a
+site has no map position, a country, parameter or unit is not in the lists, or a table's
+columns differ from what datapackage.json describes.
+"""
+import collections
+import csv
+import gzip
+import io
+import json
+import pathlib
+import re
+import statistics
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+OUT = ROOT / "assets" / "data"
+
+CENTRAL = ["median", "mean", "single", "not stated"]   # first one present is the sample's central value
+KEY = ["ph", "cod", "bod5", "nh3n", "cl", "ec", "alk",   # parameters summarised per site for the globe
+       "so4", "na", "k", "ca", "mg", "fe", "mn", "tss", "tds", "toc", "b", "zn", "ni", "cu", "pb", "cr", "cd", "as"]   # and for the compare page
+PRECISION = {"paper", "locality", "area", "withheld"}
+QA = {"unverified", "flagged", "verified"}
+WASTE = {"receiving", "closed", "not stated"}
+
+
+def read(name):
+    with open(DATA / name, newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def number(text, kind):
+    """A blank cell becomes None (null in JSON); kind is int, float, or 'auto' (int when whole)."""
+    text = (text or "").strip()
+    if text == "":
+        return None
+    x = float(text)
+    if kind is int or (kind == "auto" and x.is_integer()):
+        return int(x)
+    return x
+
+
+def sig(x, digits=4):
+    return None if x is None else float(f"{x:.{digits}g}")
+
+
+def load():
+    tables = {n: read(n + ".csv") for n in ("sources", "sites", "samples", "measurements", "countries", "parameters", "screening_log")}
+    for s in tables["sources"]:
+        s["year"] = number(s["year"], int)
+    for s in tables["sites"]:
+        s["opened"], s["closed"] = number(s["opened"], int), number(s["closed"], int)
+        s["lat"], s["lon"] = number(s["lat"], float), number(s["lon"], float)
+    for s in tables["samples"]:
+        s["n"], s["age_y"], s["last_waste_y"] = number(s["n"], int), number(s["age_y"], "auto"), number(s["last_waste_y"], "auto")
+    for m in tables["measurements"]:
+        for k in ("value_std", "dl_std"):
+            m[k] = None if m[k].strip() == "" else float(m[k])
+    return tables
+
+
+def check(t):
+    errs = []
+    for name, key in (("sources", "source_id"), ("sites", "site_id"), ("samples", "sample_id"),
+                      ("measurements", "measurement_id"), ("countries", "code"), ("parameters", "parameter"),
+                      ("screening_log", "candidate_id")):
+        seen = set()
+        for row in t[name]:
+            if row[key] in seen:
+                errs.append(f"{name}: {key} {row[key]} appears more than once")
+            seen.add(row[key])
+    src = {s["source_id"] for s in t["sources"]}
+    site = {s["site_id"] for s in t["sites"]}
+    smp = {s["sample_id"] for s in t["samples"]}
+    cty = {c["code"] for c in t["countries"]}
+    for s in t["sites"]:
+        sid = s["site_id"]
+        if s["country"] not in cty:
+            errs.append(f"sites: {sid} has country {s['country']}, which is not in countries.csv")
+        if s.get("coord_precision") == "withheld":
+            if s["lat"] is not None or s["lon"] is not None:
+                errs.append(f"sites: {sid} is withheld by its source, so it must have no position")
+        elif s["lat"] is None or s["lon"] is None:
+            errs.append(f"sites: {sid} has no map position (lat, lon)")
+        elif not (-90 <= s["lat"] <= 90 and -180 <= s["lon"] <= 180):
+            errs.append(f"sites: {sid} has a position off the globe ({s['lat']}, {s['lon']})")
+        if s.get("coord_precision") not in PRECISION:
+            errs.append(f"sites: {sid} coord_precision must be one of {sorted(PRECISION)}")
+    for s in t["samples"]:
+        if s["site_id"] not in site:
+            errs.append(f"samples: {s['sample_id']} points to unknown site {s['site_id']}")
+        if s["source_id"] not in src:
+            errs.append(f"samples: {s['sample_id']} points to unknown source {s['source_id']}")
+        last, first = s["last_waste_y"], s["age_y"]
+        if s["waste_status"] not in WASTE:
+            errs.append(f"samples: {s['sample_id']} waste_status must be one of {sorted(WASTE)}")
+        elif s["waste_status"] == "receiving" and last != 0:
+            errs.append(f"samples: {s['sample_id']} was still receiving waste, so last_waste_y must be 0")
+        elif s["waste_status"] == "not stated" and last is not None:
+            errs.append(f"samples: {s['sample_id']} has last_waste_y but its waste_status is not stated")
+        elif last is not None and (last < 0 or (first is not None and last > first)):
+            errs.append(f"samples: {s['sample_id']} has its last waste {last} years before sampling, outside 0 to its first waste ({first})")
+    unit = {p["parameter"]: p["unit_std"] for p in t["parameters"]}
+    for m in t["measurements"]:
+        if m["parameter"] not in unit:
+            errs.append(f"measurements: {m['measurement_id']} has parameter '{m['parameter']}', which is not in parameters.csv")
+        elif m["unit_std"] not in (unit[m["parameter"]], "not stated"):
+            errs.append(f"measurements: {m['measurement_id']} is in {m['unit_std']}, but {m['parameter']} is kept in {unit[m['parameter']]}")
+        if m["sample_id"] not in smp:
+            errs.append(f"measurements: {m['measurement_id']} points to unknown sample {m['sample_id']}")
+        if m["source_id"] not in src:
+            errs.append(f"measurements: {m['measurement_id']} points to unknown source {m['source_id']}")
+        if m["qa"] not in QA:
+            errs.append(f"measurements: {m['measurement_id']} has qa '{m['qa']}', expected one of {sorted(QA)}")
+    return errs
+
+
+def check_columns():
+    """Every table named in datapackage.json exists and has exactly the columns described there."""
+    errs = []
+    for r in json.loads((ROOT / "datapackage.json").read_text(encoding="utf-8"))["resources"]:
+        path = ROOT / r["path"]
+        if not path.exists():
+            errs.append(f"datapackage.json: {r['path']} is missing")
+            continue
+        with (io.TextIOWrapper(gzip.open(path), encoding="utf-8", newline="") if path.suffix == ".gz" else open(path, encoding="utf-8", newline="")) as f:
+            head = next(csv.reader(f), [])
+        want = [c["name"] for c in r["schema"]["fields"]]
+        if head != want:
+            errs.append(f"{r['path']}: columns {head} differ from datapackage.json, which has {want}")
+    return errs
+
+
+def waste_state(samples):
+    """One word for a landfill: receiving, closed, both (its parts differ, or it was sampled before and after closing) or not stated."""
+    seen = {s["waste_status"] for s in samples} - {"not stated"}
+    return "both" if len(seen) > 1 else seen.pop() if seen else "not stated"
+
+
+def site_summaries(t):
+    by = {}
+    for m in t["measurements"]:
+        by.setdefault((m["sample_id"], m["parameter"]), []).append(m)
+    values = {}
+    for m in t["measurements"]:
+        values.setdefault(m["sample_id"], []).append(m)
+
+    def summary(samples, p):
+        """Median of the samples' central values, leaving out flagged values unless every value is flagged."""
+        good, bad = [], []
+        for s in samples:
+            rows = by.get((s["sample_id"], p), [])
+            c = next((m for st in CENTRAL for m in rows if m["statistic"] == st and m["value_std"] is not None), None)
+            if c is None:
+                continue
+            v = c["value_std"]
+            lo = next((m["value_std"] for m in rows if m["statistic"] == "min" and m["value_std"] is not None), v)
+            hi = next((m["value_std"] for m in rows if m["statistic"] == "max" and m["value_std"] is not None), v)
+            (bad if c["qa"] == "flagged" else good).append((v, lo, hi, c["unit_std"]))
+        use = good or bad
+        if not use:
+            return None
+        return {"n": len(use), "med": sig(statistics.median(v for v, _, _, _ in use)),
+                "lo": sig(min(lo for _, lo, _, _ in use)), "hi": sig(max(hi for _, _, hi, _ in use)),
+                "u": use[0][3], "left_out": len(bad) if good else 0, "flagged_only": not good}
+
+    out = []
+    for site in t["sites"]:
+        ss = [s for s in t["samples"] if s["site_id"] == site["site_id"]]
+        raw = [s for s in ss if not s["tier"].startswith("C")] or ss   # tier C is not raw leachate: keep it out of typical values
+        ms = [m for s in ss for m in values.get(s["sample_id"], [])]
+        ages = [s["age_y"] for s in ss if s["age_y"] is not None]
+        since = [s["last_waste_y"] for s in ss if s["waste_status"] == "closed" and s["last_waste_y"] is not None]
+        starts = sorted(s["date_start"] for s in ss if s["date_start"])
+        ends = sorted(s["date_end"] for s in ss if s["date_end"])
+        key = {}
+        for p in KEY:
+            sm = summary(raw, p)
+            if sm:
+                key[p] = sm
+        out.append({
+            "id": site["site_id"], "name": site["name"], "country": site["country"], "region": site["region"],
+            "type": site["site_type"], "status": site["status"], "opened": site["opened"], "closed": site["closed"],
+            "waste": site["waste"], "operation": site["operation"], "lat": site["lat"], "lon": site["lon"], "coord": site["coord_precision"],
+            "samples": len(ss), "values": len(ms), "flagged": sum(m["qa"] == "flagged" for m in ms),
+            "first": starts[0] if starts else "", "last": ends[-1] if ends else "",
+            "state": waste_state(ss),   # and two clocks, in years before sampling: the first waste and, once closed, the last
+            "first_waste": {"min": min(ages), "max": max(ages), "gt": any(s["age_qual"] == ">" for s in ss)} if ages else None,
+            "last_waste": {"min": min(since), "max": max(since)} if since else None, "sources": list(dict.fromkeys(s["source_id"] for s in ss)), "key": key,
+        })
+    return out
+
+
+def regulators(cfg):
+    """One line per regulator landfill with its percentiles, from data/regulators/. None when that folder is missing."""
+    folder = DATA / "regulators"
+    if not (folder / "landfills.csv").exists():
+        return None
+    from import_regulators import KEYS, PROGRAMS
+    rows = {}
+    for r in read("regulators/summary.csv"):
+        if r["parameter"]:
+            below = r["median"].startswith("<")
+            rows.setdefault(r["landfill_id"], {})[r["parameter"]] = [int(r["n"]), int(r["n_below"])] + [number(r[k].lstrip("<"), float) for k in ("min", "p25", "median", "p75", "max")] + ([1] if below else [])
+    fills = []
+    state = {"receiving": "receiving", "closed": "closed", "part closed": "both", "not stated": "not stated"}
+    for f in read("regulators/landfills.csv"):
+        mid = int(f["middle"][:4])   # the two clocks run to the middle sampling day
+        d = {"id": f["landfill_id"], "name": f["name"], "program": f["program"], "country": f["country"], "place": f["place"], "waste": f["waste"],
+             "opened": number(f["opened"], int), "closed": number(f["closed"], int), "lat": number(f["lat"], float), "lon": number(f["lon"], float),
+             "points": int(f["points"]), "days": int(f["sampling_days"]), "results": int(f["results"]), "first": f["first"], "last": f["last"],
+             "state": state[f["waste_status"]], "basis": f["status_basis"] or None, "fy": max(0, mid - int(f["opened"])) if f["opened"] else None,
+             "ly": max(0, mid - int(f["closed"])) if f["closed"] and f["waste_status"] == "closed" else None, "v": rows.get(f["landfill_id"], {})}
+        fills.append({k: v for k, v in d.items() if v is not None})
+    programs = {}
+    for k, v in PROGRAMS.items():
+        own = [f for f in fills if f["program"] == k]
+        programs[k] = dict(v, landfills=len(own), results=sum(f["results"] for f in own), first=min(f["first"] for f in own), last=max(f["last"] for f in own))
+    points = read("regulators/points.csv")
+    return {"version": cfg["version"], "generated": cfg["released"], "programs": programs,
+            "points": {"seen": len(points), "kept": sum(x["decision"] == "kept" for x in points)},
+            "params": {k: list(v[:2]) for k, v in KEYS.items()}, "landfills": fills}
+
+
+def build(t, cfg):
+    stamp = {"version": cfg["version"], "generated": cfg["released"]}
+    countries = [dict(c) for c in t["countries"]]
+    meta = dict(stamp, countries=countries, sources=t["sources"], sites=t["sites"], samples=t["samples"])
+    sites = site_summaries(t)
+    reg = regulators(cfg)
+    fills = reg["landfills"] if reg else []
+    used = {s["country"] for s in t["sites"]} | {f["country"] for f in fills}
+    lost = used - {c["code"] for c in t["countries"]}
+    if lost:
+        sys.exit("countries.csv has no row for " + ", ".join(sorted(lost)))
+    globe = dict(stamp,
+                 counts={k: len(t[k]) for k in ("sources", "sites", "samples", "measurements", "parameters", "screening_log")},
+                 countries=[dict(c, sites=sum(s["country"] == c["code"] for s in sites),
+                                 values=sum(s["values"] for s in sites if s["country"] == c["code"]),
+                                 regs=sum(f["country"] == c["code"] for f in fills),
+                                 results=sum(f["results"] for f in fills if f["country"] == c["code"]))
+                            for c in countries if c["code"] in used],
+                 sources={s["source_id"]: {k: s[k] for k in ("short", "citation", "doi", "url", "year")}
+                          for s in t["sources"]},
+                 sites=sites)
+    files = {"meta.json": meta, "measurements.json": t["measurements"], "sites.json": globe}
+    if reg:
+        files["regulators.json"] = reg
+    return files
+
+
+def documents(t, cfg, files):
+    """The README files, datapackage.json and CITATION.cff with this version's numbers: {path from the top: text}."""
+    n = {k: len(v) for k, v in t.items()}
+    flagged = sum(m["qa"] == "flagged" for m in t["measurements"])
+    reg = files.get("regulators.json")
+    v, day = cfg["version"], cfg["released"]
+    status = (f"**Status: {cfg['stage']} {v} ({day}).** Pilot data from {n['sources']} papers: {n['sites']} landfills and dumpsites in "
+              f"{len({s['country'] for s in t['sites']})} countries, {n['samples']} samples and {n['measurements']:,} values, of which {flagged} are flagged by the plausibility checks.")
+    if reg:
+        who = {"BC": "British Columbia", "EA": "England", "ECCC": "Canada's federal program"}
+        parts = [f"{p['landfills']} from {who.get(k, p['region'])} ({p['results']:,} results, {p['first'][:4]} to {p['last'][:4]})" for k, p in reg["programs"].items()]
+        status += (f" Beside them, {len(reg['landfills'])} landfills from regulators' open records: " + ", ".join(parts[:-1]) + " and " + parts[-1] + ".")
+    pkg = json.loads((ROOT / "datapackage.json").read_text(encoding="utf-8"))
+    pkg["version"], pkg["created"] = v, day + "T00:00:00Z"
+    rows = {}
+    for r in pkg["resources"]:
+        path = ROOT / r["path"]
+        with (io.TextIOWrapper(gzip.open(path), encoding="utf-8", newline="") if path.suffix == ".gz" else open(path, encoding="utf-8", newline="")) as f:
+            rows[r["path"]] = sum(1 for _ in csv.reader(f)) - 1
+    tables = "| File | Rows | What one row is |\n|---|---:|---|\n" + "\n".join(f"| `{r['path']}` | {rows[r['path']]:,} | {r['description']} |" for r in pkg["resources"])
+    used = collections.Counter(m["parameter"] for m in t["measurements"])
+    params = "| Code | Parameter | Standard unit | Basis | Values from papers |\n|---|---|---|---|---:|\n" + "\n".join(
+        f"| `{p['parameter']}` | {p['name']} | {p['unit_std']} | {p['basis']} | {used[p['parameter']] or ''} |" for p in t["parameters"])
+    out = {"datapackage.json": json.dumps(pkg, ensure_ascii=False, indent=1) + "\n"}
+    for name, parts in (("README.md", {"status": status}), ("data/README.md", {"version": f"Version {v} ({day}).", "tables": tables, "parameters": params})):
+        body = (ROOT / name).read_text(encoding="utf-8")
+        for k, new in parts.items():
+            a, b = f"<!-- {k} -->\n", f"\n<!-- end {k} -->"
+            if a not in body or b not in body:
+                sys.exit(f"{name} has lost its <!-- {k} --> and <!-- end {k} --> markers")
+            body = body[:body.index(a) + len(a)] + new + body[body.index(b):]
+        out[name] = body
+    cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+    cff = re.sub(r'(?m)^version: ".*"$', f'version: "{v}"', cff)
+    out["CITATION.cff"] = re.sub(r'(?m)^date-released: ".*"$', f'date-released: "{day}"', cff)
+    return out
+
+
+def text(obj, name):
+    if name == "regulators.json":   # one landfill per line
+        head = json.dumps({k: v for k, v in obj.items() if k != "landfills"}, ensure_ascii=False)
+        return head[:-1] + ',\n"landfills": [\n' + ",\n".join(json.dumps(f, ensure_ascii=False, separators=(",", ":"), allow_nan=False) for f in obj["landfills"]) + "\n]}\n"
+    if name == "measurements.json":   # one record per line, so a change shows as a changed line
+        return "[\n" + ",\n".join(json.dumps(m, ensure_ascii=False) for m in obj) + "\n]\n"
+    return json.dumps(obj, ensure_ascii=False, indent=1, allow_nan=False) + "\n"
+
+
+def main():
+    only_check = "--check" in sys.argv[1:]
+    cfg = json.loads((ROOT / "atlas.json").read_text(encoding="utf-8"))
+    t = load()
+    errs = check(t) + check_columns()
+    if errs:
+        print(f"{len(errs)} problem(s) in data/:")
+        for e in errs[:60]:
+            print("  " + e)
+        sys.exit(1)
+    made = build(t, cfg)
+    files = {f"assets/data/{name}": text(obj, name) for name, obj in made.items()}
+    files.update(documents(t, cfg, made))
+    stale = [n for n, body in files.items()
+             if not (ROOT / n).exists() or (ROOT / n).read_text(encoding="utf-8") != body]
+    n = {k: len(t[k]) for k in ("sources", "sites", "samples", "measurements")}
+    print(f"Tables link up: {n['sources']} sources, {n['sites']} sites, {n['samples']} samples, "
+          f"{n['measurements']} values (version {cfg['version']}).")
+    if only_check:
+        if stale:
+            print("Out of date: " + ", ".join(stale) + ". Run python3 scripts/build_site_data.py and commit the result.")
+            sys.exit(1)
+        print("Website data files and documents are up to date.")
+        return
+    OUT.mkdir(parents=True, exist_ok=True)
+    for name in stale:
+        with open(ROOT / name, "w", encoding="utf-8", newline="\n") as f:
+            f.write(files[name])
+    print("Wrote " + ", ".join(stale) if stale else "Everything was already up to date.")
+
+
+if __name__ == "__main__":
+    main()

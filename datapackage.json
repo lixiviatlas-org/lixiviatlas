@@ -1,0 +1,1413 @@
+{
+ "profile": "tabular-data-package",
+ "name": "lixiviatlas",
+ "title": "LixiviATLAS: an open database of landfill leachate quality",
+ "version": "0.0.7",
+ "created": "2026-12-21T00:00:00Z",
+ "description": "Landfill leachate quality from published studies and from regulators' open records, in long format. Each value is kept as reported beside a standardized value, with its source and its quality-check status.",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "title": "Creative Commons Attribution 4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Patrick D'Aoust",
+   "role": "author",
+   "organization": "Polytechnique Montréal",
+   "path": "https://orcid.org/0000-0002-7301-7378"
+  }
+ ],
+ "keywords": [
+  "landfill leachate",
+  "water quality",
+  "solid waste",
+  "open data",
+  "wastewater",
+  "PFAS"
+ ],
+ "resources": [
+  {
+   "name": "sources",
+   "path": "data/sources.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "One paper, thesis, report or dataset that reports leachate values.",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "Creative Commons Attribution 4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Project ID: S plus four digits.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "doi",
+      "type": "string",
+      "description": "DOI without the https://doi.org/ prefix; blank when none exists."
+     },
+     {
+      "name": "citation",
+      "type": "string",
+      "description": "Short citation: authors, year, journal, volume and pages."
+     },
+     {
+      "name": "short",
+      "type": "string",
+      "description": "Author and year label used on the website."
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "Publication year."
+     },
+     {
+      "name": "type",
+      "type": "string",
+      "description": "Journal article, conference paper, thesis, report or dataset."
+     },
+     {
+      "name": "access",
+      "type": "string",
+      "description": "Open access or not, as checked when screened."
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "Landing page when there is no DOI, or a stable full-text page."
+     }
+    ],
+    "primaryKey": "source_id"
+   }
+  },
+  {
+   "name": "sites",
+   "path": "data/sites.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "One landfill or dumpsite. One site keeps one ID across every source that reports it.",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "Creative Commons Attribution 4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "site_id",
+      "type": "string",
+      "description": "ISO 3166-1 alpha-2 country, ISO 3166-2 subdivision and a four-digit sequence, such as BR-PR-0001; XX marks a subdivision not yet confirmed.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Site name as given in the source, with the source's own code in brackets where it uses one."
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "ISO 3166-1 alpha-2 code; must appear in countries.csv."
+     },
+     {
+      "name": "subdivision",
+      "type": "string",
+      "description": "ISO 3166-2 code; blank when not confirmed."
+     },
+     {
+      "name": "region",
+      "type": "string",
+      "description": "Region or city as described in the source."
+     },
+     {
+      "name": "site_type",
+      "type": "string",
+      "description": "Landfill, sanitary landfill, unsanitary landfill or dumpsite, as the source describes it."
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "Active, closed or not stated, as the source describes the landfill. What fed each sample is in waste_status, in samples.csv."
+     },
+     {
+      "name": "opened",
+      "type": "integer",
+      "description": "Year waste placement began, where reported."
+     },
+     {
+      "name": "closed",
+      "type": "integer",
+      "description": "Year waste placement ended, where reported."
+     },
+     {
+      "name": "waste",
+      "type": "string",
+      "description": "Waste received, such as municipal."
+     },
+     {
+      "name": "operation",
+      "type": "string",
+      "description": "How leachate is collected, stored or treated, as described."
+     },
+     {
+      "name": "notes",
+      "type": "string",
+      "description": "Area, volume, tonnage and other context as stated in the source."
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees. See coord_precision: approximate positions are for the map only. Blank when withheld."
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees; blank when withheld."
+     },
+     {
+      "name": "coord_precision",
+      "type": "string",
+      "description": "paper: printed in the source; locality: town or city, about 5 km; area: district, province or metropolitan area, about 25 km; withheld: the source names only a region, so there is no position.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "paper",
+        "locality",
+        "area",
+        "withheld"
+       ]
+      }
+     },
+     {
+      "name": "coord_basis",
+      "type": "string",
+      "description": "Where the position comes from."
+     }
+    ],
+    "primaryKey": "site_id",
+    "foreignKeys": [
+     {
+      "fields": "country",
+      "reference": {
+       "resource": "countries",
+       "fields": "code"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "samples",
+   "path": "data/samples.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "One sampling event, or one summary of n sampling events as a source reports it.",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "Creative Commons Attribution 4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "sample_id",
+      "type": "string",
+      "description": "Site ID plus a suffix unique within the site.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "site_id",
+      "type": "string",
+      "description": "The site sampled."
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "The source that reports the sample."
+     },
+     {
+      "name": "sample_point",
+      "type": "string",
+      "description": "Where the leachate was taken, such as a collection sump or a pond."
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "Grab, composite or summary, and how replicates were handled."
+     },
+     {
+      "name": "label",
+      "type": "string",
+      "description": "The source's own label for the sample or summary."
+     },
+     {
+      "name": "n",
+      "type": "integer",
+      "description": "Number of sampling events behind a summary; 1 for a single sample."
+     },
+     {
+      "name": "date_start",
+      "type": "string",
+      "description": "First sampling date as reported: YYYY, YYYY-MM or YYYY-MM-DD."
+     },
+     {
+      "name": "date_end",
+      "type": "string",
+      "description": "Last sampling date as reported."
+     },
+     {
+      "name": "age_y",
+      "type": "number",
+      "description": "Years from the first waste to sampling: the age of the oldest waste, not of the leachate. See last_waste_y."
+     },
+     {
+      "name": "age_qual",
+      "type": "string",
+      "description": "> when the age is a lower bound."
+     },
+     {
+      "name": "age_basis",
+      "type": "string",
+      "description": "How age_y was obtained, such as sampling year minus opening year."
+     },
+     {
+      "name": "waste_status",
+      "type": "string",
+      "description": "Whether the waste that feeds the sample was still being added to when sampled: receiving, closed or not stated.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "receiving",
+        "closed",
+        "not stated"
+       ]
+      }
+     },
+     {
+      "name": "last_waste_y",
+      "type": "number",
+      "description": "Years from the last waste to sampling: the age of the youngest waste. 0 while the landfill still takes waste; blank when not known.",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "waste_scope",
+      "type": "string",
+      "description": "What waste_status describes: the whole landfill, or the cell or area that drains to the sample point.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "landfill",
+        "cell"
+       ]
+      }
+     },
+     {
+      "name": "tier",
+      "type": "string",
+      "description": "Quality tier A, B or C (provisional until the tier rules are fixed)."
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "Anything that affects how the sample should be read."
+     }
+    ],
+    "primaryKey": "sample_id",
+    "foreignKeys": [
+     {
+      "fields": "site_id",
+      "reference": {
+       "resource": "sites",
+       "fields": "site_id"
+      }
+     },
+     {
+      "fields": "source_id",
+      "reference": {
+       "resource": "sources",
+       "fields": "source_id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "measurements",
+   "path": "data/measurements.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "One reported value. Long format: one row per value, never overwritten.",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "Creative Commons Attribution 4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "measurement_id",
+      "type": "string",
+      "description": "Project ID: M plus five digits.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "sample_id",
+      "type": "string",
+      "description": "The sample the value belongs to."
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "The source that reports the value."
+     },
+     {
+      "name": "parameter",
+      "type": "string",
+      "description": "Parameter code, from parameters.csv."
+     },
+     {
+      "name": "statistic",
+      "type": "string",
+      "description": "What the value is: median, mean, single, not stated, min, max or SD.",
+      "constraints": {
+       "enum": [
+        "median",
+        "mean",
+        "single",
+        "not stated",
+        "min",
+        "max",
+        "SD"
+       ]
+      }
+     },
+     {
+      "name": "value_reported",
+      "type": "string",
+      "description": "The value exactly as printed, including any < or > sign."
+     },
+     {
+      "name": "unit_reported",
+      "type": "string",
+      "description": "The unit exactly as printed."
+     },
+     {
+      "name": "value_std",
+      "type": "number",
+      "description": "The value in the standard unit; blank for values below or above a limit."
+     },
+     {
+      "name": "unit_std",
+      "type": "string",
+      "description": "Standard unit, written in ASCII (ug/L, uS/cm, degC)."
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "Chemical basis of the standard value, such as as N, as O2 or as CaCO3."
+     },
+     {
+      "name": "censored",
+      "type": "string",
+      "description": "< or > for values beyond a limit, ND for not detected; blank otherwise."
+     },
+     {
+      "name": "dl_std",
+      "type": "number",
+      "description": "The limit in the standard unit, for censored values."
+     },
+     {
+      "name": "location",
+      "type": "string",
+      "description": "Where the value is printed in the source, such as Table 2."
+     },
+     {
+      "name": "extraction",
+      "type": "string",
+      "description": "How the value was extracted."
+     },
+     {
+      "name": "qa",
+      "type": "string",
+      "description": "unverified, flagged (failed a plausibility check) or verified (checked by a second person).",
+      "constraints": {
+       "enum": [
+        "unverified",
+        "flagged",
+        "verified"
+       ]
+      }
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "Reason for a flag, or a reading note."
+     }
+    ],
+    "primaryKey": "measurement_id",
+    "foreignKeys": [
+     {
+      "fields": "sample_id",
+      "reference": {
+       "resource": "samples",
+       "fields": "sample_id"
+      }
+     },
+     {
+      "fields": "source_id",
+      "reference": {
+       "resource": "sources",
+       "fields": "source_id"
+      }
+     },
+     {
+      "fields": "parameter",
+      "reference": {
+       "resource": "parameters",
+       "fields": "parameter"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "screening-log",
+   "path": "data/screening_log.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every candidate source screened, with the decision and the reason, included or not.",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "Creative Commons Attribution 4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "candidate_id",
+      "type": "string",
+      "description": "Source ID once included, or C plus four digits while a candidate."
+     },
+     {
+      "name": "citation",
+      "type": "string",
+      "description": "Short citation."
+     },
+     {
+      "name": "doi",
+      "type": "string",
+      "description": "DOI where known."
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "ISO code of the landfill's country, where known; several are separated by semicolons."
+     },
+     {
+      "name": "decision",
+      "type": "string",
+      "description": "Included, held out, queued, or another stated outcome."
+     },
+     {
+      "name": "reason",
+      "type": "string",
+      "description": "Why."
+     },
+     {
+      "name": "screened_on",
+      "type": "date",
+      "description": "Date of the decision."
+     }
+    ]
+   }
+  },
+  {
+   "name": "countries",
+   "path": "data/countries.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Countries that have at least one landfill, from papers or regulators.",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "Creative Commons Attribution 4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "code",
+      "type": "string",
+      "description": "ISO 3166-1 alpha-2.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "iso_n3",
+      "type": "string",
+      "description": "ISO 3166-1 numeric, kept as text with leading zeros."
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Short English name."
+     },
+     {
+      "name": "continent",
+      "type": "string",
+      "description": "Continent, for grouping on the website."
+     }
+    ],
+    "primaryKey": "code"
+   }
+  },
+  {
+   "name": "parameters",
+   "path": "data/parameters.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "One parameter: its code, name, and the one unit the atlas keeps it in.",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "Creative Commons Attribution 4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "parameter",
+      "type": "string",
+      "description": "Code used in measurements.csv and in the regulators' tables.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Parameter name."
+     },
+     {
+      "name": "unit_std",
+      "type": "string",
+      "description": "Standard unit, written in ASCII: ug/L is micrograms per litre, uS/cm is microsiemens per centimetre.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "Chemical basis of the standard value, where it matters."
+     },
+     {
+      "name": "group",
+      "type": "string",
+      "description": "Group, for sorting."
+     }
+    ],
+    "primaryKey": "parameter"
+   }
+  },
+  {
+   "name": "regulator-landfills",
+   "path": "data/regulators/landfills.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "One landfill in a regulator's open records.",
+   "licenses": [
+    {
+     "name": "OGL-BC-2.0",
+     "title": "Open Government Licence - British Columbia",
+     "path": "https://www2.gov.bc.ca/gov/content/data/policy-standards/data-policies/open-data/open-government-licence-bc"
+    },
+    {
+     "name": "OGL-UK-3.0",
+     "title": "Open Government Licence v3.0",
+     "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    },
+    {
+     "name": "OGL-Canada-2.0",
+     "title": "Open Government Licence - Canada",
+     "path": "https://open.canada.ca/en/open-government-licence-canada"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "landfill_id",
+      "type": "string",
+      "description": "Program code and a short name.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "program",
+      "type": "string",
+      "description": "BC (British Columbia EMS), EA (Environment Agency, England) or ECCC (Canada's federal wastewater monitoring).",
+      "constraints": {
+       "enum": [
+        "BC",
+        "EA",
+        "ECCC"
+       ]
+      }
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Landfill name, taken from the sampling point labels."
+     },
+     {
+      "name": "place",
+      "type": "string",
+      "description": "Municipality or district (BC), Environment Agency area (England), or withheld."
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "ISO 3166-1 alpha-2 code."
+     },
+     {
+      "name": "region",
+      "type": "string",
+      "description": "Province or country covered by the program."
+     },
+     {
+      "name": "waste",
+      "type": "string",
+      "description": "Waste taken in. England: from the agency's landfill registers. BC: from the site's own description."
+     },
+     {
+      "name": "opened",
+      "type": "integer",
+      "description": "Year of the first waste, from England's register of closed landfills or from status.csv, where dated."
+     },
+     {
+      "name": "closed",
+      "type": "integer",
+      "description": "Year of the last waste, from the same places. An older part may be dated closed while a newer part still takes waste: see waste_status."
+     },
+     {
+      "name": "register",
+      "type": "string",
+      "description": "The register entry matched to this landfill."
+     },
+     {
+      "name": "register_basis",
+      "type": "string",
+      "description": "How the entry was matched: points inside its outline, or the same name within 400 m."
+     },
+     {
+      "name": "permit_type",
+      "type": "string",
+      "description": "Permit type in England's register of permitted landfills."
+     },
+     {
+      "name": "waste_status",
+      "type": "string",
+      "description": "receiving: still taking waste when sampled; closed: the last waste came before the sampling; part closed: an older part is dated closed, but the place holds another licence; not stated.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "receiving",
+        "closed",
+        "part closed",
+        "not stated"
+       ]
+      }
+     },
+     {
+      "name": "status_basis",
+      "type": "string",
+      "description": "What the waste status rests on."
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84: the middle of the landfill's sampling points. Blank when the program withholds it."
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84."
+     },
+     {
+      "name": "points",
+      "type": "integer",
+      "description": "Raw leachate points used."
+     },
+     {
+      "name": "sampling_days",
+      "type": "integer",
+      "description": "Days with at least one result."
+     },
+     {
+      "name": "results",
+      "type": "integer",
+      "description": "Results on file, set-aside ones included."
+     },
+     {
+      "name": "first",
+      "type": "date",
+      "description": "First sampling date."
+     },
+     {
+      "name": "middle",
+      "type": "date",
+      "description": "Middle sampling day: half of the sampling days fall before it."
+     },
+     {
+      "name": "last",
+      "type": "date",
+      "description": "Last sampling date."
+     }
+    ],
+    "primaryKey": "landfill_id"
+   }
+  },
+  {
+   "name": "regulator-status",
+   "path": "data/regulators/status.csv",
+   "description": "Opening, closing and waste status looked up by hand for one landfill, with the page that says so.",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "landfill_id",
+      "type": "string",
+      "description": "The landfill in regulators/landfills.csv.",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "opened",
+      "type": "integer",
+      "description": "Year of the first waste, where the page gives one."
+     },
+     {
+      "name": "closed",
+      "type": "integer",
+      "description": "Year of the last waste, where the page gives one."
+     },
+     {
+      "name": "waste_status",
+      "type": "string",
+      "description": "As in regulators/landfills.csv, judged at the time of sampling.",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "receiving",
+        "closed",
+        "part closed",
+        "not stated"
+       ]
+      }
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "What the page says.",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "The page.",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": [
+     "landfill_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": [
+       "landfill_id"
+      ],
+      "reference": {
+       "resource": "regulator-landfills",
+       "fields": [
+        "landfill_id"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "regulator-points",
+   "path": "data/regulators/points.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every sampling point looked at, kept or left out, and why.",
+   "licenses": [
+    {
+     "name": "OGL-BC-2.0",
+     "title": "Open Government Licence - British Columbia",
+     "path": "https://www2.gov.bc.ca/gov/content/data/policy-standards/data-policies/open-data/open-government-licence-bc"
+    },
+    {
+     "name": "OGL-UK-3.0",
+     "title": "Open Government Licence v3.0",
+     "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    },
+    {
+     "name": "OGL-Canada-2.0",
+     "title": "Open Government Licence - Canada",
+     "path": "https://open.canada.ca/en/open-government-licence-canada"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "program",
+      "type": "string",
+      "description": "BC, EA or ECCC."
+     },
+     {
+      "name": "point_id",
+      "type": "string",
+      "description": "The regulator's own code for the point."
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "The point's label."
+     },
+     {
+      "name": "agency_type",
+      "type": "string",
+      "description": "The regulator's type for the point."
+     },
+     {
+      "name": "decision",
+      "type": "string",
+      "description": "kept or left out.",
+      "constraints": {
+       "enum": [
+        "kept",
+        "left out"
+       ]
+      }
+     },
+     {
+      "name": "reason",
+      "type": "string",
+      "description": "Why."
+     },
+     {
+      "name": "landfill_id",
+      "type": "string",
+      "description": "The landfill it belongs to, when kept."
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude as reported, WGS84."
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude as reported, WGS84."
+     },
+     {
+      "name": "results",
+      "type": "integer",
+      "description": "Results the regulator holds for the point."
+     }
+    ]
+   }
+  },
+  {
+   "name": "regulator-summary",
+   "path": "data/regulators/summary.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Percentiles of every result, for each landfill and parameter.",
+   "licenses": [
+    {
+     "name": "OGL-BC-2.0",
+     "title": "Open Government Licence - British Columbia",
+     "path": "https://www2.gov.bc.ca/gov/content/data/policy-standards/data-policies/open-data/open-government-licence-bc"
+    },
+    {
+     "name": "OGL-UK-3.0",
+     "title": "Open Government Licence v3.0",
+     "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    },
+    {
+     "name": "OGL-Canada-2.0",
+     "title": "Open Government Licence - Canada",
+     "path": "https://open.canada.ca/en/open-government-licence-canada"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "landfill_id",
+      "type": "string",
+      "description": "The landfill."
+     },
+     {
+      "name": "parameter",
+      "type": "string",
+      "description": "Parameter code; blank for substances kept under their reported name."
+     },
+     {
+      "name": "label",
+      "type": "string",
+      "description": "Parameter name."
+     },
+     {
+      "name": "group",
+      "type": "string",
+      "description": "Main parameters, Metals, PFAS and so on."
+     },
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "Unit of the percentiles."
+     },
+     {
+      "name": "n",
+      "type": "integer",
+      "description": "Results used."
+     },
+     {
+      "name": "n_below",
+      "type": "integer",
+      "description": "How many of them are below detection."
+     },
+     {
+      "name": "min",
+      "type": "string",
+      "description": "Lowest result; < marks a percentile that falls among results below detection."
+     },
+     {
+      "name": "p25",
+      "type": "string",
+      "description": "25th percentile, marked the same way."
+     },
+     {
+      "name": "median",
+      "type": "string",
+      "description": "Median, marked the same way."
+     },
+     {
+      "name": "p75",
+      "type": "string",
+      "description": "75th percentile, marked the same way."
+     },
+     {
+      "name": "max",
+      "type": "string",
+      "description": "Highest result, marked the same way."
+     },
+     {
+      "name": "first",
+      "type": "date",
+      "description": "First sampling date."
+     },
+     {
+      "name": "last",
+      "type": "date",
+      "description": "Last sampling date."
+     }
+    ],
+    "foreignKeys": [
+     {
+      "fields": "landfill_id",
+      "reference": {
+       "resource": "regulator-landfills",
+       "fields": "landfill_id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "regulator-results-british-columbia",
+   "path": "data/regulators/results_british_columbia.csv.gz",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "One result for raw landfill leachate in British Columbia's Environmental Monitoring System.",
+   "licenses": [
+    {
+     "name": "OGL-BC-2.0",
+     "title": "Open Government Licence - British Columbia",
+     "path": "https://www2.gov.bc.ca/gov/content/data/policy-standards/data-policies/open-data/open-government-licence-bc"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "landfill_id",
+      "type": "string",
+      "description": "The landfill in landfills.csv."
+     },
+     {
+      "name": "point_id",
+      "type": "string",
+      "description": "The regulator's own code for the sampling point."
+     },
+     {
+      "name": "sampled",
+      "type": "string",
+      "description": "Sampling date, with the time where the regulator gives it."
+     },
+     {
+      "name": "parameter",
+      "type": "string",
+      "description": "Parameter code used across the atlas; blank when the substance has none and is kept under its reported name."
+     },
+     {
+      "name": "name_reported",
+      "type": "string",
+      "description": "Parameter name as the regulator gives it."
+     },
+     {
+      "name": "code_reported",
+      "type": "string",
+      "description": "The regulator's parameter code, or the CAS number."
+     },
+     {
+      "name": "qualifier",
+      "type": "string",
+      "description": "< or > where the result lies beyond a limit."
+     },
+     {
+      "name": "value_reported",
+      "type": "string",
+      "description": "The value as reported."
+     },
+     {
+      "name": "unit_reported",
+      "type": "string",
+      "description": "The unit as reported, long unit names shortened."
+     },
+     {
+      "name": "value_std",
+      "type": "number",
+      "description": "The value in the standard unit; read it with the qualifier."
+     },
+     {
+      "name": "unit_std",
+      "type": "string",
+      "description": "Standard unit, written in ASCII."
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "Fraction or basis, such as dissolved, where stated."
+     },
+     {
+      "name": "detection_limit",
+      "type": "string",
+      "description": "Detection limit as reported, where given."
+     },
+     {
+      "name": "qa",
+      "type": "string",
+      "description": "reported, or why the result was set aside and left out of the summary."
+     },
+     {
+      "name": "reference",
+      "type": "string",
+      "description": "The regulator's own reference for the sample or result."
+     }
+    ],
+    "foreignKeys": [
+     {
+      "fields": "landfill_id",
+      "reference": {
+       "resource": "regulator-landfills",
+       "fields": "landfill_id"
+      }
+     }
+    ]
+   },
+   "compression": "gz"
+  },
+  {
+   "name": "regulator-results-england",
+   "path": "data/regulators/results_england.csv.gz",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "One result for raw landfill leachate in the Environment Agency's Water Quality Archive.",
+   "licenses": [
+    {
+     "name": "OGL-UK-3.0",
+     "title": "Open Government Licence v3.0",
+     "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "landfill_id",
+      "type": "string",
+      "description": "The landfill in landfills.csv."
+     },
+     {
+      "name": "point_id",
+      "type": "string",
+      "description": "The regulator's own code for the sampling point."
+     },
+     {
+      "name": "sampled",
+      "type": "string",
+      "description": "Sampling date, with the time where the regulator gives it."
+     },
+     {
+      "name": "parameter",
+      "type": "string",
+      "description": "Parameter code used across the atlas; blank when the substance has none and is kept under its reported name."
+     },
+     {
+      "name": "name_reported",
+      "type": "string",
+      "description": "Parameter name as the regulator gives it."
+     },
+     {
+      "name": "code_reported",
+      "type": "string",
+      "description": "The regulator's parameter code, or the CAS number."
+     },
+     {
+      "name": "qualifier",
+      "type": "string",
+      "description": "< or > where the result lies beyond a limit."
+     },
+     {
+      "name": "value_reported",
+      "type": "string",
+      "description": "The value as reported."
+     },
+     {
+      "name": "unit_reported",
+      "type": "string",
+      "description": "The unit as reported, long unit names shortened."
+     },
+     {
+      "name": "value_std",
+      "type": "number",
+      "description": "The value in the standard unit; read it with the qualifier."
+     },
+     {
+      "name": "unit_std",
+      "type": "string",
+      "description": "Standard unit, written in ASCII."
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "Fraction or basis, such as dissolved, where stated."
+     },
+     {
+      "name": "detection_limit",
+      "type": "string",
+      "description": "Detection limit as reported, where given."
+     },
+     {
+      "name": "qa",
+      "type": "string",
+      "description": "reported, or why the result was set aside and left out of the summary."
+     },
+     {
+      "name": "reference",
+      "type": "string",
+      "description": "The regulator's own reference for the sample or result."
+     }
+    ],
+    "foreignKeys": [
+     {
+      "fields": "landfill_id",
+      "reference": {
+       "resource": "regulator-landfills",
+       "fields": "landfill_id"
+      }
+     }
+    ]
+   },
+   "compression": "gz"
+  },
+  {
+   "name": "regulator-results-canada-federal",
+   "path": "data/regulators/results_canada_federal.csv.gz",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "One result for raw landfill leachate in Canada's federal wastewater monitoring program.",
+   "licenses": [
+    {
+     "name": "OGL-Canada-2.0",
+     "title": "Open Government Licence - Canada",
+     "path": "https://open.canada.ca/en/open-government-licence-canada"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "landfill_id",
+      "type": "string",
+      "description": "The landfill in landfills.csv."
+     },
+     {
+      "name": "point_id",
+      "type": "string",
+      "description": "The regulator's own code for the sampling point."
+     },
+     {
+      "name": "sampled",
+      "type": "string",
+      "description": "Sampling date, with the time where the regulator gives it."
+     },
+     {
+      "name": "parameter",
+      "type": "string",
+      "description": "Parameter code used across the atlas; blank when the substance has none and is kept under its reported name."
+     },
+     {
+      "name": "name_reported",
+      "type": "string",
+      "description": "Parameter name as the regulator gives it."
+     },
+     {
+      "name": "code_reported",
+      "type": "string",
+      "description": "The regulator's parameter code, or the CAS number."
+     },
+     {
+      "name": "qualifier",
+      "type": "string",
+      "description": "< or > where the result lies beyond a limit."
+     },
+     {
+      "name": "value_reported",
+      "type": "string",
+      "description": "The value as reported."
+     },
+     {
+      "name": "unit_reported",
+      "type": "string",
+      "description": "The unit as reported, long unit names shortened."
+     },
+     {
+      "name": "value_std",
+      "type": "number",
+      "description": "The value in the standard unit; read it with the qualifier."
+     },
+     {
+      "name": "unit_std",
+      "type": "string",
+      "description": "Standard unit, written in ASCII."
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "Fraction or basis, such as dissolved, where stated."
+     },
+     {
+      "name": "detection_limit",
+      "type": "string",
+      "description": "Detection limit as reported, where given."
+     },
+     {
+      "name": "qa",
+      "type": "string",
+      "description": "reported, or why the result was set aside and left out of the summary."
+     },
+     {
+      "name": "reference",
+      "type": "string",
+      "description": "The regulator's own reference for the sample or result."
+     }
+    ],
+    "foreignKeys": [
+     {
+      "fields": "landfill_id",
+      "reference": {
+       "resource": "regulator-landfills",
+       "fields": "landfill_id"
+      }
+     }
+    ]
+   },
+   "compression": "gz"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "upload_type": "dataset",
+ "title": "LixiviATLAS: an open database of landfill leachate quality",
+ "description": "Landfill leachate quality from published studies and from regulators' open records, in long format. Each value is kept as reported beside a standardized value, with its source and its quality-check status. Values from papers in prototype releases are single, unverified extractions. The regulators' records contain information licensed under the Open Government Licence - British Columbia and the Open Government Licence - Canada, and public sector information licensed under the Open Government Licence v3.0.",
+ "creators": [
+  {
+   "name": "D'Aoust, Patrick M.",
+   "orcid": "0000-0002-7301-7378",
+   "affiliation": "Polytechnique Montréal"
+  }
+ ],
+ "license": "cc-by-4.0",
+ "access_right": "open",
+ "keywords": [
+  "landfill leachate",
+  "water quality",
+  "solid waste",
+  "open data",
+  "wastewater",
+  "PFAS"
+ ]
+}

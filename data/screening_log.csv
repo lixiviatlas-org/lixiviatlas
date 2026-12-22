@@ -1,0 +1,96 @@
+candidate_id,citation,doi,country,decision,reason,screened_on
+S0004,"Adamov et al. 2025, Proc. IIZS 2025, Novi Sad landfill",10.5937/IIZS25412A,RS,included,"two sampling points, three 2022 campaigns, organics and metals tables; nickel flagged",2026-12-08
+S0005,"Agbozu & Nwosisi 2015, Int. J. Biol. Chem. Sci., Port Harcourt dumpsites",10.4314/ijbcs.v9i2.46,NG,included (tier C),"replicates and means printed; COD and BOD5 implausibly low beside chloride and conductivity, flagged; no ages or dates",2026-12-08
+S0006,"Peixoto et al. 2018, Rev. Ambiente & Agua, Guaratingueta",10.4136/ambi-agua.2136,BR,included,"full Table 2 on SciELO; 30-year closed landfill, raw leachate",2026-12-08
+S0007,"Koranteng et al. 2024, West Afr. J. Appl. Ecol., Nsumia",,GH,included (tier C),"single values, statistic and sampling year not stated; no DOI found in Crossref",2026-12-08
+C0001,"Likando & Chipandwe 2024, Discover Water 4:40, Kupferberg landfill, Windhoek",10.1007/s43832-024-00102-z,NA,held out,leachate dam fed mainly by the hazardous waste cell; Table 1 pools it with a stormwater dam; table n does not match the text; EC unit conflict. Revisit if dam-level data come from the authors,2026-12-08
+C0002,"Hosseini Beinabaj et al. 2023, Heliyon 9:e13017, Kahrizak (Aradkoh), Tehran",10.1016/j.heliyon.2023.e13017,IR,held out,"stations sit downstream of the landfills or at a recirculation point, so the matrix is unclear; metals only; table totals do not add up; no opening years",2026-12-08
+C0003,Effurun dumpsite leachate (CORE PDF 234663168),,NG,included,extracted 21 December 2026,2026-12-08
+C0004,Warri dumpsite leachate (CORE PDF 478338182),,NG,included,extracted 21 December 2026,2026-12-08
+C0005,Uyo dumpsite leachate (PMC8812908),,NG,included,extracted 21 December 2026,2026-12-08
+C0006,Puerto Rico landfill leachate (PMC11200199),,PR,needs full text,no PubMed Central full text,2026-12-08
+S0008,"Baettker et al. 2020, Chemosphere 251:126414, Curitiba metropolitan landfill",10.1016/j.chemosphere.2020.126414,BR,included,"six sampling rounds 2016 to 2018, Table 1; units checked against the PDF image",2026-12-08
+R0001,"Mojiri et al. 2021, Water Reuse 11(1):66, review of leachate treatment",10.2166/wrd.2020.079,,held out (review); mined,"Table 2 lists 21 primary studies; 20 logged below as C0007 to C0026, Peixoto 2018 already included (the review prints its Cd as mg/L; the paper gives ug/L)",2026-12-08
+R0002,"Teng et al. 2021, Water Research 203:117525, review of leachate characterization and treatment",10.1016/j.watres.2021.117525,,held out (review),methods review; no site-level leachate composition table to mine,2026-12-08
+R0003,"Lindamulla et al. 2022, Current Pollution Reports 8:273-287, tropical leachate review",10.1007/s40726-022-00222-x,,held out (review); mining queued,open access; pools 228 samples from 145 sites in 18 tropical countries; its dataset and references are the next mining batch,2026-12-08
+R0004,"Chen et al. 2024, Science of the Total Environment 912:169294, review of leachate treatment by coagulation",10.1016/j.scitotenv.2023.169294,,held out (review); mining queued for Phase 2,coagulation studies with influent quality; useful for the treatment table,2026-12-08
+C0007,"Ren et al. 2018 (from Mojiri et al. 2021 Table 2), MSW incineration plants, China",10.1039/c7ra13259j,CN,held out (scope),out of scope: incineration plant leachate; OA copy: https://pubs.rsc.org/en/content/articlepdf/2018/ra/c7ra13259j,2026-12-08
+C0008,"Kamaruddin et al. 2015 (from Mojiri et al. 2021 Table 2), Pulau Burung, Malaysia",10.1063/1.4965070,MY,queued: needs library PDF,check: lookup matched a 2016 conference paper; review cites Kamaruddin et al. 2015 (Appl. Water Sci.),2026-12-08
+C0009,"Hu et al. 2016 (from Mojiri et al. 2021 Table 2), Heimifeng, Changsha, China",10.1016/j.jhazmat.2015.08.060,CN,queued: needs library PDF,,2026-12-08
+C0010,"Akgul et al. 2013 (from Mojiri et al. 2021 Table 2), Istanbul Komurcuoda landfill, Turkey",10.1007/s10532-012-9597-y,TR,"queued: open access, fetch failed",repository copy (hdl.handle.net/11424/88911) gave a server error; project lead to download; OA copy: http://hdl.handle.net/11424/88911,2026-12-08
+C0011,"Atmaca et al. 2009 (from Mojiri et al. 2021 Table 2), Sivas, Turkey",10.1016/j.jhazmat.2008.06.067,TR,queued: needs library PDF,,2026-12-08
+C0012,"Wang et al. 2016 (from Mojiri et al. 2021 Table 2), Beijing, China",,CN,included,extracted 21 December 2026,2026-12-08
+C0013,"Jahan et al. 2016 (from Mojiri et al. 2021 Table 2), Matuail landfill, Bangladesh",10.3329/bjsr.v29i1.29755,BD,included,extracted as S0009: untreated leachate pond only; age and dates not given (tier C); OA copy: https://www.banglajol.info/index.php/BJSR/article/download/29755/19962,2026-12-08
+C0014,"Naveen et al. 2014 (from Mojiri et al. 2021 Table 2), Mavallipura landfill, India",10.3208/jgssp.ind-06,IN,included,extracted 21 December 2026,2026-12-08
+C0015,"Al-Wabel et al. 2011 (from Mojiri et al. 2021 Table 2), Riyadh City, Saudi Arabia",10.1016/j.jssas.2011.03.009,SA,included,"extracted as S0010: 80 samples Feb to May 2008, Table 1; bicarbonate and iron flagged; OA copy: https://www.sciencedirect.com/science/article/pii/S1658077X11000312/pdf",2026-12-08
+C0016,"Xaypanya et al. 2018 (from Mojiri et al. 2021 Table 2), Nonthaburi landfill, Thailand",10.3390/environments5060065,TH,included,"extracted as S0011: Table 2 for three landfills (Thailand, Cambodia, Laos), dry and wet seasons; metals only in figures, not taken; OA copy: https://www.mdpi.com/2076-3298/5/6/65/pdf?version=1528180066",2026-12-08
+C0017,"Cui et al. 2018 (from Mojiri et al. 2021 Table 2), Jiangsu Province, China",10.1016/j.cej.2018.07.101,CN,held out (scope),out of scope: nanofiltration concentrate,2026-12-08
+C0018,"Hu et al. 2011 (from Mojiri et al. 2021 Table 2), Xiangtan, China",10.1080/09593330.2010.521953,CN,queued: needs library PDF,,2026-12-08
+C0019,"Luu et al. 2020 (from Mojiri et al. 2021 Table 2), Nam Binh Duong, Vietnam",10.1016/j.eti.2020.101099,VN,queued: needs library PDF,,2026-12-08
+C0020,"Nivala et al. 2007 (from Mojiri et al. 2021 Table 2), Jones County landfill, Iowa, USA",10.1016/j.scitotenv.2006.12.030,US,"queued: open access, fetch blocked",free author manuscript on ScienceDirect refused automated fetching; free to download by hand; OA copy: https://www.sciencedirect.com/science/article/am/pii/S0048969706009600,2026-12-08
+C0021,"Iskandar et al. 2017 (from Mojiri et al. 2021 Table 2), Virginia, USA",,US,included,extracted 21 December 2026,2026-12-08
+C0022,"Oumar et al. 2016 (from Mojiri et al. 2021 Table 2), Saint-Rosaire, Quebec, Canada",10.1016/j.jenvman.2016.06.067,CA,queued: needs library PDF,,2026-12-08
+C0023,"Dolar et al. 2016 (from Mojiri et al. 2021 Table 2), Jakusevec landfill, Zagreb, Croatia",10.1016/j.seppur.2016.05.016,HR,queued: needs library PDF,,2026-12-08
+C0024,"Ricordel et al. 2014 (from Mojiri et al. 2021 Table 2), France (landfill operated 2 years)",10.1016/j.jece.2014.06.014,FR,queued: needs library PDF,,2026-12-08
+C0025,"Boumechhour et al. 2012 (from Mojiri et al. 2021 Table 2), Ouled Fayet landfill, Algeria",10.1111/j.1747-6593.2012.00332.x,DZ,queued: needs library PDF,,2026-12-08
+C0026,"Ferraz et al. 2014 (from Mojiri et al. 2021 Table 2), Sao Carlos, Brazil",10.1016/j.jenvman.2014.03.022,BR,queued: needs library PDF,,2026-12-08
+C0027,"Khanzada 2020, Biotechnology Reports, Odayeri landfill, Istanbul",10.1016/j.btre.2020.e00419,TR,excluded,leachate already treated by ultrafiltration,2026-12-21
+C0028,"Gupta et al. 2019, Environmental Health Insights, Bhanpur dump, Bhopal",10.1177/1178630219839013,IN,excluded,"the ""leachate"" was made in the laboratory by shaking soil with water",2026-12-21
+C0029,"Pereira et al. 2016, International Journal of Molecular Sciences, north Portugal",10.3390/ijms17111926,PT,excluded,sampled after an aerated pond and three treatment stages,2026-12-21
+C0030,"Sun et al. 2016, Scientific Reports",10.1038/srep27744,CN,excluded,"laboratory landfill bioreactors, not a landfill",2026-12-21
+C0031,"Yin et al. 2018, RSC Advances",10.1039/c8ra07839d,CN,excluded,reactor feed; the landfill is not named,2026-12-21
+C0032,"Wdowczyk & Szymanska-Pulikowska 2021, Frontiers in Environmental Science",10.3389/fenvs.2021.693112,PL,duplicate,four landfills and dates already inside source S0001,2026-12-21
+C0033,"Wdowczyk et al. 2022, International Journal of Environmental Research and Public Health 19(3):1801, Bielawa and Legnica",10.3390/ijerph19031801,PL,duplicate,leachate from 2018 to 2020 at two landfills already in source S0001; overlap to be settled with the authors,2026-12-21
+C0034,"El-Fadel, Sleem, Hashisho, Saikaly, Alameddine & Ghanimeh 2018, Waste Management 73:165-180",10.1016/j.wasman.2017.12.003,LB,queued: ask the authors,"landfill not named; probably Naameh, which would count the same leachate twice",2026-12-21
+C0035,"Pajooh, Weichgrebe & Cuff 2017, Journal of Environmental Management",10.1016/j.jenvman.2016.10.061,DE,queued: ask the authors,"25 German landfills, 2010 to 2015, but only pooled values and figures",2026-12-21
+C0036,"Hredoy et al. 2022, Soil Systems 6(4):90, Amin Bazar",10.3390/soilsystems6040090,BD,queued,"only pH, conductivity and dissolved solids in the paper; metals are in the supplement",2026-12-21
+C0037,"Vaverkova et al. 2020, Sustainability 12(11):4531",10.3390/su12114531,CZ,queued,leachate pond values given as box plots and metals only,2026-12-21
+C0038,"Khoi et al. 2021, TNU Journal of Science and Technology, Go Cat landfill",10.34238/tnu-jst.3997,VN,excluded,no composition table for the raw leachate,2026-12-21
+C0039,"Ghanbari et al. 2021, Chemosphere",10.1016/j.chemosphere.2021.130610,IR,excluded,"surface water contaminated by leachate, not leachate",2026-12-21
+C0040,"Bernat et al. 2020, International Journal of Environmental Science and Technology",10.1007/s13762-020-02915-6,PL,excluded,"leachate from a waste stabilization plant, not a landfill",2026-12-21
+C0041,"Kanmani & Gandhimathi 2012, Applied Water Science",10.1007/s13201-012-0072-z,IN,excluded,"soil study, no leachate composition",2026-12-21
+C0042,"Michalska et al. 2019, Water 11(8):1539, Kalina pond",10.3390/w11081539,PL,excluded,"industrial phenol waste, not municipal leachate",2026-12-21
+C0043,"Egli et al. 2001, Archives of Microbiology, Kolliken",10.1007/s002030100255,CH,excluded,hazardous waste leachate after treatment; microbiology only,2026-12-21
+C0044,"Wydro et al. 2022, Water 14(22):3634",10.3390/w14223634,PL,duplicate,same Hryniewicze leachate as Jablonska-Trypuc et al. 2021,2026-12-21
+C0045,"Coppini, Palli, Fibbi & Gori 2018, Membranes 8(3):52, Prato",10.3390/membranes8030052,IT,excluded,mixture of leachates trucked in from several landfills,2026-12-21
+C0046,"Paixao Filho & Miguel 2017, American Journal of Environmental Sciences 13(2):116-127, Delta A, Campinas",10.3844/ajessp.2017.116.127,BR,held out (scope),test cell built on top of the landfill and filled in 20 days; main parameters only in figures,2026-12-21
+C0047,"Jalal & Darwesh 2023, Iraqi Journal of Science 64(12):6175-6192, Erbil",10.24996/ijs.2023.64.12.8,IQ,held out,"the numbers do not fit together: alkalinity of 5,200 to 8,100 mg/L beside conductivity of 1,550 to 3,870 uS/cm, and nickel of 25.6 mg/L in summer against 0.07 in winter",2026-12-21
+C0048,"Garcia-Pacheco et al. 2022, Membranes 12(11):1170, Catalonia",10.3390/membranes12111170,ES,excluded,leachate already treated by a membrane bioreactor,2026-12-21
+C0049,"Abd El-Salam & Abu-Zuid 2015, Journal of Advanced Research 6(4):579-586, Borg El-Arab and El-Hammam, Alexandria",10.1016/j.jare.2014.02.003,EG,queued: ask the authors,six samples from two landfills pooled in one table; the printed SDs are too small for the printed ranges,2026-12-21
+C0050,"Qiao, Zhao & Wei 2018, Scientific Reports 8:12525",10.1038/s41598-018-30917-5,CN,excluded,"membrane concentrate and bioreactor effluent, not raw leachate",2026-12-21
+C0051,"Mahvi et al. 2012, PLoS ONE 7(7):e27571, Shahrood",10.1371/journal.pone.0027571,IR,excluded,retracted by the journal in 2014 as redundant publication (notice 10.1371/journal.pone.0096133),2026-12-21
+C0052,"Roodbari et al. 2012, Brazilian Journal of Chemical Engineering 29(2), Shahrood",10.1590/S0104-66322012000200003,IR,queued,the version of the retracted Mahvi et al. 2012 study that still stands; screen it before use,2026-12-21
+S0001,"Wdowczyk & Szymanska-Pulikowska 2020, Water 12(11):3129",10.3390/w12113129,PL,included,raw leachate with units; 4 samples entered,2026-12-08
+S0002,"Nor Nazrieza et al. 2015, Malaysian Journal of Science 34(1):69-77",10.22452/mjs.vol34no1.7,MY,included,raw leachate with units; 3 samples entered,2026-12-08
+S0003,"Rodriguez-Cardenas et al. 2025, Molecules 30(16):3325",10.3390/molecules30163325,PE,included,raw leachate with units; 8 samples entered,2026-12-08
+S0012,"Banch, Hanafiah, Alkarkhi & Abu Amr 2019, Polymers 11(8):1349",10.3390/polym11081349,MY,included,raw leachate with units; 1 sample entered,2026-12-21
+S0013,"Aziz, Rahmat & Alazaiza 2021, International Journal of Environmental Research and Public Health 19(1):420",10.3390/ijerph19010420,MY,included,raw leachate with units; 1 sample entered,2026-12-21
+S0014,"Zainol, Aziz & Yusoff 2012, Energy and Environment Research 2(2):45-52",10.5539/eer.v2n2p45,MY,included,raw leachate with units; 2 samples entered,2026-12-21
+S0015,"Barghash, Okedu & Al Balushi 2021, Frontiers in Bioengineering and Biotechnology 9:644065",10.3389/fbioe.2021.644065,OM,included,raw leachate with units; 1 sample entered,2026-12-21
+S0016,"Zhong, Tian, Yang, Brusseau, Yang & Zeng 2017, Chemical Engineering Journal 307:399-407 (author manuscript, PMC5456458)",10.1016/j.cej.2016.08.069,CN,included,raw leachate with units; 1 sample entered,2026-12-21
+S0017,"Wang, Yin, Tan & Wu 2017, BioMed Research International 2017:2057035",10.1155/2017/2057035,CN,included,raw leachate with units; 1 sample entered,2026-12-21
+S0018,"Igwegbe, Kozlowski, Wasowicz, Peczek & Bialowiec 2024, Materials 17(4):928",10.3390/ma17040928,PL,included,raw leachate with units; 1 sample entered,2026-12-21
+S0019,"Jablonska-Trypuc, Wydro, Wolejko, Pietryczuk, Cudowski, Leszczynski, Rodziewicz, Janczukowicz & Butarewicz 2021, Environmental Geochemistry and Health 43(9):3683-3698",10.1007/s10653-021-00867-5,PL,included,raw leachate with units; 1 sample entered,2026-12-21
+S0020,"Ramaswami, Behrendt & Otterpohl 2018, Membranes 8(2):17",10.3390/membranes8020017,DE,included,raw leachate with units; 1 sample entered,2026-12-21
+S0021,"Righetto, Al-Juboori, Kaljunen, Huynh & Mikola 2022, Membranes 12(9):837",10.3390/membranes12090837,FI,included,raw leachate with units; 1 sample entered,2026-12-21
+S0022,"Smith, Wiberg, McCleaf & Ahrens 2022, ACS ES&T Water 2(5):841-851",10.1021/acsestwater.2c00032,SE,included,raw leachate with units; 1 sample entered,2026-12-21
+S0023,"Magri, Ruscalleda, Vila, Akaboci, Balaguer, Llenas & Colprim 2021, Processes 9(5):800",10.3390/pr9050800,ES,included,raw leachate with units; 2 samples entered,2026-12-21
+S0024,"Ogedey & Oguz 2024, Environmental Science and Pollution Research 31(7):11243-11260",10.1007/s11356-024-31937-7,TR,included,raw leachate with units; 1 sample entered,2026-12-21
+S0025,"Ahmadian, Reshadat, Yousefi, Mirhossieni, Zare, Ghasemi, Rajabi Gilan, Khamutian & Fatehizadeh 2013, Journal of Environmental and Public Health 2013:169682",10.1155/2013/169682,IR,included,raw leachate with units; 1 sample entered,2026-12-21
+S0027,"Mor, Ravindra, Dahiya & Chandra 2006, Environmental Monitoring and Assessment 118:435-456 (author manuscript)",10.1007/s10661-006-1505-7,IN,included,raw leachate with units; 1 sample entered,2026-12-21
+S0028,"Kale, Kadam, Kumar & Pawar 2010, Environmental Monitoring and Assessment 162:327-346",10.1007/s10661-009-0799-7,IN,included,raw leachate with units; 2 samples entered,2026-12-21
+S0029,"Bhalla, Saini & Jha 2013, International Journal of Research in Engineering and Technology 2(8):223-232",10.15623/ijret.2013.0208037,IN,included,raw leachate with units; 3 samples entered,2026-12-21
+S0031,"Naveen, Sumalatha & Malik 2018, International Journal of Geo-Engineering 9:27",10.1186/s40703-018-0095-x,IN,included,raw leachate with units; 1 sample entered,2026-12-21
+S0032,"Haque, Hoque, Modal & Tauhid-Ur-Rahman 2013, American Journal of Civil Engineering and Architecture 1(2):39-42",10.12691/ajcea-1-2-3,BD,included,raw leachate with units; 1 sample entered,2026-12-21
+S0033,"Tran Hoai, Nguyen Lan, Tran Thi Viet, Nguyen Hoang & Kawamoto 2021, Environments 8(3):17",10.3390/environments8030017,VN,included,raw leachate with units; 12 samples entered,2026-12-21
+S0034,"Ololade, Mavimbela, Oke & Makhadi 2019, Sustainability 11(15):4238",10.3390/su11154238,ZA,included,raw leachate with units; 1 sample entered,2026-12-21
+S0035,"Edokpayi, Durowoju & Odiyo 2018, in Heavy Metals (IntechOpen), chapter 12",10.5772/intechopen.74009,ZA,included,raw leachate with units; 1 sample entered,2026-12-21
+S0036,"El-Fadel & Hashisho 2014, Journal of the Air & Waste Management Association 64(9):1073-1084",10.1080/10962247.2014.907840,LB,included,raw leachate with units; 3 samples entered,2026-12-21
+S0037,"Hashisho, El-Fadel, Al-Hindi, Salam & Alameddine 2016, Waste Management 55:249-256",10.1016/j.wasman.2015.12.016,LB,included,raw leachate with units; 1 sample entered,2026-12-21
+S0038,"Costa, dos Santos Valentim, da Silva, de Almeida, Daflon, Quintaes & Campos 2021, Environmental Science and Pollution Research 29(1):1546-1558 (preprint version read)",10.1007/s11356-021-15771-9,BR,included,raw leachate with units; 2 samples entered,2026-12-21
+S0039,"de Almeida, Campos & Oroski 2020, Detritus 10:170-181",10.31025/2611-4135/2020.13897,BR,included,raw leachate with units; 1 sample entered,2026-12-21
+S0040,"Lee, Nikraz & Hung 2010, International Journal of Environmental Science and Development 1(4):347-350",10.7763/ijesd.2010.v1.68,CA,included,raw leachate with units; 2 samples entered,2026-12-21
+S0041,"Huset, Barlaz, Barofsky & Field 2011, Chemosphere 82(10):1380-1386 (author manuscript, PMC4153346)",10.1016/j.chemosphere.2010.11.072,US,included,raw leachate with units; 6 samples entered,2026-12-21
+S0042,"Ashraf, Zeshan, Hafeez, Hussain, Qadir, Majid, Ahmad & Ahmad 2022, Environmental Science and Pollution Research 29(25):37129-37143 (preprint version read)",10.1007/s11356-022-18646-9,PK,included,raw leachate with units; 1 sample entered,2026-12-21
+S0043,"Tejera, Miranda, Hermosilla, Urra, Negro & Blanco 2019, Water 11(9):1849",10.3390/w11091849,ES,included,raw leachate with units; 1 sample entered,2026-12-21
+S0044,"Kumar, Sadaf, Verma, Chakraborty, Kumari, Polisetti, Kallem, Iqbal & Banat 2023, Sustainability 15(10):8205",10.3390/su15108205,IN,included,raw leachate with units; 1 sample entered,2026-12-21

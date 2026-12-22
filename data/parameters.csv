@@ -1,0 +1,68 @@
+parameter,name,unit_std,basis,group
+ph,pH,pH units,,General
+ec,Electrical conductivity,uS/cm,,General
+alk,Total alkalinity,mg/L,as CaCO3,General
+do,Dissolved oxygen,mg/L,,General
+color,Apparent colour,CU,"apparent colour, platinum-cobalt units",General
+temp,Temperature,degC,,General
+cod,Chemical oxygen demand,mg/L,as O2,Organic matter
+bod5,Five-day biochemical oxygen demand,mg/L,as O2,Organic matter
+toc,Total organic carbon,mg/L,as C,Organic matter
+doc,Dissolved organic carbon,mg/L,as C,Organic matter
+nh3n,Ammonia nitrogen,mg/L,as N,Nutrients
+no3n,Nitrate nitrogen,mg/L,as N,Nutrients
+noxn,Nitrate plus nitrite nitrogen,mg/L,as N,Nutrients
+tkn,Total Kjeldahl nitrogen,mg/L,as N,Nutrients
+orgn,Organic nitrogen,mg/L,as N,Nutrients
+tn,Total nitrogen (form as printed),mg/L,as N (form as printed),Nutrients
+po4,Phosphate (basis not stated),mg/L,as reported (PO4 or P not stated),Nutrients
+p,Phosphorus (form not stated),mg/L,form not stated,Nutrients
+tds,Total dissolved solids,mg/L,,Solids
+ts,Total solids,mg/L,,Solids
+tss,Total suspended solids,mg/L,,Solids
+tfs,Total fixed solids,mg/L,,Solids
+tvs,Total volatile solids,mg/L,,Solids
+fss,Fixed suspended solids,mg/L,,Solids
+vss,Volatile suspended solids,mg/L,,Solids
+cl,Chloride,mg/L,,Major ions
+so4,Sulfate,mg/L,as SO4,Major ions
+s_tot,Sulfur (total),mg/L,as S,Major ions
+s2,Sulfide,ug/L,,Major ions
+f,Fluoride,mg/L,,Major ions
+na,Sodium,mg/L,,Major ions
+k,Potassium,mg/L,,Major ions
+ca,Calcium,mg/L,,Major ions
+mg,Magnesium,mg/L,,Major ions
+fe,Iron,mg/L,,Metals and trace elements
+fe2,Iron (II),mg/L,,Metals and trace elements
+mn,Manganese,mg/L,,Metals and trace elements
+zn,Zinc,ug/L,,Metals and trace elements
+ni,Nickel,ug/L,,Metals and trace elements
+cu,Copper,ug/L,,Metals and trace elements
+pb,Lead,ug/L,,Metals and trace elements
+cr,Chromium,ug/L,,Metals and trace elements
+cr6,Chromium (VI),ug/L,,Metals and trace elements
+cd,Cadmium,ug/L,,Metals and trace elements
+as,Arsenic,ug/L,,Metals and trace elements
+hg,Mercury,ug/L,,Metals and trace elements
+se,Selenium,ug/L,,Metals and trace elements
+co,Cobalt,ug/L,,Metals and trace elements
+v,Vanadium,ug/L,,Metals and trace elements
+ba,Barium,ug/L,,Metals and trace elements
+b,Boron,ug/L,,Metals and trace elements
+sn,Tin,ug/L,,Metals and trace elements
+ag,Silver,ug/L,,Metals and trace elements
+pfba,Perfluorobutanoic acid (PFBA),ng/L,,PFAS
+pfpea,Perfluoropentanoic acid (PFPeA),ng/L,,PFAS
+pfhxa,Perfluorohexanoic acid (PFHxA),ng/L,,PFAS
+pfhpa,Perfluoroheptanoic acid (PFHpA),ng/L,,PFAS
+pfoa,Perfluorooctanoic acid (PFOA),ng/L,,PFAS
+pfna,Perfluorononanoic acid (PFNA),ng/L,,PFAS
+pfbs,Perfluorobutane sulfonate (PFBS),ng/L,,PFAS
+pfhxs,Perfluorohexane sulfonate (PFHxS),ng/L,,PFAS
+pfos,Perfluorooctane sulfonate (PFOS),ng/L,,PFAS
+phenols,Phenols,mg/L,,Other organics
+oilgrease,Hexane-extractable material (oil and grease),mg/L,,Other organics
+mecoprop,Mecoprop (MCPP),ug/L,,Other organics
+ecoli,E. coli,MPN/100 mL,,Microbiology
+tcoli,Total coliforms,MPN/100 mL,,Microbiology

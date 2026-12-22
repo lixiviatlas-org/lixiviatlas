@@ -1,0 +1,18 @@
+name: Check sources
+on:
+  schedule:
+    - cron: "17 6 1 * *"   # the first of each month
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Has any paper been retracted or corrected?
+        run: python3 scripts/check_sources.py

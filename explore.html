@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore the data · LixiviATLAS</title>
+<meta name="description" content="Explore landfill leachate quality: chart any parameter by years since the last waste, browse every value with its source, and copy or download the data.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+</head>
+<body>
+<header class="top"><div class="wrap topin">
+ <a class="brand" href="index.html"><img src="assets/img/icon.svg" width="26" height="26" alt="">LixiviATLAS</a>
+ <nav class="tnav scroll" aria-label="Site"><a href="index.html">Atlas</a><a href="explore.html" aria-current="page">Explore</a><a href="compare.html">Compare</a><a href="index.html#data">Data</a><a href="index.html#contribute">Contribute</a><a href="index.html#about">About</a></nav>
+ <span class="tag" id="tag">Prototype</span>
+</div></header>
+
+<style>
+.head{border-bottom:1px solid var(--rule);padding-bottom:20px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.head h1{font-size:clamp(40px,5vw,52px)}
+.lede{font-size:18px;max-width:58ch;margin:14px 0 10px}
+.proto{font-size:14px;color:var(--warn);margin:0}
+.kf{display:grid;grid-template-columns:repeat(auto-fit,minmax(6.5em,1fr));gap:14px 18px;margin:0}
+.kf div{border-top:2px solid var(--ink);padding-top:6px}
+.kf dt{font-size:14px;color:var(--mute)}
+.kf dd{margin:0;font-size:30px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.1}
+.nav{display:flex;gap:22px;margin-top:22px;font-size:15px}
+.nav a{flex:none;text-decoration:none;padding:8px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-bottom-color:var(--link)}
+@media(min-width:900px){.navbar{position:sticky;top:0;z-index:5;background:var(--bg)}}
+@media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.lede{font-size:16px;margin:10px 0 6px}.kf{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.kf dt{font-size:12.5px}.kf dd{font-size:20px}.head{padding-bottom:12px}}
+</style>
+<header class="band head">
+ <div class="wrap hgrid">
+  <div>
+   <h1>Explore the data</h1>
+   <p class="lede">Every value taken from a paper, plotted against the age of the waste and listed with the table it came from, then <a href="#regulators">the landfills in regulators' records</a>. Pick a site on the <a href="index.html">globe</a> to start from one landfill.</p>
+   <p class="proto" id="proto">Prototype · pilot data from open access papers · single extraction, not yet verified · not for citation</p>
+  </div>
+  <dl class="kf" id="kf">
+   <div><dt>Sources</dt><dd id="k-src">·</dd></div>
+   <div><dt>Sites</dt><dd id="k-site">·</dd></div>
+   <div><dt>Samples</dt><dd id="k-smp">·</dd></div>
+   <div><dt>Values</dt><dd id="k-val">·</dd></div>
+   <div><dt>Flagged</dt><dd id="k-flag">·</dd></div>
+  </dl>
+ </div>
+</header>
+<div class="navbar" style="padding:0 max(5vw,16px)"><nav class="wrap scroll nav" style="margin-top:0" aria-label="Sections"><a href="#explore">Explore</a><a href="#records">Records</a><a href="#sites">Sites</a><a href="#regulators">Regulators</a><a href="#schema">Schema</a><a href="#contribute">Contribute</a><a href="#about">About</a></nav></div>
+
+<style>
+.ehead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px}
+.controls{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin:18px 0 10px}
+.controls select{min-height:44px;padding:6px 10px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);min-width:15em}
+.chk{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--link)}
+.readout{margin:4px 0 8px;font-size:15px;min-height:1.6em}
+.fig{position:relative;min-height:440px;height:min(56vh,520px);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;touch-action:manipulation}
+.fig svg text{font-family:inherit}
+.ax{fill:var(--mute);font-size:13px}
+.lab{fill:var(--ink);font-size:13px;paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.tip{position:absolute;z-index:3;max-width:300px;background:var(--bg);border:1px solid var(--ink);border-radius:6px;padding:10px 12px;font-size:14px;line-height:1.4;pointer-events:none;box-shadow:0 2px 0 var(--rule)}
+.tip b{font-weight:600}
+.tip .q{color:var(--warn)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin:12px 0 4px;font-size:14px;align-items:center}
+.legend>span{display:inline-flex;align-items:center;gap:7px}
+.sw{width:11px;height:11px;border-radius:50%;display:inline-block}
+.note{font-size:14px;color:var(--mute);max-width:90ch;margin:8px 0 0}
+.linkbtn{background:none;border:0;color:var(--link);text-decoration:underline;cursor:pointer;padding:10px 0;min-height:44px}
+.ex{display:flex;flex-direction:column}
+@media(max-width:600px){.ex .readout{order:2}.ex .fig{order:3;min-height:380px;height:380px}.ex .controls{order:4;margin-top:12px}.ex .legend{order:5}.ex .note{order:6}.controls{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 14px}.controls select{min-width:0;width:100%}.controls .chk,.controls .linkbtn{grid-column:1/-1;justify-self:start}}
+</style>
+<section id="explore" class="band">
+ <div class="wrap ex">
+  <div class="ehead"><h2>Explore values against the age of the waste</h2><p class="small mute" style="margin:0">Pilot data: single extraction, not yet verified by a second person.</p></div>
+  <div class="controls">
+   <label for="par" class="small mute">Parameter</label>
+   <select id="par"></select>
+   <label for="clk" class="small mute">Years since the</label>
+   <select id="clk"><option value="last">last waste went in</option><option value="first">first waste went in</option></select>
+   <label class="chk"><input type="checkbox" id="flg" checked> Show flagged values</label>
+   <label class="chk"><input type="checkbox" id="lg" checked> Log scale</label>
+   <label class="chk" id="rgpl" hidden><input type="checkbox" id="rgp" checked> Landfills from regulators' records</label>
+   <button class="linkbtn" id="totable" type="button">Show these values in the table</button>
+  </div>
+  <p id="readout" class="readout">Loading data files…</p>
+  <div class="fig" id="fig"><svg id="chart" role="img" aria-label="Scatter of the selected parameter against the age of the waste"></svg><div id="tip" class="tip" hidden></div></div>
+  <div class="legend" id="legend">
+   <span><i class="sw" style="border:2px solid var(--mute)"></i>Flagged value</span>
+   <span><svg width="14" height="16" aria-hidden="true"><path d="M7 1V15M3 1H11M3 15H11" stroke="var(--mute)" stroke-width="1.5"/></svg>Min to max as reported</span>
+   <span><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="6" fill="var(--mute)"/><path d="M4 7H10" stroke="var(--bg)" stroke-width="2"/></svg>Closed before it was sampled</span>
+   <span id="lgt" hidden><svg width="22" height="10" aria-hidden="true"><path d="M2 5H18M14 1L19 5L14 9" fill="none" stroke="var(--mute)" stroke-width="1.5"/></svg>Age is a lower bound</span>
+  </div>
+  <p class="note">Colour shows the continent; hover or tap a point for its country, sample and source. Each point is one sample's central value as reported: a median, a mean or a single measurement. Bars span the reported minimum to maximum, across sampling sets or analytical replicates. Small marks are landfills from regulators' records, one per landfill at its median.</p>
+  <p class="note"><b>Why two clocks?</b> Years since opening is only the age of the oldest waste. A landfill that opened 50 years ago and still takes waste keeps making fresh leachate, or a blend of fresh and old. So the chart counts from the last waste: landfills still taking waste stand together on the left, one column each with the longest open to the right, and closed ones follow by years since their last load. Switch the clock to see years since opening.</p>
+  <p class="note"><b>Read the gap with care.</b> An open landfill can still look old: where new waste goes on top of old, the old waste treats the fresh leachate on its way down (<a href="https://doi.org/10.1177/0734242X8300100125">Stegmann 1983</a>). Few closed landfills carry a closing date so far, and most of those are small English ones with weak, diluted leachate, so part of the gap is dilution and not age. Samples whose paper does not say whether the landfill was still open stay in the table but are not plotted.</p>
+ </div>
+</section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end;margin:16px 0 12px}
+.filters label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+.filters select{min-height:44px;padding:6px 10px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);color:var(--ink)}
+.btn{min-height:44px;padding:8px 14px;border:1px solid var(--ink);border-radius:6px;background:var(--bg);cursor:pointer}
+.btn:hover{background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:13px;color:var(--mute);border-bottom:1px solid var(--ink)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+#stab td:first-child{white-space:nowrap}
+.pill{display:inline-block;font-size:12.5px;padding:1px 8px;border-radius:999px;border:1px solid var(--mute);white-space:nowrap}
+.pill.f{border-color:var(--warn);color:var(--warn);font-weight:600}
+.qn{display:block;color:var(--warn);font-size:13px;margin-top:3px;max-width:34ch}
+.pager{display:flex;gap:12px;align-items:center;margin-top:12px;flex-wrap:wrap}
+#copybox,.copybox{width:100%;min-height:160px;margin-top:10px;font:13px/1.4 ui-monospace,Menlo,Consolas,monospace;background:var(--panel);color:var(--ink);border:1px solid var(--rule);border-radius:6px;padding:8px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);text-align:left}.stack td:empty{display:none}}
+</style>
+<section id="records" class="band" style="background:var(--panel)">
+ <div class="wrap">
+  <h2>Every value, with its source</h2>
+  <p class="mute" style="max-width:70ch">One row per reported value, in long format. The value as printed and its unit stay beside the harmonized value, and each row names the table it came from.</p>
+  <div class="filters">
+   <label for="fpar">Parameter<select id="fpar"></select></label>
+   <label for="fcty">Country<select id="fcty"><option value="">All</option></select></label>
+   <label for="fsite">Site<select id="fsite"><option value="">All</option></select></label>
+   <label for="fqa">QA status<select id="fqa"><option value="">All</option><option value="unverified">Unverified</option><option value="flagged">Flagged</option></select></label>
+   <button class="btn" id="cpm" type="button">Copy these rows as CSV</button>
+   <button class="btn" id="cps" type="button">Copy sites as CSV</button>
+   <span id="cpmsg" class="small mute" role="status"></span>
+  </div>
+  <div class="scroll"><table class="stack" id="rtab"><thead><tr><th>Site</th><th class="num">Years since first waste</th><th>Parameter</th><th>Statistic</th><th class="num">Value</th><th>Unit</th><th>As printed</th><th>Source</th><th>QA</th></tr></thead><tbody></tbody></table></div>
+  <div class="pager"><button class="btn" id="prev" type="button">Previous</button><button class="btn" id="next" type="button">Next</button><span id="pinfo" class="small mute"></span></div>
+  <textarea id="copybox" hidden aria-label="CSV text to copy"></textarea>
+ </div>
+</section>
+
+<section id="sites" class="band">
+ <div class="wrap">
+  <h2>Sites from papers</h2>
+  <p class="mute" style="max-width:70ch"><span id="sitecount">Landfills and dumpsites</span>. Site IDs use ISO 3166 country and subdivision codes, so one site keeps one ID across every paper that reports it; XX marks a subdivision not yet confirmed.</p>
+  <div class="scroll"><table class="stack" id="stab"><thead><tr><th>Site ID</th><th>Name</th><th>Region</th><th>Type</th><th>Status</th><th>Operated</th><th>Leachate handling</th><th>Notes</th><th>Source</th></tr></thead><tbody></tbody></table></div>
+ </div>
+</section>
+
+<style>
+.rg td.num b{font-weight:600}
+.rg .strip{display:block;width:220px;height:20px}
+.rg .strip line{stroke:var(--mute);stroke-width:1.2}
+.rg .strip rect{fill:var(--link);fill-opacity:.28}
+.rg .strip path{stroke:var(--link);stroke-width:2.5}
+.rg .strip circle{fill:var(--bg);stroke:var(--link);stroke-width:1.8}
+.rg th .ends{display:flex;justify-content:space-between;width:220px;font-weight:400}
+@media(max-width:600px){.rg .strip{width:170px}.rg.one td[data-l=Parameter]{display:none}}
+</style>
+<section id="regulators" class="band" style="background:var(--panel)">
+ <div class="wrap">
+  <h2>Landfills in regulators' records</h2>
+  <p class="mute" style="max-width:74ch" id="gintro">Raw leachate results that regulators publish.</p>
+  <div class="filters">
+   <label for="gpar">Parameter<select id="gpar"></select></label>
+   <label for="gsite">Landfill<select id="gsite"></select></label>
+   <label for="gprog">Records<select id="gprog"></select></label>
+   <label for="gwst">Waste<select id="gwst"><option value="">Any, or not stated</option><option value="m">Took household waste</option></select></label>
+   <label for="gst">When sampled<select id="gst"><option value="">Any, or not stated</option><option value="receiving">Still taking waste</option><option value="closed">Closed</option><option value="both">Part closed</option></select></label>
+   <button class="btn" id="cpg" type="button">Copy these rows as CSV</button>
+   <span id="cpgmsg" class="small mute" role="status"></span>
+  </div>
+  <p id="gread" class="readout">Loading the regulators' summary…</p>
+  <div class="scroll"><table class="stack rg" id="gtab"><thead><tr><th>Landfill</th><th>Parameter</th><th class="num">Results</th><th class="num">Lowest</th><th class="num">25%</th><th class="num">Median</th><th class="num">75%</th><th class="num">Highest</th><th>Unit</th><th id="gscale">Spread</th><th>Sampled</th></tr></thead><tbody></tbody></table></div>
+  <div class="pager"><button class="btn" id="gprev" type="button">Previous</button><button class="btn" id="gnext" type="button">Next</button><span id="ginfo" class="small mute"></span></div>
+  <textarea id="copybox3" class="copybox" hidden aria-label="CSV text to copy"></textarea>
+  <p class="note">A percentile with "&lt;" fell among results below the detection limit; no number is put in their place. In the spread, the line runs from the lowest to the highest result, the box covers the middle half and the bar marks the median, or an open circle when the median is below detection. Every single result is in the <a href="index.html#data">download files</a>.</p>
+ </div>
+</section>
+
+<style>
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:14px;margin:18px 0 26px}
+.tcard{border:1px solid var(--rule);border-radius:8px;padding:14px 16px;background:var(--bg)}
+.tcard.key{border-color:var(--link);border-width:2px}
+.tcard.p2{border-style:dashed}
+.tcard p{margin:4px 0 8px;font-size:14px;color:var(--mute)}
+.tcard ul{margin:0;padding-left:18px;font-size:14px}
+.cols2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+@media(max-width:820px){.cols2{grid-template-columns:minmax(0,1fr)}}
+.checks{margin:10px 0 0;padding-left:20px;font-size:15px}
+.checks li{margin-bottom:6px}
+</style>
+<section id="schema" class="band">
+ <div class="wrap">
+  <h2>One schema for every study</h2>
+  <p class="mute" style="max-width:72ch">Linked tables in long format for papers, with the regulators' records beside them. Every value traces back through its sample to a site and a source; reported values are never overwritten.</p>
+  <div class="tgrid">
+   <div class="tcard"><h3>sources</h3><p>One paper, report, thesis or dataset</p><ul><li>DOI or URL, citation, year</li><li>Type and licence</li></ul></div>
+   <div class="tcard"><h3>sites</h3><p>One landfill or dumpsite</p><ul><li>ISO country and subdivision</li><li>Site type, waste, operation, liner</li><li>Opened and closed years</li></ul></div>
+   <div class="tcard"><h3>samples</h3><p>One sampling event, or a summary of n samples</p><ul><li>Sample point, kind, n, dates</li><li>Years since the first and last waste, and whether it was still taking waste</li><li>Quality tier</li></ul></div>
+   <div class="tcard key"><h3>measurements</h3><p>One reported value</p><ul><li>Parameter, statistic</li><li>Value and unit as printed</li><li>Harmonized value and unit</li><li>Censoring, method, location in source</li><li>Extractor, verifier, QA flag</li></ul></div>
+   <div class="tcard"><h3>regulators</h3><p>One result in a regulator's open record</p><ul><li>Landfill, sampling point, date</li><li>Name, code, value and unit as reported</li><li>Harmonized value, detection limit</li><li>Why a point or result was set aside</li></ul></div>
+   <div class="tcard p2"><h3>treatment systems</h3><p>Phase 2: one reactor or treatment train</p><ul><li>Process, scale, volume, media</li><li>HRT, SRT, temperature, loading</li><li>Linked influent and effluent samples</li></ul></div>
+  </div>
+  <div class="cols2">
+   <div>
+    <h3 style="margin-bottom:10px">Standard units</h3>
+    <div class="scroll"><table>
+     <thead><tr><th>Parameter</th><th>Unit</th><th>Basis</th><th>From common reported forms</th></tr></thead>
+     <tbody>
+      <tr><td>Ammonia nitrogen</td><td>mg/L</td><td>as N</td><td>NH4+ × 0.7765; NH3 × 0.8224</td></tr>
+      <tr><td>Nitrate, nitrite</td><td>mg/L</td><td>as N</td><td>NO3 × 0.2259; NO2 × 0.3045</td></tr>
+      <tr><td>Orthophosphate</td><td>mg/L</td><td>as P</td><td>PO4 × 0.3261</td></tr>
+      <tr><td>Alkalinity</td><td>mg/L</td><td>as CaCO3</td><td>HCO3 × 0.8202; meq/L × 50.04</td></tr>
+      <tr><td>COD, BOD5, CBOD5</td><td>mg/L</td><td>as O2</td><td>g/L × 1000; BOD5 and CBOD5 kept apart</td></tr>
+      <tr><td>Conductivity</td><td>µS/cm</td><td>at 25 °C</td><td>mS/cm × 1000</td></tr>
+      <tr><td>Fe, Mn, major ions</td><td>mg/L</td><td></td><td>as reported</td></tr>
+      <tr><td>Trace metals</td><td>µg/L</td><td>total or dissolved</td><td>mg/L × 1000</td></tr>
+     </tbody>
+    </table></div>
+   </div>
+   <div>
+    <h3>Checks on every change</h3>
+    <ol class="checks">
+     <li>pH between 3 and 11</li>
+     <li>BOD5 no more than COD, CBOD5 no more than BOD5, DOC no more than TOC</li>
+     <li>NH3-N no more than TKN, TKN no more than TN</li>
+     <li>Minimum, median and maximum in order</li>
+     <li>TDS to conductivity ratio between 0.4 and 1.0</li>
+     <li>Unit slips, such as raw leachate COD under 1 mg/L</li>
+     <li>COD not implausibly low for the sample's chloride or conductivity</li>
+     <li>Printed means agree with the printed replicates</li>
+    </ol>
+    <p class="small" style="margin-top:10px">These checks already earned their keep. Legnica's median ammonia nitrogen (460.91 mg/L) exceeds its median TKN (300.91 mg/L). Port Harcourt's active dumpsite reports COD of 14.87 mg/L beside chloride of 2,261 mg/L and conductivity of 9,197 µS/cm, which real leachate does not do, and one of its printed means disagrees with its own replicates. All are flagged for a check against the paper. A failed check flags a value; it never deletes it.</p>
+    <p class="small">Values below detection keep the printed "&lt;" and the limit; no number is substituted for them.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.steps{counter-reset:s;list-style:none;padding:0;margin:18px 0;display:grid;gap:12px;max-width:760px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:4px 12px}
+.steps li::before{content:counter(s);font-weight:600;font-size:22px;line-height:1.2;color:var(--link)}
+.steps b{font-weight:600}
+</style>
+<section id="contribute" class="band" style="background:var(--panel)">
+ <div class="wrap cols2">
+  <div>
+   <h2>Add a study</h2>
+   <ol class="steps">
+    <li><span><b>Check it is new.</b> Search the records for the DOI first; a repeat report of the same data is linked, not entered twice.</span></li>
+    <li><span><b>Fill the template.</b> One row per reported value, with the table or figure it came from. Keep the value and unit exactly as printed.</span></li>
+    <li><span><b>Open a pull request.</b> Once the GitHub repository is live, new rows arrive as pull requests or issue forms.</span></li>
+    <li><span><b>Pass the checks.</b> Schema validation and the plausibility rules run automatically, then a second person verifies the values against the paper.</span></li>
+    <li><span><b>Get credit.</b> Merged rows appear here and in the next release, archived on Zenodo with its own DOI and your name in the contributor list.</span></li>
+   </ol>
+   <button class="btn" id="cpt" type="button">Copy the CSV template</button>
+   <span id="cptmsg" class="small mute" role="status" style="margin-left:10px"></span>
+   <textarea id="copybox2" class="copybox" hidden aria-label="CSV template text to copy"></textarea>
+  </div>
+  <div>
+   <div id="planbox" hidden><h3>Project plan</h3>
+   <p class="small">Scope, search protocol, data model, QA rules, publication plan and timeline live in the project plan.</p>
+   <p class="small"><a id="planlink" href="index.html">Read the project plan</a> (private to the project team)</p></div>
+   <h3 style="margin-top:22px">What counts as a source</h3>
+   <p class="small">Primary measurements of leachate from landfills and dumpsites, with units and at least one of landfill age, sampling date or location. Open monitoring records from a regulator count too. Reviews are mined for their primary sources, never entered as data.</p>
+  </div>
+ </div>
+</section>
+
+<style>
+.foot{border-top:1px solid var(--rule);font-size:14px;color:var(--mute)}
+.srcs{padding-left:18px;font-size:15px}
+.srcs li{margin-bottom:6px}
+</style>
+<section id="about" class="band">
+ <div class="wrap cols2">
+  <div>
+   <h2>Status and use</h2>
+   <p>This prototype shows the database design working on pilot data from <span id="nsrc">a few</span> papers, open access or supplied by the project team; papers are linked by DOI and never hosted. Every value was extracted once with AI assistance and has not yet been checked by a second person, so treat the numbers as provisional and do not cite them. Papers screened and held out are kept in a screening log with the reason.</p>
+   <p>The public version will live on GitHub Pages, with each release archived on Zenodo under its own DOI. Data are released under CC BY 4.0 and code under MIT, both proposed for the first release. Papers are linked by DOI and never hosted.</p>
+  </div>
+  <div>
+   <h3>Pilot sources</h3>
+   <ol class="srcs" id="srcs"></ol>
+  </div>
+ </div>
+</section>
+<footer class="band foot"><div class="wrap"><p><b>LixiviATLAS</b> prototype <span id="ver"></span> · released <span id="built"></span> · project lead Patrick D'Aoust</p><p>Values not yet verified, please do not cite · data CC BY 4.0 (proposed) · code MIT · type: Literata (SIL Open Font License)</p></div></footer>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const P = {cod:['COD','mg/L as O₂'],bod5:['BOD5','mg/L as O₂'],bodcod:['BOD5/COD ratio (derived)','ratio',1],toc:['Total organic carbon','mg/L as C'],doc:['Dissolved organic carbon','mg/L as C'],nh3n:['Ammonia nitrogen','mg/L as N'],no3n:['Nitrate nitrogen','mg/L as N'],tkn:['TKN','mg/L as N'],tn:['Total nitrogen (form as printed)','mg/L as N'],orgn:['Organic nitrogen','mg/L as N'],ph:['pH','pH units',1],ec:['Conductivity','µS/cm'],tds:['Total dissolved solids','mg/L'],alk:['Total alkalinity','mg/L as CaCO₃'],color:['Apparent colour','colour units'],ts:['Total solids','mg/L'],tss:['Total suspended solids','mg/L'],tfs:['Total fixed solids','mg/L'],tvs:['Total volatile solids','mg/L'],fss:['Fixed suspended solids','mg/L'],vss:['Volatile suspended solids','mg/L'],do:['Dissolved oxygen','mg/L',1],cl:['Chloride','mg/L'],so4:['Sulfate','mg/L as SO₄'],f:['Fluoride','mg/L'],s_tot:['Sulfur (total)','mg/L as S'],po4:['Phosphate (basis not stated)','mg/L'],p:['Phosphorus (form not stated)','mg/L'],na:['Sodium','mg/L'],k:['Potassium','mg/L'],ca:['Calcium','mg/L'],mg:['Magnesium','mg/L'],fe:['Iron','mg/L'],fe2:['Iron (II)','mg/L'],mn:['Manganese','mg/L'],cu:['Copper','µg/L'],zn:['Zinc','µg/L'],cr:['Chromium','µg/L'],cr6:['Chromium (VI)','µg/L'],pb:['Lead','µg/L'],ni:['Nickel','µg/L'],cd:['Cadmium','µg/L'],hg:['Mercury','µg/L'],as:['Arsenic','µg/L'],co:['Cobalt','µg/L'],v:['Vanadium','µg/L'],ba:['Barium','µg/L'],b:['Boron','µg/L'],se:['Selenium','µg/L'],pfoa:['PFOA','ng/L'],pfos:['PFOS','ng/L'],pfba:['PFBA','ng/L'],pfpea:['PFPeA','ng/L'],pfhxa:['PFHxA','ng/L'],pfhpa:['PFHpA','ng/L'],pfna:['PFNA','ng/L'],pfbs:['PFBS','ng/L'],pfhxs:['PFHxS','ng/L'],sn:['Tin','µg/L'],ag:['Silver','µg/L'],s2:['Sulfide','µg/L'],phenols:['Phenols','mg/L'],oilgrease:['Hexane-extractable material','mg/L'],ecoli:['E. coli','MPN/100 mL'],tcoli:['Total coliforms',''],temp:['Temperature','°C',1]};
+const ORDER = Object.keys(P), STAT = ['median','mean','single','not stated','min','max','SD'], CENTRAL = ['median','mean','single','not stated'];
+// colour follows the continent, in the fixed slot order validated for the palette (see the COLOUR note above)
+// North America, the fifth slot, also gets a square marker so it never rests on colour alone
+const CONT = ['Europe','Asia','South America','Africa','North America'], CCOL = {'Europe':'var(--c-eu)','Asia':'var(--c-as)','South America':'var(--c-sa)','Africa':'var(--c-af)','North America':'var(--c-na)'};
+const mark = (sq, x, y, attrs) => sq ? `<rect x="${x - 5}" y="${y - 5}" width="10" height="10" rx="1" ${attrs}/>` : `<circle cx="${x}" cy="${y}" r="5.5" ${attrs}/>`;
+let M = [], META = null, SITE = {}, SMP = {}, SRC = {}, CTY = {}, page = 0;
+const fmt = v => v == null ? '' : (Math.abs(v) >= 100 ? Math.round(v).toLocaleString('en-US') : (+v.toPrecision(3)).toLocaleString('en-US', {maximumFractionDigits: 6}));
+const short = n => String(n).replace(/\s*\(.*\)$/, '');
+const hasAge = s => s.age_y != null && s.age_y !== '';
+const ageTxt = s => !hasAge(s) ? 'age not reported' : s.age_qual === '>' ? `over ${s.age_y} years` : `${+(+s.age_y).toFixed(1)} years`;
+const sdesc = s => (s.label || s.kind) + (String(s.tier || '').startsWith('C') ? ' · tier C' : '');
+const cname = c => (CTY[c] && CTY[c].name) || c;
+const ccol = c => CCOL[CTY[c] && CTY[c].continent] || 'var(--mute)';
+const srcShort = id => (SRC[id] && SRC[id].short) || id;
+const srcLink = s => s.doi ? 'https://doi.org/' + s.doi : (s.url || '#');
+const unitOf = (p, m) => (P[p] && P[p][1]) || (m && m.unit_std) || '';
+const isLin = p => !!(P[p] && P[p][2]);
+const valTxt = m => m.censored === '<' || m.censored === '>' ? m.censored + fmt(m.dl_std) : m.censored === 'ND' ? 'ND' : fmt(m.value_std);
+
+function central(sid, p) { for (const st of CENTRAL) { const m = M.find(x => x.sample_id === sid && x.parameter === p && x.statistic === st && x.value_std != null); if (m) return m; } return null; }
+function stat(sid, p, st) { const m = M.find(x => x.sample_id === sid && x.parameter === p && x.statistic === st); return m ? m.value_std : null; }
+let noAge = 0;
+const isLast = () => $('#clk').value === 'last', plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
+const lastTxt = s => s.waste_status === 'receiving' ? 'still taking waste' : s.waste_status === 'closed' ? (s.last_waste_y == null ? 'closed' : +s.last_waste_y < 1 ? 'closed under a year' : `closed ${plural(+(+s.last_waste_y).toFixed(1), 'year')}`) : '';
+const whenTxt = s => isLast() ? (s.waste_status === 'receiving' ? 'while taking waste' : undated(s) ? 'after closing, date not given' : +s.last_waste_y < 1 ? 'within a year of the last waste' : `${plural(+(+s.last_waste_y).toFixed(1), 'year')} after the last waste`) : `${ageTxt(s)} after the first waste`;
+const undated = s => s.waste_status === 'closed' && s.last_waste_y == null;
+const onClock = s => isLast() ? s.waste_status !== 'not stated' : hasAge(s);
+function points(p) {
+ const out = []; noAge = 0;
+ for (const s of META.samples) {
+  const site = SITE[s.site_id];
+  if (!onClock(s)) { if (p === 'bodcod' ? (central(s.sample_id, 'bod5') && central(s.sample_id, 'cod')) : central(s.sample_id, p)) noAge++; continue; }
+  if (p === 'bodcod') {
+   const b = central(s.sample_id, 'bod5'), c = central(s.sample_id, 'cod');
+   if (!b || !c) continue;
+   const fl = b.qa === 'flagged' || c.qa === 'flagged';
+   out.push({s, site, v: b.value_std / c.value_std, flag: fl, note: fl ? [b.note, c.note].filter(Boolean).join('; ') : '', rep: `BOD5 ${b.value_reported} / COD ${c.value_reported}`, loc: c.location, statName: 'ratio of central values'});
+   continue;
+  }
+  const m = central(s.sample_id, p);
+  if (!m) continue;
+  out.push({s, site, v: m.value_std, lo: stat(s.sample_id, p, 'min'), hi: stat(s.sample_id, p, 'max'), flag: m.qa === 'flagged', note: m.note, rep: `${m.value_reported} ${m.unit_reported === '-' ? '' : m.unit_reported}`, loc: m.location, statName: m.statistic === 'single' ? 'single measurement' : m.statistic === 'not stated' ? 'statistic not stated' : m.statistic + (s.n > 1 ? ` of ${s.n}` : ''), u: m.unit_std});
+ }
+ return out;
+}
+function niceStep(raw) { const e = 10 ** Math.floor(Math.log10(raw)), f = raw / e; return (f < 1.5 ? 1 : f < 3 ? 2 : f < 7 ? 5 : 10) * e; }
+const tl = v => v >= 1e6 ? v / 1e6 + 'M' : v >= 1e3 ? v / 1e3 + 'k' : String(+v.toPrecision(3));
+
+// landfills in regulators' records whose dates or status are known: one small mark each
+let RL = [];
+const regJson = (() => { let w; return () => w ||= fetch('assets/data/regulators.json').then(r => { if (!r.ok) throw new Error('regulators ' + r.status); return r.json(); }); })();
+function regPoints(p) {
+ if (!$('#rgp').checked) return [];
+ return RL.map(f => {
+  const pick = k => f.v[k] || null, open = f.state === 'receiving', a = isLast() ? (open ? 0 : f.ly) : f.fy;
+  if (a == null || (isLast() && !open && f.state !== 'closed')) return null;
+  if (p === 'bodcod') { const b = pick('bod5'), c = pick('cod'); return b && c && c[4] > 0 && !c[7] ? {f, a, open, v: b[4] / c[4], below: !!b[7], n: Math.min(b[0], c[0])} : null; }
+  const x = pick(p); return x ? {f, a, open, v: x[4], below: !!x[7], n: x[0]} : null;
+ }).filter(d => d && d.v > 0);
+}
+let screen = [];
+function draw() {
+ if (!META) return;
+ const svg = $('#chart'), fig = $('#fig'), W = fig.clientWidth, H = fig.clientHeight;
+ const p = $('#par').value, lin = isLin(p) || !$('#lg').checked, show = $('#flg').checked;
+ $('#lg').disabled = isLin(p);
+ const all = points(p), pts = show ? all : all.filter(d => !d.flag), hidden = all.length - pts.length;
+ const U = p === 'bodcod' ? '' : unitOf(p) || ((pts.find(d => d.u && d.u !== 'not stated') || {}).u || '');
+ const last = isLast();
+ svg.setAttribute('aria-label', `${P[p][0]} against years since the ${last ? 'last' : 'first'} waste, ${pts.length} samples`);
+ $('#lgt').hidden = last || !pts.some(d => d.s.age_qual === '>');
+ CONT.forEach((c, i) => { const el = $('#n-c' + i); if (el) el.textContent = '(' + pts.filter(d => (CTY[d.site.country] || {}).continent === c).length + ')'; });
+ const ageNote = noAge ? ` · ${plural(noAge, 'sample')} not plotted, ${last ? 'no word on whether the landfill was still open' : 'no opening date given'}` : '';
+ if (!pts.length) { svg.innerHTML = `<text x="${W / 2}" y="${H / 2}" text-anchor="middle" class="ax">No plottable values for this parameter${hidden ? ' (all flagged)' : ''}</text>`; $('#readout').textContent = ageNote.replace(/^ · /, ''); screen = []; return; }
+ const narrow = W < 520, mg = {l: narrow ? 50 : 72, r: narrow ? 14 : 28, t: 18, b: 50};
+ const iw = W - mg.l - mg.r, ih = H - mg.t - mg.b;
+ const rp = regPoints(p), yearsOf = d => last ? +d.s.last_waste_y : +d.s.age_y, isOpen = d => d.s.waste_status === 'receiving';
+ const far = Math.max(0, ...pts.filter(d => !last || !undated(d.s)).map(yearsOf), ...rp.map(d => d.a)), xmax = Math.max(10, last ? Math.ceil(far * 1.04 / 5) * 5 : Math.ceil(far * 1.06 / 10) * 10);
+ if ($('#n-rg')) $('#n-rg').textContent = '(' + rp.length + ')';
+ // counting from the last waste, landfills still taking waste have no years to show: they get a band of their own, one column each
+ const band = last ? Math.round(iw * (narrow ? .5 : .46)) : 0, gap = last ? (narrow ? 16 : 26) : 0, bx = mg.l + band + gap;
+ const nodate = last ? [...new Set(pts.filter(d => undated(d.s)).map(d => d.s.site_id))] : [], strip = nodate.length ? (narrow ? 46 : 84) : 0, bw = iw - band - gap - (strip ? strip + gap : 0);
+ const X = a => bx + a / xmax * bw;
+ const cols = last ? [...new Map(pts.filter(isOpen).map(d => [d.s.site_id, Math.max(...META.samples.filter(s => s.site_id === d.s.site_id && hasAge(s)).map(s => +s.age_y), -1)]).concat(rp.filter(d => d.open).map(d => [d.f.id, d.f.fy ?? -1]))).entries()].sort((a, b) => a[1] - b[1] || (a[0] < b[0] ? -1 : 1)).map(c => c[0]) : [];
+ const colX = id => mg.l + 7 + (cols.indexOf(id) + .5) / cols.length * (band - 14);
+ const sx = W - mg.r - strip, px = d => last && isOpen(d) ? colX(d.s.site_id) : last && undated(d.s) ? sx + 6 + (nodate.indexOf(d.s.site_id) + .5) / nodate.length * (strip - 12) : X(yearsOf(d)), rx = d => last && d.open ? colX(d.f.id) : X(d.a);
+ const vals = pts.flatMap(d => [d.v, d.lo, d.hi]).concat(rp.map(d => d.v)).filter(v => v != null && (lin || v > 0));
+ let Y, ticks = [];
+ if (!lin) {
+  const a0 = Math.log10(Math.min(...vals)), a1 = Math.log10(Math.max(...vals)), span = Math.max(a1 - a0, 0.6);
+  const y0 = a0 - span * 0.08, y1 = a1 + span * 0.08;
+  Y = v => mg.t + ih - (Math.log10(v) - y0) / (y1 - y0) * ih;
+  const decades = Math.ceil(y1) - Math.floor(y0), mult = decades > 4 ? [1] : [1, 2, 5];
+  for (let k = Math.floor(y0); k <= Math.ceil(y1); k++) for (const f of mult) { const v = f * 10 ** k, lv = Math.log10(v); if (lv >= y0 && lv <= y1) ticks.push(+v.toPrecision(3)); }
+  if (narrow && ticks.length > 5) ticks = ticks.filter((_, i) => i % 2 === 0);
+ } else {
+  let lo = Math.min(...vals), hi = Math.max(...vals);
+  const pad = (hi - lo) * 0.12 || Math.abs(hi) * 0.1 || 1; lo -= pad; hi += pad;
+  if (p === 'bodcod') { lo = 0; hi = Math.max(hi, 1); }
+  const st = niceStep((hi - lo) / 5), t0 = Math.floor(lo / st) * st, t1 = Math.ceil(hi / st) * st;
+  Y = v => mg.t + ih - (v - t0) / (t1 - t0) * ih;
+  for (let t = t0; t <= t1 + st / 2; t += st) ticks.push(+t.toFixed(10));
+ }
+ const xstep = last ? (narrow && xmax > 15 ? 10 : 5) : (narrow || xmax > 60) ? 20 : 10;
+ let g = last ? `<rect x="${mg.l}" y="${mg.t}" width="${band}" height="${ih}" fill="var(--ink)" fill-opacity=".045"/>${strip ? `<rect x="${sx}" y="${mg.t}" width="${strip}" height="${ih}" fill="var(--ink)" fill-opacity=".045"/>` : ''}` : '';
+ for (const t of ticks) g += `<line x1="${mg.l}" x2="${W - mg.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--rule)"/><text class="ax" x="${mg.l - 8}" y="${Y(t) + 4}" text-anchor="end">${esc(lin ? fmt(t) : tl(t))}</text>`;
+ for (let a = 0; a <= xmax; a += xstep) g += `<line x1="${X(a)}" x2="${X(a)}" y1="${mg.t + ih}" y2="${mg.t + ih + 5}" stroke="var(--mute)"/><text class="ax" x="${X(a)}" y="${mg.t + ih + 20}" text-anchor="middle">${a}</text>`;
+ if (last) g += `<line x1="${mg.l}" x2="${mg.l + band}" y1="${mg.t + ih}" y2="${mg.t + ih}" stroke="var(--mute)"/><text class="ax" x="${mg.l + band / 2}" y="${mg.t + ih + 20}" text-anchor="middle" style="fill:var(--ink);font-weight:600">Still taking waste</text>` + (strip ? `<line x1="${sx}" x2="${sx + strip}" y1="${mg.t + ih}" y2="${mg.t + ih}" stroke="var(--mute)"/><text class="ax" x="${sx + strip / 2}" y="${mg.t + ih + 20}" text-anchor="middle">${narrow ? 'no date' : 'Closed, no date'}</text>` : '');
+ g += `<line x1="${last ? bx : mg.l}" x2="${bx + bw}" y1="${mg.t + ih}" y2="${mg.t + ih}" stroke="var(--mute)"/>`;
+ g += `<text class="ax" x="${bx + bw / 2}" y="${H - 8}" text-anchor="middle">${last ? (narrow ? 'Years since last waste' : 'Closed: years since the last waste went in') : narrow ? 'Years since first waste' : 'Years since the first waste went in, at sampling (the oldest waste, not the average)'}</text>`;
+ g += `<text class="ax" transform="translate(14 ${mg.t + ih / 2}) rotate(-90)" text-anchor="middle">${esc(P[p][0] + (U ? ' (' + U + ')' : ''))}${lin ? '' : ', log scale'}</text>`;
+ screen = [];
+ for (const d of rp) {
+  const x = rx(d), y = Y(d.v), ca = d.f.country === 'CA', c = ca ? 'var(--c-na)' : 'var(--c-eu)', st = d.f.state === 'closed' ? `fill="none" stroke="${c}" stroke-width="1.6"` : `fill="${c}" fill-opacity=".5"`;
+  g += ca ? `<rect x="${(x - 3).toFixed(1)}" y="${(y - 3).toFixed(1)}" width="6" height="6" ${st}/>` : `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.2" ${st}/>`;
+  if (d.below) g += `<path d="M${x.toFixed(1)} ${(y + 4).toFixed(1)}v6m-2.5 -2.5l2.5 2.5l2.5 -2.5" fill="none" stroke="${c}" stroke-width="1.3"/>`;
+  screen.push({x, y, r: d});
+ }
+ const sorted = [...pts].sort((a, b) => a.flag - b.flag);
+ for (const d of sorted) {
+  const x = px(d), y = Y(d.v), c = ccol(d.site.country);
+  if (d.lo != null && d.hi != null && (lin || d.lo > 0)) g += `<path d="M${x} ${Y(d.lo)}V${Y(d.hi)}M${x - 4} ${Y(d.lo)}H${x + 4}M${x - 4} ${Y(d.hi)}H${x + 4}" stroke="${c}" stroke-width="1.5" opacity=".8" fill="none"/>`;
+  if (!last && d.s.age_qual === '>') g += `<path d="M${x + 8} ${y}H${x + 22}M${x + 18} ${y - 4}L${x + 23} ${y}L${x + 18} ${y + 4}" stroke="var(--mute)" stroke-width="1.5" fill="none"/>`;
+  g += mark((CTY[d.site.country] || {}).continent === 'North America', x, y, d.flag ? `fill="var(--bg)" stroke="${c}" stroke-width="2"` : `fill="${c}" stroke="var(--bg)" stroke-width="2"`);
+  if (d.s.waste_status === 'closed') g += `<path d="M${x - 2.8} ${y}H${x + 2.8}" stroke="${d.flag ? c : 'var(--bg)'}" stroke-width="2"/>`;
+  screen.push({x, y, d});
+ }
+ // the middle landfill of each side: every landfill counts once; what is flagged, not raw leachate or from hazardous waste stays out
+ const mid = v => { const s = v.slice().sort((a, b) => a - b), n = s.length; return n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2; };
+ const side = open => { const by = {}; for (const d of pts) if (isOpen(d) === open && !d.flag && !String(d.s.tier).startsWith('C') && !d.site.site_type.startsWith('hazardous')) (by[d.s.site_id] ||= []).push(d.v); const v = Object.values(by).map(mid).concat(rp.filter(d => d.open === open).map(d => d.v)); return {n: v.length, m: v.length ? mid(v) : null}; };
+ const mo = last ? side(true) : null, mc = last ? side(false) : null;
+ if (last) for (const [q, x0, x1] of [[mo, mg.l, mg.l + band], [mc, bx, W - mg.r]]) if (q.n > 2 && (lin || q.m > 0)) g += `<line x1="${x0}" x2="${x1}" y1="${Y(q.m)}" y2="${Y(q.m)}" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="5 4"/><path d="M${x0 + 8} ${mg.t + 11}h18" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="5 4"/><text class="lab" x="${x0 + 32}" y="${mg.t + 15}">median ${esc(fmt(q.m))}</text>`;
+ const firm = pts.some(d => !d.flag) ? pts.filter(d => !d.flag) : pts, hiP = firm.reduce((a, b) => b.v > a.v ? b : a), loP = firm.reduce((a, b) => b.v < a.v ? b : a);
+ for (const d of hiP === loP ? [hiP] : [hiP, loP]) {
+  const x = px(d), y = Y(d.v), right = x > W - 150;
+  g += `<text class="lab" x="${right ? x - 10 : x + (!last && d.s.age_qual === '>' ? 28 : 10)}" y="${y + (d === hiP ? -9 : 17)}" text-anchor="${right ? 'end' : 'start'}">${esc(short(d.site.name))}</text>`;
+ }
+ g += `<circle id="hl" r="9" fill="none" stroke="var(--ink)" stroke-width="1.5" visibility="hidden"/>`;
+ svg.innerHTML = g;
+ const sites = new Set(pts.map(d => d.s.site_id)).size, ctys = new Set(pts.map(d => d.site.country)).size, u = U ? ' ' + U : '';
+ const from = `${plural(pts.length, 'sample')} from ${plural(sites, 'site')} in ${ctys} ${ctys === 1 ? 'country' : 'countries'}${rp.length ? `, plus ${plural(rp.length, 'landfill')} from regulators' records` : ''}`;
+ const kept = `${hidden ? ` · ${plural(hidden, 'flagged value')} hidden` : ''}${ageNote}`;
+ $('#readout').textContent = last && mo.n > 2 && mc.n > 2 ? `Median landfill: ${fmt(mo.m)}${u} while still taking waste (${mo.n} landfills), ${fmt(mc.m)}${u} once closed (${mc.n}) · ${from}${kept}`
+  : `${from} · highest: ${short(hiP.site.name)}, ${fmt(hiP.v)}${u} ${whenTxt(hiP.s)} · lowest: ${short(loP.site.name)}, ${fmt(loP.v)}${u} ${whenTxt(loP.s)}${kept}`;
+}
+function tip(e) {
+ const svg = $('#chart'), r = svg.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+ let best = null, bd = 18;
+ for (const s of screen) { const dd = Math.hypot(s.x - x, s.y - y); if (dd < bd) { bd = dd; best = s; } }
+ const t = $('#tip'), hl = $('#hl');
+ if (!best) { t.hidden = true; if (hl) hl.setAttribute('visibility', 'hidden'); return; }
+ const d = best.d, p = $('#par').value;
+ if (best.r) { const f = best.r.f; hl.setAttribute('cx', best.x); hl.setAttribute('cy', best.y); hl.setAttribute('visibility', 'visible'); t.innerHTML = `<b>${esc(f.name)}</b>, ${esc(program(f))}, regulator's record<br>Median <b>${best.r.below ? '&lt;' : ''}${esc(fmt(best.r.v))} ${esc(unitOf(p))}</b> of ${best.r.n} result${best.r.n === 1 ? '' : 's'}<br>${esc({receiving: 'Still taking waste', closed: 'Last waste ' + f.closed, both: 'Older part closed ' + f.closed + ', licensed again', 'not stated': 'Not known if still open'}[f.state])}${f.opened ? ', first waste ' + esc(f.opened) : ''}<br>Sampled ${esc(f.first.slice(0, 4))}${f.last.slice(0, 4) === f.first.slice(0, 4) ? '' : ' to ' + esc(f.last.slice(0, 4))}<br>Waste: ${esc(f.waste)}`; t.hidden = false; place(best, t); return; }
+ hl.setAttribute('cx', best.x); hl.setAttribute('cy', best.y); hl.setAttribute('visibility', 'visible');
+ t.innerHTML = `<b>${esc(d.site.name)}</b>, ${esc(cname(d.site.country))}<br>${esc(sdesc(d.s))}<br>${esc(hasAge(d.s) ? 'First waste ' + ageTxt(d.s) + ' before' : 'First waste not dated')}${lastTxt(d.s) ? '; ' + esc(lastTxt(d.s)) : ''}<br><b>${esc(fmt(d.v))} ${esc(unitOf(p) || d.u || '')}</b> (${esc(d.statName)})${d.lo != null ? `<br>Range ${esc(fmt(d.lo))} to ${esc(fmt(d.hi))}` : ''}<br>As printed: ${esc(d.rep)}<br>${esc(srcShort(d.s.source_id))}, ${esc(d.loc)}${d.flag ? `<br><span class="q">Flagged: ${esc(d.note)}</span>` : '<br>Unverified'}`;
+ t.hidden = false; place(best, t);
+}
+function place(best, t) {
+ const fw = $('#fig').clientWidth, tw = t.offsetWidth, th = t.offsetHeight;
+ let lx = best.x + 14, ly = best.y - th / 2;
+ if (lx + tw > fw - 4) lx = best.x - tw - 14;
+ t.style.left = Math.max(4, lx) + 'px'; t.style.top = Math.max(4, Math.min(ly, $('#fig').clientHeight - th - 4)) + 'px';
+}
+
+function rows() {
+ const fp = $('#fpar').value, fc = $('#fcty').value, fq = $('#fqa').value, fs = $('#fsite').value;
+ return M.filter(m => (!fp || m.parameter === fp) && (!fc || SITE[SMP[m.sample_id].site_id].country === fc) && (!fs || SMP[m.sample_id].site_id === fs) && (!fq || m.qa === fq))
+  .sort((a, b) => { const sa = SITE[SMP[a.sample_id].site_id], sb = SITE[SMP[b.sample_id].site_id]; return sa.site_id.localeCompare(sb.site_id) || a.sample_id.localeCompare(b.sample_id) || ORDER.indexOf(a.parameter) - ORDER.indexOf(b.parameter) || STAT.indexOf(a.statistic) - STAT.indexOf(b.statistic); });
+}
+function renderRecords() {
+ const R = rows(), per = window.innerWidth < 600 ? 15 : 40, pages = Math.max(1, Math.ceil(R.length / per));
+ page = Math.min(page, pages - 1);
+ const slice = R.slice(page * per, page * per + per);
+ $('#rtab tbody').innerHTML = slice.map(m => {
+  const s = SMP[m.sample_id], site = SITE[s.site_id], src = SRC[m.source_id];
+  return `<tr><td data-l="Site">${esc(short(site.name))}<span class="small mute" style="display:block">${esc(sdesc(s))}</span></td><td class="num" data-l="Years since first waste">${hasAge(s) ? esc((s.age_qual === '>' ? '>' : '') + (+(+s.age_y).toFixed(1))) : '<span class="mute">not reported</span>'}${lastTxt(s) ? `<span class="small mute" style="display:block">${esc(lastTxt(s))}</span>` : ''}</td><td data-l="Parameter">${esc(P[m.parameter] ? P[m.parameter][0] : m.parameter)}</td><td data-l="Statistic">${esc(m.statistic)}</td><td class="num" data-l="Value">${esc(valTxt(m))}</td><td data-l="Unit">${esc(m.value_std == null && m.dl_std == null ? '' : unitOf(m.parameter, m))}</td><td data-l="As printed">${esc(m.value_reported)} ${esc(m.unit_reported === '-' ? '' : m.unit_reported)}</td><td data-l="Source"><a href="${esc(srcLink(src))}">${esc(srcShort(m.source_id))}</a>, ${esc(m.location)}</td><td data-l="QA">${m.qa === 'flagged' ? `<span class="pill f">Flagged</span><span class="qn">${esc(m.note)}</span>` : '<span class="pill">Unverified</span>'}</td></tr>`;
+ }).join('');
+ $('#pinfo').textContent = R.length ? `Rows ${page * per + 1} to ${page * per + slice.length} of ${R.length}` : 'No rows match these filters';
+ $('#prev').disabled = page === 0; $('#next').disabled = page >= pages - 1;
+}
+function renderSites() {
+ $('#stab tbody').innerHTML = META.sites.map(s => {
+  const smp = META.samples.find(x => x.site_id === s.site_id), src = SRC[smp.source_id];
+  const op = s.opened && s.closed ? `${s.opened} to ${s.closed}` : s.opened ? (s.status === 'active' ? `${s.opened} to present` : `opened ${s.opened}`)
+   : s.closed ? `closed ${s.closed}` : hasAge(smp) ? (smp.age_qual === '>' ? `over ${smp.age_y} years` : `${+smp.age_y} years at sampling`) : 'not reported';
+  return `<tr><td data-l="Site ID">${esc(s.site_id)}</td><td data-l="Name"><a href="index.html#${esc(s.site_id.toLowerCase())}">${esc(s.name)}</a></td><td data-l="Region">${esc(s.region)}, ${esc(cname(s.country))}</td><td data-l="Type">${esc(s.site_type)}</td><td data-l="Status">${esc(s.status)}</td><td data-l="Operated">${esc(op)}</td><td data-l="Leachate handling">${esc(s.operation)}</td><td data-l="Notes">${esc(s.notes)}</td><td data-l="Source"><a href="${esc(srcLink(src))}">${esc(srcShort(smp.source_id))}</a></td></tr>`;
+ }).join('');
+ $('#srcs').innerHTML = META.sources.map(s => `<li>${esc(s.citation)}. <a href="${esc(srcLink(s))}">${s.doi ? 'doi:' + esc(s.doi) : 'journal page'}</a></li>`).join('');
+}
+const csvCell = v => { const t = String(v ?? ''); return /[",\n]/.test(t) ? '"' + t.replace(/"/g, '""') + '"' : t; };
+const toCsv = (head, data) => [head.join(','), ...data.map(r => head.map(h => csvCell(r[h])).join(','))].join('\n');
+function measCsv() {
+ const head = ['measurement_id','site_id','site_name','country','sample_id','sample_kind','sample_tier','date_start','date_end','age_y','age_qual','age_basis','waste_status','last_waste_y','waste_scope','parameter','statistic','value_reported','unit_reported','censored','dl_std','value_std','unit_std','basis','source_id','doi','url','location','extraction','qa','note'];
+ return toCsv(head, rows().map(m => { const s = SMP[m.sample_id], site = SITE[s.site_id], src = SRC[m.source_id]; return {...m, site_id: site.site_id, site_name: site.name, country: site.country, sample_kind: s.kind, sample_tier: s.tier, date_start: s.date_start, date_end: s.date_end, age_y: s.age_y, age_qual: s.age_qual, age_basis: s.age_basis, waste_status: s.waste_status, last_waste_y: s.last_waste_y, waste_scope: s.waste_scope, doi: src.doi, url: src.url}; }));
+}
+const sitesCsv = () => toCsv(Object.keys(META.sites[0]), META.sites);
+const templateCsv = () => 'source_doi,location_in_source,site_name,country_iso,subdivision_iso,site_type,status,year_opened,year_closed,sample_point,cell_or_area_sampled,sample_kind,n,date_start,date_end,years_since_first_waste,age_basis,still_taking_waste,years_since_last_waste,parameter,statistic,value_as_printed,unit_as_printed,basis,fraction,censored,detection_limit,method,extraction_method,extractor,notes\n10.xxxx/example,Table 2,Example landfill,CA,CA-ON,landfill,active,1995,,collection sump,whole landfill,composite,12,2021-01,2021-12,26,since opening,yes,0,nh3n,mean,1250,mg N/L,as N,total,false,,APHA 4500-NH3,table,initials,';
+async function copy(text, label, msgId = '#cpmsg', boxId = '#copybox') {
+ const msg = $(msgId), box = $(boxId);
+ try { await navigator.clipboard.writeText(text); msg.textContent = label + ' copied to the clipboard.'; box.hidden = true; }
+ catch (e) { box.value = text; box.hidden = false; box.focus(); box.select(); msg.textContent = 'Copying was blocked here. The CSV is in the box below: select all and copy it.'; }
+}
+
+// ---------- regulators' landfills: assets/data/regulators.json for the list, data/regulators/summary.csv for the table ----------
+let REG = null, GS = [], GF = {}, gpage = 0, gwait = null;
+function parseCsv(t) {
+ const out = []; let row = [], cell = '', q = false;
+ for (let i = 0; i < t.length; i++) {
+  const c = t[i];
+  if (q) { if (c === '"') { if (t[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += c; }
+  else if (c === '"') q = true;
+  else if (c === ',') { row.push(cell); cell = ''; }
+  else if (c === '\n') { row.push(cell); out.push(row); row = []; cell = ''; }
+  else if (c !== '\r') cell += c;
+ }
+ if (cell || row.length) { row.push(cell); out.push(row); }
+ const [head, ...rest] = out;
+ return rest.filter(r => r.length === head.length).map(r => Object.fromEntries(head.map((h, i) => [h, r[i]])));
+}
+const lim = t => { const below = t.startsWith('<'); return {v: parseFloat(below ? t.slice(1) : t), below}; };
+const gtxt = x => (x.below ? '<' : '') + fmt(x.v);
+const gkey = r => r.parameter || r.group + '|' + r.label;
+const program = f => f.program === 'ECCC' ? 'Canada, federal' : f.program === 'BC' ? 'British Columbia' : 'England';
+function loadReg() {
+ return gwait ||= Promise.all([regJson(), fetch('data/regulators/summary.csv').then(r => { if (!r.ok) throw new Error('summary ' + r.status); return r.text(); })]).then(([reg, csv]) => {
+  REG = reg;
+  for (const f of reg.landfills) GF[f.id] = f;
+  GS = parseCsv(csv).filter(r => GF[r.landfill_id]).map(r => Object.assign(r, {q: ['min', 'p25', 'median', 'p75', 'max'].map(k => lim(r[k]))}));
+  const P3 = Object.values(reg.programs), n = P3.reduce((a, p) => a + p.results, 0);
+  $('#gintro').textContent = `${reg.landfills.length} landfills and ${n.toLocaleString('en-US')} raw leachate results, from ${P3.map(p => p.owner.replace('Province of British Columbia, ', 'British Columbia\'s ')).join('; ')}. Each row sums up every result for one parameter at one landfill. These are laboratory results as reported to the regulator; LixiviATLAS sorted the sampling points and set the units straight, and nobody has checked them against lab certificates.`;
+  const groups = {};
+  for (const r of GS) { const g = groups[r.group] ||= new Map(), k = gkey(r), o = g.get(k) || {label: r.label, n: 0}; o.n++; g.set(k, o); }
+  const first = Object.keys(reg.params);
+  $('#gpar').innerHTML = '<option value="">All parameters</option>' + Object.entries(groups).sort((a, b) => (b[0] === 'Main parameters') - (a[0] === 'Main parameters') || (b[0] === 'PFAS') - (a[0] === 'PFAS') || a[0].localeCompare(b[0])).map(([g, m]) => `<optgroup label="${esc(g)}">${[...m].sort((a, b) => (first.indexOf(a[0]) + 1 || 999) - (first.indexOf(b[0]) + 1 || 999) || a[1].label.localeCompare(b[1].label)).map(([k, o]) => `<option value="${esc(k)}">${esc(o.label)} (${o.n})</option>`).join('')}</optgroup>`).join('');
+  $('#gsite').innerHTML = '<option value="">All landfills</option>' + Object.keys(reg.programs).map(k => `<optgroup label="${esc(program({program: k}))}">${reg.landfills.filter(f => f.program === k).map(f => `<option value="${esc(f.id)}">${esc(f.name)}</option>`).join('')}</optgroup>`).join('');
+  $('#gprog').innerHTML = '<option value="">All</option>' + Object.keys(reg.programs).map(k => `<option value="${esc(k)}">${esc(program({program: k}))}</option>`).join('');
+  $('#gpar').value = 'cod';
+  renderReg();
+ }).catch(e => { $('#gread').textContent = 'The regulators\' summary could not load (' + e.message + ').'; });
+}
+function grows() {
+ const p = $('#gpar').value, l = $('#gsite').value, g = $('#gprog').value, w = $('#gwst').value, st = $('#gst').value;
+ const R = GS.filter(r => (!p || gkey(r) === p) && (!l || r.landfill_id === l) && (!g || GF[r.landfill_id].program === g) && (!w || /household|municipal/i.test(GF[r.landfill_id].waste)) && (!st || GF[r.landfill_id].state === st));
+ return p ? R.sort((a, b) => a.q[2].below - b.q[2].below || b.q[2].v - a.q[2].v) : R;
+}
+function renderReg() {
+ const R = grows(), p = $('#gpar').value, per = window.innerWidth < 600 ? 8 : 30, pages = Math.max(1, Math.ceil(R.length / per)), lin = p === 'ph';
+ gpage = Math.min(gpage, pages - 1);
+ const pos = R.flatMap(r => r.q.map(x => x.v)).filter(v => v > 0 || lin), f = lin ? v => v : v => Math.log10(Math.max(v, lo)), lo = Math.min(...pos), hi = Math.max(...pos), a = f(lo), b = f(hi), w = window.innerWidth <= 600 ? 170 : 220;
+ const X = v => (5 + (b > a ? (f(v) - a) / (b - a) : .5) * (w - 10)).toFixed(1), one = p && R.length > 1;
+ $('#gtab').classList.toggle('one', !!p);
+ $('#gscale').innerHTML = one ? `Spread${lin ? '' : ', log scale'}<span class="ends"><span>${esc(fmt(lo))}</span><span>${esc(fmt(hi))}</span></span>` : 'Spread';
+ $('#gtab tbody').innerHTML = R.slice(gpage * per, gpage * per + per).map(r => {
+  const f0 = GF[r.landfill_id], [mn, q1, md, q3, mx] = r.q;
+  const svg = one ? `<svg class="strip" viewBox="0 0 ${w} 20" aria-hidden="true"><line x1="${X(mn.v)}" x2="${X(mx.v)}" y1="10" y2="10"/><rect x="${X(q1.v)}" y="4" width="${Math.max(1.5, X(q3.v) - X(q1.v)).toFixed(1)}" height="12"/>${md.below ? `<circle cx="${X(md.v)}" cy="10" r="4"/>` : `<path d="M${X(md.v)} 2V18"/>`}</svg>` : '';
+  return `<tr><td data-l="Landfill"><a href="index.html#${esc(r.landfill_id.toLowerCase())}">${esc(f0.name)}</a><span class="small mute" style="display:block">${esc(program(f0))}${f0.state === 'not stated' ? '' : ' · ' + esc({receiving: 'still taking waste', closed: 'closed ' + f0.closed, both: 'part closed ' + f0.closed}[f0.state])}</span></td><td data-l="Parameter">${esc(r.label)}</td><td class="num" data-l="Results">${esc(Number(r.n).toLocaleString('en-US'))}${+r.n_below ? `<span class="small mute" style="display:block">${esc(r.n_below)} below</span>` : ''}</td><td class="num" data-l="Lowest">${esc(gtxt(mn))}</td><td class="num" data-l="25%">${esc(gtxt(q1))}</td><td class="num" data-l="Median"><b>${esc(gtxt(md))}</b></td><td class="num" data-l="75%">${esc(gtxt(q3))}</td><td class="num" data-l="Highest">${esc(gtxt(mx))}</td><td data-l="Unit">${esc(r.unit === 'pH units' ? '' : r.unit.replace(/^u/, 'µ'))}</td><td data-l="Spread">${svg}</td><td data-l="Sampled">${esc(r.first.slice(0, 4) === r.last.slice(0, 4) ? r.first.slice(0, 4) : r.first.slice(0, 4) + ' to ' + r.last.slice(0, 4))}</td></tr>`;
+ }).join('');
+ const lab = p && R.length ? R[0].label : '', un = R.length ? R[0].unit.replace(/^u/, 'µ') : '', md = R.filter(r => !r.q[2].below).map(r => r.q[2].v).sort((x, y) => x - y);
+ $('#gread').textContent = !R.length ? 'No landfill matches these filters.' : one ? `${lab}: ${R.length} landfills. Median of their medians: ${R.length - md.length > R.length / 2 ? 'below detection' : fmt(quantile(R.map(r => r.q[2].v).sort((x, y) => x - y), .5)) + ' ' + un}. Highest median: ${GF[R[0].landfill_id].name}, ${gtxt(R[0].q[2])} ${un}.` : `${R.length.toLocaleString('en-US')} rows. Pick a parameter to rank the landfills.`;
+ $('#ginfo').textContent = R.length ? `Rows ${gpage * per + 1} to ${Math.min(R.length, gpage * per + per)} of ${R.length.toLocaleString('en-US')}` : '';
+ $('#gprev').disabled = gpage === 0; $('#gnext').disabled = gpage >= pages - 1;
+}
+const quantile = (v, q) => { const i = q * (v.length - 1), k = Math.floor(i); return v[k] + (v[Math.min(k + 1, v.length - 1)] - v[k]) * (i - k); };
+function regCsv() {
+ const head = ['landfill_id', 'name', 'program', 'waste', 'waste_status', 'parameter', 'label', 'group', 'unit', 'n', 'n_below', 'min', 'p25', 'median', 'p75', 'max', 'first', 'last'];
+ return toCsv(head, grows().map(r => { const f = GF[r.landfill_id]; return Object.assign({}, r, {name: f.name, program: program(f), waste: f.waste, waste_status: f.state === 'both' ? 'part closed' : f.state}); }));
+}
+
+function init([meta, ms, cfg]) {
+ META = meta; M = ms;
+ for (const s of meta.sites) SITE[s.site_id] = s;
+ for (const s of meta.samples) SMP[s.sample_id] = s;
+ for (const s of meta.sources) SRC[s.source_id] = s;
+ for (const c of meta.countries || []) CTY[c.code] = c;
+ $('#k-src').textContent = meta.sources.length; $('#k-site').textContent = meta.sites.length; $('#k-smp').textContent = meta.samples.length;
+ $('#k-val').textContent = ms.length.toLocaleString('en-US'); $('#k-flag').textContent = ms.filter(m => m.qa === 'flagged').length;
+ const ver = 'v' + String(meta.version || '').replace(/-.*$/, ''), nS = meta.sources.length, codes = [...new Set(meta.sites.map(s => s.country))];
+ const words = ['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve'], nw = n => words[n] || String(n);
+ $('#proto').textContent = `Prototype ${ver} · pilot data from ${nw(nS)} papers · single extraction, not yet verified · not for citation`;
+ $('#ver').textContent = ver; $('#nsrc').textContent = nw(nS); $('#built').textContent = meta.generated || ''; $('#tag').textContent = 'Prototype ' + ver;
+ if (cfg && cfg.plan_url) { $('#planlink').href = cfg.plan_url; $('#planbox').hidden = false; }
+ const nLf = meta.sites.filter(s => /landfill/.test(s.site_type)).length, nDs = meta.sites.filter(s => /dump/.test(s.site_type) && !/landfill/.test(s.site_type)).length;
+ $('#sitecount').textContent = `${nw(meta.sites.length).replace(/^./, c => c.toUpperCase())} sites (${nLf} landfill${nLf === 1 ? '' : 's'}, ${nDs} dumpsite${nDs === 1 ? '' : 's'}) in ${nw(codes.length)} countries`;
+ const conts = CONT.filter(c => codes.some(k => (CTY[k] || {}).continent === c));
+ $('#legend').insertAdjacentHTML('afterbegin', conts.map(c => { const i = CONT.indexOf(c), cs = codes.filter(k => CTY[k].continent === c).map(cname).sort(); return `<span><i class="sw" style="background:${CCOL[c]}${c === 'North America' ? ';border-radius:2px' : ''}"></i><span>${esc(c)}<span class="mute">: ${esc(cs.join(', '))}</span> <b id="n-c${i}" class="mute"></b></span></span>`; }).join(''));
+ $('#fcty').insertAdjacentHTML('beforeend', codes.map(k => [k, cname(k)]).sort((a, b) => a[1].localeCompare(b[1])).map(([k, n]) => `<option value="${esc(k)}">${esc(n)}</option>`).join(''));
+ const present = new Set(ms.map(m => m.parameter));
+ const opts = ORDER.filter(p => present.has(p) || p === 'bodcod');
+ $('#par').innerHTML = opts.map(p => `<option value="${p}">${esc(P[p][0])}</option>`).join('');
+ $('#par').value = 'cod';
+ $('#fpar').innerHTML = '<option value="">All</option>' + ORDER.filter(p => present.has(p)).map(p => `<option value="${p}">${esc(P[p][0])}</option>`).join('');
+ $('#fsite').insertAdjacentHTML('beforeend', meta.sites.map(s => [s.site_id, short(s.name) + ', ' + cname(s.country)]).sort((a, b) => a[1].localeCompare(b[1])).map(([k, n]) => `<option value="${esc(k)}">${esc(n)}</option>`).join(''));
+ draw(); renderRecords(); renderSites(); fromHash();
+ regJson().then(r => {
+  RL = r.landfills.filter(f => f.fy != null || f.state === 'receiving' || f.ly != null);
+  if (!RL.length) return;
+  $('#legend').insertAdjacentHTML('beforeend', '<span><i class="sw" style="width:7px;height:7px;background:var(--c-eu);opacity:.6"></i>Landfill in a regulator\'s record, hollow once closed <b id="n-rg" class="mute"></b></span><span><svg width="10" height="16" aria-hidden="true"><circle cx="5" cy="4" r="3" fill="var(--c-eu)" opacity=".6"/><path d="M5 8v6m-2.5 -2.5l2.5 2.5l2.5 -2.5" fill="none" stroke="var(--c-eu)" stroke-width="1.3"/></svg>Median below detection, shown at its limit</span>');
+  $('#rgpl').hidden = false; draw();
+ }).catch(() => { /* the chart stands without them */ });
+ addEventListener('hashchange', fromHash);
+ const ro = new ResizeObserver(() => draw()); ro.observe($('#fig'));
+}
+$('#par').addEventListener('change', draw);
+$('#clk').addEventListener('change', draw);
+$('#flg').addEventListener('change', draw);
+$('#lg').addEventListener('change', draw);
+$('#rgp').addEventListener('change', draw);
+$('#chart').addEventListener('pointermove', tip);
+$('#chart').addEventListener('pointerdown', tip);
+$('#chart').addEventListener('pointerleave', () => { $('#tip').hidden = true; const h = $('#hl'); if (h) h.setAttribute('visibility', 'hidden'); });
+function fromHash() {
+ if (/^#reg-/i.test(location.hash)) { const id = location.hash.slice(5).toUpperCase(); loadReg().then(() => { const k = Object.keys(GF).find(x => x.toUpperCase() === id); if (!k) return; $('#gsite').value = k; $('#gpar').value = ''; $('#gprog').value = ''; $('#gwst').value = ''; $('#gst').value = ''; gpage = 0; renderReg(); $('#regulators').scrollIntoView(); }); return; }
+ const id = location.hash.slice(1).toUpperCase();
+ if (!SITE[id]) return;
+ $('#fsite').value = id; $('#fcty').value = ''; $('#fpar').value = ''; $('#fqa').value = ''; page = 0; renderRecords();
+ $('#records').scrollIntoView();
+}
+for (const id of ['#fpar', '#fcty', '#fsite', '#fqa']) $(id).addEventListener('change', () => { page = 0; renderRecords(); });
+for (const id of ['#gpar', '#gsite', '#gprog', '#gwst', '#gst']) $(id).addEventListener('change', () => { if (id === '#gsite') $('#gpar').value = $(id).value ? '' : 'cod'; gpage = 0; renderReg(); });
+$('#gprev').addEventListener('click', () => { gpage--; renderReg(); });
+$('#gnext').addEventListener('click', () => { gpage++; renderReg(); });
+$('#cpg').addEventListener('click', () => REG && copy(regCsv(), 'Rows', '#cpgmsg', '#copybox3'));
+new IntersectionObserver((es, o) => { if (es.some(e => e.isIntersecting)) { o.disconnect(); loadReg(); } }, {rootMargin: '900px'}).observe($('#regulators'));
+$('#prev').addEventListener('click', () => { page--; renderRecords(); });
+$('#next').addEventListener('click', () => { page++; renderRecords(); });
+$('#totable').addEventListener('click', () => { const p = $('#par').value; $('#fpar').value = p === 'bodcod' ? 'bod5' : p; page = 0; renderRecords(); $('#records').scrollIntoView(); });
+$('#cpm').addEventListener('click', () => META && copy(measCsv(), 'Values'));
+$('#cps').addEventListener('click', () => META && copy(sitesCsv(), 'Sites'));
+$('#cpt').addEventListener('click', () => copy(templateCsv(), 'Template', '#cptmsg', '#copybox2'));
+Promise.all([fetch('assets/data/meta.json').then(r => { if (!r.ok) throw new Error('meta ' + r.status); return r.json(); }), fetch('assets/data/measurements.json').then(r => { if (!r.ok) throw new Error('measurements ' + r.status); return r.json(); }), fetch('atlas.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))])
+ .then(init)
+ .catch(e => { $('#readout').textContent = 'Could not load the data files (' + e.message + '). The page needs assets/data/meta.json and assets/data/measurements.json.'; });
+}
+</script>
+</body>
+</html>

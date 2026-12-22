@@ -1,0 +1,4 @@
+landfill_id,opened,closed,waste_status,basis,url
+BC-vancouver-landfill,1966,,receiving,"opened in 1966; 741,654 tonnes landfilled in 2025",https://vancouver.ca/files/cov/2025-annual-report-vancouver-landfill.PDF
+BC-terrace-landfill,,2016,closed,"closed on 1 November 2016; 15 of the 16 sampling days came after that, and one in 1999 came before",https://terrace.ca/discover-terrace/news/terrace-landfill-closure
+BC-thornhill-landfill,,2016,receiving,"in use from the early 1960s; closed and capped in 2016 and 2017, after the last sample on file (2012)",https://cdnsm5-hosted.civiclive.com/UserFiles/DBFiles/server_12415106/202002/16428033/thornhill_landfill_greenhouse_gas_reduction_feasibility_study.pdf

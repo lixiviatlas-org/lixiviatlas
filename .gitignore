@@ -1,0 +1,11 @@
+# operating system and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+# Python
+__pycache__/
+*.pyc
+.venv/
+# big source images for scripts/make_tiles.py stay outside the repository
+sources/

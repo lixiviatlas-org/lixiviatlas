@@ -1,0 +1,65 @@
+# Changelog
+
+## 0.0.7 (2026-12-21)
+
+Years since opening is only the age of the oldest waste. This version separates landfills that still took waste when sampled from closed ones, and counts from the last waste as well as the first.
+
+Data
+
+- New in `samples.csv`: `waste_status` (receiving, closed or not stated), `last_waste_y` (years since the last waste, 0 while still open) and `waste_scope` (the whole landfill, or the cell that drains to the sample point).
+- New in `regulators/landfills.csv`: `waste_status` with its basis, from England's registers of closed and permitted landfills or from a page named in the new `regulators/status.csv`; and `middle`, the middle sampling day.
+- Removed: `age_class`. It called 30 samples stabilized because their landfill opened over ten years earlier, though those 14 landfills were still taking waste.
+- Fixed: 16 English landfills carried a closing year that belongs to an older part, while the place holds another licence. They are now marked part closed.
+- Note: the Bengaluru study (S0030) prints BOD5 in its table and BOD3 in its methods. Both values now say so.
+
+Website
+
+- Changed: the chart in the explorer counts years since the last waste. Landfills still taking waste stand in a band of their own; a menu switches to years since the first waste.
+- Changed: the globe colours landfills by whether they were still taking waste, and each panel gives the first and the last waste.
+- New: the compare page and the regulators' table can be narrowed to landfills still taking waste, or to closed ones.
+
+Tools
+
+- New: `scripts/compare_open_closed.py` prints how open landfills differ from closed ones.
+- New: the study form asks for the dates of the first and last waste, the cell sampled, and whether new waste goes into a new cell or on top of old waste.
+- Changed: the automatic checks use the current versions of GitHub's own actions.
+
+## 0.0.6 (2026-12-21)
+
+Data
+
+- New: regulators' records. 181 landfills and 143,498 raw leachate results from British Columbia, England and Canada's federal monitoring, with percentiles for each landfill and a reason for every sampling point kept or left out (`data/regulators/`).
+- New: rules that set a regulator's result aside when its unit is plainly wrong, such as chloride cleaner than rainwater. The result stays in the file with the reason, and the summaries leave it out.
+- New: 32 papers and 34 sites, for 43 papers, 55 sites in 27 countries, 103 samples and 2,756 values. First sites in Canada, the United States, China, India, Pakistan, Iran, Türkiye, Lebanon, Oman, Vietnam, South Africa, Germany, Finland, Sweden and Spain, and the first PFAS values. Each new value was matched by script to its row in the paper's own table, or by eye where the script could not; a second person still has to check them.
+- New: `data/parameters.csv`, one row for each parameter with its one standard unit and basis.
+- New: `scripts/check_sources.py` looks up every paper on Crossref. Its first run found that Mahvi et al. 2012 was retracted by the journal in 2014 for redundant publication, so that paper was taken out before release and is in the screening log with the reason. Its number, S0026, is not used again.
+- Changed: a site can be `withheld`, with no position, when its source names only a region.
+- Changed: the screening log now has a line for every paper included as well as every one left out.
+
+Website
+
+- New: `compare.html`. Type in your own results and see where each one falls among the landfills in the atlas. The numbers stay in the browser.
+- New: regulators' landfills on the globe as small dots, with a switch, a search box and a panel for each.
+- New: in the explorer, a table of the regulators' landfills for every parameter, and English landfills with a known opening year on the age chart.
+- Fixed: the data table on the home page ran off the side on phones.
+
+Tools
+
+- New: `scripts/import_regulators.py` downloads and sorts the regulators' records; `scripts/fetch_papers.py` gets the free, legal copies of the papers in a Publish or Perish search.
+- Changed: `scripts/build_site_data.py` also checks units and columns, and refreshes the version and counts in the documents.
+- New: GitHub looks for new retractions on the first of each month.
+
+## 0.0.5 (2026-12-18)
+
+- Name: OpenLeachate becomes LixiviATLAS, joining lixiviat (French for leachate) and atlas, at lixiviatlas.org once registered.
+- New: a map position for every site (`lat`, `lon`), with `coord_precision` and `coord_basis`. Five sites carry coordinates printed in their source; the other 16 are approximate and only place the site on the map.
+- New: `data/countries.csv` (ISO alpha-2 and numeric codes, continent).
+- New: website home page with an interactive globe; the explorer moved to `explore.html`.
+- New: `scripts/build_site_data.py` builds the website data and checks that the tables link up; `datapackage.json` describes every column.
+- New: four globe looks: Blue Marble, Relief and Night Atlas on a starry band, plus Amber HUD, a gold-toned Earth on a black band with gold lines and Rajdhani lettering. The imagery is NASA Blue Marble Next Generation and Tom Patterson's shaded relief.
+- New: sharper close-ups. Zooming in loads image tiles for the part of the Earth in view (`assets/tiles/`, cut by `scripts/make_tiles.py`) and finer 1:50m country outlines; approximate site positions get a dashed ring.
+- New: the LixiviATLAS icon, an amber drop drawn as a globe, as the site icon and the logo in the top bar (`assets/img/icon.svg`, with 32 px and 180 px PNG copies).
+
+## 0.0.4 (2026-12-08)
+
+- Pilot data from 11 papers: 21 sites in 12 countries, 45 samples and 1,424 values, 194 of them flagged by the plausibility checks.

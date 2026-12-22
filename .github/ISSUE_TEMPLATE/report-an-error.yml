@@ -1,0 +1,19 @@
+name: Report an error
+description: A wrong value, unit, site position or citation
+title: "Error: "
+labels: ["error"]
+body:
+  - type: input
+    id: record
+    attributes:
+      label: Which record?
+      description: A measurement ID such as M00123, a sample or site ID, or the site name and parameter.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what should it be?
+      description: Please name the table or page in the source that shows the right value.
+    validations:
+      required: true

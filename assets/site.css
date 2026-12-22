@@ -1,0 +1,48 @@
+/* LixiviATLAS, shared styles for every page
+   VOICE an open scientific data portal, dense and exact
+   COLOUR white ground, ink #10131a, prussian links #155ea5; night #0f1217.
+          The atlas band is a night object in both themes: navy field, deep-blue globe, amber data points
+          (amber ramp validated as an ordinal scale against the globe's land colours)
+   TYPE Literata 600 display + Literata text, self-hosted (assets/fonts, SIL Open Font License) */
+@font-face{font-family:Literata;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/literata-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Literata;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/literata-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Rajdhani;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/rajdhani-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Rajdhani;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/rajdhani-latin-600-normal.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8eaef);--mute:light-dark(#555d6b,#a4abb8);--rule:light-dark(#e2e5ea,#272c35);--panel:light-dark(#f6f7f9,#151a21);--link:light-dark(#155ea5,#7fb0ea);--c-eu:light-dark(#155ea5,#5b97dc);--c-as:light-dark(#c1121f,#b8342e);--c-sa:light-dark(#b7791f,#c1952e);--c-af:light-dark(#9c2780,#d0619f);--c-na:light-dark(#0a7d5a,#17906b);--warn:light-dark(#8a5a00,#e3b05a);--night:#081a2e;--night2:#0e2440;--nink:#eef3f9;--nmute:#a9bbd0;--nrule:rgba(255,255,255,.14);--nlink:#9cc7f5;--amber:#f7b34b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Literata,Georgia,"Times New Roman",serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,3vw,34px)}h3{font-size:18px;letter-spacing:0}
+a{color:var(--link)}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.mute{color:var(--mute)}.small{font-size:14px}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+button,select,input{font:inherit;font-size:16px;color:inherit}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid var(--ink);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--panel)}
+.kf{display:grid;grid-template-columns:repeat(auto-fit,minmax(6.5em,1fr));gap:14px 18px;margin:0}
+.kf div{border-top:2px solid currentColor;padding-top:6px}
+.kf dt{font-size:14px;opacity:.75}
+.kf dd{margin:0;font-size:30px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.1}
+@media(max-width:600px){.kf{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.kf dt{font-size:12.5px}.kf dd{font-size:21px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* top bar, shared by every page */
+.top{border-bottom:1px solid var(--rule);padding:0 max(5vw,16px)}
+.topin{display:flex;align-items:center;flex-wrap:wrap;gap:0 26px;min-height:60px}
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:19px;letter-spacing:-.01em;padding:10px 0}
+.brand svg,.brand img{flex:none}
+.tnav{display:flex;gap:0 20px;font-size:15px}
+.tnav a{color:var(--ink);text-decoration:none;padding:10px 0;border-bottom:2px solid transparent}
+.tnav a:hover,.tnav a[aria-current=page]{border-bottom-color:var(--link)}
+.tag{margin-left:auto;font-size:13px;color:var(--warn)}
+@media(max-width:700px){.tag{margin-left:0;width:100%;padding-bottom:8px}.tnav{gap:0 15px}}
+
+/* footer, shared */
+.foot{border-top:1px solid var(--rule);font-size:14px;color:var(--mute)}
+.foot p{margin:0 0 6px}

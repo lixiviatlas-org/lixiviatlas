@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare your leachate · LixiviATLAS</title>
+<meta name="description" content="Type in your leachate results and see how they compare with the landfills in LixiviATLAS, parameter by parameter.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+</head>
+<body>
+<header class="top"><div class="wrap topin">
+ <a class="brand" href="index.html"><img src="assets/img/icon.svg" width="26" height="26" alt="">LixiviATLAS</a>
+ <nav class="tnav scroll" aria-label="Site"><a href="index.html">Atlas</a><a href="explore.html">Explore</a><a href="compare.html" aria-current="page">Compare</a><a href="index.html#data">Data</a><a href="index.html#contribute">Contribute</a><a href="index.html#about">About</a></nav>
+ <span class="tag" id="tag">Prototype</span>
+</div></header>
+
+<style>
+.chead{padding-bottom:0}
+.chead h1{font-size:clamp(30px,3.6vw,44px)}
+.chead p{max-width:68ch;margin:12px 0 0}
+.verdict{font-size:clamp(20px,2.3vw,27px);line-height:1.3;font-weight:600;max-width:44ch;margin:0 0 6px;text-wrap:balance}
+.fset{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end;margin:22px 0 0;padding:14px 0;border-block:1px solid var(--rule)}
+.fset label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+.fset select{min-height:44px;padding:6px 10px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);color:var(--ink)}
+.fset .btn{margin-left:auto}
+@media(max-width:600px){.fset label,.fset select{width:100%}.fset .btn{margin-left:0}}
+</style>
+<section class="band chead"><div class="wrap">
+ <h1>How does your leachate compare?</h1>
+ <p>Type your results in the first column. Each strip shows the landfills in the atlas, one tick per landfill at its typical (median) value, with yours marked on top. Your numbers stay in this browser; nothing is sent anywhere.</p>
+ <div class="fset">
+  <label for="grp">Compare with<select id="grp"></select></label>
+  <label for="wst">Waste<select id="wst"><option value="">Any, or not stated</option><option value="m">Took household waste</option></select></label>
+  <label for="sts">When sampled<select id="sts"><option value="">Any, or not stated</option><option value="receiving">Still taking waste</option><option value="closed">Closed</option></select></label>
+  <button class="btn" type="button" id="clear">Clear my numbers</button>
+ </div>
+</div></section>
+
+<style>
+.res{padding-top:26px}
+.row{display:grid;grid-template-columns:minmax(150px,1.1fr) 150px minmax(0,3.4fr) minmax(170px,1.3fr);gap:6px 20px;align-items:center;padding:11px 0;border-bottom:1px solid var(--rule)}
+.row.h{font-size:13px;color:var(--mute);border-bottom-color:var(--ink);padding:0 0 6px}
+.row label{font-weight:600;line-height:1.25}
+.row label span{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.row input{width:100%;min-height:44px;padding:6px 10px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);font-variant-numeric:tabular-nums}
+.row input.bad{border-color:#b0101c}
+.strip{display:block;width:100%;height:58px;overflow:visible}
+.strip text{font-size:12px;fill:var(--mute)}
+.strip .you{font-size:13px;font-weight:600;fill:var(--ink)}
+.pct{font-size:15px;line-height:1.3}
+.pct b{font-size:19px;font-variant-numeric:tabular-nums}
+.pct span{display:block;font-size:13px;color:var(--mute)}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13.5px;color:var(--mute);margin:0 0 16px}
+.key span{display:inline-flex;align-items:center;gap:7px}
+@media(max-width:860px){.row{grid-template-columns:minmax(0,1fr) 130px}.row.h{display:none}.row .sv,.row .pct{grid-column:1/-1}}
+</style>
+<section class="band res"><div class="wrap">
+ <p class="verdict" id="verdict">Loading the atlas…</p>
+ <p class="mute small" id="vnote" style="margin:0 0 20px"></p>
+ <p class="key"><span><svg width="26" height="16" aria-hidden="true"><path d="M3 1v14M8 1v14M10 1v14M21 1v14" stroke="var(--link)" stroke-opacity=".45" stroke-width="1.5"/></svg>one landfill</span><span><svg width="26" height="16" aria-hidden="true"><rect y="1" width="26" height="14" fill="var(--link)" fill-opacity=".14"/></svg>middle half of the landfills</span><span><svg width="16" height="16" aria-hidden="true"><path d="M8 14L2 4h12z" fill="var(--warn)"/></svg>your value</span></p>
+ <div class="row h" aria-hidden="true"><span>Parameter</span><span>Your value</span><span>Landfills in the atlas, log scale (pH linear)</span><span>Where you stand</span></div>
+ <div id="rows"></div>
+ <p style="margin:18px 0 0"><button class="btn" type="button" id="copy">Copy my comparison</button> <span class="small mute" id="cnote" role="status"></span></p>
+ <textarea id="cbox" hidden aria-label="Comparison to copy" style="width:100%;min-height:160px;margin-top:10px;font:13px/1.4 ui-monospace,Menlo,Consolas,monospace;background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-radius:6px;padding:8px"></textarea>
+</div></section>
+
+<style>
+.cav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px clamp(20px,3vw,44px);margin-top:18px}
+.cav h3{margin:0 0 6px}.cav p{margin:0;font-size:15px}
+@media(max-width:820px){.cav{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="background:var(--panel)"><div class="wrap">
+ <h2>Read this before quoting a percentile</h2>
+ <div class="cav">
+  <div><h3>One landfill, one vote</h3><p>A landfill with 200 sampling days counts as much as one sampled once. Its typical value is the median of its raw leachate results, or of its samples when the data come from a paper.</p></div>
+  <div><h3>Below detection stays below</h3><p>When a landfill's median is below its detection limit, it counts as lower than you only if that limit is at or under your value. Otherwise it is left out of the count. No zero or half-limit is ever put in its place.</p></div>
+  <div><h3>Not every landfill is like yours</h3><p>The set leans on England, 2000 to 2008, and on places where someone chose to sample. Age, waste and climate differ. Use it to spot what stands out, not as a design basis. <span id="wnote"></span></p></div>
+ </div>
+</div></section>
+
+<footer class="band foot"><div class="wrap"><p><b>LixiviATLAS</b> prototype <span id="ver"></span> · values from papers are not yet verified, please do not cite</p><p id="src"></p></div></footer>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const fmt = v => v == null ? '' : (Math.abs(v) >= 100 ? Math.round(v).toLocaleString('en-US') : (+v.toPrecision(3)).toLocaleString('en-US', {maximumFractionDigits: 6}));
+// key: label, unit shown, a word on how it is meant
+const P = {cod: ['COD', 'mg/L'], bod5: ['BOD5', 'mg/L'], ratio: ['BOD5/COD', 'worked out from your two values'], nh3n: ['Ammonia nitrogen', 'mg/L as N'], tkn: ['TKN', 'mg/L as N'], cl: ['Chloride', 'mg/L'], ec: ['Conductivity', 'µS/cm at 25 °C'], ph: ['pH', ''], alk: ['Alkalinity', 'mg/L as CaCO₃'], so4: ['Sulfate', 'mg/L'], tss: ['Total suspended solids', 'mg/L'], tds: ['Total dissolved solids', 'mg/L'], toc: ['Total organic carbon', 'mg/L'], p: ['Phosphorus, total', 'mg/L'], na: ['Sodium', 'mg/L'], k: ['Potassium', 'mg/L'], ca: ['Calcium', 'mg/L'], mg: ['Magnesium', 'mg/L'], fe: ['Iron', 'mg/L'], mn: ['Manganese', 'mg/L'], b: ['Boron', 'µg/L'], as: ['Arsenic', 'µg/L'], cd: ['Cadmium', 'µg/L'], cr: ['Chromium', 'µg/L'], cu: ['Copper', 'µg/L'], hg: ['Mercury', 'µg/L'], ni: ['Nickel', 'µg/L'], pb: ['Lead', 'µg/L'], zn: ['Zinc', 'µg/L']};
+const GROUPS = [['', 'All landfills'], ['CA', 'Canada'], ['BC', 'British Columbia'], ['GB', 'England'], ['paper', 'Landfills from papers']];
+let L = [], VER = '', MINE = {}, EX = false;
+const keep = {get: () => { try { return JSON.parse(localStorage.getItem('lixiviatlas.mine') || '{}'); } catch (e) { return {}; } }, set: v => { try { localStorage.setItem('lixiviatlas.mine', JSON.stringify(v)); } catch (e) { /* not kept */ } }};
+const house = w => /municipal|household/i.test(w || '');
+
+function pool(p) {   // [median, below its detection limit?] for every landfill in the chosen set
+ const g = $('#grp').value, w = $('#wst').value, st = $('#sts').value;
+ return L.filter(l => (!g || (g === 'paper' ? l.src === 'paper' : g === 'BC' ? l.src === 'BC' : l.country === g)) && (!w || house(l.waste)) && (!st || l.state === st) && l.v[p]).map(l => ({l, x: l.v[p][0], below: l.v[p][1]}));
+}
+function stand(p, x) {   // share of landfills clearly below x; ones that cannot be told apart are left out
+ let lower = 0, n = 0, same = 0;
+ for (const d of pool(p)) { if (d.below) { if (d.x <= x) { lower++; n++; } } else { n++; if (d.x < x) lower++; else if (d.x === x) same++; } }
+ return n ? {n, pct: 100 * (lower + same / 2) / n, all: lower === n || lower + same === 0} : null;
+}
+const quant = (a, q) => { const i = q * (a.length - 1), k = Math.floor(i); return a[k] + (a[Math.min(k + 1, a.length - 1)] - a[k]) * (i - k); };
+const mineOf = p => p === 'ratio' ? (MINE.cod > 0 && MINE.bod5 >= 0 ? MINE.bod5 / MINE.cod : null) : MINE[p] ?? null;
+
+function strip(p) {
+ const svg = $('#s-' + p), all = pool(p), lin = p === 'ph', me = mineOf(p), W = svg.clientWidth || 600, H = 58, y0 = 20, y1 = 40;
+ const v = all.map(d => d.x).filter(x => lin || x > 0).sort((a, b) => a - b);
+ if (v.length < 3) { svg.innerHTML = `<text x="0" y="34">${v.length ? 'Only ' + v.length + ' landfill' + (v.length > 1 ? 's' : '') + ' in this set' : 'No landfill in this set reports it'}</text>`; return; }
+ const f = lin ? x => x : Math.log10, ends = me != null && (lin || me > 0) ? [Math.min(v[0], me), Math.max(v[v.length - 1], me)] : [v[0], v[v.length - 1]];
+ let a = f(ends[0]), b = f(ends[1]); const pad = (b - a) * .03 || .5; a -= pad; b += pad;
+ const X = x => 4 + (f(x) - a) / (b - a) * (W - 8), q1 = quant(v, .25), q3 = quant(v, .75), md = quant(v, .5);
+ let h = `<path d="M4 ${y1 + .5}H${W - 4}" stroke="var(--rule)"/><rect x="${X(q1).toFixed(1)}" y="${y0}" width="${Math.max(1, X(q3) - X(q1)).toFixed(1)}" height="${y1 - y0}" fill="var(--link)" fill-opacity=".14"/>`;
+ h += `<path d="${all.filter(d => lin || d.x > 0).map(d => `M${X(d.x).toFixed(1)} ${y0}V${y1}`).join('')}" stroke="var(--link)" stroke-opacity="${v.length > 80 ? .32 : .5}" stroke-width="1.5"/><path d="M${X(md).toFixed(1)} ${y0 - 3}V${y1 + 3}" stroke="var(--link)" stroke-width="2.5"/>`;
+ const lab = [[ends[0], 'start', 4], [ends[1], 'end', W - 4]].map(([x, an, at]) => `<text x="${at}" y="${H - 2}" text-anchor="${an}">${esc(fmt(x))}</text>`), mx = X(md);
+ if (mx > 70 && mx < W - 70) lab.push(`<text x="${mx.toFixed(1)}" y="${H - 2}" text-anchor="middle">median ${esc(fmt(md))}</text>`);
+ h += lab.join('');
+ if (me != null && (lin || me > 0)) { const x = X(me), an = x < 60 ? 'start' : x > W - 60 ? 'end' : 'middle'; h += `<path d="M${x} ${y1}V${y0 - 2}" stroke="var(--warn)" stroke-width="2"/><path d="M${x} ${y0}l-6.5 -9h13z" fill="var(--warn)" stroke="var(--bg)" stroke-width="1"/><text class="you" x="${x + (an === 'start' ? 10 : an === 'end' ? -10 : 0)}" y="${an === 'middle' ? 8 : 12}" text-anchor="${an}">${esc(fmt(me))}</text>`; }
+ svg.innerHTML = h;
+ svg.setAttribute('aria-label', `${P[p][0]}: ${v.length} landfills from ${fmt(v[0])} to ${fmt(v[v.length - 1])}, median ${fmt(md)}`);
+}
+const side = s => { const up = s.pct >= 50, far = up ? s.pct : 100 - s.pct; return [`${up ? 'Higher' : 'Lower'} than ${s.all ? 'all' : Math.min(99, Math.round(far)) + '%'}`, far]; };
+function show() {
+ const said = [];
+ for (const p of Object.keys(P)) {
+  strip(p);
+  const me = mineOf(p), s = me == null ? null : stand(p, me), out = $('#p-' + p);
+  if (!s || s.n < 3) { out.innerHTML = `<span>${pool(p).length} landfills</span>`; continue; }
+  const [t, far] = side(s); said.push([far, P[p][0], s.pct >= 50, p, s]);
+  out.innerHTML = `<b>${esc(t)}</b><span>${s.all ? '' : 'of '}${s.n} landfills</span>`;
+ }
+ const nm = L.length ? pool('nh3n').length : 0;
+ said.sort((a, b) => b[0] - a[0]);
+ const top = said.filter(x => x[0] >= 75 && x[3] !== 'ph').slice(0, 2).map(x => `${x[1].replace(/^([A-Z])(?=[a-z])/, c => c.toLowerCase())} is ${x[2] ? 'higher' : 'lower'} than at ${x[4].all ? `all ${x[4].n}` : Math.min(99, Math.round(x[0])) + '% of'} landfills`);
+ $('#verdict').textContent = !said.length ? 'Type a value to see where you stand.' : !top.length ? 'Nothing here stands out: every value sits in the middle half of the landfills.' : 'What stands out: ' + top.join('; ') + '.';
+ $('#vnote').textContent = EX ? "Example loaded: typical values at the Vancouver Landfill, from British Columbia's open records. Type over them with your own." : `Ammonia nitrogen, for one, is compared across ${nm} landfills in this set.`;
+}
+function rows() {
+ $('#rows').innerHTML = Object.entries(P).map(([p, [n, u]]) => `<div class="row"><label for="i-${p}">${esc(n)}<span>${esc(u)}</span></label>${p === 'ratio' ? '<span class="small mute" id="i-ratio"></span>' : `<input id="i-${p}" data-p="${p}" inputmode="decimal" autocomplete="off" placeholder="your value">`}<div class="sv"><svg class="strip" id="s-${p}" role="img"></svg></div><div class="pct" id="p-${p}"></div></div>`).join('');
+}
+function fill() { for (const i of document.querySelectorAll('#rows input')) i.value = MINE[i.dataset.p] ?? ''; ratio(); }
+function ratio() { const r = mineOf('ratio'); $('#i-ratio').textContent = r == null ? '' : fmt(r); }
+function comparison() {
+ const g = $('#grp').selectedOptions[0].textContent + ($('#wst').value ? ', took household waste' : '') + ({receiving: ', still taking waste', closed: ', closed'}[$('#sts').value] || '');
+ return `How my leachate compares, LixiviATLAS ${VER} (${g})\nParameter\tUnit\tMine\tPercentile\tLandfills\tMedian landfill\n` + Object.keys(P).filter(p => mineOf(p) != null).map(p => { const s = stand(p, mineOf(p)), v = pool(p).map(d => d.x).sort((a, b) => a - b); return [P[p][0], p === 'ratio' ? '' : P[p][1], fmt(mineOf(p)), s ? Math.round(s.pct) : '', s ? s.n : 0, v.length ? fmt(quant(v, .5)) : ''].join('\t'); }).join('\n');
+}
+function boot([reg, sites, cfg]) {
+ VER = 'v' + reg.version; $('#ver').textContent = VER; $('#tag').textContent = 'Prototype ' + VER;
+ L = reg.landfills.map(f => ({id: f.id, name: f.name, src: f.program, country: f.country, waste: f.waste, state: f.state, v: Object.fromEntries(Object.entries(f.v).map(([k, a]) => [k, [a[4], !!a[7]]]))}));
+ L = L.concat(sites.sites.map(s => ({id: s.id, name: s.name, src: 'paper', country: s.country, waste: s.waste, state: s.state, v: Object.fromEntries(Object.entries(s.key).filter(([, k]) => !k.flagged_only).map(([k, x]) => [k, [x.med, false]]))})));
+ for (const l of L) if (l.v.cod && l.v.bod5 && !l.v.cod[1] && !l.v.bod5[1] && l.v.cod[0] > 0) l.v.ratio = [l.v.bod5[0] / l.v.cod[0], false];
+ $('#grp').innerHTML = GROUPS.map(([v, t]) => { const n = L.filter(l => !v || (v === 'paper' ? l.src === 'paper' : v === 'BC' ? l.src === 'BC' : l.country === v)).length; return `<option value="${v}">${esc(t)} (${n})</option>`; }).join('');
+ const un = L.filter(l => !house(l.waste)).length;
+ $('#wnote').textContent = `${un} of the ${L.length} landfills took other waste, or their records do not say; the waste menu leaves them out. Landfills still taking waste usually run stronger than closed ones that opened as long ago, so set the When sampled menu too: ${L.filter(l => l.state === 'receiving').length} were still taking waste when sampled, ${L.filter(l => l.state === 'closed').length} had closed, and the rest do not say or were part closed.`;
+ $('#src').textContent = 'Regulator data: ' + Object.values(reg.programs).map(p => `${p.owner}, ${p.name} (${p.licence})`).join('; ') + '.';
+ rows();
+ MINE = keep.get();
+ if (!Object.keys(MINE).length) { const ex = L.find(l => l.id === 'BC-vancouver-landfill'); if (ex) { EX = true; for (const p of ['cod', 'bod5', 'nh3n', 'cl', 'ec', 'ph', 'alk', 'so4', 'fe', 'zn']) if (ex.v[p] && !ex.v[p][1]) MINE[p] = ex.v[p][0]; } }
+ fill(); show();
+ $('#rows').addEventListener('input', e => {
+  const i = e.target, t = i.value.trim().replace(/[,\s]/g, ''), x = Number(t), ok = t === '' || (Number.isFinite(x) && x >= 0);
+  if (EX) { EX = false; MINE = {}; for (const o of document.querySelectorAll('#rows input')) if (o !== i) o.value = ''; }
+  i.classList.toggle('bad', !ok);
+  if (t === '' || !ok) delete MINE[i.dataset.p]; else MINE[i.dataset.p] = x;
+  keep.set(MINE); ratio(); show();
+ });
+ for (const s of ['#grp', '#wst', '#sts']) $(s).addEventListener('change', show);
+ $('#clear').addEventListener('click', () => { MINE = {}; EX = false; keep.set({}); fill(); show(); });
+ $('#copy').addEventListener('click', async () => {
+  const t = comparison(), b = $('#cbox');
+  try { await navigator.clipboard.writeText(t); $('#cnote').textContent = 'Copied. Paste it into a spreadsheet.'; b.hidden = true; }
+  catch (e) { b.value = t; b.hidden = false; b.focus(); b.select(); $('#cnote').textContent = 'Copying is blocked here; copy it from the box.'; }
+ });
+ let w = innerWidth; addEventListener('resize', () => { if (innerWidth !== w) { w = innerWidth; show(); } });
+}
+const get = u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ' answered ' + r.status); return r.json(); });
+Promise.all([get('assets/data/regulators.json'), get('assets/data/sites.json'), get('atlas.json').catch(() => ({}))]).then(boot).catch(e => { $('#verdict').textContent = 'The data could not load (' + e.message + ').'; });
+}
+</script>
+</body>
+</html>

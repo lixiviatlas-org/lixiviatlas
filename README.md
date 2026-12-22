@@ -20,7 +20,7 @@ Each value from a paper was extracted once, with AI assistance, and has not yet 
 | `index.html`, `explore.html`, `compare.html` | The website: the globe, the explorer with every value, and the page that ranks your own leachate against the atlas |
 | `assets/` | Website styles, script, fonts, map outlines, Earth images and the built data files |
 | `assets/img/`, `assets/tiles/` | Earth images for the globe (a whole-globe image, plus tiles loaded only for the part in view once people zoom in) and the site icon, `assets/img/icon.svg` |
-| `scripts/build_site_data.py` | Checks the tables, rebuilds `assets/data/`, and refreshes the version and counts in the documents |
+| `scripts/build_site_data.py` | Checks the tables, rebuilds `assets/data/`, refreshes the version and counts in the documents, and marks changed scripts and styles so browsers fetch them |
 | `scripts/check_sources.py` | Looks up every paper on Crossref: retracted, corrected, or cited wrongly? |
 | `scripts/import_regulators.py` | Downloads and sorts the regulators' records |
 | `scripts/compare_active_inactive.py` | Prints how active landfills differ from inactive ones |

@@ -27,6 +27,7 @@ columns differ from what datapackage.json describes.
 import collections
 import csv
 import gzip
+import hashlib
 import io
 import json
 import pathlib
@@ -310,6 +311,14 @@ def documents(t, cfg, files):
     return out
 
 
+def pages():
+    """The pages, with each script and style marked by a code of its content, so that browsers never mix old and new files."""
+    def mark(m):
+        body = (ROOT / m.group(2)).read_bytes().replace(b"\r\n", b"\n")   # the same code on Windows
+        return f'{m.group(1)}="{m.group(2)}?v={hashlib.sha256(body).hexdigest()[:8]}"'
+    return {n: re.sub(r'(src|href)="(assets/[^"?]+\.(?:js|css))(?:\?v=[0-9a-f]*)?"', mark, (ROOT / n).read_text(encoding="utf-8")) for n in ("index.html", "explore.html", "compare.html")}
+
+
 def text(obj, name):
     if name == "regulators.json":   # one landfill per line
         head = json.dumps({k: v for k, v in obj.items() if k != "landfills"}, ensure_ascii=False)
@@ -338,11 +347,16 @@ def main():
     print(f"Tables link up: {n['sources']} sources, {n['sites']} sites, {n['samples']} samples, "
           f"{n['measurements']} values (version {cfg['version']}).")
     if only_check:
+        if any((ROOT / k).read_text(encoding="utf-8") != body for k, body in pages().items()):
+            print("Note: a script or style has changed since the pages were marked. Run python3 scripts/build_site_data.py before you publish.")
         if stale:
             print("Out of date: " + ", ".join(stale) + ". Run python3 scripts/build_site_data.py and commit the result.")
             sys.exit(1)
         print("Website data files and documents are up to date.")
         return
+    marked = pages()
+    files.update(marked)
+    stale += [k for k, body in marked.items() if (ROOT / k).read_text(encoding="utf-8") != body]
     OUT.mkdir(parents=True, exist_ok=True)
     for name in stale:
         with open(ROOT / name, "w", encoding="utf-8", newline="\n") as f:

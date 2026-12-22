@@ -16,7 +16,7 @@
 <meta property="og:image:height" content="640">
 <meta property="og:image:alt" content="LixiviATLAS, the open landfill leachate atlas, beside an amber drop drawn as a globe">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=efea6841">
 <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/img/icon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
@@ -350,7 +350,7 @@ const tl = v => v >= 1e6 ? v / 1e6 + 'M' : v >= 1e3 ? v / 1e3 + 'k' : String(+v.
 
 // landfills in regulators' records whose dates or status are known: one small mark each
 let RL = [];
-const regJson = (() => { let w; return () => w ||= fetch('assets/data/regulators.json').then(r => { if (!r.ok) throw new Error('regulators ' + r.status); return r.json(); }); })();
+const regJson = (() => { let w; return () => w ||= fetch('assets/data/regulators.json', {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error('regulators ' + r.status); return r.json(); }); })();
 function regPoints(p) {
  if (!$('#rgp').checked) return [];
  return RL.map(f => {
@@ -524,7 +524,7 @@ const gtxt = x => (x.below ? '<' : '') + fmt(x.v);
 const gkey = r => r.parameter || r.group + '|' + r.label;
 const program = f => f.program === 'ECCC' ? 'Canada, federal' : f.program === 'BC' ? 'British Columbia' : 'England';
 function loadReg() {
- return gwait ||= Promise.all([regJson(), fetch('data/regulators/summary.csv').then(r => { if (!r.ok) throw new Error('summary ' + r.status); return r.text(); })]).then(([reg, csv]) => {
+ return gwait ||= Promise.all([regJson(), fetch('data/regulators/summary.csv', {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error('summary ' + r.status); return r.text(); })]).then(([reg, csv]) => {
   REG = reg;
   for (const f of reg.landfills) GF[f.id] = f;
   GS = parseCsv(csv).filter(r => GF[r.landfill_id]).map(r => Object.assign(r, {q: ['min', 'p25', 'median', 'p75', 'max'].map(k => lim(r[k]))}));
@@ -629,7 +629,7 @@ $('#totable').addEventListener('click', () => { const p = $('#par').value; $('#f
 $('#cpm').addEventListener('click', () => META && copy(measCsv(), 'Values'));
 $('#cps').addEventListener('click', () => META && copy(sitesCsv(), 'Sites'));
 $('#cpt').addEventListener('click', () => copy(templateCsv(), 'Template', '#cptmsg', '#copybox2'));
-Promise.all([fetch('assets/data/meta.json').then(r => { if (!r.ok) throw new Error('meta ' + r.status); return r.json(); }), fetch('assets/data/measurements.json').then(r => { if (!r.ok) throw new Error('measurements ' + r.status); return r.json(); }), fetch('atlas.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))])
+Promise.all([fetch('assets/data/meta.json', {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error('meta ' + r.status); return r.json(); }), fetch('assets/data/measurements.json', {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error('measurements ' + r.status); return r.json(); }), fetch('atlas.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))])
  .then(init)
  .catch(e => { $('#readout').textContent = 'Could not load the data files (' + e.message + '). The page needs assets/data/meta.json and assets/data/measurements.json.'; });
 }

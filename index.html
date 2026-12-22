@@ -16,7 +16,7 @@
 <meta property="og:image:height" content="640">
 <meta property="og:image:alt" content="LixiviATLAS, the open landfill leachate atlas, beside an amber drop drawn as a globe">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=efea6841">
 <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/img/icon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
@@ -39,7 +39,7 @@
 .atlas .proto{color:var(--amber);margin:0 0 18px}
 .atlas .kf{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.atlas .kf div{border-top-color:var(--nrule)}
 .panel{grid-area:panel;overflow-y:auto;margin-top:18px;padding:16px 4px 22px 0;border-top:1px solid var(--nrule);scrollbar-color:var(--nrule) transparent}
-.stage{grid-area:stage;position:relative;min-height:0}
+.stage{grid-area:stage;position:relative;min-height:0;-webkit-user-select:none;user-select:none}
 #globe,#globegl{position:absolute;inset:0;display:block;width:100%;height:100%}
 #globe{touch-action:none;cursor:grab}
 #globegl{pointer-events:none}
@@ -104,11 +104,11 @@
   </div>
   <div class="stage" id="stage">
    <canvas id="globegl" aria-hidden="true" hidden></canvas>
-   <canvas id="globe" tabindex="0" role="img" aria-label="Globe of sites with leachate data. Drag to turn it, or pick a site from the list. When it is focused, the arrow keys turn it, Shift and the arrow keys swing the camera around it, and plus and minus zoom."></canvas>
+   <canvas id="globe" tabindex="0" role="img" aria-label="Globe of sites with leachate data. Drag to turn it, hold Shift and drag to swing the camera around it, or pick a site from the list. When it is focused, the arrow keys turn it, Shift and the arrow keys swing the camera around it, and plus and minus zoom."></canvas>
    <p class="gload" id="gload">Loading the globe…</p>
    <div class="gtip" id="gtip" hidden></div>
    <p class="ghint" id="ghint">Drag to turn
-Right-drag to swing around
+Shift and drag to swing around
 Ctrl or ⌘ and scroll to zoom</p>
    <div class="gsay" id="gsay" hidden></div>
    <button type="button" class="augx" id="augx" hidden>Leave augmented mode</button>
@@ -272,10 +272,10 @@ Ctrl or ⌘ and scroll to zoom</p>
  <p>Data <span id="flic">CC BY 4.0</span> · code MIT · country outlines from Natural Earth via world-atlas · Earth imagery: NASA Blue Marble Next Generation (public domain, via basemap-data) · type: IBM Plex Sans and Rajdhani (SIL Open Font License)</p>
 </div></footer>
 
-<script src="assets/vendor/d3-array.min.js"></script>
-<script src="assets/vendor/d3-geo.min.js"></script>
-<script src="assets/vendor/topojson-client.min.js"></script>
-<script src="assets/space.js"></script>
-<script src="assets/home.js"></script>
+<script src="assets/vendor/d3-array.min.js?v=80aa70d0"></script>
+<script src="assets/vendor/d3-geo.min.js?v=23e574f1"></script>
+<script src="assets/vendor/topojson-client.min.js?v=25cd02ae"></script>
+<script src="assets/space.js?v=f6c84b3b"></script>
+<script src="assets/home.js?v=69b2511b"></script>
 </body>
 </html>

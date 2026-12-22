@@ -16,7 +16,7 @@
 <meta property="og:image:height" content="640">
 <meta property="og:image:alt" content="LixiviATLAS, the open landfill leachate atlas, beside an amber drop drawn as a globe">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=efea6841">
 <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/img/icon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
@@ -186,7 +186,7 @@ function boot([reg, sites, cfg]) {
  });
  let w = innerWidth; addEventListener('resize', () => { if (innerWidth !== w) { w = innerWidth; show(); } });
 }
-const get = u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ' answered ' + r.status); return r.json(); });
+const get = u => fetch(u, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(u + ' answered ' + r.status); return r.json(); });
 Promise.all([get('assets/data/regulators.json'), get('assets/data/sites.json'), get('atlas.json').catch(() => ({}))]).then(boot).catch(e => { $('#verdict').textContent = 'The data could not load (' + e.message + ').'; });
 }
 </script>

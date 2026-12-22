@@ -112,7 +112,7 @@ let bcv = document.createElement('canvas'), bctx = bcv.getContext('2d'), bpath =
 let W = 1, H = 1, R0 = 100, dpr = 1, zoom = 1, rot = HOME.slice();
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 // The sky stays put and the camera moves. Q turns the sky into the view and V turns the Earth into the view. A plain
-// drag turns only the Earth; holding the right button turns both, so the camera seems to swing around. `earth` is
+// drag turns only the Earth; holding Shift (or the right button) turns both, so the camera seems to swing around. `earth` is
 // where the Earth stands on the stage, `far` is how far the camera is from it and `want` is the zoom it glides to.
 const ONE = [[1, 0, 0], [0, 1, 0], [0, 0, 1]], RAD = Math.PI / 180;
 let Q = ONE, V = ONE, far = Space.D1, want = 0, earth = {x: 0, y: 0, r: 100};
@@ -614,7 +614,8 @@ function metric(s) {
 }
 function hover(e) {
  const [px, py] = local(e), h = hits(px, py)[0] || null, tip = $('#gtip');
- if (h !== hov) { hov = h; dirty = true; cv.style.cursor = h ? 'pointer' : ''; }
+ if (h !== hov) { hov = h; dirty = true; }
+ cv.style.cursor = e.shiftKey ? 'move' : h ? 'pointer' : '';
  if (!h) { tip.hidden = true; return; }
  const p = screen.find(q => q.s === h);
  tip.innerHTML = `<b>${esc(h.name)}</b><br>${esc(CTY[h.country].name)} · ${esc(metric(h))}`;
@@ -638,11 +639,12 @@ let moved = 0, last = null, pinch = null, held = false, heldTo = -1e4;   // held
 function bindGlobe() {
  const slew = () => Math.max(57.2958 / R0, .28) / Math.max(1, zoom);   // degrees of swing for each pixel
  cv.addEventListener('pointerdown', e => {
-  const mouse = e.pointerType === 'mouse', right = mouse && (e.button === 2 || (e.button === 0 && (e.shiftKey || e.ctrlKey)));   // Shift helps on a trackpad; Ctrl and click is a right click on a Mac
+  const mouse = e.pointerType === 'mouse', right = mouse && (e.button === 2 || (e.button === 0 && e.ctrlKey));   // Ctrl and click is a right click on a Mac
+  // Shift and drag is the way that works everywhere: some browsers keep a right drag for gestures of their own, and a page cannot stop them
   if (mouse && e.button !== 0 && !right) return;
   cv.setPointerCapture(e.pointerId); ptrs.set(e.pointerId, [e.clientX, e.clientY]);
   input(); fly = null; vel = null; say(''); $('#gtip').hidden = true;
-  if (ptrs.size === 1) { drag = true; held = swing = right; if (right) cv.style.cursor = 'move'; moved = 0; last = [e.clientX, e.clientY, performance.now()]; }
+  if (ptrs.size === 1) { drag = true; held = right; swing = right || e.shiftKey; if (swing) cv.style.cursor = 'move'; moved = 0; last = [e.clientX, e.clientY, performance.now()]; }
   else if (ptrs.size === 2) { drag = swing = false; const [a, b] = [...ptrs.values()]; pinch = {d: Math.hypot(a[0] - b[0], a[1] - b[1]) || 1, z: zoom, x: (a[0] + b[0]) / 2, y: (a[1] + b[1]) / 2}; }
  });
  cv.addEventListener('pointermove', e => {
@@ -652,7 +654,9 @@ function bindGlobe() {
    setZoom(pinch.z * Math.hypot(a[0] - b[0], a[1] - b[1]) / pinch.d); orbit((x - pinch.x) * k, (y - pinch.y) * k);
    pinch.x = x; pinch.y = y; input(); return;
   }
+  if (drag && e.pointerType === 'mouse' && !e.buttons) up(e);   // the browser kept the release to itself: let go here too
   if (drag) {
+   swing ||= e.shiftKey;
    const now = performance.now(), dx = e.clientX - last[0], dy = e.clientY - last[1], k = swing ? slew() : 57.2958 / (R0 * zoom);
    moved += Math.abs(dx) + Math.abs(dy);
    if (moved > 4) {
@@ -669,18 +673,20 @@ function bindGlobe() {
   ptrs.delete(e.pointerId);
   if (ptrs.size < 2) pinch = null;
   if (!drag) return;
-  if (held) { heldTo = performance.now(); cv.style.cursor = ''; }
-  drag = swing = false; input();
-  if (moved <= 4) { vel = null; if (held) say(skyOn ? 'Hold and drag to swing around' : ''); else tap(e); } else if (reduce || performance.now() - last[2] > 90) vel = null;
+  if (held) heldTo = performance.now();
+  const swung = swing;
+  drag = swing = false; cv.style.cursor = ''; input();
+  if (moved <= 4) { vel = null; if (swung) say(skyOn ? 'Hold Shift and drag to swing around' : ''); else tap(e); } else if (reduce || performance.now() - last[2] > 90) vel = null;
   laterDetail();
  };
  cv.addEventListener('pointerup', up);
+ cv.addEventListener('mousedown', e => { if (e.shiftKey) e.preventDefault(); });   // or Shift would select the text beside the globe
  cv.addEventListener('pointercancel', e => { ptrs.delete(e.pointerId); pinch = null; drag = swing = false; vel = null; });
  cv.addEventListener('pointerleave', () => { if (!drag && hov) { hov = null; dirty = true; } $('#gtip').hidden = true; });
  // no browser menu on the globe, nor where a right drag happens to end (Windows opens it on release)
  document.addEventListener('contextmenu', e => { if (e.target === cv || (drag && held) || performance.now() - heldTo < 250) e.preventDefault(); }, true);
  cv.addEventListener('wheel', e => {
-  if (!(e.ctrlKey || e.metaKey || (drag && held))) { say('Hold Ctrl (or ⌘) and scroll to zoom'); return; }
+  if (!(e.ctrlKey || e.metaKey || drag)) { say('Hold Ctrl (or ⌘) and scroll to zoom'); return; }
   const z = want || zoom;
   e.preventDefault(); glide(z * Math.exp(-e.deltaY * (e.deltaMode === 1 ? 30 : 1) * (z < 1 ? .004 : .0025))); input();
  }, {passive: false});
@@ -930,7 +936,7 @@ function start(topo) {
  fromHash();
  requestAnimationFrame(frame);
 }
-const getJSON = u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ' answered ' + r.status); return r.json(); });
+const getJSON = u => fetch(u, {cache: u.includes('vendor') ? 'default' : 'no-cache'}).then(r => { if (!r.ok) throw new Error(u + ' answered ' + r.status); return r.json(); });
 Promise.all([getJSON('atlas.json').catch(() => ({})), getJSON('assets/data/sites.json'), getJSON('assets/vendor/countries-110m.json'), getJSON('assets/data/regulators.json').catch(() => null)])
  .then(([cfg, data, topo, reg]) => {
   REG = reg;

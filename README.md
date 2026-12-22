@@ -2,6 +2,8 @@
 
 An open, versioned database of landfill leachate quality, built from published studies and regulators' open records, with an interactive globe and a page to compare your own results. Every value keeps the number and unit as reported, where it came from, and its quality-check status. The name joins *lixiviat*, French for leachate, and atlas.
 
+**Open the atlas: [lixiviatlas.org](https://lixiviatlas.org)**
+
 <!-- status -->
 **Status: prototype 0.0.7 (2026-12-21).** Pilot data from 43 papers: 55 landfills and dumpsites in 27 countries, 103 samples and 2,756 values, of which 225 are flagged by the plausibility checks. Beside them, 181 landfills from regulators' open records: 15 from British Columbia (61,699 results, 1972 to 2026), 156 from England (73,605 results, 2000 to 2016) and 10 from Canada's federal program (8,194 results, 2011 to 2023).
 <!-- end status -->

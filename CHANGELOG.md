@@ -16,7 +16,7 @@ Website
 
 - Changed: the chart in the explorer counts years since the last waste. Landfills still taking waste stand in a band of their own; a menu switches to years since the first waste.
 - Changed: the globe colours landfills by whether they were still taking waste, and each panel gives the first and the last waste.
-- New: the atlas is public, at https://lixiviatlas-org.github.io/lixiviatlas/. The button under Contribute opens the forms on GitHub.
+- New: the atlas is public, at https://lixiviatlas.org. The button under Contribute opens the forms on GitHub, and a shared link shows a picture and a short description.
 - New: the compare page and the regulators' table can be narrowed to landfills still taking waste, or to closed ones.
 
 Tools

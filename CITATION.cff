@@ -17,4 +17,4 @@ keywords:
   - open data
 abstract: "Landfill leachate quality from published studies and from regulators' open records, in long format. Each value is kept as reported beside a standardized value, with its source and its quality-check status."
 repository-code: "https://github.com/lixiviatlas-org/lixiviatlas"
-url: "https://lixiviatlas-org.github.io/lixiviatlas/"
+url: "https://lixiviatlas.org"

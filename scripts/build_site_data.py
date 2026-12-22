@@ -41,7 +41,8 @@ OUT = ROOT / "assets" / "data"
 
 CENTRAL = ["median", "mean", "single", "not stated"]   # first one present is the sample's central value
 KEY = ["ph", "cod", "bod5", "nh3n", "cl", "ec", "alk",   # parameters summarised per site for the globe
-       "so4", "na", "k", "ca", "mg", "fe", "mn", "tss", "tds", "toc", "b", "zn", "ni", "cu", "pb", "cr", "cd", "as"]   # and for the compare page
+       "so4", "na", "k", "ca", "mg", "fe", "mn", "tss", "tds", "toc", "b", "zn", "ni", "cu", "pb", "cr", "cd", "as",   # and for the compare page
+       "pfos", "pfoa", "pfhxa", "pfbs", "ftca53"]
 PRECISION = {"paper", "locality", "area", "withheld"}
 QA = {"unverified", "flagged", "verified"}
 WASTE = {"active", "inactive", "not stated"}   # active: waste was still going in when sampled
@@ -218,7 +219,15 @@ def site_summaries(t):
     return out
 
 
-TYPICAL = ["zn", "cu", "ni", "hg", "cd", "tkn", "nh3n", "bod5", "cod", "pfos", "pfoa", "s2", "ph"]
+# the federal Canadian records keep PFAS under the name the program uses; these are the ones with a code in parameters.csv
+PFAS_CODE = {"4:2 FTS": "fts42", "6:2 FTS": "fts62", "8:2 FTS": "fts82", "3:3 FTCA": "ftca33", "5:3 FTCA": "ftca53", 
+             "7:3 FTCA": "ftca73", "9Cl-PF3ONS": "f53b", "ADONA": "adona", "HFPO-DA": "hfpoda", "EtFOSAA": "etfosaa", 
+             "MeFOSAA": "mefosaa", "N-EtFOSA": "etfosa", "N-MeFOSA": "mefosa", "N-EtFOSE": "etfose", "N-MeFOSE": "mefose", 
+             "PFBA": "pfba", "PFPeA": "pfpea", "PFHxA": "pfhxa", "PFHpA": "pfhpa", "PFOA": "pfoa", "PFNA": "pfna", 
+             "PFDA": "pfda", "PFUnA": "pfunda", "PFDoA": "pfdoda", "PFTrDA": "pftrda", "PFTeDA": "pfteda", "PFBS": "pfbs", 
+             "PFPeS": "pfpes", "PFHxS": "pfhxs", "PFHpS": "pfhps", "PFOS": "pfos", "PFNS": "pfns", "PFDS": "pfds", 
+             "PFOSA": "fosa"}
+TYPICAL = ["zn", "cu", "ni", "hg", "cd", "tkn", "nh3n", "bod5", "cod", "pfos", "pfoa", "pfhxa", "pfbs", "ftca53", "s2", "ph"]
 
 
 def typical(t):
@@ -253,9 +262,8 @@ def typical(t):
                         pool[p][side].setdefault(s["site_id"], []).append(central[s["sample_id"], p][1:])
     if (DATA / "regulators" / "landfills.csv").exists():
         fills = {f["landfill_id"]: f for f in read("regulators/landfills.csv")}
-        codes = {"PFOS": "pfos", "PFOA": "pfoa"}
         for r in read("regulators/summary.csv"):
-            p, f = r["parameter"] or codes.get(r["label"]), fills[r["landfill_id"]]
+            p, f = r["parameter"] or PFAS_CODE.get(r["label"]), fills[r["landfill_id"]]
             if p in pool and f["waste"] != "special (hazardous)":
                 for side in ("all", f["waste_status"]):
                     if side in pool[p]:
@@ -280,9 +288,10 @@ def regulators(cfg):
     from import_regulators import KEYS, PROGRAMS
     rows = {}
     for r in read("regulators/summary.csv"):
-        if r["parameter"]:
+        key = r["parameter"] or PFAS_CODE.get(r["label"])
+        if key:
             below = r["median"].startswith("<")
-            rows.setdefault(r["landfill_id"], {})[r["parameter"]] = [int(r["n"]), int(r["n_below"])] + [number(r[k].lstrip("<"), float) for k in ("min", "p25", "median", "p75", "max")] + ([1] if below else [])
+            rows.setdefault(r["landfill_id"], {})[key] = [int(r["n"]), int(r["n_below"])] + [number(r[k].lstrip("<"), float) for k in ("min", "p25", "median", "p75", "max")] + ([1] if below else [])
     fills = []
     for f in read("regulators/landfills.csv"):
         mid = int(f["middle"][:4])   # the two clocks run to the middle sampling day
@@ -299,7 +308,7 @@ def regulators(cfg):
     points = read("regulators/points.csv")
     return {"version": cfg["version"], "generated": cfg["released"], "programs": programs,
             "points": {"seen": len(points), "kept": sum(x["decision"] == "kept" for x in points)},
-            "params": {k: list(v[:2]) for k, v in KEYS.items()}, "landfills": fills}
+            "params": {k: list(v[:2]) for k, v in KEYS.items()} | {k: [n, "ng/L"] for n, k in PFAS_CODE.items()}, "landfills": fills}
 
 
 def build(t, cfg):

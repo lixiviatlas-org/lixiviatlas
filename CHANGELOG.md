@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.0.12 (2026-12-22)
+
+PFAS. The atlas had PFAS from 11 landfills; it now has them from 211, almost all entered landfill by landfill from state, federal and university data that anyone can open.
+
+Data
+
+- New: 24 sources, 200 landfills, 371 samples and 9,242 values, for 180 sources, 366 landfills in 56 countries, 974 samples and 22,830 values. Of these, 8,358 values are PFAS.
+- New: Bulgaria, Ireland and Puerto Rico.
+- New: 44 PFAS codes in `parameters.csv`, from ultrashort (TFA) to C18, with fluorotelomers, sulfonamides, HFPO-DA (GenX) and two sums.
+- New: named landfills in Michigan (35), Washington (17), North Dakota (12), Maine (11), North Carolina (10), Bulgaria (10), Ireland (6) and Quebec, and unnamed ones in Florida, Puerto Rico, Illinois, England, Quebec, Lombardy, Liguria and China.
+- New: opening years, closing years and places of 85 American landfills from the US EPA landfill list (LMOP, September 2024).
+- New: sixteen landfills around Beijing, Tianjin and Hebei with their status, age, water chemistry and metals.
+- Flagged: two samples in Lang et al. 2017 that repeat another landfill number for number; one sum in the Washington report that its own table contradicts; a potassium figure printed for eleven of sixteen landfills.
+- Left out, with reasons in the screening log: surveys that print only pooled numbers (70 landfills in China, 20 in North Carolina), sludge and tannery landfills, evaporation basins, treated leachate.
+
+Website
+
+- New: PFAS bars on the front page now cover PFOS, PFOA, PFHxA, PFBS and 5:3 FTCA, and the globe can be coloured by PFOS or PFOA.
+- New: the explorer lists 51 PFAS in a group of their own, and the compare page ranks five of them.
+- New: PFAS from the federal Canadian records now count in the medians.
+
+Documents
+
+- `data/README.md` has a section on what to know before using the PFAS values.
+
 ## 0.0.11 (2026-12-22)
 
 Website

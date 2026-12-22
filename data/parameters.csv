@@ -52,15 +52,59 @@ ba,Barium,ug/L,,Metals and trace elements
 b,Boron,ug/L,,Metals and trace elements
 sn,Tin,ug/L,,Metals and trace elements
 ag,Silver,ug/L,,Metals and trace elements
+tfa,Trifluoroacetic acid (TFA),ng/L,,PFAS
+pfpra,Perfluoropropanoic acid (PFPrA),ng/L,,PFAS
 pfba,Perfluorobutanoic acid (PFBA),ng/L,,PFAS
 pfpea,Perfluoropentanoic acid (PFPeA),ng/L,,PFAS
 pfhxa,Perfluorohexanoic acid (PFHxA),ng/L,,PFAS
 pfhpa,Perfluoroheptanoic acid (PFHpA),ng/L,,PFAS
 pfoa,Perfluorooctanoic acid (PFOA),ng/L,,PFAS
 pfna,Perfluorononanoic acid (PFNA),ng/L,,PFAS
+pfda,Perfluorodecanoic acid (PFDA),ng/L,,PFAS
+pfunda,Perfluoroundecanoic acid (PFUnDA),ng/L,,PFAS
+pfdoda,Perfluorododecanoic acid (PFDoDA),ng/L,,PFAS
+pftrda,Perfluorotridecanoic acid (PFTrDA),ng/L,,PFAS
+pfteda,Perfluorotetradecanoic acid (PFTeDA),ng/L,,PFAS
+pfhxda,Perfluorohexadecanoic acid (PFHxDA),ng/L,,PFAS
+pfoda,Perfluorooctadecanoic acid (PFODA),ng/L,,PFAS
+pfprs,Perfluoropropane sulfonate (PFPrS),ng/L,,PFAS
 pfbs,Perfluorobutane sulfonate (PFBS),ng/L,,PFAS
+pfpes,Perfluoropentane sulfonate (PFPeS),ng/L,,PFAS
 pfhxs,Perfluorohexane sulfonate (PFHxS),ng/L,,PFAS
+pfhps,Perfluoroheptane sulfonate (PFHpS),ng/L,,PFAS
 pfos,Perfluorooctane sulfonate (PFOS),ng/L,,PFAS
+pfns,Perfluorononane sulfonate (PFNS),ng/L,,PFAS
+pfds,Perfluorodecane sulfonate (PFDS),ng/L,,PFAS
+pfechs,Perfluoroethylcyclohexane sulfonate (PFECHS),ng/L,,PFAS
+fts42,4:2 Fluorotelomer sulfonate (4:2 FTS),ng/L,,PFAS
+fts62,6:2 Fluorotelomer sulfonate (6:2 FTS),ng/L,,PFAS
+fts82,8:2 Fluorotelomer sulfonate (8:2 FTS),ng/L,,PFAS
+fts102,10:2 Fluorotelomer sulfonate (10:2 FTS),ng/L,,PFAS
+ftca33,3:3 Fluorotelomer carboxylic acid (3:3 FTCA),ng/L,,PFAS
+ftca53,5:3 Fluorotelomer carboxylic acid (5:3 FTCA),ng/L,,PFAS
+ftca73,7:3 Fluorotelomer carboxylic acid (7:3 FTCA),ng/L,,PFAS
+ftca62,6:2 Fluorotelomer carboxylic acid (6:2 FTCA),ng/L,,PFAS
+ftca82,8:2 Fluorotelomer carboxylic acid (8:2 FTCA),ng/L,,PFAS
+ftca102,10:2 Fluorotelomer carboxylic acid (10:2 FTCA),ng/L,,PFAS
+ftuca62,6:2 Fluorotelomer unsaturated carboxylic acid (6:2 FTUCA),ng/L,,PFAS
+ftuca82,8:2 Fluorotelomer unsaturated carboxylic acid (8:2 FTUCA),ng/L,,PFAS
+ftuca102,10:2 Fluorotelomer unsaturated carboxylic acid (10:2 FTUCA),ng/L,,PFAS
+fbsa,Perfluorobutane sulfonamide (FBSA),ng/L,,PFAS
+fosa,Perfluorooctane sulfonamide (FOSA),ng/L,,PFAS
+fosaa,Perfluorooctane sulfonamidoacetic acid (FOSAA),ng/L,,PFAS
+mefosaa,N-methyl perfluorooctane sulfonamidoacetic acid (MeFOSAA),ng/L,,PFAS
+etfosaa,N-ethyl perfluorooctane sulfonamidoacetic acid (EtFOSAA),ng/L,,PFAS
+mefbsaa,N-methyl perfluorobutane sulfonamidoacetic acid (MeFBSAA),ng/L,,PFAS
+mefosa,N-methyl perfluorooctane sulfonamide (MeFOSA),ng/L,,PFAS
+etfosa,N-ethyl perfluorooctane sulfonamide (EtFOSA),ng/L,,PFAS
+mefose,N-methyl perfluorooctane sulfonamidoethanol (MeFOSE),ng/L,,PFAS
+etfose,N-ethyl perfluorooctane sulfonamidoethanol (EtFOSE),ng/L,,PFAS
+hfpoda,"Hexafluoropropylene oxide dimer acid (HFPO-DA, GenX)",ng/L,,PFAS
+adona,"4,8-Dioxa-3H-perfluorononanoic acid (ADONA)",ng/L,,PFAS
+f53b,9Cl-PF3ONS (F-53B major component),ng/L,,PFAS
+dipap62,6:2 Fluorotelomer phosphate diester (6:2 diPAP),ng/L,,PFAS
+pfas6,"Sum of six PFAS (PFOA, PFOS, PFHpA, PFHxS, PFNA, PFDA)",ng/L,,PFAS
+pfas_sum,Sum of all PFAS measured (the number of compounds differs by study),ng/L,,PFAS
 phenols,Phenols,mg/L,,Other organics
 oilgrease,Hexane-extractable material (oil and grease),mg/L,,Other organics
 mecoprop,Mecoprop (MCPP),ug/L,,Other organics

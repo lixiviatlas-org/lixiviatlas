@@ -22,11 +22,11 @@ const G = {ocean: '#103459', land: '#2a4561', landData: '#36597d', border: 'rgba
 // Active means waste was still going in when the leachate was sampled. Years since opening cannot say that, so the map leads with it.
 const STATE = {active: [RAMP[2], 'Active'], mixed: [RAMP[1], 'Mixed'], inactive: [RAMP[0], 'Inactive']};
 const STATUS = {active: 'Active when sampled', mixed: 'Mixed: active and inactive parts or dates', inactive: 'Inactive when sampled'};
-const P = {ph: ['pH', '', true], cod: ['COD', 'mg/L as O₂'], bod5: ['BOD5', 'mg/L as O₂'], nh3n: ['Ammonia nitrogen', 'mg/L as N'], cl: ['Chloride', 'mg/L'], ec: ['Conductivity', 'µS/cm'], alk: ['Total alkalinity', 'mg/L as CaCO₃']};
+const P = {ph: ['pH', '', true], cod: ['COD', 'mg/L as O₂'], bod5: ['BOD5', 'mg/L as O₂'], nh3n: ['Ammonia nitrogen', 'mg/L as N'], cl: ['Chloride', 'mg/L'], ec: ['Conductivity', 'µS/cm'], alk: ['Total alkalinity', 'mg/L as CaCO₃'], pfos: ['PFOS', 'ng/L'], pfoa: ['PFOA', 'ng/L']};
 const BY = [['state', 'Active or inactive'], ['cod', 'COD'], ['bod5', 'BOD5'], ['nh3n', 'Ammonia nitrogen'], ['cl', 'Chloride'], ['ph', 'pH']];
 const CONTINENTS = ['Africa', 'Asia', 'Europe', 'North America', 'Oceania', 'South America'];
 // Regulator landfills list every parameter they have in the panel; papers list the headline ones in P
-const RP = {ph: 'pH', cod: 'COD', bod5: 'BOD5', toc: 'TOC', nh3n: 'Ammonia nitrogen', tkn: 'TKN', noxn: 'Nitrate plus nitrite', cl: 'Chloride', so4: 'Sulfate', alk: 'Alkalinity', ec: 'Conductivity', tds: 'TDS', tss: 'TSS', na: 'Sodium', k: 'Potassium', ca: 'Calcium', mg: 'Magnesium', fe: 'Iron', mn: 'Manganese', b: 'Boron', as: 'Arsenic', cd: 'Cadmium', cr: 'Chromium', cu: 'Copper', hg: 'Mercury', ni: 'Nickel', pb: 'Lead', zn: 'Zinc', mecoprop: 'Mecoprop'};
+const RP = {ph: 'pH', cod: 'COD', bod5: 'BOD5', toc: 'TOC', nh3n: 'Ammonia nitrogen', tkn: 'TKN', noxn: 'Nitrate plus nitrite', cl: 'Chloride', so4: 'Sulfate', alk: 'Alkalinity', ec: 'Conductivity', tds: 'TDS', tss: 'TSS', na: 'Sodium', k: 'Potassium', ca: 'Calcium', mg: 'Magnesium', fe: 'Iron', mn: 'Manganese', b: 'Boron', as: 'Arsenic', cd: 'Cadmium', cr: 'Chromium', cu: 'Copper', hg: 'Mercury', ni: 'Nickel', pb: 'Lead', zn: 'Zinc', mecoprop: 'Mecoprop', pfos: 'PFOS', pfoa: 'PFOA', pfhxa: 'PFHxA', pfbs: 'PFBS', ftca53: '5:3 FTCA'};
 const PREC = {withheld: 'withheld by the source', paper: 'from the paper', locality: 'approximate (town or city)', area: 'approximate (district or region)'};
 const TABLES = [['sources', 'Papers and reports, with DOI and citation'], ['sites', 'Landfills and dumpsites, with ISO codes and map positions'], ['samples', 'Sampling events, dates, and years since the first and last waste'], ['measurements', 'Every reported value, as printed and standardized'], ['parameters', 'Every parameter, with the one unit it is kept in'], ['screening_log', 'Every paper screened, with the decision and the reason']];
 const RTABLES = [['regulators/landfills.csv', 'Regulator landfills, with waste, dates and position', () => RG.length.toLocaleString('en-US')], ['regulators/status.csv', 'First and last waste, and status, looked up by hand'], ['regulators/summary.csv', 'Percentiles for each landfill and parameter'], ['regulators/points.csv', 'Every sampling point looked at, kept or not, and why', () => REG.points.seen.toLocaleString('en-US')], ['regulators/results_british_columbia.csv.gz', 'Every BC result used', () => REG.programs.BC.results.toLocaleString('en-US')], ['regulators/results_england.csv.gz', 'Every English result used', () => REG.programs.EA.results.toLocaleString('en-US')], ['regulators/results_canada_federal.csv.gz', 'Every federal Canadian result used', () => REG.programs.ECCC.results.toLocaleString('en-US')]];
@@ -845,7 +845,7 @@ const RANKED = [
  ['Metals', '1st', 'µg/L', [['zn', 'Zinc'], ['cu', 'Copper'], ['ni', 'Nickel'], ['hg', 'Mercury'], ['cd', 'Cadmium']]],
  ['Nitrogen', '2nd', 'mg/L as N', [['tkn', 'Total Kjeldahl nitrogen'], ['nh3n', 'Ammonia nitrogen']]],
  ['Organic strength', '3rd', 'mg/L as O₂', [['bod5', 'BOD5'], ['cod', 'COD']]],
- ['PFAS', '6th', 'ng/L', [['pfos', 'PFOS'], ['pfoa', 'PFOA']]],
+ ['PFAS', '6th', 'ng/L', [['pfos', 'PFOS'], ['pfoa', 'PFOA'], ['pfhxa', 'PFHxA'], ['pfbs', 'PFBS'], ['ftca53', '5:3 FTCA']]],
  ['Hydrogen sulfide', '8th', 'mg/L, measured as sulfide', [['s2', 'Sulfide']], .001],
  ['pH', '9th', 'as pH control by the hauler; bars run from 0 to 14', [['ph', 'pH']], 1, 14]
 ];

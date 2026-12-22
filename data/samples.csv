@@ -602,3 +602,374 @@ CA-ON-0008-S0156-west,CA-ON-0008,S0156,"old landfill, West Central fill area",ra
 CA-ON-0008-S0156-old,CA-ON-0008,S0156,"old landfill, typical waste areas",range over the years,2008 to 2025,,2008,2025,,,,not stated,,cell,B (provisional),the report does not say when this part last took waste
 CA-ON-0008-S0156-exp,CA-ON-0008,S0156,equalization tank of the expansion,range over the years,2010 to 2025,,2010,2025,,,,active,0,landfill,B (provisional),since 2017 the tank also takes leachate from most of the old landfill
 CA-ON-0009-S0157,CA-ON-0009,S0157,monitors in the waste and in the outwash under it,summary of many dates,1997 to 2009,,1997,2009,,,,not stated,,landfill,B (provisional),the summary covers years before and after the landfill closed in 2003
+US-XX-0006-S0158-A1,US-XX-0006,S0158,leachate collection point A,single grab,B-A-1,1,2013-04-29,2013-04-29,,,,not stated,,cell,B (provisional),
+US-XX-0006-S0158-A2,US-XX-0006,S0158,leachate collection point A,single grab,B-A-2,1,2014-08-25,2014-08-25,,,,not stated,,cell,B (provisional),
+US-XX-0007-S0158-A1,US-XX-0007,S0158,leachate collection point A,single grab,E-A-1,1,2013-05-13,2013-05-13,,,,not stated,,cell,B (provisional),
+US-XX-0007-S0158-A2,US-XX-0007,S0158,leachate collection point A,single grab,E-A-2,1,2014-01-22,2014-01-22,,,,not stated,,cell,B (provisional),
+US-XX-0008-S0158-A1,US-XX-0008,S0158,leachate collection point A,single grab,F-A-1,1,2013-05-23,2013-05-23,,,,not stated,,cell,B (provisional),
+US-XX-0008-S0158-B1,US-XX-0008,S0158,leachate collection point B,single grab,F-B-1,1,2013-05-23,2013-05-23,,,,not stated,,cell,B (provisional),
+US-XX-0008-S0158-A2,US-XX-0008,S0158,leachate collection point A,single grab,F-A-2,1,2013-12-26,2013-12-26,,,,not stated,,cell,B (provisional),"every value in the file is the same as in sample E-A-1, which looks like a copying slip in the source"
+US-XX-0008-S0158-B2,US-XX-0008,S0158,leachate collection point B,single grab,F-B-2,1,2013-12-26,2013-12-26,,,,not stated,,cell,B (provisional),"every value in the file is the same as in sample E-A-2, which looks like a copying slip in the source"
+US-XX-0009-S0158-A1,US-XX-0009,S0158,leachate collection point A,single grab,G-A-1,1,2013-05-23,2013-05-23,,,,not stated,,cell,B (provisional),
+US-XX-0009-S0158-B1,US-XX-0009,S0158,leachate collection point B,single grab,G-B-1,1,2013-05-23,2013-05-23,,,,not stated,,cell,B (provisional),
+US-XX-0009-S0158-C1,US-XX-0009,S0158,leachate collection point C,single grab,G-C-1,1,2013-05-23,2013-05-23,,,,not stated,,cell,B (provisional),
+US-XX-0009-S0158-D1,US-XX-0009,S0158,leachate collection point D,single grab,G-D-1,1,2013-05-23,2013-05-23,,,,not stated,,cell,B (provisional),
+US-XX-0009-S0158-A2,US-XX-0009,S0158,leachate collection point A,single grab,G-A-2,1,2013-12-26,2013-12-26,,,,not stated,,cell,B (provisional),
+US-XX-0009-S0158-B2,US-XX-0009,S0158,leachate collection point B,single grab,G-B-2,1,2013-12-26,2013-12-26,,,,not stated,,cell,B (provisional),
+US-XX-0009-S0158-C2,US-XX-0009,S0158,leachate collection point C,single grab,G-C-2,1,2013-12-26,2013-12-26,,,,not stated,,cell,B (provisional),
+US-XX-0009-S0158-D2,US-XX-0009,S0158,leachate collection point D,single grab,G-D-2,1,2013-12-26,2013-12-26,,,,not stated,,cell,B (provisional),
+US-XX-0010-S0158-A1,US-XX-0010,S0158,leachate collection point A,single grab,H-A-1,1,2013-05-15,2013-05-15,,,,not stated,,cell,B (provisional),
+US-XX-0010-S0158-B1,US-XX-0010,S0158,leachate collection point B,single grab,H-B-1,1,2013-05-15,2013-05-15,,,,not stated,,cell,B (provisional),
+US-XX-0011-S0158-A1,US-XX-0011,S0158,leachate collection point A,single grab,I-A-1,1,2013-04-02,2013-04-02,,,,not stated,,cell,B (provisional),
+US-XX-0011-S0158-A2,US-XX-0011,S0158,leachate collection point A,single grab,I-A-2,1,2013-12-09,2013-12-09,,,,not stated,,cell,B (provisional),
+US-XX-0012-S0158-A1,US-XX-0012,S0158,leachate collection point A,single grab,J-A-1,1,2013-05-08,2013-05-08,,,,not stated,,cell,B (provisional),
+US-XX-0012-S0158-A2,US-XX-0012,S0158,leachate collection point A,single grab,J-A-2,1,2014-03-20,2014-03-20,,,,not stated,,cell,B (provisional),
+US-XX-0013-S0158-A1,US-XX-0013,S0158,leachate collection point A,single grab,K-A-1,1,2013-04-08,2013-04-08,,,,not stated,,cell,B (provisional),
+US-XX-0013-S0158-B1,US-XX-0013,S0158,leachate collection point B,single grab,K-B-1,1,2013-04-08,2013-04-08,,,,not stated,,cell,B (provisional),
+US-XX-0013-S0158-A2,US-XX-0013,S0158,leachate collection point A,single grab,K-A-2,1,2013-12-02,2013-12-02,,,,not stated,,cell,B (provisional),
+US-XX-0013-S0158-B2,US-XX-0013,S0158,leachate collection point B,single grab,K-B-2,1,2013-12-02,2013-12-02,,,,not stated,,cell,B (provisional),
+US-XX-0014-S0158-A1,US-XX-0014,S0158,leachate collection point A,single grab,L-A-1,1,2013-06-04,2013-06-04,,,,not stated,,cell,B (provisional),
+US-XX-0014-S0158-A2,US-XX-0014,S0158,leachate collection point A,single grab,L-A-2,1,2014-01-09,2014-01-09,,,,not stated,,cell,B (provisional),
+US-XX-0015-S0158-A1,US-XX-0015,S0158,leachate collection point A,single grab,M-A-1,1,2013-06-04,2013-06-04,,,,not stated,,cell,B (provisional),
+US-XX-0015-S0158-A2,US-XX-0015,S0158,leachate collection point A,single grab,M-A-2,1,2014-01-09,2014-01-09,,,,not stated,,cell,B (provisional),
+US-XX-0016-S0158-A1,US-XX-0016,S0158,leachate collection point A,single grab,N-A-1,1,2013-06-05,2013-06-05,,,,not stated,,cell,B (provisional),
+US-XX-0017-S0158-A1,US-XX-0017,S0158,leachate collection point A,single grab,O-A-1,1,2013-05-09,2013-05-09,,,,not stated,,cell,B (provisional),
+US-XX-0017-S0158-B1,US-XX-0017,S0158,leachate collection point B,single grab,O-B-1,1,2013-05-09,2013-05-09,,,,not stated,,cell,B (provisional),
+US-XX-0017-S0158-A2,US-XX-0017,S0158,leachate collection point A,single grab,O-A-2,1,2013-12-18,2013-12-18,,,,not stated,,cell,B (provisional),
+US-XX-0017-S0158-B2,US-XX-0017,S0158,leachate collection point B,single grab,O-B-2,1,2013-12-18,2013-12-18,,,,not stated,,cell,B (provisional),
+US-XX-0018-S0158-A1,US-XX-0018,S0158,leachate collection point A,single grab,P-A-1,1,2013-05-28,2013-05-28,,,,not stated,,cell,B (provisional),
+US-XX-0018-S0158-B1,US-XX-0018,S0158,leachate collection point B,single grab,P-B-1,1,2013-05-28,2013-05-28,,,,not stated,,cell,B (provisional),
+US-XX-0018-S0158-A2,US-XX-0018,S0158,leachate collection point A,single grab,P-A-2,1,2013-12-11,2013-12-11,,,,not stated,,cell,B (provisional),
+US-XX-0018-S0158-B2,US-XX-0018,S0158,leachate collection point B,single grab,P-B-2,1,2013-12-11,2013-12-11,,,,not stated,,cell,B (provisional),
+US-XX-0019-S0158-A1,US-XX-0019,S0158,leachate collection point A,single grab,Q-A-1,1,2013-04-03,2013-04-03,,,,not stated,,cell,B (provisional),
+US-XX-0019-S0158-A2,US-XX-0019,S0158,leachate collection point A,single grab,Q-A-2,1,2013-12-03,2013-12-03,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-A1,US-XX-0020,S0158,leachate collection point A,single grab,U-A-1,1,2013-02-25,2013-02-25,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-B1,US-XX-0020,S0158,leachate collection point B,single grab,U-B-1,1,2013-02-25,2013-02-25,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-C1,US-XX-0020,S0158,leachate collection point C,single grab,U-C-1,1,2013-02-25,2013-02-25,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-D1,US-XX-0020,S0158,leachate collection point D,single grab,U-D-1,1,2013-02-25,2013-02-25,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-E1,US-XX-0020,S0158,leachate collection point E,single grab,U-E-1,1,2013-02-25,2013-02-25,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-A2,US-XX-0020,S0158,leachate collection point A,single grab,U-A-2,1,2013-07-09,2013-07-09,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-B2,US-XX-0020,S0158,leachate collection point B,single grab,U-B-2,1,2013-07-09,2013-07-09,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-C2,US-XX-0020,S0158,leachate collection point C,single grab,U-C-2,1,2013-07-09,2013-07-09,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-D2,US-XX-0020,S0158,leachate collection point D,single grab,U-D-2,1,2013-07-09,2013-07-09,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-E2,US-XX-0020,S0158,leachate collection point E,single grab,U-E-2,1,2013-07-09,2013-07-09,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-A3,US-XX-0020,S0158,leachate collection point A,single grab,U-A-3,1,2013-10-16,2013-10-16,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-B3,US-XX-0020,S0158,leachate collection point B,single grab,U-B-3,1,2013-10-16,2013-10-16,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-C3,US-XX-0020,S0158,leachate collection point C,single grab,U-C-3,1,2013-10-16,2013-10-16,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-D3,US-XX-0020,S0158,leachate collection point D,single grab,U-D-3,1,2013-10-16,2013-10-16,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-E3,US-XX-0020,S0158,leachate collection point E,single grab,U-E-3,1,2013-10-16,2013-10-16,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-A4,US-XX-0020,S0158,leachate collection point A,single grab,U-A-4,1,2014-02-17,2014-02-17,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-B4,US-XX-0020,S0158,leachate collection point B,single grab,U-B-4,1,2014-02-17,2014-02-17,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-C4,US-XX-0020,S0158,leachate collection point C,single grab,U-C-4,1,2014-02-17,2014-02-17,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-D4,US-XX-0020,S0158,leachate collection point D,single grab,U-D-4,1,2014-02-17,2014-02-17,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-E4,US-XX-0020,S0158,leachate collection point E,single grab,U-E-4,1,2014-02-17,2014-02-17,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-A5,US-XX-0020,S0158,leachate collection point A,single grab,U-A-5,1,2014-06-24,2014-06-24,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-B5,US-XX-0020,S0158,leachate collection point B,single grab,U-B-5,1,2014-06-24,2014-06-24,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-C5,US-XX-0020,S0158,leachate collection point C,single grab,U-C-5,1,2014-06-24,2014-06-24,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-D5,US-XX-0020,S0158,leachate collection point D,single grab,U-D-5,1,2014-06-24,2014-06-24,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-F5,US-XX-0020,S0158,leachate collection point F,single grab,U-F-5,1,2014-06-24,2014-06-24,,,,not stated,,cell,B (provisional),
+US-XX-0020-S0158-E5,US-XX-0020,S0158,leachate collection point E,single grab,U-E-5,1,2014-06-24,2014-06-24,,,,not stated,,cell,B (provisional),
+US-XX-0021-S0158-A1,US-XX-0021,S0158,leachate collection point A,single grab,R-A-1,1,2013-10-16,2013-10-16,,,,not stated,,cell,B (provisional),
+US-XX-0021-S0158-B1,US-XX-0021,S0158,leachate collection point B,single grab,R-B-1,1,2013-10-16,2013-10-16,,,,not stated,,cell,B (provisional),
+US-XX-0021-S0158-C1,US-XX-0021,S0158,leachate collection point C,single grab,R-C-1,1,2013-10-16,2013-10-16,,,,not stated,,cell,B (provisional),
+US-XX-0021-S0158-D1,US-XX-0021,S0158,leachate collection point D,single grab,R-D-1,1,2013-10-16,2013-10-16,,,,not stated,,cell,B (provisional),
+US-XX-0021-S0158-A2,US-XX-0021,S0158,leachate collection point A,single grab,R-A-2,1,2014-12-11,2014-12-11,,,,not stated,,cell,B (provisional),
+US-XX-0021-S0158-B2,US-XX-0021,S0158,leachate collection point B,single grab,R-B-2,1,2014-12-11,2014-12-11,,,,not stated,,cell,B (provisional),
+US-XX-0021-S0158-C2,US-XX-0021,S0158,leachate collection point C,single grab,R-C-2,1,2014-12-11,2014-12-11,,,,not stated,,cell,B (provisional),
+US-XX-0021-S0158-D2,US-XX-0021,S0158,leachate collection point D,single grab,R-D-2,1,2014-12-11,2014-12-11,,,,not stated,,cell,B (provisional),
+US-XX-0022-S0158-A1,US-XX-0022,S0158,leachate collection point A,single grab,S-A-1,1,2013-05-08,2013-05-08,,,,not stated,,cell,B (provisional),
+US-XX-0022-S0158-A2,US-XX-0022,S0158,leachate collection point A,single grab,S-A-2,1,2014-03-20,2014-03-20,,,,not stated,,cell,B (provisional),
+US-XX-0023-S0158-A1,US-XX-0023,S0158,leachate collection point A,single grab,T-A-1,1,2013-03-06,2013-03-06,,,,not stated,,cell,B (provisional),
+US-XX-0023-S0158-B1,US-XX-0023,S0158,leachate collection point B,single grab,T-B-1,1,2013-03-06,2013-03-06,,,,not stated,,cell,B (provisional),
+US-XX-0023-S0158-A2,US-XX-0023,S0158,leachate collection point A,single grab,T-A-2,1,2013-06-12,2013-06-12,,,,not stated,,cell,B (provisional),
+US-XX-0023-S0158-B2,US-XX-0023,S0158,leachate collection point B,single grab,T-B-2,1,2013-06-12,2013-06-12,,,,not stated,,cell,B (provisional),
+US-XX-0023-S0158-A3,US-XX-0023,S0158,leachate collection point A,single grab,T-A-3,1,2013-10-07,2013-10-07,,,,not stated,,cell,B (provisional),
+US-XX-0023-S0158-B3,US-XX-0023,S0158,leachate collection point B,single grab,T-B-3,1,2013-10-07,2013-10-07,,,,not stated,,cell,B (provisional),
+US-XX-0023-S0158-A4,US-XX-0023,S0158,leachate collection point A,single grab,T-A-4,1,2014-02-18,2014-02-18,,,,not stated,,cell,B (provisional),
+US-XX-0023-S0158-B4,US-XX-0023,S0158,leachate collection point B,single grab,T-B-4,1,2014-02-18,2014-02-18,,,,not stated,,cell,B (provisional),
+US-XX-0023-S0158-A5,US-XX-0023,S0158,leachate collection point A,single grab,T-A-5,1,2014-06-04,2014-06-04,,,,not stated,,cell,B (provisional),
+US-XX-0023-S0158-B5,US-XX-0023,S0158,leachate collection point B,single grab,T-B-5,1,2014-06-04,2014-06-04,,,,not stated,,cell,B (provisional),
+US-XX-0024-S0159-L1,US-XX-0024,S0159,"primary leachate, location 1",single grab,"location 1, primary",1,not stated,not stated,,,,not stated,,cell,B (provisional),
+US-XX-0024-S0159-L2,US-XX-0024,S0159,"primary leachate, location 2",single grab,"location 2, primary",1,not stated,not stated,,,,not stated,,cell,B (provisional),
+US-XX-0024-S0159-L3,US-XX-0024,S0159,"primary leachate, location 3",single grab,"location 3, primary",1,not stated,not stated,,,,not stated,,cell,B (provisional),
+US-XX-0024-S0159-L4,US-XX-0024,S0159,"primary leachate, location 4",single grab,"location 4, primary",1,not stated,not stated,,,,not stated,,cell,B (provisional),
+US-XX-0025-S0159-L5,US-XX-0025,S0159,"primary leachate, location 5",single grab,"location 5, primary",1,not stated,not stated,,,,not stated,,cell,B (provisional),
+US-XX-0025-S0159-L6,US-XX-0025,S0159,"primary leachate, location 6",single grab,"location 6, primary",1,not stated,not stated,,,,not stated,,cell,B (provisional),
+US-XX-0026-S0159-L7,US-XX-0026,S0159,"primary leachate, location 7",single grab,"location 7, primary",1,not stated,not stated,,,,not stated,,cell,B (provisional),
+US-XX-0026-S0159-L8,US-XX-0026,S0159,"primary leachate, location 8",single grab,"location 8, primary",1,not stated,not stated,,,,not stated,,cell,B (provisional),
+US-XX-0026-S0159-L9,US-XX-0026,S0159,"primary leachate, location 9",single grab,"location 9, primary",1,not stated,not stated,,,,not stated,,cell,B (provisional),
+US-XX-0026-S0159-L10,US-XX-0026,S0159,"primary leachate, location 10",single grab,"location 10, primary",1,not stated,not stated,,,,not stated,,cell,B (provisional),
+US-XX-0026-S0159-L11,US-XX-0026,S0159,"primary leachate, location 11",single grab,"location 11, primary",1,not stated,not stated,,,,not stated,,cell,B (provisional),
+PR-XX-0001-S0160-A1,PR-XX-0001,S0160,leachate recirculation line,single grab,A-1,1,2020-11-15,2020-11-15,,,,not stated,,landfill,B (provisional),date read from the sample code
+PR-XX-0001-S0160-A2,PR-XX-0001,S0160,"riser, leachate collection",single grab,A-2,1,2020-11-15,2020-11-15,,,,not stated,,landfill,B (provisional),date read from the sample code
+PR-XX-0001-S0160-A3,PR-XX-0001,S0160,outlet of the leachate tank,single grab,A-3,1,2020-11-15,2020-11-15,,,,not stated,,landfill,B (provisional),date read from the sample code
+PR-XX-0001-S0160-A4,PR-XX-0001,S0160,"untreated leachate, inlet of the reverse osmosis plant",single grab,A-4,1,2020-11-15,2020-11-15,,,,not stated,,landfill,B (provisional),date read from the sample code
+PR-XX-0002-S0160-B3,PR-XX-0002,S0160,inlet of the leachate tank,single grab,B-3,1,2020-12-15,2020-12-15,,,,not stated,,landfill,B (provisional),date read from the sample code
+PR-XX-0002-S0160-B4,PR-XX-0002,S0160,outlet of the leachate tank,single grab,B-4,1,2020-12-15,2020-12-15,,,,not stated,,landfill,B (provisional),date read from the sample code
+PR-XX-0003-S0160-C1,PR-XX-0003,S0160,outlet of the collection tank,single grab,C-1,1,2021-03-02,2021-03-02,,,,not stated,,landfill,B (provisional),date read from the sample code
+PR-XX-0003-S0160-C3,PR-XX-0003,S0160,trench dug in an old cell,single grab,C-3,1,2021-03-02,2021-03-02,,,,not stated,,cell,B (provisional),date taken from the other samples of the same visit
+PR-XX-0003-S0160-C5,PR-XX-0003,S0160,"riser, leachate collection",single grab,C-5,1,2021-03-02,2021-03-02,,,,not stated,,landfill,B (provisional),date read from the sample code
+PR-XX-0003-S0160-C7,PR-XX-0003,S0160,leachate tank,single grab,C-7,1,2021-03-11,2021-03-11,,,,not stated,,landfill,B (provisional),date read from the sample code
+PR-XX-0003-S0160-C8,PR-XX-0003,S0160,leachate trench,single grab,C-8,1,2021-03-11,2021-03-11,,,,not stated,,landfill,B (provisional),date read from the sample code
+US-FL-0001-S0161-T0101IN01,US-FL-0001,S0161,inlet of the leachate treatment plant,single grab,T01-01 IN01,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0001-S0161-T0102IN01,US-FL-0001,S0161,inlet of the leachate treatment plant,single grab,T01-02 IN01,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0002-S0161-T02IN02,US-FL-0002,S0161,inlet of the leachate treatment plant,single grab,T02 IN02,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0003-S0161-T0301IN03,US-FL-0003,S0161,inlet of the leachate treatment plant,single grab,T03-01 IN03,1,2019-02,2019-02,,,,not stated,,landfill,B (provisional),
+US-FL-0003-S0161-T0302IN03,US-FL-0003,S0161,inlet of the leachate treatment plant,single grab,T03-02 IN03,1,2020-07,2020-07,,,,not stated,,landfill,B (provisional),
+US-FL-0004-S0161-T04IN04,US-FL-0004,S0161,inlet of the leachate treatment plant,single grab,T04 IN04,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0005-S0161-T0501MS12,US-FL-0005,S0161,leachate collected at the landfill,single grab,T05-01 MS12,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0005-S0161-T0501MS13,US-FL-0005,S0161,leachate collected at the landfill,single grab,T05-01 MS13,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0005-S0161-T0501MS14,US-FL-0005,S0161,leachate collected at the landfill,single grab,T05-01 MS14,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0005-S0161-T0501MS15,US-FL-0005,S0161,leachate collected at the landfill,single grab,T05-01 MS15,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0005-S0161-T0501MS16,US-FL-0005,S0161,leachate collected at the landfill,single grab,T05-01 MS16,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0005-S0161-T0501MS17,US-FL-0005,S0161,leachate collected at the landfill,single grab,T05-01 MS17,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0005-S0161-T0501MS19,US-FL-0005,S0161,leachate collected at the landfill,single grab,T05-01 MS19,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0005-S0161-T0502MS12,US-FL-0005,S0161,leachate collected at the landfill,single grab,T05-02 MS12,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0005-S0161-T0502MS13,US-FL-0005,S0161,leachate collected at the landfill,single grab,T05-02 MS13,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0005-S0161-T0502MS14,US-FL-0005,S0161,leachate collected at the landfill,single grab,T05-02 MS14,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0005-S0161-T0502MS15,US-FL-0005,S0161,leachate collected at the landfill,single grab,T05-02 MS15,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0005-S0161-T0502MS16,US-FL-0005,S0161,leachate collected at the landfill,single grab,T05-02 MS16,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0005-S0161-T0502MS18,US-FL-0005,S0161,leachate collected at the landfill,single grab,T05-02 MS18,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0006-S0161-T06IN06,US-FL-0006,S0161,inlet of the leachate treatment plant,single grab,T06 IN06,1,2019-03,2019-03,,,,not stated,,landfill,B (provisional),
+US-FL-0006-S0161-T06IN07,US-FL-0006,S0161,inlet of the leachate treatment plant,single grab,T06 IN07,1,2019-03,2019-03,,,,not stated,,landfill,B (provisional),
+US-FL-0007-S0161-T07IN08,US-FL-0007,S0161,inlet of the leachate treatment plant,single grab,T07 IN08,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0008-S0161-T08MS33,US-FL-0008,S0161,leachate collected at the landfill,single grab,T08 MS33,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0008-S0161-T08MS34,US-FL-0008,S0161,leachate collected at the landfill,single grab,T08 MS34,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0008-S0161-T08MS35,US-FL-0008,S0161,leachate collected at the landfill,single grab,T08 MS35,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0009-S0161-T09MS36,US-FL-0009,S0161,leachate collected at the landfill,single grab,T09 MS36,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0009-S0161-T09MS37,US-FL-0009,S0161,leachate collected at the landfill,single grab,T09 MS37,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0010-S0161-T10IN11,US-FL-0010,S0161,inlet of the leachate treatment plant,single grab,T10 IN11,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0011-S0161-T11MS46,US-FL-0011,S0161,leachate collected at the landfill,single grab,T11 MS46,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0011-S0161-T11MS47,US-FL-0011,S0161,leachate collected at the landfill,single grab,T11 MS47,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0011-S0161-T11MS48,US-FL-0011,S0161,leachate collected at the landfill,single grab,T11 MS48,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0011-S0161-T11MS49,US-FL-0011,S0161,leachate collected at the landfill,single grab,T11 MS49,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0012-S0161-T12MS55,US-FL-0012,S0161,leachate collected at the landfill,single grab,T12 MS55,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0012-S0161-T12MS56,US-FL-0012,S0161,leachate collected at the landfill,single grab,T12 MS56,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0012-S0161-T12MS57,US-FL-0012,S0161,leachate collected at the landfill,single grab,T12 MS57,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0012-S0161-T12MS58,US-FL-0012,S0161,leachate collected at the landfill,single grab,T12 MS58,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0013-S0161-T13MS60,US-FL-0013,S0161,leachate collected at the landfill,single grab,T13 MS60,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0013-S0161-T13MS61,US-FL-0013,S0161,leachate collected at the landfill,single grab,T13 MS61,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0014-S0161-T14MS62,US-FL-0014,S0161,leachate collected at the landfill,single grab,T14 MS62,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0014-S0161-T14MS63,US-FL-0014,S0161,leachate collected at the landfill,single grab,T14 MS63,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0014-S0161-T14MS64,US-FL-0014,S0161,leachate collected at the landfill,single grab,T14 MS64,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+US-FL-0015-S0161-T15IN16,US-FL-0015,S0161,inlet of the leachate treatment plant,single grab,T15 IN16,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+IE-XX-0001-S0162-HWP1,IE-XX-0001,S0162,"phase 1, the oldest cell",single grab,HWP1,1,2020-11-30,2020-11-30,,,,not stated,,cell,B (provisional),
+IE-XX-0001-S0162-HWP13,IE-XX-0001,S0162,"phase 13, one of the newer cells",single grab,HWP13,1,2020-11-30,2020-11-30,,,,not stated,,cell,B (provisional),
+IE-XX-0001-S0162-HWP7,IE-XX-0001,S0162,"phase 7, a cell of middle age",single grab,HWP7,1,2020-11-30,2020-11-30,,,,not stated,,cell,B (provisional),
+IE-XX-0001-S0162-LT02,IE-XX-0001,S0162,leachate holding tank 2,single grab,LT02,1,2020-11-30,2020-11-30,,,,active,0,landfill,B (provisional),
+IE-XX-0002-S0162-L1001,IE-XX-0002,S0162,monitoring point in the waste 1,single grab,L10-01,1,2020-12-01,2020-12-01,,,,inactive,18,landfill,B (provisional),the landfill stopped taking waste before the sample
+IE-XX-0002-S0162-L1002,IE-XX-0002,S0162,monitoring point in the waste 2,single grab,L10-02,1,2020-12-01,2020-12-01,,,,inactive,18,landfill,B (provisional),the landfill stopped taking waste before the sample
+IE-XX-0003-S0162-P1C3,IE-XX-0003,S0162,"phase 1, cell 3A, the oldest cell",single grab,P1C3,1,2020-12-03,2020-12-03,16,,age of the cell from the year given in the report,not stated,,cell,B (provisional),
+IE-XX-0003-S0162-P3C7,IE-XX-0003,S0162,"phase 3A, cell 7, middle age",single grab,P3C7,1,2020-12-03,2020-12-03,,,,not stated,,cell,B (provisional),
+IE-XX-0003-S0162-P5AC18,IE-XX-0003,S0162,"phase 5A, cell 18, the newest phase",single grab,P5AC18,1,2020-12-03,2020-12-03,,,,not stated,,cell,B (provisional),
+IE-XX-0004-S0162-LL01,IE-XX-0004,S0162,leachate lagoon,single grab,LL01,1,2020-12-04,2020-12-04,,,,active,0,landfill,B (provisional),
+IE-XX-0004-S0162-LP1,IE-XX-0004,S0162,"cell LP1, the oldest cell (2007)",single grab,LP-1,1,2020-12-04,2020-12-04,13,,age of the cell from the year given in the report,not stated,,cell,B (provisional),
+IE-XX-0004-S0162-LP14,IE-XX-0004,S0162,"cell LP14, the newest (2019)",single grab,LP-14,1,2020-12-04,2020-12-04,1,,age of the cell from the year given in the report,not stated,,cell,B (provisional),
+IE-XX-0004-S0162-LP6,IE-XX-0004,S0162,cell LP6 (2009),single grab,LP-6,1,2020-12-04,2020-12-04,11,,age of the cell from the year given in the report,not stated,,cell,B (provisional),
+IE-XX-0005-S0162-LL01,IE-XX-0005,S0162,leachate tank fed by the lined cell,single grab,LL01,1,2020-12-07,2020-12-07,,,,inactive,10,cell,B (provisional),the landfill stopped taking waste before the sample
+IE-XX-0006-S0162-C1VS,IE-XX-0006,S0162,shaft of cell 1,single grab,C1VS,1,2020-12-08,2020-12-08,,,,inactive,10,cell,B (provisional),the landfill stopped taking waste before the sample
+IE-XX-0006-S0162-LC13,IE-XX-0006,S0162,"cell 13, waste of middle age",single grab,LC13,1,2020-12-08,2020-12-08,,,,inactive,10,cell,B (provisional),the landfill stopped taking waste before the sample
+IE-XX-0006-S0162-LL01,IE-XX-0006,S0162,first leachate storage tank,single grab,LL01,1,2020-12-08,2020-12-08,,,,inactive,10,landfill,B (provisional),the landfill stopped taking waste before the sample
+US-ND-0001-S0163-LF2,US-ND-0001,S0163,leachate pond or leachate pipe,single grab,Landfill 2,1,2018,2018,38,,since opening (2018 minus opening year 1980),active,0,landfill,B (provisional),
+US-ND-0002-S0163-LF3,US-ND-0002,S0163,leachate pond or leachate pipe,single grab,Landfill 3,1,2018,2018,25,,since opening (2018 minus opening year 1993),active,0,landfill,B (provisional),
+US-ND-0003-S0163-LF4,US-ND-0003,S0163,leachate pond or leachate pipe,single grab,Landfill 4,1,2018,2018,,,,active,0,landfill,B (provisional),
+US-ND-0004-S0163-LF5,US-ND-0004,S0163,leachate pond or leachate pipe,single grab,Landfill 5,1,2018,2018,,,,active,0,landfill,B (provisional),
+US-ND-0005-S0163-LF6,US-ND-0005,S0163,leachate pond or leachate pipe,single grab,Landfill 6,1,2018,2018,,,,active,0,landfill,B (provisional),
+US-ND-0006-S0163-LF7,US-ND-0006,S0163,leachate pond or leachate pipe,single grab,Landfill 7,1,2018,2018,,,,active,0,landfill,B (provisional),
+US-ND-0007-S0163-LF8,US-ND-0007,S0163,leachate pond or leachate pipe,single grab,Landfill 8,1,2018,2018,,,,active,0,landfill,B (provisional),
+US-ND-0008-S0163-LF9,US-ND-0008,S0163,leachate pond or leachate pipe,single grab,Landfill 9,1,2018,2018,,,,active,0,landfill,B (provisional),
+US-ND-0009-S0163-LF10,US-ND-0009,S0163,leachate pond or leachate pipe,single grab,Landfill 10,1,2018,2018,38,,since opening (2018 minus opening year 1980),active,0,landfill,B (provisional),
+US-ND-0010-S0163-LF11,US-ND-0010,S0163,leachate pond or leachate pipe,single grab,Landfill 11,1,2018,2018,42,,since opening (2018 minus opening year 1976),active,0,landfill,B (provisional),
+US-ND-0011-S0163-LF12A,US-ND-0011,S0163,leachate pond or leachate pipe,single grab,Landfill 12A,1,2018,2018,53,,since opening (2018 minus opening year 1965),inactive,9,landfill,B (provisional),
+US-ND-0011-S0163-LF12B,US-ND-0011,S0163,leachate pond or leachate pipe,single grab,Landfill 12B,1,2018,2018,53,,since opening (2018 minus opening year 1965),inactive,9,landfill,B (provisional),
+US-ND-0012-S0163-LF13,US-ND-0012,S0163,leachate pond or leachate pipe,single grab,Landfill 13,1,2018,2018,9,,since opening (2018 minus opening year 2009),active,0,landfill,B (provisional),
+CA-QC-0003-S0164-2019-10-18,CA-QC-0003,S0164,"raw leachate, before treatment",single grab,"landfill 1, 2019-10-18",1,2019-10-18,2019-10-18,,,,active,0,landfill,B (provisional),
+CA-QC-0004-S0164-2019-10-15,CA-QC-0004,S0164,"raw leachate, before treatment",single grab,"landfill 2, 2019-10-15",1,2019-10-15,2019-10-15,,,,active,0,landfill,B (provisional),
+CA-QC-0004-S0164-2020-10-07,CA-QC-0004,S0164,"raw leachate, before treatment",single grab,"landfill 2, 2020-10-07",1,2020-10-07,2020-10-07,,,,active,0,landfill,B (provisional),
+CA-QC-0005-S0164-2020-03-11,CA-QC-0005,S0164,"raw leachate, before treatment",single grab,"landfill 3, 2020-03-11",1,2020-03-11,2020-03-11,,,,active,0,landfill,B (provisional),
+CA-QC-0005-S0164-2020-10-20,CA-QC-0005,S0164,"raw leachate, before treatment",single grab,"landfill 3, 2020-10-20",1,2020-10-20,2020-10-20,,,,active,0,landfill,B (provisional),
+CA-QC-0006-S0164-2019-11-13,CA-QC-0006,S0164,"raw leachate, before treatment",single grab,"landfill 4, 2019-11-13",1,2019-11-13,2019-11-13,,,,active,0,landfill,B (provisional),
+CA-QC-0006-S0164-2021-08-10,CA-QC-0006,S0164,"raw leachate, before treatment",single grab,"landfill 4, 2021-08-10",1,2021-08-10,2021-08-10,,,,active,0,landfill,B (provisional),
+CA-QC-0007-S0164-2019-07-25,CA-QC-0007,S0164,"raw leachate, before treatment",single grab,"landfill 5, 2019-07-25",1,2019-07-25,2019-07-25,,,,active,0,landfill,B (provisional),
+CA-QC-0007-S0164-2019-10-01,CA-QC-0007,S0164,"raw leachate, before treatment",single grab,"landfill 5, 2019-10-01",1,2019-10-01,2019-10-01,,,,active,0,landfill,B (provisional),
+CA-QC-0008-S0164-2019-10-10,CA-QC-0008,S0164,"raw leachate, before treatment",single grab,"landfill 6, 2019-10-10",1,2019-10-10,2019-10-10,,,,active,0,landfill,B (provisional),
+CA-QC-0008-S0164-2020-01-29,CA-QC-0008,S0164,"raw leachate, before treatment",single grab,"landfill 6, 2020-01-29",1,2020-01-29,2020-01-29,,,,active,0,landfill,B (provisional),
+CA-QC-0009-S0164-2019-08-07,CA-QC-0009,S0164,"raw leachate, before treatment",single grab,"landfill 7, 2019-08-07",1,2019-08-07,2019-08-07,,,,active,0,landfill,B (provisional),
+CA-QC-0009-S0164-2019-10-24,CA-QC-0009,S0164,"raw leachate, before treatment",single grab,"landfill 7, 2019-10-24",1,2019-10-24,2019-10-24,,,,active,0,landfill,B (provisional),
+CA-QC-0010-S0164-2019-07-23,CA-QC-0010,S0164,"raw leachate, before treatment",single grab,"landfill 8, 2019-07-23",1,2019-07-23,2019-07-23,,,,active,0,landfill,B (provisional),
+CA-QC-0010-S0164-2019-10-07,CA-QC-0010,S0164,"raw leachate, before treatment",single grab,"landfill 8, 2019-10-07",1,2019-10-07,2019-10-07,,,,active,0,landfill,B (provisional),
+CA-QC-0011-S0164-2019-07-31,CA-QC-0011,S0164,"raw leachate, before treatment",single grab,"landfill 9, 2019-07-31",1,2019-07-31,2019-07-31,,,,active,0,landfill,B (provisional),
+CA-QC-0011-S0164-2019-10-22,CA-QC-0011,S0164,"raw leachate, before treatment",single grab,"landfill 9, 2019-10-22",1,2019-10-22,2019-10-22,,,,active,0,landfill,B (provisional),
+CA-QC-0012-S0164-2019-07-31,CA-QC-0012,S0164,"raw leachate, before treatment",single grab,"landfill 10, 2019-07-31",1,2019-07-31,2019-07-31,,,,active,0,landfill,B (provisional),
+CA-QC-0012-S0164-2019-10-10,CA-QC-0012,S0164,"raw leachate, before treatment",single grab,"landfill 10, 2019-10-10",1,2019-10-10,2019-10-10,,,,active,0,landfill,B (provisional),
+CA-QC-0013-S0165-R1,CA-QC-0013,S0165,primary leachate drain,single grab,primary leachate drain,1,2023-10-26,2023-10-27,,,,active,0,landfill,B (provisional),
+CA-QC-0013-S0165-IN1,CA-QC-0013,S0165,"inlet of the aerated pond, sample 1",single grab,"inlet of the aerated pond, sample 1",1,2023-10-26,2023-10-27,,,,active,0,landfill,B (provisional),
+CA-QC-0013-S0165-IN2,CA-QC-0013,S0165,"inlet of the aerated pond, sample 2",single grab,"inlet of the aerated pond, sample 2",1,2023-10-26,2023-10-27,,,,active,0,landfill,B (provisional),
+CA-QC-0014-S0165-PA,CA-QC-0014,S0165,pumping station A,single grab,pumping station A,1,2023-10-26,2023-10-27,59,,since opening (2023 minus 1964),inactive,14.8,landfill,B (provisional),
+CA-QC-0014-S0165-IN,CA-QC-0014,S0165,inlet of the aerated pond,single grab,inlet of the aerated pond,1,2023-10-26,2023-10-27,59,,since opening (2023 minus 1964),inactive,14.8,landfill,B (provisional),
+CA-QC-0014-S0165-PB,CA-QC-0014,S0165,pumping station B,single grab,pumping station B,1,2023-10-26,2023-10-27,59,,since opening (2023 minus 1964),inactive,14.8,landfill,B (provisional),
+US-MI-0001-S0166,US-MI-0001,S0166,leachate discharge point,single grab,Arbor Hills,1,2018,2018,48,,since opening (2018 minus opening year 1970),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0002-S0166,US-MI-0002,S0166,leachate discharge point,single grab,Autumn Hills,1,2018,2018,26,,since opening (2018 minus opening year 1992),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0003-S0166,US-MI-0003,S0166,leachate discharge point,single grab,Brent Run,1,2018,2018,25,,since opening (2018 minus opening year 1993),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0004-S0166,US-MI-0004,S0166,leachate discharge point,single grab,C&C Expanded,1,2018,2018,48,,since opening (2018 minus opening year 1970),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0005-S0166,US-MI-0005,S0166,leachate discharge point,single grab,Carleton Farms,1,2018,2018,25,,since opening (2018 minus opening year 1993),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0006-S0166,US-MI-0006,S0166,leachate discharge point,single grab,Central Sanitary,1,2018,2018,59,,since opening (2018 minus opening year 1959),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0007-S0166,US-MI-0007,S0166,leachate discharge point,single grab,Citizens Disposal,1,2018,2018,63,,since opening (2018 minus opening year 1955),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0008-S0166,US-MI-0008,S0166,leachate discharge point,single grab,Dafter,1,2018,2018,37,,since opening (2018 minus opening year 1981),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0009-S0166,US-MI-0009,S0166,leachate discharge point,single grab,Eagle Valley,1,2018,2018,32,,since opening (2018 minus opening year 1986),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0010-S0166,US-MI-0010,S0166,leachate discharge point,single grab,Glens,1,2018,2018,43,,since opening (2018 minus opening year 1975),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0011-S0166,US-MI-0011,S0166,leachate discharge point,single grab,Granger Grand River,1,2018,2018,48,,since opening (2018 minus opening year 1970),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0012-S0166,US-MI-0012,S0166,leachate discharge point,single grab,Granger Wood Street,1,2018,2018,44,,since opening (2018 minus opening year 1974),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0013-S0166,US-MI-0013,S0166,leachate discharge point,single grab,K&W,1,2018,2018,31,,since opening (2018 minus opening year 1987),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0014-S0166,US-MI-0014,S0166,leachate discharge point,single grab,Manistee County,1,2018,2018,45,,since opening (2018 minus opening year 1973),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0015-S0166,US-MI-0015,S0166,leachate discharge point,single grab,McGill Road,1,2018,2018,23,,since opening (2018 minus opening year 1995),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0016-S0166,US-MI-0016,S0166,leachate discharge point,single grab,Michigan Environs (Menominee),1,2018,2018,23,,since opening (2018 minus opening year 1995),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0017-S0166,US-MI-0017,S0166,leachate discharge point,single grab,Northern Oaks,1,2018,2018,26,,since opening (2018 minus opening year 1992),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0018-S0166,US-MI-0018,S0166,leachate discharge point,single grab,Oakland Heights,1,2018,2018,33,,since opening (2018 minus opening year 1985),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0019-S0166,US-MI-0019,S0166,leachate discharge point,single grab,Orchard Hill,1,2018,2018,42,,since opening (2018 minus opening year 1976),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0020-S0166,US-MI-0020,S0166,leachate discharge point,single grab,Ottawa County Farms,1,2018,2018,36,,since opening (2018 minus opening year 1982),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0021-S0166,US-MI-0021,S0166,leachate discharge point,single grab,People's,1,2018,2018,50,,since opening (2018 minus opening year 1968),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0022-S0166,US-MI-0022,S0166,leachate discharge point,single grab,Pine Tree Acres,1,2018,2018,31,,since opening (2018 minus opening year 1987),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0023-S0166,US-MI-0023,S0166,leachate discharge point,single grab,Pitsch,1,2018,2018,,,,active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0024-S0166,US-MI-0024,S0166,leachate discharge point,single grab,Sauk Trail Hills,1,2018,2018,43,,since opening (2018 minus opening year 1975),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0025-S0166,US-MI-0025,S0166,leachate discharge point,single grab,SC Holdings (Hastings),1,2018,2018,63,,since opening (2018 minus opening year 1955),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0026-S0166,US-MI-0026,S0166,leachate discharge point,single grab,Tri-City,1,2018,2018,47,,since opening (2018 minus opening year 1971),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0027-S0166-P1,US-MI-0027,S0166,manhole 20,single grab,"Venice Park, manhole 20",1,2018,2018,37,,since opening (2018 minus opening year 1981),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0027-S0166-P2,US-MI-0027,S0166,manhole 21,single grab,"Venice Park, manhole 21",1,2018,2018,37,,since opening (2018 minus opening year 1981),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0028-S0166,US-MI-0028,S0166,leachate discharge point,single grab,Vienna Junction,1,2018,2018,46,,since opening (2018 minus opening year 1972),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0029-S0166,US-MI-0029,S0166,leachate discharge point,single grab,Waters,1,2018,2018,36,,since opening (2018 minus opening year 1982),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0030-S0166,US-MI-0030,S0166,leachate discharge point,single grab,Westside,1,2018,2018,48,,since opening (2018 minus opening year 1970),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0031-S0166,US-MI-0031,S0166,leachate discharge point,single grab,Whitefeather,1,2018,2018,28,,since opening (2018 minus opening year 1990),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0032-S0166,US-MI-0032,S0166,leachate discharge point,single grab,Woodland Meadows,1,2018,2018,43,,since opening (2018 minus opening year 1975),active,0,landfill,B (provisional),sampled in November and December 2018
+US-MI-0033-S0166-P1,US-MI-0033,S0166,point 003,single grab,"Riverview, point 003",1,2018,2018,50,,since opening (2018 minus opening year 1968),active,0,landfill,B (provisional),result taken by the report from the state database; the year is that of the study
+US-MI-0033-S0166-P2,US-MI-0033,S0166,point 004,single grab,"Riverview, point 004",1,2018,2018,50,,since opening (2018 minus opening year 1968),active,0,landfill,B (provisional),result taken by the report from the state database; the year is that of the study
+US-MI-0033-S0166-P3,US-MI-0033,S0166,point 007,single grab,"Riverview, point 007",1,2018,2018,50,,since opening (2018 minus opening year 1968),active,0,landfill,B (provisional),result taken by the report from the state database; the year is that of the study
+US-MI-0034-S0166-P1,US-MI-0034,S0166,outfall,single grab,"South Kent, outfall",1,2018,2018,36,,since opening (2018 minus opening year 1982),active,0,landfill,B (provisional),result taken by the report from the state database; the year is that of the study
+US-MI-0034-S0166-P2,US-MI-0034,S0166,hauled leachate,single grab,"South Kent, hauled leachate",1,2018,2018,36,,since opening (2018 minus opening year 1982),active,0,landfill,B (provisional),result taken by the report from the state database; the year is that of the study
+US-MI-0035-S0166,US-MI-0035,S0166,leachate discharge point,single grab,Smiths Creek,1,2018,2018,51,,since opening (2018 minus opening year 1967),active,0,landfill,B (provisional),result taken by the report from the state database; the year is that of the study
+US-NC-0001-S0167,US-NC-0001,S0167,"leachate tank, lagoon or discharge line",single grab,9222-1,1,2019-09-18,2019-09-18,11,,since opening (2019 minus opening year 2008),active,0,landfill,B (provisional),
+US-NC-0002-S0167,US-NC-0002,S0167,"leachate tank, lagoon or discharge line",single grab,1403-1,1,2019-09-16,2019-09-16,21,,since opening (2019 minus opening year 1998),active,0,landfill,B (provisional),
+US-NC-0003-S0167,US-NC-0003,S0167,"leachate tank, lagoon or discharge line",single grab,1304-1,1,2019-09-16,2019-09-16,27,,since opening (2019 minus opening year 1992),active,0,landfill,B (provisional),
+US-NC-0004-S0167,US-NC-0004,S0167,"leachate tank, lagoon or discharge line",single grab,0403-1,1,2019-09-16,2019-09-16,19,,since opening (2019 minus opening year 2000),active,0,landfill,B (provisional),
+US-NC-0005-S0167,US-NC-0005,S0167,"leachate tank, lagoon or discharge line",single grab,6204-1,1,2019-09-17,2019-09-17,22,,since opening (2019 minus opening year 1997),active,0,landfill,B (provisional),
+US-NC-0006-S0167,US-NC-0006,S0167,"leachate tank, lagoon or discharge line",single grab,7607-1,1,2019-09-17,2019-09-17,2,,since opening (2019 minus opening year 2017),active,0,landfill,B (provisional),
+US-NC-0007-S0167,US-NC-0007,S0167,"leachate tank, lagoon or discharge line",single grab,0803-1,1,2019-09-19,2019-09-19,26,,since opening (2019 minus opening year 1993),active,0,landfill,B (provisional),
+US-NC-0008-S0167,US-NC-0008,S0167,"leachate tank, lagoon or discharge line",single grab,7304-1,1,2019-09-17,2019-09-17,22,,since opening (2019 minus opening year 1997),active,0,landfill,B (provisional),
+US-NC-0009-S0167,US-NC-0009,S0167,"leachate tank, lagoon or discharge line",single grab,8202-1,1,2019-09-18,2019-09-18,19,,since opening (2019 minus opening year 2000),active,0,landfill,B (provisional),
+US-NC-0010-S0168-2023-08-10,US-NC-0010,S0168,leachate,single grab,2023-08-10,1,2023-08-10,2023-08-10,34,,since opening (2023 minus opening year 1989),active,0,landfill,B (provisional),
+US-NC-0010-S0168-2024-01-29,US-NC-0010,S0168,leachate,single grab,2024-01-29,1,2024-01-29,2024-01-29,35,,since opening (2024 minus opening year 1989),active,0,landfill,B (provisional),
+US-ME-0001-S0169,US-ME-0001,S0169,leachate collection,mean of at least five sampling rounds,Hatch Hill,,2021,2023,70,,since opening (2022 minus opening year 1952),active,0,landfill,B (provisional),
+US-ME-0002-S0169,US-ME-0002,S0169,leachate collection,mean of at least five sampling rounds,Bath,,2021,2023,77,,since opening (2022 minus opening year 1945),active,0,landfill,B (provisional),
+US-ME-0003-S0169,US-ME-0003,S0169,leachate collection,mean of at least five sampling rounds,Brunswick,,2021,2023,38,,since opening (2022 minus opening year 1984),inactive,1,landfill,B (provisional),
+US-ME-0004-S0169,US-ME-0004,S0169,leachate collection,mean of at least five sampling rounds,Tri-Community,,2021,2023,45,,since opening (2022 minus opening year 1977),active,0,landfill,B (provisional),
+US-ME-0005-S0169,US-ME-0005,S0169,leachate collection,mean of at least five sampling rounds,Pine Tree,,2021,2023,48,,since opening (2022 minus opening year 1974),inactive,13,landfill,B (provisional),
+US-ME-0006-S0169,US-ME-0006,S0169,leachate collection,mean of at least five sampling rounds,Lewiston ash landfill,,2021,2023,,,,active,0,landfill,B (provisional),
+US-ME-0007-S0169,US-ME-0007,S0169,leachate collection,mean of at least five sampling rounds,Crossroads,,2021,2023,46,,since opening (2022 minus opening year 1976),active,0,landfill,B (provisional),
+US-ME-0008-S0169,US-ME-0008,S0169,leachate collection,mean of at least five sampling rounds,Juniper Ridge,,2021,2023,25,,since opening (2022 minus opening year 1997),active,0,landfill,B (provisional),
+US-ME-0009-S0169,US-ME-0009,S0169,leachate collection,mean of at least five sampling rounds,Presque Isle,,2021,2023,40,,since opening (2022 minus opening year 1982),active,0,landfill,B (provisional),
+US-ME-0010-S0169,US-ME-0010,S0169,leachate collection,mean of at least five sampling rounds,Rockland Quarry,,2021,2023,,,,active,0,landfill,B (provisional),
+US-ME-0011-S0169,US-ME-0011,S0169,leachate collection,mean of at least five sampling rounds,ecomaine,,2021,2023,,,,active,0,landfill,B (provisional),
+BG-XX-0001-S0170-20231030,BG-XX-0001,S0170,untreated leachate,single grab,"Sofia, 2023-10-30",1,2023-10-30,2023-10-30,,,,active,0,landfill,B (provisional),
+BG-XX-0002-S0170-202311,BG-XX-0002,S0170,untreated leachate,single grab,"Burgas, 2023-11",1,2023-11,2023-11,,,,active,0,landfill,B (provisional),
+BG-XX-0003-S0170-202309,BG-XX-0003,S0170,untreated leachate,single grab,"Stara Zagora, 2023-09",1,2023-09,2023-09,,,,active,0,landfill,B (provisional),
+BG-XX-0003-S0170-202311,BG-XX-0003,S0170,untreated leachate,single grab,"Stara Zagora, 2023-11",1,2023-11,2023-11,,,,active,0,landfill,B (provisional),
+BG-XX-0004-S0170-202309,BG-XX-0004,S0170,untreated leachate,single grab,"Pleven, 2023-09",1,2023-09,2023-09,,,,active,0,landfill,B (provisional),
+BG-XX-0004-S0170-202311,BG-XX-0004,S0170,untreated leachate,single grab,"Pleven, 2023-11",1,2023-11,2023-11,,,,active,0,landfill,B (provisional),
+BG-XX-0005-S0170-202309,BG-XX-0005,S0170,untreated leachate,single grab,"Pernik, 2023-09",1,2023-09,2023-09,,,,active,0,landfill,B (provisional),
+BG-XX-0005-S0170-202311,BG-XX-0005,S0170,untreated leachate,single grab,"Pernik, 2023-11",1,2023-11,2023-11,,,,active,0,landfill,B (provisional),
+BG-XX-0006-S0170-202309,BG-XX-0006,S0170,untreated leachate,single grab,"Blagoevgrad, 2023-09",1,2023-09,2023-09,4,,since the landfill was built (2023 minus 2019),active,0,landfill,B (provisional),
+BG-XX-0006-S0170-202311,BG-XX-0006,S0170,untreated leachate,single grab,"Blagoevgrad, 2023-11",1,2023-11,2023-11,4,,since the landfill was built (2023 minus 2019),active,0,landfill,B (provisional),
+BG-XX-0007-S0170-202309,BG-XX-0007,S0170,untreated leachate,single grab,"Vratsa, 2023-09",1,2023-09,2023-09,,,,active,0,landfill,B (provisional),
+BG-XX-0007-S0170-202311,BG-XX-0007,S0170,untreated leachate,single grab,"Vratsa, 2023-11",1,2023-11,2023-11,,,,active,0,landfill,B (provisional),
+BG-XX-0008-S0170-202309,BG-XX-0008,S0170,untreated leachate,single grab,"Gabrovo, 2023-09",1,2023-09,2023-09,,,,active,0,landfill,B (provisional),
+BG-XX-0008-S0170-202311,BG-XX-0008,S0170,untreated leachate,single grab,"Gabrovo, 2023-11",1,2023-11,2023-11,,,,active,0,landfill,B (provisional),
+BG-XX-0009-S0170-202309,BG-XX-0009,S0170,untreated leachate,single grab,"Lovech, 2023-09",1,2023-09,2023-09,14,,since the landfill was built (2023 minus 2009),active,0,landfill,B (provisional),
+BG-XX-0009-S0170-202311,BG-XX-0009,S0170,untreated leachate,single grab,"Lovech, 2023-11",1,2023-11,2023-11,14,,since the landfill was built (2023 minus 2009),active,0,landfill,B (provisional),
+BG-XX-0010-S0170-202309,BG-XX-0010,S0170,untreated leachate,single grab,"Zlatitsa, 2023-09",1,2023-09,2023-09,,,,active,0,landfill,B (provisional),
+BG-XX-0010-S0170-202311,BG-XX-0010,S0170,untreated leachate,single grab,"Zlatitsa, 2023-11",1,2023-11,2023-11,,,,active,0,landfill,B (provisional),
+IT-XX-0001-S0170-IT3,IT-XX-0001,S0170,"accumulation tank before treatment, plant 3",mean and SD,plant 3 influent,2,2023,2023,,,,active,0,landfill,B (provisional),
+US-WA-0001-S0171-LF01,US-WA-0001,S0171,leachate collection point,single grab,ASOTIN LF01,1,2020-10-20,2020-10-20,45,,since opening (2020 minus opening year 1975),active,0,landfill,B (provisional),"values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+US-WA-0002-S0171-LF01,US-WA-0002,S0171,leachate collection point,single grab,CATHCART LF01,1,2020-10-12,2020-10-12,40,,since opening (2020 minus opening year 1980),inactive,28,landfill,B (provisional),only the sum is printed for this sample
+US-WA-0003-S0171-LF01,US-WA-0003,S0171,leachate collection point,single grab,CEDAR LF01,1,2020-10-09,2020-10-09,55,,since opening (2020 minus opening year 1965),active,0,landfill,B (provisional),only the sum is printed for this sample
+US-WA-0003-S0171-LF02,US-WA-0003,S0171,leachate collection point,single grab,CEDAR LF02,1,2020-10-09,2020-10-09,55,,since opening (2020 minus opening year 1965),active,0,landfill,B (provisional),"values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+US-WA-0004-S0171-LF01,US-WA-0004,S0171,"leachate lagoon, aerated",single grab,HEADQUARTERS LF01,1,2020-10-06,2020-10-06,27,,since opening (2020 minus opening year 1993),active,0,landfill,B (provisional),"values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+US-WA-0004-S0171-LF02,US-WA-0004,S0171,leachate collection point,single grab,HEADQUARTERS LF02,1,2020-10-06,2020-10-06,27,,since opening (2020 minus opening year 1993),active,0,landfill,B (provisional),only the sum is printed for this sample
+US-WA-0005-S0171-LF01,US-WA-0005,S0171,leachate collection point,single grab,HIDDEN LF01,1,2020-10-15,2020-10-15,55,,since opening (2020 minus opening year 1965),inactive,22,landfill,B (provisional),only the sum is printed for this sample
+US-WA-0006-S0171-LF01,US-WA-0006,S0171,leachate lagoon,single grab,INMAN LF01,1,2020-10-13,2020-10-13,48,,since opening (2020 minus opening year 1972),inactive,26,landfill,B (provisional),only the sum is printed for this sample
+US-WA-0007-S0171-LF01,US-WA-0007,S0171,leachate collection point,single grab,JBLM LF01,1,2020-10-08,2020-10-08,51,,since opening (2020 minus opening year 1969),inactive,16,landfill,B (provisional),"values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+US-WA-0008-S0171-LF01,US-WA-0008,S0171,leachate collection point,single grab,LRI LF01,1,2020-10-15,2020-10-15,21,,since opening (2020 minus opening year 1999),active,0,landfill,B (provisional),"values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+US-WA-0009-S0171-LF01,US-WA-0009,S0171,leachate collection point,single grab,NORTHSIDE LF01,1,2020,2020,,,,not stated,,landfill,B (provisional),"values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+US-WA-0010-S0171-LF01,US-WA-0010,S0171,leachate collection point,single grab,PT_ANGELES LF01,1,2020,2020,65,,since opening (2020 minus opening year 1955),inactive,14,landfill,B (provisional),"values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+US-WA-0011-S0171-LF01,US-WA-0011,S0171,leachate collection point,single grab,ROOSEVELT LF01,1,2020,2020,30,,since opening (2020 minus opening year 1990),active,0,landfill,B (provisional),"values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+US-WA-0011-S0171-LF02,US-WA-0011,S0171,leachate collection point,single grab,ROOSEVELT LF02,1,2020,2020,30,,since opening (2020 minus opening year 1990),active,0,landfill,B (provisional),only the sum is printed for this sample
+US-WA-0012-S0171-LF01,US-WA-0012,S0171,leachate collection point,single grab,SUDBURY LF01,1,2020,2020,42,,since opening (2020 minus opening year 1978),active,0,landfill,B (provisional),only the sum is printed for this sample
+US-WA-0013-S0171-LF01,US-WA-0013,S0171,leachate collection point,single grab,TCMLF LF01,1,2020,2020,60,,since opening (2020 minus opening year 1960),inactive,8,landfill,B (provisional),"values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+US-WA-0014-S0171-LF01,US-WA-0014,S0171,leachate collection point,single grab,TENNANT LF01,1,2020,2020,44,,since opening (2020 minus opening year 1976),inactive,6,landfill,B (provisional),only the sum is printed for this sample
+US-WA-0015-S0171-LF01,US-WA-0015,S0171,leachate collection point,single grab,VASHON LF01,1,2020,2020,80,,since opening (2020 minus opening year 1940),inactive,21,landfill,B (provisional),"values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+US-WA-0016-S0171-LF01,US-WA-0016,S0171,leachate collection point,single grab,WARC LF01,1,2020,2020,50,,since opening (2020 minus opening year 1970),inactive,20,landfill,B (provisional),"values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+US-WA-0017-S0171,US-WA-0017,S0171,leachate,single grab,GWRLRC,1,2019-12,2019-12,47,,since opening (2019 minus opening year 1972),active,0,landfill,B (provisional),"three samples of this owner went to another laboratory, 32 compounds"
+GB-ENG-0001-S0172,GB-ENG-0001,S0172,"raw leachate, before treatment",as given (some are means of repeat samples),"landfill 1, raw",,not stated,not stated,,,,not stated,,landfill,B (provisional),
+GB-ENG-0002-S0172,GB-ENG-0002,S0172,"raw leachate, before treatment",as given (some are means of repeat samples),"landfill 2, raw",,not stated,not stated,,,,not stated,,landfill,B (provisional),
+GB-ENG-0003-S0172,GB-ENG-0003,S0172,"raw leachate, before treatment",as given (some are means of repeat samples),"landfill 3, raw",,not stated,not stated,,,,not stated,,landfill,B (provisional),
+GB-ENG-0004-S0172,GB-ENG-0004,S0172,"raw leachate, before treatment",as given (some are means of repeat samples),"landfill 4, raw",,not stated,not stated,,,,not stated,,landfill,B (provisional),
+GB-ENG-0005-S0172,GB-ENG-0005,S0172,"raw leachate, before treatment",as given (some are means of repeat samples),"landfill 5, raw",,not stated,not stated,,,,not stated,,landfill,B (provisional),
+GB-ENG-0006-S0172,GB-ENG-0006,S0172,"raw leachate, before treatment",as given (some are means of repeat samples),"landfill 6, raw",,not stated,not stated,,,,not stated,,landfill,B (provisional),
+GB-ENG-0007-S0172,GB-ENG-0007,S0172,"raw leachate, before treatment",as given (some are means of repeat samples),"landfill 7, raw",,not stated,not stated,,,,not stated,,landfill,B (provisional),
+GB-ENG-0008-S0172,GB-ENG-0008,S0172,"raw leachate, before treatment",as given (some are means of repeat samples),"landfill 8, raw",,not stated,not stated,,,,not stated,,landfill,B (provisional),
+GB-ENG-0009-S0172,GB-ENG-0009,S0172,"raw leachate, before treatment",as given (some are means of repeat samples),"landfill 9, raw",,not stated,not stated,,,,not stated,,landfill,B (provisional),
+GB-ENG-0010-S0172,GB-ENG-0010,S0172,"raw leachate, before treatment",as given (some are means of repeat samples),"landfill 10, raw",,not stated,not stated,,,,not stated,,landfill,B (provisional),
+GB-ENG-0011-S0172,GB-ENG-0011,S0172,"raw leachate, before treatment",as given (some are means of repeat samples),"landfill 11, raw",,not stated,not stated,,,,not stated,,landfill,B (provisional),
+GB-ENG-0012-S0172,GB-ENG-0012,S0172,"raw leachate, before treatment",as given (some are means of repeat samples),"landfill 12, raw",,not stated,not stated,,,,not stated,,landfill,B (provisional),
+GB-ENG-0013-S0172,GB-ENG-0013,S0172,"raw leachate, before treatment",as given (some are means of repeat samples),"landfill 13, raw",,not stated,not stated,,,,not stated,,landfill,B (provisional),
+GB-ENG-0014-S0172,GB-ENG-0014,S0172,"raw leachate, before treatment",as given (some are means of repeat samples),"landfill 14, raw",,not stated,not stated,,,,not stated,,landfill,B (provisional),
+CA-XX-0001-S0173-2010-02-02,CA-XX-0001,S0173,flow-through leachate,mean of three samples of one date,2010-02-02,3,2010-02-02,2010-02-02,,,,not stated,,landfill,B (provisional),
+CA-XX-0001-S0173-2010-02-16,CA-XX-0001,S0173,flow-through leachate,mean of three samples of one date,2010-02-16,3,2010-02-16,2010-02-16,,,,not stated,,landfill,B (provisional),
+CA-XX-0001-S0173-2010-03-02,CA-XX-0001,S0173,flow-through leachate,mean of three samples of one date,2010-03-02,3,2010-03-02,2010-03-02,,,,not stated,,landfill,B (provisional),
+CA-XX-0001-S0173-2010-03-16,CA-XX-0001,S0173,flow-through leachate,mean of three samples of one date,2010-03-16,3,2010-03-16,2010-03-16,,,,not stated,,landfill,B (provisional),
+CA-XX-0001-S0173-2010-03-30,CA-XX-0001,S0173,flow-through leachate,mean of three samples of one date,2010-03-30,3,2010-03-30,2010-03-30,,,,not stated,,landfill,B (provisional),
+CA-XX-0001-S0173-2010-04-13,CA-XX-0001,S0173,flow-through leachate,mean of three samples of one date,2010-04-13,3,2010-04-13,2010-04-13,,,,not stated,,landfill,B (provisional),
+CA-XX-0001-S0173-2010-04-27,CA-XX-0001,S0173,flow-through leachate,mean of three samples of one date,2010-04-27,3,2010-04-27,2010-04-27,,,,not stated,,landfill,B (provisional),
+CA-XX-0001-S0173-2010-05-25,CA-XX-0001,S0173,flow-through leachate,mean of three samples of one date,2010-05-25,3,2010-05-25,2010-05-25,,,,not stated,,landfill,B (provisional),
+CA-XX-0001-S0173-2010-06-08,CA-XX-0001,S0173,flow-through leachate,mean of three samples of one date,2010-06-08,3,2010-06-08,2010-06-08,,,,not stated,,landfill,B (provisional),
+CA-XX-0001-S0173-2010-06-22,CA-XX-0001,S0173,flow-through leachate,mean of three samples of one date,2010-06-22,3,2010-06-22,2010-06-22,,,,not stated,,landfill,B (provisional),
+US-IL-0001-S0174-X1,US-IL-0001,S0174,well beside the leachate pump,single grab,"System X, 2022-04-06",1,2022-04-06,2022-04-06,,,,inactive,33,landfill,B (provisional),
+US-IL-0002-S0174-Y1,US-IL-0002,S0174,landfill pumping station,single grab,"System Y, 2022-02-11",1,2022-02-11,2022-02-11,10,,since opening (2022 minus opening year 2012),active,0,landfill,B (provisional),
+US-IL-0002-S0174-Y2,US-IL-0002,S0174,tanker truck from the same landfill,single grab,"System Y, 2022-02-11",1,2022-02-11,2022-02-11,10,,since opening (2022 minus opening year 2012),active,0,landfill,B (provisional),
+US-IL-0002-S0174-Y3,US-IL-0002,S0174,landfill pumping station,single grab,"System Y, 2023-02-27",1,2023-02-27,2023-02-27,11,,since opening (2023 minus opening year 2012),active,0,landfill,B (provisional),
+US-IL-0003-S0174-Z1,US-IL-0003,S0174,landfill pumping station,single grab,"System Z, 2022-05-12",1,2022-05-12,2022-05-12,18,,since opening (2022 minus opening year 2004),active,0,landfill,B (provisional),
+US-IL-0003-S0174-Z2,US-IL-0003,S0174,landfill pumping station,single grab,"System Z, 2023-02-28",1,2023-02-28,2023-02-28,19,,since opening (2023 minus opening year 2004),active,0,landfill,B (provisional),
+US-XX-0027-S0175,US-XX-0027,S0175,leachate,single grab,Landfill A,1,2016-10-19,2016-10-19,,,,not stated,,landfill,B (provisional),
+US-XX-0028-S0175,US-XX-0028,S0175,leachate,single grab,Landfill B,1,2016-09-15,2016-09-15,,,,not stated,,landfill,B (provisional),
+US-XX-0029-S0175,US-XX-0029,S0175,leachate,single grab,Landfill C,1,2016-07-30,2016-07-30,,,,not stated,,landfill,B (provisional),
+US-FL-0016-S0176-A1,US-FL-0016,S0176,cell or cells with construction and demolition debris,first of two analyses,"A, C&D 1",1,not stated,not stated,26,,"age of the oldest cell drained, as reported",not stated,,cell,B (provisional),
+US-FL-0016-S0176-A2,US-FL-0016,S0176,cell or cells with construction and demolition debris,first of two analyses,"A, C&D 2",1,not stated,not stated,25,,"age of the oldest cell drained, as reported",not stated,,cell,B (provisional),
+US-FL-0017-S0176-B3,US-FL-0017,S0176,"cell or cells with 75% municipal, 25% demolition",first of two analyses,"B, MSW and C&D 1",1,not stated,not stated,17,,"age of the oldest cell drained, as reported",not stated,,cell,B (provisional),
+US-FL-0017-S0176-B4,US-FL-0017,S0176,"cell or cells with 75% municipal, 25% demolition",first of two analyses,"B, MSW and C&D 2",1,not stated,not stated,27,,"age of the oldest cell drained, as reported",not stated,,cell,B (provisional),
+US-FL-0020-S0176-E5,US-FL-0020,S0176,cell or cells with municipal,first of two analyses,"E, MSW",1,not stated,not stated,39,,"age of the oldest cell drained, as reported",not stated,,cell,B (provisional),
+US-FL-0018-S0176-C6,US-FL-0018,S0176,"cell or cells with 65% ash from burning municipal waste, 35% municipal",first of two analyses,"C, MSW ash and MSW",1,not stated,not stated,34,,"age of the oldest cell drained, as reported",not stated,,cell,B (provisional),
+US-FL-0016-S0176-A7,US-FL-0016,S0176,cell or cells with 98% ash from burning municipal waste,first of two analyses,"A, MSW ash and MSW, 98:2",1,not stated,not stated,12,,"age of the oldest cell drained, as reported",not stated,,cell,B (provisional),
+US-FL-0019-S0176-D8,US-FL-0019,S0176,cell or cells with ash from burning municipal waste,first of two analyses,"D, Ash 1",1,not stated,not stated,18,,"age of the oldest cell drained, as reported",not stated,,cell,B (provisional),
+US-FL-0019-S0176-D9,US-FL-0019,S0176,cell or cells with ash from burning municipal waste,first of two analyses,"D, Ash 2",1,not stated,not stated,18,,"age of the oldest cell drained, as reported",not stated,,cell,B (provisional),
+US-XX-0030-S0177,US-XX-0030,S0177,nine cells opened from 1992 to 2012,summary of nine cells,"landfill leachate, n = 9",9,not stated,not stated,,,,not stated,,landfill,B (provisional),
+CN-BJ-0001-S0178,CN-BJ-0001,S0178,untreated leachate,"four samples in 24 hours, mean and range","Site 1, untreated",4,not stated,not stated,,,,active,0,landfill,B (provisional),
+CN-BJ-0002-S0178,CN-BJ-0002,S0178,untreated leachate,"four samples in 24 hours, mean and range","Site 2, untreated",4,not stated,not stated,,,,inactive,,landfill,B (provisional),"the sampling date is not given, so the years since the last waste are not known"
+CN-BJ-0003-S0178,CN-BJ-0003,S0178,untreated leachate,"four samples in 24 hours, mean and range","Site 3, untreated",4,not stated,not stated,,,,active,0,landfill,B (provisional),
+CN-HE-0001-S0179,CN-HE-0001,S0179,end of the landfill drain,single sample,BDY,1,2023-06,2023-06,2,,landfill age as reported,active,0,landfill,B (provisional),
+CN-HE-0002-S0179,CN-HE-0002,S0179,end of the landfill drain,single sample,BZ,1,2023-06,2023-06,5,,landfill age as reported,inactive,,landfill,B (provisional),
+CN-BJ-0004-S0179,CN-BJ-0004,S0179,end of the landfill drain,single sample,BJD,1,2023-06,2023-06,5,,landfill age as reported,inactive,,landfill,B (provisional),
+CN-HE-0003-S0179,CN-HE-0003,S0179,end of the landfill drain,single sample,WAJ,1,2023-06,2023-06,8,,landfill age as reported,not stated,,landfill,B (provisional),
+CN-HE-0004-S0179,CN-HE-0004,S0179,end of the landfill drain,single sample,DChe,1,2023-06,2023-06,9,,landfill age as reported,not stated,,landfill,B (provisional),
+CN-HE-0005-S0179,CN-HE-0005,S0179,end of the landfill drain,single sample,WAR,1,2023-06,2023-06,10,,landfill age as reported,not stated,,landfill,B (provisional),
+CN-BJ-0005-S0179,CN-BJ-0005,S0179,end of the landfill drain,single sample,BJH,1,2023-06,2023-06,11,,landfill age as reported,inactive,,landfill,B (provisional),
+CN-HE-0006-S0179,CN-HE-0006,S0179,end of the landfill drain,single sample,XH,1,2023-06,2023-06,13,,landfill age as reported,inactive,,landfill,B (provisional),
+CN-HE-0007-S0179,CN-HE-0007,S0179,end of the landfill drain,single sample,LS,1,2023-06,2023-06,13,,landfill age as reported,inactive,,landfill,B (provisional),
+CN-HE-0008-S0179,CN-HE-0008,S0179,end of the landfill drain,single sample,XX,1,2023-06,2023-06,13,,landfill age as reported,inactive,,landfill,B (provisional),
+CN-TJ-0001-S0179,CN-TJ-0001,S0179,end of the landfill drain,single sample,TJQ,1,2023-06,2023-06,13,,landfill age as reported,inactive,,landfill,B (provisional),
+CN-HE-0009-S0179,CN-HE-0009,S0179,end of the landfill drain,single sample,LX,1,2023-06,2023-06,13,,landfill age as reported,inactive,,landfill,B (provisional),
+CN-HE-0010-S0179,CN-HE-0010,S0179,end of the landfill drain,single sample,ZZ,1,2023-06,2023-06,14,,landfill age as reported,not stated,,landfill,B (provisional),
+CN-HE-0011-S0179,CN-HE-0011,S0179,end of the landfill drain,single sample,SH,1,2023-06,2023-06,14,,landfill age as reported,inactive,,landfill,B (provisional),
+CN-HE-0012-S0179,CN-HE-0012,S0179,end of the landfill drain,single sample,DCha,1,2023-06,2023-06,14,,landfill age as reported,not stated,,landfill,B (provisional),
+CN-HE-0013-S0179,CN-HE-0013,S0179,end of the landfill drain,single sample,BDW,1,2023-06,2023-06,22,,landfill age as reported,inactive,,landfill,B (provisional),
+IT-XX-0002-S0180-B,IT-XX-0002,S0180,undiluted leachate fed to a treatment plant,mean and SD,"inlet, period B",,not stated,not stated,,,,not stated,,landfill,B (provisional),COD and BOD5 are left out because acetate had been added
+IT-XX-0002-S0180-C,IT-XX-0002,S0180,undiluted leachate fed to a treatment plant,mean and SD,"inlet, period C",,not stated,not stated,,,,not stated,,landfill,B (provisional),COD and BOD5 are left out because acetate had been added
+IT-XX-0002-S0181,IT-XX-0002,S0181,leachate fed to a biofilter plant,mean and SD,inlet,,not stated,not stated,,,,not stated,,landfill,B (provisional),the PFOA is about 25 times higher than in the earlier paper from the same region and group; it may be a different landfill or a new load

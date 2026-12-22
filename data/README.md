@@ -1,20 +1,20 @@
 # The data
 
 <!-- version -->
-Version 0.0.11 (2026-12-22).
+Version 0.0.12 (2026-12-22).
 <!-- end version -->
 Linked CSV tables, UTF-8, comma separated, one header row. `datapackage.json` at the top of the repository describes every column (Frictionless Data Package standard), so tools such as `frictionless validate datapackage.json` can check the files.
 
 <!-- tables -->
 | File | Rows | What one row is |
 |---|---:|---|
-| `data/sources.csv` | 156 | One paper, thesis, report or dataset that reports leachate values. |
-| `data/sites.csv` | 166 | One landfill or dumpsite. One site keeps one ID across every source that reports it. |
-| `data/samples.csv` | 603 | One sampling event, or one summary of n sampling events as a source reports it. |
-| `data/measurements.csv` | 13,588 | One reported value. Long format: one row per value, never overwritten. |
-| `data/screening_log.csv` | 259 | Every candidate source screened, with the decision and the reason, included or not. |
-| `data/countries.csv` | 53 | Countries that have at least one landfill, from papers or regulators. |
-| `data/parameters.csv` | 67 | One parameter: its code, name, and the one unit the atlas keeps it in. |
+| `data/sources.csv` | 180 | One paper, thesis, report or dataset that reports leachate values. |
+| `data/sites.csv` | 366 | One landfill or dumpsite. One site keeps one ID across every source that reports it. |
+| `data/samples.csv` | 974 | One sampling event, or one summary of n sampling events as a source reports it. |
+| `data/measurements.csv` | 22,830 | One reported value. Long format: one row per value, never overwritten. |
+| `data/screening_log.csv` | 310 | Every candidate source screened, with the decision and the reason, included or not. |
+| `data/countries.csv` | 56 | Countries that have at least one landfill, from papers or regulators. |
+| `data/parameters.csv` | 111 | One parameter: its code, name, and the one unit the atlas keeps it in. |
 | `data/regulators/landfills.csv` | 181 | One landfill in a regulator's open records. |
 | `data/regulators/status.csv` | 3 | Opening, closing and waste status looked up by hand for one landfill, with the page that says so. |
 | `data/regulators/points.csv` | 2,626 | Every sampling point looked at, kept or left out, and why. |
@@ -39,7 +39,7 @@ Years since opening is only the age of the oldest waste. A landfill that opened 
 
 `waste_status` is one of two words, judged on the day of sampling: `active` means waste was still going in, `inactive` means it no longer was, capped or not. It says `not stated` when the source does not tell. `waste_scope` says whether that describes the whole `landfill` or the `cell` that drains to the sample point. Compare active landfills with active ones, and inactive with inactive, before drawing a trend against age.
 
-Chemistry can hint but not settle it. A BOD5/COD ratio of 0.3 or more suggests fresh waste, but many active landfills sit well below that (50 of the 65 in this version). One reason is where the new waste goes. In a new cell it adds young leachate to the blend; on top of old waste, its leachate gets treated on the way down. [Stegmann 1983](https://doi.org/10.1177/0734242X8300100125) put fresh waste on top of a lift whose leachate had gone weak, and the leachate at the bottom stayed weak. So the status always comes from dates and records, never from the numbers. `python3 scripts/compare_active_inactive.py` prints the comparison.
+Chemistry can hint but not settle it. A BOD5/COD ratio of 0.3 or more suggests fresh waste, but many active landfills sit well below that (76 of the 118 in this version). One reason is where the new waste goes. In a new cell it adds young leachate to the blend; on top of old waste, its leachate gets treated on the way down. [Stegmann 1983](https://doi.org/10.1177/0734242X8300100125) put fresh waste on top of a lift whose leachate had gone weak, and the leachate at the bottom stayed weak. So the status always comes from dates and records, never from the numbers. `python3 scripts/compare_active_inactive.py` prints the comparison.
 
 In the regulators' tables, `waste_status` rests on England's registers or on a page named in `regulators/status.csv`; `status_basis` says which. `mixed` means an older part is inactive while the place holds another licence, so newer waste may still feed the leachate.
 
@@ -66,68 +66,112 @@ Codes used in every table, with the unit and basis the values are kept in (`para
 <!-- parameters -->
 | Code | Parameter | Standard unit | Basis | Values from papers |
 |---|---|---|---|---:|
-| `ph` | pH | pH units |  | 731 |
-| `ec` | Electrical conductivity | uS/cm |  | 599 |
-| `alk` | Total alkalinity | mg/L | as CaCO3 | 409 |
+| `ph` | pH | pH units |  | 812 |
+| `ec` | Electrical conductivity | uS/cm |  | 672 |
+| `alk` | Total alkalinity | mg/L | as CaCO3 | 420 |
 | `do` | Dissolved oxygen | mg/L |  | 34 |
 | `color` | Apparent colour | CU | apparent colour, platinum-cobalt units | 43 |
 | `temp` | Temperature | degC |  | 106 |
-| `cod` | Chemical oxygen demand | mg/L | as O2 | 558 |
-| `bod5` | Five-day biochemical oxygen demand | mg/L | as O2 | 610 |
-| `toc` | Total organic carbon | mg/L | as C | 93 |
+| `cod` | Chemical oxygen demand | mg/L | as O2 | 607 |
+| `bod5` | Five-day biochemical oxygen demand | mg/L | as O2 | 626 |
+| `toc` | Total organic carbon | mg/L | as C | 116 |
 | `doc` | Dissolved organic carbon | mg/L | as C | 135 |
-| `nh3n` | Ammonia nitrogen | mg/L | as N | 625 |
+| `nh3n` | Ammonia nitrogen | mg/L | as N | 667 |
 | `no3n` | Nitrate nitrogen | mg/L | as N | 385 |
 | `noxn` | Nitrate plus nitrite nitrogen | mg/L | as N | 2 |
-| `tkn` | Total Kjeldahl nitrogen | mg/L | as N | 349 |
+| `tkn` | Total Kjeldahl nitrogen | mg/L | as N | 351 |
 | `orgn` | Organic nitrogen | mg/L | as N | 21 |
-| `tn` | Total nitrogen (form as printed) | mg/L | as N (form as printed) | 80 |
+| `tn` | Total nitrogen (form as printed) | mg/L | as N (form as printed) | 100 |
 | `po4` | Phosphate (basis not stated) | mg/L | as reported (PO4 or P not stated) | 79 |
-| `p` | Phosphorus (form not stated) | mg/L | form not stated | 301 |
-| `tds` | Total dissolved solids | mg/L |  | 265 |
-| `ts` | Total solids | mg/L |  | 79 |
-| `tss` | Total suspended solids | mg/L |  | 393 |
+| `p` | Phosphorus (form not stated) | mg/L | form not stated | 321 |
+| `tds` | Total dissolved solids | mg/L |  | 276 |
+| `ts` | Total solids | mg/L |  | 90 |
+| `tss` | Total suspended solids | mg/L |  | 409 |
 | `tfs` | Total fixed solids | mg/L |  | 32 |
 | `tvs` | Total volatile solids | mg/L |  | 38 |
 | `fss` | Fixed suspended solids | mg/L |  | 19 |
 | `vss` | Volatile suspended solids | mg/L |  | 29 |
-| `cl` | Chloride | mg/L |  | 528 |
-| `so4` | Sulfate | mg/L | as SO4 | 347 |
+| `cl` | Chloride | mg/L |  | 568 |
+| `so4` | Sulfate | mg/L | as SO4 | 365 |
 | `s_tot` | Sulfur (total) | mg/L | as S | 3 |
 | `s2` | Sulfide | ug/L |  | 44 |
 | `f` | Fluoride | mg/L |  | 66 |
-| `na` | Sodium | mg/L |  | 352 |
-| `k` | Potassium | mg/L |  | 325 |
-| `ca` | Calcium | mg/L |  | 373 |
-| `mg` | Magnesium | mg/L |  | 377 |
-| `fe` | Iron | mg/L |  | 508 |
+| `na` | Sodium | mg/L |  | 381 |
+| `k` | Potassium | mg/L |  | 365 |
+| `ca` | Calcium | mg/L |  | 413 |
+| `mg` | Magnesium | mg/L |  | 417 |
+| `fe` | Iron | mg/L |  | 530 |
 | `fe2` | Iron (II) | mg/L |  | 4 |
-| `mn` | Manganese | mg/L |  | 374 |
-| `zn` | Zinc | ug/L |  | 424 |
-| `ni` | Nickel | ug/L |  | 391 |
-| `cu` | Copper | ug/L |  | 427 |
-| `pb` | Lead | ug/L |  | 414 |
-| `cr` | Chromium | ug/L |  | 429 |
+| `mn` | Manganese | mg/L |  | 412 |
+| `zn` | Zinc | ug/L |  | 462 |
+| `ni` | Nickel | ug/L |  | 413 |
+| `cu` | Copper | ug/L |  | 449 |
+| `pb` | Lead | ug/L |  | 452 |
+| `cr` | Chromium | ug/L |  | 467 |
 | `cr6` | Chromium (VI) | ug/L |  | 22 |
-| `cd` | Cadmium | ug/L |  | 414 |
-| `as` | Arsenic | ug/L |  | 132 |
+| `cd` | Cadmium | ug/L |  | 436 |
+| `as` | Arsenic | ug/L |  | 154 |
 | `hg` | Mercury | ug/L |  | 86 |
-| `se` | Selenium | ug/L |  | 34 |
-| `co` | Cobalt | ug/L |  | 215 |
-| `v` | Vanadium | ug/L |  | 175 |
-| `ba` | Barium | ug/L |  | 215 |
-| `b` | Boron | ug/L |  | 245 |
+| `se` | Selenium | ug/L |  | 56 |
+| `co` | Cobalt | ug/L |  | 237 |
+| `v` | Vanadium | ug/L |  | 181 |
+| `ba` | Barium | ug/L |  | 237 |
+| `b` | Boron | ug/L |  | 267 |
 | `sn` | Tin | ug/L |  | 104 |
 | `ag` | Silver | ug/L |  | 172 |
-| `pfba` | Perfluorobutanoic acid (PFBA) | ng/L |  | 6 |
-| `pfpea` | Perfluoropentanoic acid (PFPeA) | ng/L |  | 6 |
-| `pfhxa` | Perfluorohexanoic acid (PFHxA) | ng/L |  | 6 |
-| `pfhpa` | Perfluoroheptanoic acid (PFHpA) | ng/L |  | 6 |
-| `pfoa` | Perfluorooctanoic acid (PFOA) | ng/L |  | 6 |
-| `pfna` | Perfluorononanoic acid (PFNA) | ng/L |  | 6 |
-| `pfbs` | Perfluorobutane sulfonate (PFBS) | ng/L |  | 6 |
-| `pfhxs` | Perfluorohexane sulfonate (PFHxS) | ng/L |  | 6 |
-| `pfos` | Perfluorooctane sulfonate (PFOS) | ng/L |  | 6 |
+| `tfa` | Trifluoroacetic acid (TFA) | ng/L |  |  |
+| `pfpra` | Perfluoropropanoic acid (PFPrA) | ng/L |  |  |
+| `pfba` | Perfluorobutanoic acid (PFBA) | ng/L |  | 297 |
+| `pfpea` | Perfluoropentanoic acid (PFPeA) | ng/L |  | 303 |
+| `pfhxa` | Perfluorohexanoic acid (PFHxA) | ng/L |  | 316 |
+| `pfhpa` | Perfluoroheptanoic acid (PFHpA) | ng/L |  | 296 |
+| `pfoa` | Perfluorooctanoic acid (PFOA) | ng/L |  | 355 |
+| `pfna` | Perfluorononanoic acid (PFNA) | ng/L |  | 289 |
+| `pfda` | Perfluorodecanoic acid (PFDA) | ng/L |  | 257 |
+| `pfunda` | Perfluoroundecanoic acid (PFUnDA) | ng/L |  | 239 |
+| `pfdoda` | Perfluorododecanoic acid (PFDoDA) | ng/L |  | 238 |
+| `pftrda` | Perfluorotridecanoic acid (PFTrDA) | ng/L |  | 211 |
+| `pfteda` | Perfluorotetradecanoic acid (PFTeDA) | ng/L |  | 190 |
+| `pfhxda` | Perfluorohexadecanoic acid (PFHxDA) | ng/L |  | 107 |
+| `pfoda` | Perfluorooctadecanoic acid (PFODA) | ng/L |  | 107 |
+| `pfprs` | Perfluoropropane sulfonate (PFPrS) | ng/L |  | 36 |
+| `pfbs` | Perfluorobutane sulfonate (PFBS) | ng/L |  | 308 |
+| `pfpes` | Perfluoropentane sulfonate (PFPeS) | ng/L |  | 234 |
+| `pfhxs` | Perfluorohexane sulfonate (PFHxS) | ng/L |  | 290 |
+| `pfhps` | Perfluoroheptane sulfonate (PFHpS) | ng/L |  | 230 |
+| `pfos` | Perfluorooctane sulfonate (PFOS) | ng/L |  | 351 |
+| `pfns` | Perfluorononane sulfonate (PFNS) | ng/L |  | 141 |
+| `pfds` | Perfluorodecane sulfonate (PFDS) | ng/L |  | 217 |
+| `pfechs` | Perfluoroethylcyclohexane sulfonate (PFECHS) | ng/L |  | 36 |
+| `fts42` | 4:2 Fluorotelomer sulfonate (4:2 FTS) | ng/L |  | 222 |
+| `fts62` | 6:2 Fluorotelomer sulfonate (6:2 FTS) | ng/L |  | 260 |
+| `fts82` | 8:2 Fluorotelomer sulfonate (8:2 FTS) | ng/L |  | 230 |
+| `fts102` | 10:2 Fluorotelomer sulfonate (10:2 FTS) | ng/L |  | 47 |
+| `ftca33` | 3:3 Fluorotelomer carboxylic acid (3:3 FTCA) | ng/L |  | 123 |
+| `ftca53` | 5:3 Fluorotelomer carboxylic acid (5:3 FTCA) | ng/L |  | 190 |
+| `ftca73` | 7:3 Fluorotelomer carboxylic acid (7:3 FTCA) | ng/L |  | 167 |
+| `ftca62` | 6:2 Fluorotelomer carboxylic acid (6:2 FTCA) | ng/L |  | 127 |
+| `ftca82` | 8:2 Fluorotelomer carboxylic acid (8:2 FTCA) | ng/L |  | 127 |
+| `ftca102` | 10:2 Fluorotelomer carboxylic acid (10:2 FTCA) | ng/L |  | 127 |
+| `ftuca62` | 6:2 Fluorotelomer unsaturated carboxylic acid (6:2 FTUCA) | ng/L |  | 142 |
+| `ftuca82` | 8:2 Fluorotelomer unsaturated carboxylic acid (8:2 FTUCA) | ng/L |  | 169 |
+| `ftuca102` | 10:2 Fluorotelomer unsaturated carboxylic acid (10:2 FTUCA) | ng/L |  | 157 |
+| `fbsa` | Perfluorobutane sulfonamide (FBSA) | ng/L |  | 11 |
+| `fosa` | Perfluorooctane sulfonamide (FOSA) | ng/L |  | 123 |
+| `fosaa` | Perfluorooctane sulfonamidoacetic acid (FOSAA) | ng/L |  | 116 |
+| `mefosaa` | N-methyl perfluorooctane sulfonamidoacetic acid (MeFOSAA) | ng/L |  | 222 |
+| `etfosaa` | N-ethyl perfluorooctane sulfonamidoacetic acid (EtFOSAA) | ng/L |  | 224 |
+| `mefbsaa` | N-methyl perfluorobutane sulfonamidoacetic acid (MeFBSAA) | ng/L |  | 90 |
+| `mefosa` | N-methyl perfluorooctane sulfonamide (MeFOSA) | ng/L |  | 17 |
+| `etfosa` | N-ethyl perfluorooctane sulfonamide (EtFOSA) | ng/L |  | 17 |
+| `mefose` | N-methyl perfluorooctane sulfonamidoethanol (MeFOSE) | ng/L |  | 39 |
+| `etfose` | N-ethyl perfluorooctane sulfonamidoethanol (EtFOSE) | ng/L |  | 37 |
+| `hfpoda` | Hexafluoropropylene oxide dimer acid (HFPO-DA, GenX) | ng/L |  | 38 |
+| `adona` | 4,8-Dioxa-3H-perfluorononanoic acid (ADONA) | ng/L |  | 6 |
+| `f53b` | 9Cl-PF3ONS (F-53B major component) | ng/L |  | 20 |
+| `dipap62` | 6:2 Fluorotelomer phosphate diester (6:2 diPAP) | ng/L |  | 129 |
+| `pfas6` | Sum of six PFAS (PFOA, PFOS, PFHpA, PFHxS, PFNA, PFDA) | ng/L |  | 11 |
+| `pfas_sum` | Sum of all PFAS measured (the number of compounds differs by study) | ng/L |  | 122 |
 | `phenols` | Phenols | mg/L |  | 276 |
 | `oilgrease` | Hexane-extractable material (oil and grease) | mg/L |  | 32 |
 | `mecoprop` | Mecoprop (MCPP) | ug/L |  |  |
@@ -135,7 +179,16 @@ Codes used in every table, with the unit and basis the values are kept in (`para
 | `tcoli` | Total coliforms | MPN/100 mL |  | 6 |
 <!-- end parameters -->
 
-The federal Canadian records hold several hundred more substances (PFAS, flame retardants, PCBs, chlorinated paraffins, pharmaceuticals). They have no code here and are kept under the name the program uses.
+The federal Canadian records hold several hundred more substances (PFAS, flame retardants, PCBs, chlorinated paraffins, pharmaceuticals). They are kept under the name the program uses; for PFAS the website matches that name to the code above.
+
+## PFAS: what to know first
+
+- **The sum is not one parameter.** `pfas_sum` adds up whatever the laboratory looked for: 6 compounds in one study, 40 in another. The note beside each value says how many. Compare single compounds, not sums.
+- **"Not found" depends on the laboratory.** `ND` and `<` stay as printed. Quebec's limits are 10 to 100 ng/L and the Bulgarian ones 1,000 ng/L, while several American laboratories reach 1 ng/L.
+- **PFOS, PFOA and PFHxS include branched forms where the source gives them.** The note says so when the two were added here.
+- **Compounds without a code were left out.** Lang et al. 2017 measured 70; the ones not in this table are in their data file.
+- **Unnamed landfills can be counted twice.** Several American, English and Quebec studies hide the names, and one landfill may sit in two of them.
+- **Values set from half a limit are not values.** Washington's report prints half the limit for a compound that was not found, so values near the limit were left out.
 
 ## Map positions
 

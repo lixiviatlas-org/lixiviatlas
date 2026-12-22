@@ -43,7 +43,7 @@ KEY = ["ph", "cod", "bod5", "nh3n", "cl", "ec", "alk",   # parameters summarised
        "so4", "na", "k", "ca", "mg", "fe", "mn", "tss", "tds", "toc", "b", "zn", "ni", "cu", "pb", "cr", "cd", "as"]   # and for the compare page
 PRECISION = {"paper", "locality", "area", "withheld"}
 QA = {"unverified", "flagged", "verified"}
-WASTE = {"receiving", "closed", "not stated"}
+WASTE = {"active", "inactive", "not stated"}   # active: waste was still going in when sampled
 
 
 def read(name):
@@ -108,6 +108,8 @@ def check(t):
             errs.append(f"sites: {sid} has a position off the globe ({s['lat']}, {s['lon']})")
         if s.get("coord_precision") not in PRECISION:
             errs.append(f"sites: {sid} coord_precision must be one of {sorted(PRECISION)}")
+        if s["status"] not in WASTE:
+            errs.append(f"sites: {sid} status must be one of {sorted(WASTE)}")
     for s in t["samples"]:
         if s["site_id"] not in site:
             errs.append(f"samples: {s['sample_id']} points to unknown site {s['site_id']}")
@@ -116,8 +118,8 @@ def check(t):
         last, first = s["last_waste_y"], s["age_y"]
         if s["waste_status"] not in WASTE:
             errs.append(f"samples: {s['sample_id']} waste_status must be one of {sorted(WASTE)}")
-        elif s["waste_status"] == "receiving" and last != 0:
-            errs.append(f"samples: {s['sample_id']} was still receiving waste, so last_waste_y must be 0")
+        elif s["waste_status"] == "active" and last != 0:
+            errs.append(f"samples: {s['sample_id']} is from an active landfill, so last_waste_y must be 0")
         elif s["waste_status"] == "not stated" and last is not None:
             errs.append(f"samples: {s['sample_id']} has last_waste_y but its waste_status is not stated")
         elif last is not None and (last < 0 or (first is not None and last > first)):
@@ -154,9 +156,9 @@ def check_columns():
 
 
 def waste_state(samples):
-    """One word for a landfill: receiving, closed, both (its parts differ, or it was sampled before and after closing) or not stated."""
+    """One word for a landfill: active, inactive, mixed (its parts differ, or it was sampled in both states) or not stated."""
     seen = {s["waste_status"] for s in samples} - {"not stated"}
-    return "both" if len(seen) > 1 else seen.pop() if seen else "not stated"
+    return "mixed" if len(seen) > 1 else seen.pop() if seen else "not stated"
 
 
 def site_summaries(t):
@@ -192,7 +194,7 @@ def site_summaries(t):
         raw = [s for s in ss if not s["tier"].startswith("C")] or ss   # tier C is not raw leachate: keep it out of typical values
         ms = [m for s in ss for m in values.get(s["sample_id"], [])]
         ages = [s["age_y"] for s in ss if s["age_y"] is not None]
-        since = [s["last_waste_y"] for s in ss if s["waste_status"] == "closed" and s["last_waste_y"] is not None]
+        since = [s["last_waste_y"] for s in ss if s["waste_status"] == "inactive" and s["last_waste_y"] is not None]
         starts = sorted(s["date_start"] for s in ss if s["date_start"])
         ends = sorted(s["date_end"] for s in ss if s["date_end"])
         key = {}
@@ -206,7 +208,7 @@ def site_summaries(t):
             "waste": site["waste"], "operation": site["operation"], "lat": site["lat"], "lon": site["lon"], "coord": site["coord_precision"],
             "samples": len(ss), "values": len(ms), "flagged": sum(m["qa"] == "flagged" for m in ms),
             "first": starts[0] if starts else "", "last": ends[-1] if ends else "",
-            "state": waste_state(ss),   # and two clocks, in years before sampling: the first waste and, once closed, the last
+            "state": waste_state(ss),   # and two clocks, in years before sampling: the first waste and, once inactive, the last
             "first_waste": {"min": min(ages), "max": max(ages), "gt": any(s["age_qual"] == ">" for s in ss)} if ages else None,
             "last_waste": {"min": min(since), "max": max(since)} if since else None, "sources": list(dict.fromkeys(s["source_id"] for s in ss)), "key": key,
         })
@@ -225,14 +227,13 @@ def regulators(cfg):
             below = r["median"].startswith("<")
             rows.setdefault(r["landfill_id"], {})[r["parameter"]] = [int(r["n"]), int(r["n_below"])] + [number(r[k].lstrip("<"), float) for k in ("min", "p25", "median", "p75", "max")] + ([1] if below else [])
     fills = []
-    state = {"receiving": "receiving", "closed": "closed", "part closed": "both", "not stated": "not stated"}
     for f in read("regulators/landfills.csv"):
         mid = int(f["middle"][:4])   # the two clocks run to the middle sampling day
         d = {"id": f["landfill_id"], "name": f["name"], "program": f["program"], "country": f["country"], "place": f["place"], "waste": f["waste"],
              "opened": number(f["opened"], int), "closed": number(f["closed"], int), "lat": number(f["lat"], float), "lon": number(f["lon"], float),
              "points": int(f["points"]), "days": int(f["sampling_days"]), "results": int(f["results"]), "first": f["first"], "last": f["last"],
-             "state": state[f["waste_status"]], "basis": f["status_basis"] or None, "fy": max(0, mid - int(f["opened"])) if f["opened"] else None,
-             "ly": max(0, mid - int(f["closed"])) if f["closed"] and f["waste_status"] == "closed" else None, "v": rows.get(f["landfill_id"], {})}
+             "state": f["waste_status"], "basis": f["status_basis"] or None, "fy": max(0, mid - int(f["opened"])) if f["opened"] else None,
+             "ly": max(0, mid - int(f["closed"])) if f["closed"] and f["waste_status"] == "inactive" else None, "v": rows.get(f["landfill_id"], {})}
         fills.append({k: v for k, v in d.items() if v is not None})
     programs = {}
     for k, v in PROGRAMS.items():

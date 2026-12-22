@@ -1,5 +1,5 @@
 {
- "version": "0.0.7",
+ "version": "0.0.8",
  "generated": "2026-12-21",
  "counts": {
   "sources": 43,
@@ -601,7 +601,7 @@
    "country": "PL",
    "region": "Lower Silesian Voivodeship",
    "type": "landfill",
-   "status": "closed",
+   "status": "inactive",
    "opened": 1966,
    "closed": 2000,
    "waste": "municipal",
@@ -614,7 +614,7 @@
    "flagged": 0,
    "first": "2018",
    "last": "2019",
-   "state": "closed",
+   "state": "inactive",
    "first_waste": {
     "min": 53,
     "max": 53,
@@ -829,7 +829,7 @@
    "flagged": 2,
    "first": "2018",
    "last": "2019",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 42,
     "max": 42,
@@ -1028,7 +1028,7 @@
    "country": "PL",
    "region": "Lower Silesian Voivodeship",
    "type": "landfill",
-   "status": "closed",
+   "status": "inactive",
    "opened": 2001,
    "closed": 2011,
    "waste": "municipal",
@@ -1041,7 +1041,7 @@
    "flagged": 0,
    "first": "2018",
    "last": "2019",
-   "state": "closed",
+   "state": "inactive",
    "first_waste": {
     "min": 18,
     "max": 18,
@@ -1256,7 +1256,7 @@
    "flagged": 0,
    "first": "2018",
    "last": "2019",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 22,
     "max": 22,
@@ -1468,7 +1468,7 @@
    "flagged": 0,
    "first": "not stated",
    "last": "not stated",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 10,
     "max": 10,
@@ -1826,7 +1826,7 @@
    "flagged": 72,
    "first": "2023-04",
    "last": "2023-06",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 4.83,
     "max": 4.83,
@@ -1984,7 +1984,7 @@
    "flagged": 72,
    "first": "2023-04",
    "last": "2023-06",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 5,
     "max": 5,
@@ -2233,7 +2233,7 @@
    "country": "NG",
    "region": "Rivers State (Port Harcourt)",
    "type": "dumpsite",
-   "status": "closed",
+   "status": "inactive",
    "opened": null,
    "closed": null,
    "waste": "municipal",
@@ -2246,7 +2246,7 @@
    "flagged": 3,
    "first": "",
    "last": "",
-   "state": "closed",
+   "state": "inactive",
    "first_waste": null,
    "last_waste": null,
    "sources": [
@@ -2400,7 +2400,7 @@
    "flagged": 3,
    "first": "",
    "last": "",
-   "state": "receiving",
+   "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [
@@ -2541,7 +2541,7 @@
    "country": "NG",
    "region": "Rivers State (Port Harcourt)",
    "type": "dumpsite",
-   "status": "closed",
+   "status": "inactive",
    "opened": null,
    "closed": null,
    "waste": "municipal",
@@ -2554,7 +2554,7 @@
    "flagged": 2,
    "first": "",
    "last": "",
-   "state": "closed",
+   "state": "inactive",
    "first_waste": null,
    "last_waste": null,
    "sources": [
@@ -2695,7 +2695,7 @@
    "country": "BR",
    "region": "Sao Paulo State",
    "type": "landfill",
-   "status": "closed",
+   "status": "inactive",
    "opened": null,
    "closed": 2006,
    "waste": "municipal",
@@ -2708,7 +2708,7 @@
    "flagged": 25,
    "first": "2006",
    "last": "2006",
-   "state": "closed",
+   "state": "inactive",
    "first_waste": {
     "min": 30,
     "max": 30,
@@ -2878,7 +2878,7 @@
    "flagged": 3,
    "first": "",
    "last": "",
-   "state": "receiving",
+   "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [
@@ -3014,7 +3014,7 @@
    "flagged": 2,
    "first": "2016-03",
    "last": "2018-05",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 6,
     "max": 8,
@@ -3181,7 +3181,7 @@
    "flagged": 0,
    "first": "not stated",
    "last": "not stated",
-   "state": "receiving",
+   "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [
@@ -3282,7 +3282,7 @@
    "flagged": 2,
    "first": "2008-02",
    "last": "2008-05",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 2,
     "max": 2,
@@ -3476,7 +3476,7 @@
    "flagged": 1,
    "first": "2014",
    "last": "2016",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 34,
     "max": 34,
@@ -3571,7 +3571,7 @@
    "flagged": 0,
    "first": "2015",
    "last": "2017",
-   "state": "both",
+   "state": "mixed",
    "first_waste": {
     "min": 8,
     "max": 8,
@@ -3657,7 +3657,7 @@
    "flagged": 0,
    "first": "",
    "last": "",
-   "state": "receiving",
+   "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [
@@ -3735,7 +3735,7 @@
    "country": "MY",
    "region": "Selangor",
    "type": "landfill",
-   "status": "closed",
+   "status": "inactive",
    "opened": 1994,
    "closed": 2010,
    "waste": "municipal",
@@ -3748,7 +3748,7 @@
    "flagged": 0,
    "first": "2017-08",
    "last": "2018-01",
-   "state": "closed",
+   "state": "inactive",
    "first_waste": {
     "min": 23,
     "max": 23,
@@ -3945,7 +3945,7 @@
    "flagged": 0,
    "first": "2020-01",
    "last": "2020-04",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 20,
     "max": 20,
@@ -4031,7 +4031,7 @@
    "flagged": 0,
    "first": "2012-01",
    "last": "2012-03",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 16,
     "max": 16,
@@ -4180,7 +4180,7 @@
    "flagged": 4,
    "first": "not stated",
    "last": "not stated",
-   "state": "receiving",
+   "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [
@@ -4352,7 +4352,7 @@
    "flagged": 0,
    "first": "not stated",
    "last": "not stated",
-   "state": "receiving",
+   "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [
@@ -4552,7 +4552,7 @@
    "flagged": 0,
    "first": "not stated",
    "last": "not stated",
-   "state": "receiving",
+   "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [
@@ -4652,7 +4652,7 @@
    "flagged": 3,
    "first": "not stated",
    "last": "not stated",
-   "state": "receiving",
+   "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [
@@ -4842,7 +4842,7 @@
    "flagged": 1,
    "first": "not stated",
    "last": "not stated",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 35,
     "max": 35,
@@ -4969,7 +4969,7 @@
    "country": "FI",
    "region": "Uusimaa (Espoo)",
    "type": "landfill",
-   "status": "closed",
+   "status": "inactive",
    "opened": 1987,
    "closed": 2014,
    "waste": "municipal",
@@ -4982,7 +4982,7 @@
    "flagged": 1,
    "first": "not stated",
    "last": "not stated",
-   "state": "closed",
+   "state": "inactive",
    "first_waste": null,
    "last_waste": null,
    "sources": [
@@ -5046,7 +5046,7 @@
    "flagged": 0,
    "first": "2021",
    "last": "2021",
-   "state": "receiving",
+   "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [
@@ -5187,7 +5187,7 @@
    "country": "ES",
    "region": "Catalonia (Tarragona)",
    "type": "landfill",
-   "status": "closed",
+   "status": "inactive",
    "opened": 1991,
    "closed": 2018,
    "waste": "municipal",
@@ -5200,7 +5200,7 @@
    "flagged": 0,
    "first": "2014-04",
    "last": "2020-03",
-   "state": "both",
+   "state": "mixed",
    "first_waste": {
     "min": 25,
     "max": 29,
@@ -5280,7 +5280,7 @@
    "flagged": 1,
    "first": "not stated",
    "last": "not stated",
-   "state": "receiving",
+   "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [
@@ -5443,7 +5443,7 @@
    "flagged": 0,
    "first": "not stated",
    "last": "not stated",
-   "state": "receiving",
+   "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [
@@ -5525,7 +5525,7 @@
    "flagged": 0,
    "first": "not stated",
    "last": "not stated",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 21,
     "max": 21,
@@ -5692,7 +5692,7 @@
    "flagged": 2,
    "first": "2006-11",
    "last": "2007-05",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 13,
     "max": 14,
@@ -5904,7 +5904,7 @@
    "flagged": 0,
    "first": "2012-01",
    "last": "2012-07",
-   "state": "receiving",
+   "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [
@@ -5995,7 +5995,7 @@
    "flagged": 3,
    "first": "not stated (April)",
    "last": "not stated (April)",
-   "state": "both",
+   "state": "mixed",
    "first_waste": {
     "min": 4,
     "max": 4,
@@ -6167,7 +6167,7 @@
    "country": "IN",
    "region": "Karnataka (north of Bengaluru)",
    "type": "landfill",
-   "status": "closed",
+   "status": "inactive",
    "opened": 2005,
    "closed": 2012,
    "waste": "municipal",
@@ -6180,7 +6180,7 @@
    "flagged": 2,
    "first": "2012-04",
    "last": "2012-04",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 7,
     "max": 7,
@@ -6383,7 +6383,7 @@
    "flagged": 1,
    "first": "2017-03",
    "last": "2019-12",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 18,
     "max": 20,
@@ -6541,7 +6541,7 @@
    "flagged": 0,
    "first": "2018-03",
    "last": "2018-03",
-   "state": "receiving",
+   "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [
@@ -6686,7 +6686,7 @@
    "flagged": 3,
    "first": "2014",
    "last": "2014",
-   "state": "receiving",
+   "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [
@@ -6768,7 +6768,7 @@
    "flagged": 0,
    "first": "not stated",
    "last": "not stated",
-   "state": "receiving",
+   "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [
@@ -6949,7 +6949,7 @@
    "flagged": 0,
    "first": "not stated",
    "last": "not stated",
-   "state": "receiving",
+   "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [
@@ -7013,7 +7013,7 @@
    "flagged": 3,
    "first": "2017",
    "last": "not stated",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 7,
     "max": 7,
@@ -7114,7 +7114,7 @@
    "country": "BR",
    "region": "Rio de Janeiro State",
    "type": "controlled landfill",
-   "status": "closed",
+   "status": "inactive",
    "opened": 1987,
    "closed": 2014,
    "waste": "municipal",
@@ -7127,7 +7127,7 @@
    "flagged": 0,
    "first": "2017",
    "last": "2019",
-   "state": "closed",
+   "state": "inactive",
    "first_waste": {
     "min": 31,
     "max": 31,
@@ -7243,7 +7243,7 @@
    "flagged": 4,
    "first": "not stated",
    "last": "not stated",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 5,
     "max": 15,
@@ -7365,7 +7365,7 @@
    "flagged": 0,
    "first": "2006",
    "last": "2006",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 8,
     "max": 8,
@@ -7424,7 +7424,7 @@
    "flagged": 0,
    "first": "2006",
    "last": "2006",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 10,
     "max": 10,
@@ -7483,7 +7483,7 @@
    "flagged": 0,
    "first": "2006",
    "last": "2006",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 3,
     "max": 3,
@@ -7542,7 +7542,7 @@
    "flagged": 0,
    "first": "2006",
    "last": "2006",
-   "state": "both",
+   "state": "mixed",
    "first_waste": {
     "min": 7,
     "max": 24,
@@ -7604,7 +7604,7 @@
    "flagged": 0,
    "first": "2017-02",
    "last": "2018-01",
-   "state": "receiving",
+   "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [
@@ -7794,7 +7794,7 @@
    "flagged": 0,
    "first": "not stated",
    "last": "not stated",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 21,
     "max": 21,
@@ -7997,7 +7997,7 @@
    "flagged": 0,
    "first": "not stated",
    "last": "not stated",
-   "state": "receiving",
+   "state": "active",
    "first_waste": {
     "min": 15,
     "max": 15,

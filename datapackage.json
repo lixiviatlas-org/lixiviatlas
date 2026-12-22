@@ -2,7 +2,7 @@
  "profile": "tabular-data-package",
  "name": "lixiviatlas",
  "title": "LixiviATLAS: an open database of landfill leachate quality",
- "version": "0.0.7",
+ "version": "0.0.8",
  "created": "2026-12-21T00:00:00Z",
  "description": "Landfill leachate quality from published studies and from regulators' open records, in long format. Each value is kept as reported beside a standardized value, with its source and its quality-check status.",
  "licenses": [
@@ -148,7 +148,14 @@
      {
       "name": "status",
       "type": "string",
-      "description": "Active, closed or not stated, as the source describes the landfill. What fed each sample is in waste_status, in samples.csv."
+      "description": "Active, inactive or not stated, as the source describes the landfill; one that the source calls closed is inactive. What fed each sample is in waste_status, in samples.csv.",
+      "constraints": {
+       "enum": [
+        "active",
+        "inactive",
+        "not stated"
+       ]
+      }
      },
      {
       "name": "opened",
@@ -301,12 +308,12 @@
      {
       "name": "waste_status",
       "type": "string",
-      "description": "Whether the waste that feeds the sample was still being added to when sampled: receiving, closed or not stated.",
+      "description": "active: waste was still going in when sampled; inactive: no more waste was going in, capped or not; not stated.",
       "constraints": {
        "required": true,
        "enum": [
-        "receiving",
-        "closed",
+        "active",
+        "inactive",
         "not stated"
        ]
       }
@@ -314,7 +321,7 @@
      {
       "name": "last_waste_y",
       "type": "number",
-      "description": "Years from the last waste to sampling: the age of the youngest waste. 0 while the landfill still takes waste; blank when not known.",
+      "description": "Years from the last waste to sampling: the age of the youngest waste. 0 while active; blank when not known.",
       "constraints": {
        "minimum": 0
       }
@@ -741,7 +748,7 @@
      {
       "name": "closed",
       "type": "integer",
-      "description": "Year of the last waste, from the same places. An older part may be dated closed while a newer part still takes waste: see waste_status."
+      "description": "Year of the last waste, from the same places. An older part may carry a last-waste date while a newer part is active: see waste_status."
      },
      {
       "name": "register",
@@ -761,13 +768,13 @@
      {
       "name": "waste_status",
       "type": "string",
-      "description": "receiving: still taking waste when sampled; closed: the last waste came before the sampling; part closed: an older part is dated closed, but the place holds another licence; not stated.",
+      "description": "active: waste was still going in when sampled; inactive: the last waste came before the sampling; mixed: an older part is inactive, but the place holds another licence, so a newer part may be active; not stated.",
       "constraints": {
        "required": true,
        "enum": [
-        "receiving",
-        "closed",
-        "part closed",
+        "active",
+        "inactive",
+        "mixed",
         "not stated"
        ]
       }
@@ -857,9 +864,9 @@
       "constraints": {
        "required": true,
        "enum": [
-        "receiving",
-        "closed",
-        "part closed",
+        "active",
+        "inactive",
+        "mixed",
         "not stated"
        ]
       }

@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.0.8 (2026-12-21)
+
+One pair of words for one question: was waste still going in when the leachate was sampled? Active means yes, inactive means no, capped or not.
+
+Data
+
+- Changed: `waste_status` says `active`, `inactive` or `not stated`, and in the regulators' tables also `mixed`. It used to say receiving, closed and part closed. Only the words changed: no landfill moved from one side to the other.
+- Changed: `status` in `sites.csv` says `inactive` where it said closed. The year columns `opened` and `closed` keep their names.
+
+Website
+
+- Changed: one typeface, IBM Plex Sans, and one scale of sizes on every page. Titles, introductions and counts now match from page to page.
+- Changed: the globe, the explorer, the compare page and the blank template say active and inactive, and the explorer says landfills and papers where it said sites and sources.
+- New: hold the right mouse button and drag to swing around the globe (Shift and drag, or two fingers on a phone, do the same). The Sun lights one side, city lights show on the other, and zooming out shows the Moon and the planets, not to scale. The opening view stays calm, and the reset button brings it back.
+
+Tools
+
+- Renamed: `scripts/compare_open_closed.py` is now `scripts/compare_active_inactive.py`.
+- New: `scripts/make_lights.py` makes the city lights from Natural Earth's list of places.
+- New: the data check refuses any other word for the status of a landfill.
+
 ## 0.0.7 (2026-12-21)
 
 Years since opening is only the age of the oldest waste. This version separates landfills that still took waste when sampled from closed ones, and counts from the last waste as well as the first.

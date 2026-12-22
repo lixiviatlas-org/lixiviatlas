@@ -30,10 +30,10 @@ Standard library only, Python 3.8 or later. The rules, in short:
   * A result reported as zero counts as below the lowest value or limit on file for that landfill.
   * England's sampling records do not say what a landfill took in. Its two landfill registers
     do, with fill dates for many closed sites, so each landfill is matched to them by place.
-  * Was waste still coming in when the leachate was sampled? "receiving" when the place holds a
+  * Was waste still coming in when the leachate was sampled? "active" when the place holds a
     permit under the Landfill Regulations 2002, which every landfill taking waste after 16 July
-    2002 needed; "closed" when the register dates the last waste and no other licence is on file
-    for the place; "part closed" when it dates the last waste of one part and another licence is
+    2002 needed; "inactive" when the register dates the last waste and no other licence is on file
+    for the place; "mixed" when it dates the last waste of one part and another licence is
     on file, so newer waste may still feed the leachate; otherwise "not stated". Nothing is
     guessed from the chemistry.
 """
@@ -352,10 +352,10 @@ def read_england(raw):
             licences = [f["properties"] for r, f in near.get(lid, []) if r == "permitted" and register_match(s, places, [(r, f)])]
             stays = any((a.get("type_desc") or "").startswith("Waste Landfilling") for a in licences)   # section 5.2 permit, issued to landfills that stayed open
             if s.get("closed"):
-                s.update(waste_status="part closed" if licences else "closed",
+                s.update(waste_status="mixed" if licences else "inactive",
                          status_basis="last waste of one part is dated in the register, and another licence is on file for the place" if licences else "last waste is dated in the register, and no other licence is on file for the place")
             elif stays:
-                s.update(waste_status="receiving", status_basis="holds a landfill permit, needed to take waste after 16 July 2002")
+                s.update(waste_status="active", status_basis="holds a landfill permit, needed to take waste after 16 July 2002")
             if new:
                 kind = PERMIT.get((new[2].get("lic_ltype") or "")[:3], "")
                 s.update(permit=new[2].get("lic_epr") or new[2].get("lic_nmbr") or "", permit_type=(new[2].get("type_desc") or "").strip())

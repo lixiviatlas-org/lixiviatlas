@@ -23,4 +23,4 @@ body:
     id: age
     attributes:
       label: How old is the waste?
-      description: The year the first waste went in; whether the landfill still took waste when sampled, or the date of the last waste; which cell or area drains to the sampling point; and whether new waste goes into a new cell or on top of old waste. Leave out what the source does not say.
+      description: The year the first waste went in; whether the landfill was active (still taking waste) when sampled or, if inactive, the date of the last waste; which cell or area drains to the sampling point; and whether new waste goes into a new cell or on top of old waste. Leave out what the source does not say.

@@ -9,7 +9,7 @@ Open an issue with the "Send a study" form and give the DOI or a link. Every can
 Five facts turn a leachate result into something others can compare, and papers often leave them out. If you know them, say so in the form, and please report them in your own papers:
 
 1. The year the first waste went in.
-2. Whether the landfill still took waste on the sampling date and, if not, the date of the last waste.
+2. Whether the landfill was active (still taking waste) or inactive on the sampling date and, if inactive, the date of the last waste.
 3. Which cell or area drains to the sampling point, with its own two dates when they differ.
 4. Whether new waste goes into a new cell or on top of old waste. On top, the old waste treats the fresh leachate on its way down, so the result can look older than it is.
 5. Roughly how much waste goes in each year.

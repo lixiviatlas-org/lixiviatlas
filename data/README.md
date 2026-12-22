@@ -1,7 +1,7 @@
 # The data
 
 <!-- version -->
-Version 0.0.7 (2026-12-21).
+Version 0.0.8 (2026-12-21).
 <!-- end version -->
 Linked CSV tables, UTF-8, comma separated, one header row. `datapackage.json` at the top of the repository describes every column (Frictionless Data Package standard), so tools such as `frictionless validate datapackage.json` can check the files.
 
@@ -32,23 +32,23 @@ The regulators' tables stand on their own. Each result belongs to a landfill in 
 
 ## How old is the leachate? Two clocks
 
-Years since opening is only the age of the oldest waste. A landfill that opened 50 years ago and still takes waste keeps making fresh leachate, or a blend of fresh and old, so one age cannot describe it. The tables keep two clocks and never merge them:
+Years since opening is only the age of the oldest waste. A landfill that opened 50 years ago and is still active keeps making fresh leachate, or a blend of fresh and old, so one age cannot describe it. The tables keep two clocks and never merge them:
 
 - **`age_y`, years since the first waste.** An upper limit on the age of the waste. `age_basis` says how it was worked out.
-- **`last_waste_y`, years since the last waste.** The age of the youngest waste. Leachate weakens as this clock runs: across 101 landfills, [Gibbons et al. 2014](https://doi.org/10.1016/j.wasman.2014.05.016) found every constituent trending down after closing. It is 0 while the landfill still takes waste and blank when the source does not say.
+- **`last_waste_y`, years since the last waste.** The age of the youngest waste. Leachate weakens as this clock runs: across 101 landfills, [Gibbons et al. 2014](https://doi.org/10.1016/j.wasman.2014.05.016) found every constituent trending down after closing. It is 0 while the landfill is active and blank when the source does not say.
 
-`waste_status` says whether the waste feeding the sample was still being added to (`receiving`), had stopped (`closed`) or is `not stated`, and `waste_scope` says whether that describes the whole `landfill` or the `cell` that drains to the sample point. Compare open landfills with open ones, and closed with closed, before drawing a trend against age.
+`waste_status` is one of two words, judged on the day of sampling: `active` means waste was still going in, `inactive` means it no longer was, capped or not. It says `not stated` when the source does not tell. `waste_scope` says whether that describes the whole `landfill` or the `cell` that drains to the sample point. Compare active landfills with active ones, and inactive with inactive, before drawing a trend against age.
 
-Chemistry can hint but not settle it. A BOD5/COD ratio of 0.3 or more suggests fresh waste, but many landfills still taking waste sit well below that (50 of the 65 in this version). One reason is where the new waste goes. In a new cell it adds young leachate to the blend; on top of old waste, its leachate gets treated on the way down. [Stegmann 1983](https://doi.org/10.1177/0734242X8300100125) put fresh waste on top of a lift whose leachate had gone weak, and the leachate at the bottom stayed weak. So the status always comes from dates and records, never from the numbers. `python3 scripts/compare_open_closed.py` prints the comparison.
+Chemistry can hint but not settle it. A BOD5/COD ratio of 0.3 or more suggests fresh waste, but many active landfills sit well below that (50 of the 65 in this version). One reason is where the new waste goes. In a new cell it adds young leachate to the blend; on top of old waste, its leachate gets treated on the way down. [Stegmann 1983](https://doi.org/10.1177/0734242X8300100125) put fresh waste on top of a lift whose leachate had gone weak, and the leachate at the bottom stayed weak. So the status always comes from dates and records, never from the numbers. `python3 scripts/compare_active_inactive.py` prints the comparison.
 
-In the regulators' tables, `waste_status` rests on England's registers or on a page named in `regulators/status.csv`; `status_basis` says which. `part closed` means an older part has a last-waste date while the place holds another licence, so newer waste may still feed the leachate.
+In the regulators' tables, `waste_status` rests on England's registers or on a page named in `regulators/status.csv`; `status_basis` says which. `mixed` means an older part is inactive while the place holds another licence, so newer waste may still feed the leachate.
 
 ## The regulators' records
 
 `scripts/import_regulators.py` makes these tables from three open sources:
 
 - **British Columbia.** The Environmental Monitoring System (EMS), run by the Ministry of Environment and Parks. The files used stop on 26 February 2026, when the province moved to a new system.
-- **England.** The Environment Agency's Water Quality Archive, samples coded as leachate. What a landfill took in when it started and whether it was still open come from the agency's registers of closed and permitted landfills.
+- **England.** The Environment Agency's Water Quality Archive, samples coded as leachate. What a landfill took in when it started and whether it was active come from the agency's registers of closed and permitted landfills.
 - **Canada.** Environment and Climate Change Canada's wastewater monitoring under the Chemicals Management Plan, which also samples landfill leachate. The landfills carry a code, not a name, because they take part on that condition. Please do not try to work out which they are.
 
 What to know before using them:

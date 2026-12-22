@@ -3,7 +3,8 @@
    by scripts/build_site_data.py)
    and assets/vendor/countries-110m.json (Natural Earth country outlines). Once people zoom in it also
    loads assets/vendor/countries-50m.json (finer outlines) and assets/tiles/ (sharper Earth images,
-   cut by scripts/make_tiles.py). */
+   cut by scripts/make_tiles.py), and once they swing round to the night side, assets/vendor/places-10m.json
+   (city lights). The sky, the Sun and the planets are drawn by space.js, which has to load first. */
 {
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
@@ -18,16 +19,17 @@ const inPreview = !!window.claude;   // claude.ai previews block downloads, so o
 // as an ordinal scale against both land colours (lightest-on-land contrast above 2:1).
 const RAMP = ['#d9822a', '#f7b34b', '#ffe7a3'];
 const G = {ocean: '#103459', land: '#2a4561', landData: '#36597d', border: 'rgba(255,255,255,.17)', grat: 'rgba(255,255,255,.07)', rim: 'rgba(150,200,255,.5)', none: '#c9d6e3', edge: '#071526'};
-// Was fresh waste still going in when the leachate was sampled? Years since opening cannot say, so the map leads with this.
-const STATE = {receiving: [RAMP[2], 'Still taking waste'], both: [RAMP[1], 'Part closed, or sampled before and after closing'], closed: [RAMP[0], 'Closed']};
+// Active means waste was still going in when the leachate was sampled. Years since opening cannot say that, so the map leads with it.
+const STATE = {active: [RAMP[2], 'Active'], mixed: [RAMP[1], 'Mixed'], inactive: [RAMP[0], 'Inactive']};
+const STATUS = {active: 'Active when sampled', mixed: 'Mixed: active and inactive parts or dates', inactive: 'Inactive when sampled'};
 const P = {ph: ['pH', '', true], cod: ['COD', 'mg/L as O₂'], bod5: ['BOD5', 'mg/L as O₂'], nh3n: ['Ammonia nitrogen', 'mg/L as N'], cl: ['Chloride', 'mg/L'], ec: ['Conductivity', 'µS/cm'], alk: ['Total alkalinity', 'mg/L as CaCO₃']};
-const BY = [['state', 'Still taking waste?'], ['cod', 'COD'], ['bod5', 'BOD5'], ['nh3n', 'Ammonia nitrogen'], ['cl', 'Chloride'], ['ph', 'pH']];
+const BY = [['state', 'Active or inactive'], ['cod', 'COD'], ['bod5', 'BOD5'], ['nh3n', 'Ammonia nitrogen'], ['cl', 'Chloride'], ['ph', 'pH']];
 const CONTINENTS = ['Africa', 'Asia', 'Europe', 'North America', 'Oceania', 'South America'];
 // Regulator landfills list every parameter they have in the panel; papers list the headline ones in P
 const RP = {ph: 'pH', cod: 'COD', bod5: 'BOD5', toc: 'TOC', nh3n: 'Ammonia nitrogen', tkn: 'TKN', noxn: 'Nitrate plus nitrite', cl: 'Chloride', so4: 'Sulfate', alk: 'Alkalinity', ec: 'Conductivity', tds: 'TDS', tss: 'TSS', na: 'Sodium', k: 'Potassium', ca: 'Calcium', mg: 'Magnesium', fe: 'Iron', mn: 'Manganese', b: 'Boron', as: 'Arsenic', cd: 'Cadmium', cr: 'Chromium', cu: 'Copper', hg: 'Mercury', ni: 'Nickel', pb: 'Lead', zn: 'Zinc', mecoprop: 'Mecoprop'};
 const PREC = {withheld: 'withheld by the source', paper: 'from the paper', locality: 'approximate (town or city)', area: 'approximate (district or region)'};
 const TABLES = [['sources', 'Papers and reports, with DOI and citation'], ['sites', 'Landfills and dumpsites, with ISO codes and map positions'], ['samples', 'Sampling events, dates, and years since the first and last waste'], ['measurements', 'Every reported value, as printed and standardized'], ['parameters', 'Every parameter, with the one unit it is kept in'], ['screening_log', 'Every paper screened, with the decision and the reason']];
-const RTABLES = [['regulators/landfills.csv', 'Regulator landfills, with waste, dates and position', () => RG.length.toLocaleString('en-US')], ['regulators/status.csv', 'Opening and closing dates looked up by hand'], ['regulators/summary.csv', 'Percentiles for each landfill and parameter'], ['regulators/points.csv', 'Every sampling point looked at, kept or not, and why', () => REG.points.seen.toLocaleString('en-US')], ['regulators/results_british_columbia.csv.gz', 'Every BC result used', () => REG.programs.BC.results.toLocaleString('en-US')], ['regulators/results_england.csv.gz', 'Every English result used', () => REG.programs.EA.results.toLocaleString('en-US')], ['regulators/results_canada_federal.csv.gz', 'Every federal Canadian result used', () => REG.programs.ECCC.results.toLocaleString('en-US')]];
+const RTABLES = [['regulators/landfills.csv', 'Regulator landfills, with waste, dates and position', () => RG.length.toLocaleString('en-US')], ['regulators/status.csv', 'First and last waste, and status, looked up by hand'], ['regulators/summary.csv', 'Percentiles for each landfill and parameter'], ['regulators/points.csv', 'Every sampling point looked at, kept or not, and why', () => REG.points.seen.toLocaleString('en-US')], ['regulators/results_british_columbia.csv.gz', 'Every BC result used', () => REG.programs.BC.results.toLocaleString('en-US')], ['regulators/results_england.csv.gz', 'Every English result used', () => REG.programs.EA.results.toLocaleString('en-US')], ['regulators/results_canada_federal.csv.gz', 'Every federal Canadian result used', () => REG.programs.ECCC.results.toLocaleString('en-US')]];
 const HOME = [-35, -12, 0];
 // The globe's look: NASA Blue Marble Next Generation (public domain, resized copies in assets/img), a touch
 // darker than the original so the dots stand out. The second one is hidden: see the drop in start().
@@ -39,24 +41,24 @@ const VS = `#version 300 es
 in vec2 p;
 void main() { gl_Position = vec4(p, 0.0, 1.0); }`;
 // Each pixel of the disc runs d3's orthographic and rotation inverses, so the image lines up with the
-// outlines and dots drawn by d3 on the canvas above it.
+// outlines and dots drawn by d3 on the canvas above it. `away` is 0 in the opening view, where the light is
+// kept even by a lamp that follows the camera, so every landfill reads well, and 1 once the camera has swung round or
+// moved out: then the Sun is the only light, and night is night.
 const FS = `#version 300 es
 precision highp float;
 uniform sampler2D tex, det;
-uniform vec2 ctr;
+uniform vec2 ctr, frame;
+uniform vec3 sun, halo;
 uniform vec4 box;
-uniform float rad, hgt, lam, phi, gain, useDet, tint;
+uniform mat3 turn;
+uniform float rad, gain, useDet, tint, away, soft;
 out vec4 o;
 const float PI = 3.141592653589793;
 void main() {
-  vec2 s = (vec2(gl_FragCoord.x, hgt - gl_FragCoord.y) - ctr) / rad;
-  s.y = -s.y;
-  float r2 = dot(s, s);
-  float z = sqrt(max(0.0, 1.0 - r2));
-  float l1 = atan(s.x, z), p1 = asin(clamp(s.y, -1.0, 1.0)), cp = cos(p1);
-  float x = cos(l1) * cp, y = sin(l1) * cp, zz = sin(p1), cd = cos(phi), sd = sin(phi);
-  float lon = atan(y, x * cd + zz * sd) - lam;
-  float lat = asin(clamp(zz * cd - x * sd, -1.0, 1.0));
+  vec2 s = (gl_FragCoord.xy - ctr) / rad;
+  float r = length(s);
+  vec3 n = vec3(r > 1.0 ? s / r : s, sqrt(max(0.0, 1.0 - r * r))), e = n * turn;
+  float lon = atan(e.y, e.x), lat = asin(clamp(e.z, -1.0, 1.0));
   float u = fract((lon + PI) / (2.0 * PI)), v = (0.5 * PI - lat) / PI, u2 = fract(u + 0.5);
   vec2 gx = vec2(dFdx(u), dFdx(v)), gy = vec2(dFdy(u), dFdy(v));
   vec2 gx2 = vec2(dFdx(u2), dFdx(v)), gy2 = vec2(dFdy(u2), dFdy(v));
@@ -70,30 +72,64 @@ void main() {
   float lu = dot(c, vec3(0.299, 0.587, 0.114)), water = smoothstep(0.04, 0.18, c.b - c.r);
   vec3 duo = mix(vec3(0.02, 0.016, 0.01), vec3(0.97, 0.68, 0.28), smoothstep(0.0, 0.78, pow(lu, 0.75))) * (1.0 - 0.86 * water);
   c = mix(c, duo, tint);
-  float d = dot(vec3(s, z), normalize(vec3(-0.45, 0.55, 0.7)));
-  c *= gain * mix(0.5, 1.05, smoothstep(-0.3, 0.9, d));
-  float a = 1.0 - smoothstep(1.0 - 1.5 / rad, 1.0, sqrt(r2));
-  o = vec4(c * a, a);
+  float lamp = dot(n, normalize(vec3(-0.45, 0.55, 0.7))), d = dot(n, sun), side = min(1.0, mix(1.0, 1.35 * smoothstep(-0.45, 0.5, d), away));
+  c *= gain * mix(mix(0.5, 1.05, smoothstep(-0.3, 0.9, lamp)), mix(0.13, 1.1, smoothstep(-0.14, 0.6, d)), away);
+  c *= mix(vec3(1.0), vec3(0.7, 0.85, 1.3), away * (1.0 - tint) * smoothstep(0.15, -0.2, d));
+  c += vec3(1.0, 0.85, 0.62) * pow(max(0.0, reflect(-sun, n).z), 50.0) * water * away * 0.45;   // the Sun glints on the sea
+  c = mix(c, halo, 0.32 * clamp((r - 0.8) / 0.2, 0.0, 1.0) * side);   // the hazy limb of the atmosphere, and its glow outside
+  float glow = 0.42 * clamp((1.17 - r) / 0.22, 0.0, 1.0) * side, a = 1.0 - smoothstep(1.0 - 1.5 / rad, 1.0, r);
+  vec2 m = min(gl_FragCoord.xy, frame - gl_FragCoord.xy);
+  o = mix(vec4(halo, 1.0) * glow, vec4(c, 1.0), a) * (soft > 0.0 ? smoothstep(0.0, soft, min(m.x, m.y)) : 1.0);
+}`;
+// City lights, one point for each place, only where it is night
+const LV = `#version 300 es
+in vec3 p;
+uniform mat3 turn;
+uniform vec3 sun;
+uniform vec2 ctr, frame;
+uniform float rad, size;
+out float glow;
+void main() {
+  float lon = radians(p.x / 100.0), lat = radians(p.y / 100.0), m = clamp((p.z - 30.0) / 45.0, 0.0, 1.0);
+  vec3 v = turn * vec3(cos(lat) * cos(lon), cos(lat) * sin(lon), sin(lat));
+  glow = smoothstep(0.08, -0.2, dot(v, sun)) * smoothstep(0.0, 0.2, v.z) * (0.25 + 0.75 * m);
+  gl_Position = vec4((ctr + v.xy * rad) / frame * 2.0 - 1.0, 0.0, 1.0);
+  gl_PointSize = size * (1.8 + 7.0 * m * m);
+}`;
+const LF = `#version 300 es
+precision highp float;
+in float glow;
+uniform vec2 frame;
+uniform float soft, show;
+out vec4 o;
+void main() {
+  vec2 m = min(gl_FragCoord.xy, frame - gl_FragCoord.xy), q = gl_PointCoord * 2.0 - 1.0;
+  o = vec4(vec3(1.0, 0.76, 0.42) * exp(-dot(q, q) * 4.0) * glow * show * (soft > 0.0 ? smoothstep(0.0, soft, min(m.x, m.y)) : 1.0), 0.0);
 }`;
 
 let D = null, REG = null, CFG = {}, S = [], RG = [], BYID = {}, showS = true, showR = true, CTY = {}, land = null, dataLand = null, borders = null, proj = null, grat = null;
 let bcv = document.createElement('canvas'), bctx = bcv.getContext('2d'), bpath = null, fine = null, fineAsk = false;
 let W = 1, H = 1, R0 = 100, dpr = 1, zoom = 1, rot = HOME.slice();
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-let look = 'marble', gl = null, glProg = null, glTex = null, texKey = '', U = {};
+// The sky stays put and the camera moves. Q turns the sky into the view and V turns the Earth into the view. A plain
+// drag turns only the Earth; holding the right button turns both, so the camera seems to swing around. `earth` is
+// where the Earth stands on the stage, `far` is how far the camera is from it and `want` is the zoom it glides to.
+const ONE = [[1, 0, 0], [0, 1, 0], [0, 0, 1]], RAD = Math.PI / 180;
+let Q = ONE, V = ONE, far = Space.D1, want = 0, earth = {x: 0, y: 0, r: 100};
+let look = 'marble', gl = null, glTex = null, texKey = '', PE = null, PL = null, lights = null;
 let detTex = null, det = null, detBusy = false, detTimer = 0, maxTex = 4096, maxZ = 8;
 const TS = {}, tiles = new Map();
 const loading = {};
-let spin = !reduce, sel = null, hov = null, by = 'state', dom = null, fly = null, vel = null, drag = false, lastInput = 0, dirty = true, onScreen = true, screen = [];
-const cv = $('#globe'), ctx = cv.getContext('2d'), gcv = $('#globegl'), scv = $('#stars'), sctx = scv.getContext('2d');
-const clampLat = v => Math.max(-75, Math.min(75, v));
+let spin = !reduce, sel = null, hov = null, by = 'state', dom = null, fly = null, vel = null, drag = false, swing = false, lastInput = 0, dirty = true, onScreen = true, screen = [];
+const cv = $('#globe'), ctx = cv.getContext('2d'), gcv = $('#globegl'), scv = $('#stars'), sctx = scv.getContext('2d'), kv = $('#sky');
+const clampLat = (v, m = 75) => Math.max(-m, Math.min(m, v));
 const input = () => { lastInput = performance.now(); };
 const all = () => S.concat(RG);
 const drawn = () => (showR ? RG : []).concat(showS ? S : []).filter(s => s.lat != null);   // regulators first, so papers sit on top
 const byId = id => BYID[String(id).toUpperCase()];
 const yearsTxt = x => (x.min === x.max ? (x.gt ? 'over ' : '') + (x.max < 1 ? 'less than 1' : x.min) : `${x.min < 1 ? 'under 1' : x.min} to ${x.max}`) + (x.max <= 1 ? ' year' : ' years');
 const firstTxt = s => s.first_waste ? yearsTxt(s.first_waste) + ' before sampling' : 'not reported';
-const lastTxt = s => s.state === 'receiving' ? 'still coming in when sampled' : s.state === 'both' ? (s.last_waste ? yearsTxt(s.last_waste) + ' before the closed samples; still coming in for the others' : 'some samples come from closed parts, others from parts still taking waste') : s.state === 'closed' ? (s.last_waste ? yearsTxt(s.last_waste) + ' before sampling' : 'before sampling, date not reported') : 'not stated';
+const lastTxt = s => s.state === 'active' ? 'still coming in when sampled' : s.state === 'mixed' ? (s.last_waste ? yearsTxt(s.last_waste) + ' before the inactive samples; still coming in for the others' : 'still coming in for some samples, not for others') : s.state === 'inactive' ? (s.last_waste ? yearsTxt(s.last_waste) + ' before sampling' : 'before sampling, date not reported') : 'not stated';
 
 // ---------- colour ----------
 const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
@@ -124,7 +160,7 @@ function legend() {
  if (by === 'state') {
   const used = new Set(set.map(s => STATE[s.state] ? s.state : 'none'));
   L.innerHTML = Object.entries(STATE).filter(([k]) => used.has(k)).map(([, [c, t]]) => `<span><i class="sw" style="background:${c}"></i>${esc(t)}</span>`).join('')
-   + (used.has('none') ? '<span><i class="sw none"></i>Not stated</span>' : '');
+   + (used.has('none') ? '<span><i class="sw none"></i>Not stated</span>' : '') + '<span class="note">Status when sampled. Active: still taking waste.</span>';
   return;
  }
  const [lab, unit, lin] = P[by], lo = dom.log ? 10 ** dom.lo : dom.lo, hi = dom.log ? 10 ** dom.hi : dom.hi, missing = set.filter(s => !s.key[by] || s.key[by].flagged_only).length;
@@ -133,8 +169,45 @@ function legend() {
   + (missing ? `<span><i class="sw none"></i>Not reported, or only flagged values (${missing})</span>` : '');
 }
 
+// ---------- the camera ----------
+const turned = ([l, p]) => {   // d3's rotation as a matrix; its rows point right, up and towards the reader
+ const a = Math.sin(l * RAD), b = Math.cos(l * RAD), c = Math.sin(p * RAD), d = Math.cos(p * RAD);
+ return [[a, b, 0], [b * c, -a * c, d], [b * d, -a * d, -c]];
+};
+function aim() {   // work out what stands where, before anything is drawn
+ far = Space.D1 / Math.min(1, zoom);
+ V = turned(rot); Space.camera(Q, far, R0 * Space.D1);
+ const e = Space.place([0, 0, 0], 1);   // up close the Earth holds the middle; far out the Sun drifts there instead
+ earth = far < 60 ? {x: W / 2, y: H / 2, r: R0 * zoom} : {x: W / 2 + e.x, y: H / 2 + e.y, r: e.r};
+ earth.cut = earth.r * 1.17 > Math.min(W, H) / 2;   // does it run past the frame?
+ earth.ink = Space.smooth(.25, .5, earth.r / R0);   // outlines and dots fade as it gets small
+ night = !skyOn ? 0 : Math.max(Space.smooth(.3, 1.1, Math.acos(clampLat((Q[0][0] + Q[1][1] + Q[2][2] - 1) / 2, 1))), Space.smooth(4.4, 8, far));
+ const out = zoom < .6, hint = out ? 'Not to scale' : HINT;
+ if ($('#ghint').textContent !== hint) { $('#ghint').textContent = hint; $('#ghint').classList.toggle('out', out); }
+}
+function orbit(dx, dy) {   // swing the camera by some degrees: the sky turns together with the Earth, north stays up
+ const was = turned(rot);
+ rot[0] += dx; rot[1] = clampLat(rot[1] - dy, 88);
+ if (skyOn) Q = Space.tidy(Space.mul(Space.mul(turned(rot), Space.tr(was)), Q));
+}
+function drawSky() {
+ const a = $('.atlas').getBoundingClientRect(), g = cv.getBoundingClientRect(), wide = innerWidth >= 900, L = LOOKS[look];
+ const w = a.width, x = g.left - a.left, y = g.top - a.top, h = Math.ceil(wide ? a.height : Math.min(a.height, y + H + 90)), px = Math.min(skyPx, window.devicePixelRatio || 1);
+ const key = [w, h, x, y, px, look, glow.toFixed(3), far, Space.now(), R0].join();
+ if (key === skyKey && Q === skyQ && !skyAgain) return;
+ skyKey = key; skyQ = Q;
+ if (kv.style.height !== h + 'px') kv.style.height = h + 'px';
+ const keep = ['.intro', '.panel', '.gbar'].map(s => $(s).getBoundingClientRect()).filter(q => q.width).map(q => [q.left - a.left - 10, q.top - a.top - 10, q.right - a.left + 10, q.bottom - a.top + 10]);
+ const r = Space.sky(kv, {w, h, px, keep, glow, tint: L.tint || 0, band: L.rgb.split(',').map(v => v / 255), cx: x + W / 2, cy: y + H / 2, win: wide ? [x, -99, w + 99, h + 99] : [-99, y, w + 99, y + H]});
+ skyAgain = r === 'wait';
+ if (r === null) { skyOn = false; kv.hidden = true; Q = ONE; zoom = Math.max(1, zoom); stars(); dirty = true; }
+ else if (r !== 'wait') kv.classList.add('on');
+}
+
 // ---------- looks: stars, imagery ----------
-function stars() {
+let skyOn = false, skyKey = '', skyQ = null, skyAgain = false, skyPx = 1.5, pace = .016, glow = 0, night = 0;
+const HINT = $('#ghint').textContent;
+function stars() {   // the still backdrop: gold lines for the hidden look, and plain stars where space.js cannot draw
  const L = LOOKS[look], box = $('.atlas').getBoundingClientRect(), w = Math.ceil(box.width), h = Math.ceil(box.height), d = Math.min(2, window.devicePixelRatio || 1);
  scv.width = Math.max(1, w * d); scv.height = Math.max(1, h * d);
  sctx.setTransform(d, 0, 0, d, 0, 0); sctx.clearRect(0, 0, w, h);
@@ -146,7 +219,7 @@ function stars() {
   sctx.stroke();
   return;
  }
- if (!L.stars) return;
+ if (!L.stars || skyOn) return;
  let seed = 1234567;
  const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
  const band = sctx.createLinearGradient(0, h, w, 0);   // a faint Milky Way across the corner
@@ -165,16 +238,19 @@ function stars() {
 function glInit() {
  gl = gcv.getContext('webgl2', {alpha: true, premultipliedAlpha: true, antialias: false, depth: false});
  if (!gl) return;
- const sh = (type, src) => { const o = gl.createShader(type); gl.shaderSource(o, src); gl.compileShader(o); if (!gl.getShaderParameter(o, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(o)); return o; };
- glProg = gl.createProgram();
- gl.attachShader(glProg, sh(gl.VERTEX_SHADER, VS)); gl.attachShader(glProg, sh(gl.FRAGMENT_SHADER, FS)); gl.linkProgram(glProg);
- if (!gl.getProgramParameter(glProg, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(glProg));
- gl.useProgram(glProg);
- const buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+ const make = (vs, fs) => {
+  const q = gl.createProgram(), u = {};
+  for (const [type, src] of [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]]) { const o = gl.createShader(type); gl.shaderSource(o, src); gl.compileShader(o); if (!gl.getShaderParameter(o, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(o)); gl.attachShader(q, o); }
+  gl.linkProgram(q);
+  if (!gl.getProgramParameter(q, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(q));
+  for (let i = gl.getProgramParameter(q, gl.ACTIVE_UNIFORMS) - 1; i >= 0; i--) { const n = gl.getActiveUniform(q, i).name; u[n] = gl.getUniformLocation(q, n); }
+  return {q, u};
+ };
+ PE = make(VS, FS); PL = make(LV, LF);
+ gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
- const at = gl.getAttribLocation(glProg, 'p'); gl.enableVertexAttribArray(at); gl.vertexAttribPointer(at, 2, gl.FLOAT, false, 0, 0);
- for (const k of ['ctr', 'rad', 'hgt', 'lam', 'phi', 'gain', 'box', 'useDet', 'tint']) U[k] = gl.getUniformLocation(glProg, k);
- gl.uniform1i(gl.getUniformLocation(glProg, 'tex'), 0); gl.uniform1i(gl.getUniformLocation(glProg, 'det'), 1);
+ const at = gl.getAttribLocation(PE.q, 'p'); gl.enableVertexAttribArray(at); gl.vertexAttribPointer(at, 2, gl.FLOAT, false, 0, 0);
+ gl.useProgram(PE.q); gl.uniform1i(PE.u.tex, 0); gl.uniform1i(PE.u.det, 1);
  maxTex = gl.getParameter(gl.MAX_TEXTURE_SIZE) || 4096;
  gl.activeTexture(gl.TEXTURE1); detTex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, detTex);
  for (const [k, v] of [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR]]) gl.texParameteri(gl.TEXTURE_2D, k, v);
@@ -285,23 +361,40 @@ async function buildDetail() {
  } catch (e) { /* the globe image stands in */ }
  finally { detBusy = false; }
 }
+function loadLights() {   // fetched the first time the night side comes into view
+ lights = {n: 0};
+ getJSON('assets/vendor/places-10m.json').then(j => {
+  const v = gl.createVertexArray(), at = gl.getAttribLocation(PL.q, 'p');
+  gl.bindVertexArray(v); gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Int16Array(j.places), gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(at); gl.vertexAttribPointer(at, 3, gl.SHORT, false, 0, 0); gl.bindVertexArray(null);
+  lights = {n: j.places.length / 3, v}; dirty = true;
+ }).catch(() => { /* the night side stays dark */ });
+}
 function drawGL() {
- const w = gcv.width, h = gcv.height, k = w / W;
+ const w = gcv.width, h = gcv.height, k = w / W, L = LOOKS[look], sun = Space.light(), turn = [0, 1, 2].flatMap(j => V.map(r => r[j]));
  gl.viewport(0, 0, w, h); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
- gl.useProgram(glProg); gl.bindTexture(gl.TEXTURE_2D, glTex);
- gl.uniform2f(U.ctr, w / 2, h / 2); gl.uniform1f(U.rad, R0 * zoom * k); gl.uniform1f(U.hgt, h);
- gl.uniform1f(U.lam, rot[0] * Math.PI / 180); gl.uniform1f(U.phi, rot[1] * Math.PI / 180); gl.uniform1f(U.gain, LOOKS[look].gain || 1);
- const on = det && det.img === LOOKS[look].img, R = Math.PI / 180;
- gl.uniform1f(U.useDet, on ? 1 : 0); gl.uniform1f(U.tint, LOOKS[look].tint || 0);
- gl.uniform4f(U.box, on ? det.lon0 * R : 0, on ? det.lat0 * R : 0, on ? (det.lon1 - det.lon0) * R : 1, on ? (det.lat1 - det.lat0) * R : 1);
+ const set = ({q, u}) => {
+  gl.useProgram(q); gl.uniform2f(u.ctr, earth.x * k, h - earth.y * k); gl.uniform2f(u.frame, w, h); gl.uniform1f(u.rad, earth.r * k);
+  gl.uniformMatrix3fv(u.turn, false, turn); gl.uniform3fv(u.sun, sun); gl.uniform1f(u.soft, earth.cut ? 26 * k : 0);
+ };
+ const u = PE.u, on = det && det.img === L.img;
+ set(PE); gl.bindTexture(gl.TEXTURE_2D, glTex);
+ gl.uniform1f(u.gain, L.gain || 1); gl.uniform1f(u.tint, L.tint || 0); gl.uniform1f(u.away, night); gl.uniform3fv(u.halo, L.halo.split(',').map(v => v / 255));
+ gl.uniform1f(u.useDet, on ? 1 : 0); gl.uniform4f(u.box, on ? det.lon0 * RAD : 0, on ? det.lat0 * RAD : 0, on ? (det.lon1 - det.lon0) * RAD : 1, on ? (det.lat1 - det.lat0) * RAD : 1);
  gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+ if (night > .02 && !lights) loadLights();
+ if (night > .02 && lights.n) {
+  set(PL); gl.uniform1f(PL.u.show, night * Math.min(1, .2 + earth.r / R0)); gl.uniform1f(PL.u.size, k * Math.max(.3, Math.min(2.6, (earth.r / R0) ** .5)));
+  gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE); gl.bindVertexArray(lights.v); gl.drawArrays(gl.POINTS, 0, lights.n); gl.bindVertexArray(null); gl.disable(gl.BLEND);
+ }
+ if (skyOn && !Space.infront(gl, {w: W, h: H, cx: W / 2, cy: H / 2, px: k, win: [60, 60, W - 60, H - 60], tint: L.tint || 0})) soon = true;
 }
 function setLook(k) {
  look = k;
  const L = LOOKS[k], a = $('.atlas');
  a.style.setProperty('--band', L.band); a.style.setProperty('--glass', L.glass); a.dataset.look = k;
  $('#augx').hidden = k !== 'augmented';
- stars();
+ stars(); skyKey = '';
  det = null;
  if (L.img && gl) { if (!texKey.startsWith(L.img + '-')) texKey = ''; loadTex(L.img, '2k').then(sharpen); tileset(L.img).then(ts => { if (LOOKS[look].img === L.img) zoomLimit(ts); }); }
  else maxZ = 8;
@@ -354,24 +447,24 @@ function dot({x, y, s}) {
  else { ctx.fillStyle = 'rgba(7,21,38,.6)'; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = G.none; ctx.stroke(); }
 }
 function base(L, img, quick) {   // everything under the dots, redrawn only when the view changes
- const b = bctx, P = bpath, r = R0 * zoom, cx = W / 2, cy = H / 2;
+ const b = bctx, P = bpath, {x: cx, y: cy, r, ink} = earth;
  if (zoom >= 2.5 && !fineAsk) loadFine();
  // finer outlines once zoomed in; the flat look fills whole continents, so it keeps the coarse ones while moving
  const O = fine && zoom >= 2.5 && (img || !quick) ? fine : {land, dataLand, borders}, vb = O === fine ? viewBox() : null;
  b.setTransform(dpr, 0, 0, dpr, 0, 0); b.clearRect(0, 0, W, H);
  if (img) drawGL();
  if (gcv.hidden === img) gcv.hidden = !img;
- const halo = b.createRadialGradient(cx, cy, r * .95, cx, cy, r * 1.17);
- halo.addColorStop(0, `rgba(${L.halo},.42)`); halo.addColorStop(1, `rgba(${L.halo},0)`);
- b.fillStyle = halo; b.beginPath(); b.arc(cx, cy, r * 1.17, 0, 2 * Math.PI); b.arc(cx, cy, r, 0, 2 * Math.PI); b.fill('evenodd');
- if (img) {
-  if (L.grat) { b.beginPath(); P(grat); b.strokeStyle = L.grat; b.lineWidth = .8; b.stroke(); }
-  b.beginPath(); trace(P, O.borders, vb); b.strokeStyle = L.borders; b.lineWidth = .6; b.stroke();
-  b.beginPath(); trace(P, O.dataLand, vb); b.strokeStyle = L.dataLine; b.lineWidth = 1.2; b.stroke();
-  const air = b.createRadialGradient(cx, cy, r * .8, cx, cy, r);   // the hazy limb of the atmosphere
-  air.addColorStop(0, `rgba(${L.halo},0)`); air.addColorStop(1, `rgba(${L.halo},.32)`);
-  b.beginPath(); P({type: 'Sphere'}); b.fillStyle = air; b.fill();
+ if (img) {   // the image, its light and its haze come from drawGL
+  b.globalAlpha = ink;
+  if (ink) {
+   if (L.grat) { b.beginPath(); P(grat); b.strokeStyle = L.grat; b.lineWidth = .8; b.stroke(); }
+   b.beginPath(); trace(P, O.borders, vb); b.strokeStyle = L.borders; b.lineWidth = .6; b.stroke();
+   b.beginPath(); trace(P, O.dataLand, vb); b.strokeStyle = L.dataLine; b.lineWidth = 1.2; b.stroke();
+  }
  } else {
+  const halo = b.createRadialGradient(cx, cy, r * .95, cx, cy, r * 1.17);
+  halo.addColorStop(0, `rgba(${L.halo},.42)`); halo.addColorStop(1, `rgba(${L.halo},0)`);
+  b.fillStyle = halo; b.beginPath(); b.arc(cx, cy, r * 1.17, 0, 2 * Math.PI); b.arc(cx, cy, r, 0, 2 * Math.PI); b.fill('evenodd');
   b.beginPath(); P({type: 'Sphere'}); b.fillStyle = G.ocean; b.fill();
   b.beginPath(); P(grat); b.strokeStyle = G.grat; b.lineWidth = 1; b.stroke();
   b.beginPath(); trace(P, O.land, vb); b.fillStyle = G.land; b.fill();
@@ -381,31 +474,49 @@ function base(L, img, quick) {   // everything under the dots, redrawn only when
   shade.addColorStop(0, 'rgba(255,255,255,.10)'); shade.addColorStop(.55, 'rgba(255,255,255,0)'); shade.addColorStop(1, 'rgba(0,4,16,.38)');
   b.beginPath(); P({type: 'Sphere'}); b.fillStyle = shade; b.fill();
  }
- b.beginPath(); P({type: 'Sphere'}); b.strokeStyle = L.rim || G.rim; b.lineWidth = 1.2; b.stroke();
- if (r * 1.17 > Math.min(W, H) / 2) {   // zoomed past the frame: soften the edges into the band
+ b.globalAlpha = 1 - .75 * night;
+ b.beginPath(); b.arc(cx, cy, r, 0, 2 * Math.PI); b.strokeStyle = L.rim || G.rim; b.lineWidth = 1.2; b.stroke();
+ b.globalAlpha = 1;
+ if (earth.cut) {   // it runs past the frame: let the edges melt into the sky
   const e = 26;
+  b.globalCompositeOperation = 'destination-out';
   for (const [x0, y0, x1, y1, x, y, w, h] of [[0, 0, e, 0, 0, 0, e, H], [W, 0, W - e, 0, W - e, 0, e, H], [0, 0, 0, e, 0, 0, W, e], [0, H, 0, H - e, 0, H - e, W, e]]) {
    const g = b.createLinearGradient(x0, y0, x1, y1);
-   g.addColorStop(0, `rgba(${L.rgb},1)`); g.addColorStop(1, `rgba(${L.rgb},0)`);
+   g.addColorStop(0, 'rgba(0,0,0,1)'); g.addColorStop(1, 'rgba(0,0,0,0)');
    b.fillStyle = g; b.fillRect(x, y, w, h);
   }
+  b.globalCompositeOperation = 'source-over';
  }
 }
+function names() {   // names beside the planets once the camera is far out
+ const show = Space.smooth(14, 45, far), put = [];
+ if (!show) return;
+ const list = Space.bodies().map(s => ({t: s.b.name, x: W / 2 + s.x, y: H / 2 + s.y, r: s.r, w: s.r * (s.b.id === 'saturn' ? 2.2 : 1), z: s.z})).concat({t: 'Earth', x: earth.x, y: earth.y, r: earth.r, w: earth.r, z: far});
+ ctx.save(); ctx.font = `13px ${getComputedStyle(cv).fontFamily}`; ctx.textBaseline = 'middle'; ctx.shadowColor = 'rgba(0,0,0,.9)'; ctx.shadowBlur = 5; ctx.fillStyle = `rgba(222,232,248,${.9 * show})`;
+ for (const s of list.sort((a, b) => b.r - a.r)) {
+  if (s.x < 0 || s.x > W || s.y < 0 || s.y > H || list.some(o => o.z < s.z && Math.hypot(o.x - s.x, o.y - s.y) < o.r)) continue;   // off the stage, or hidden behind something
+  const w = ctx.measureText(s.t).width, free = x => x > 4 && x + w < W - 4 && !put.some(q => q[0] < x + w && q[2] > x && Math.abs(q[1] - s.y) < 16) && !list.some(o => o !== s && Math.hypot(o.x - Math.max(x, Math.min(x + w, o.x)), o.y - s.y) < o.r + 7);
+  const x = [s.x + s.w + 7, s.x - s.w - 7 - w].find(free);   // to the right if there is room, else to the left, else not at all
+  if (x != null) { put.push([x, s.y, x + w]); ctx.fillText(s.t, x, s.y); }
+ }
+ ctx.restore();
+}
 function draw(now, full = true, quick = false) {
- const L = LOOKS[look], img = !!(L.img && gl && texKey.startsWith(L.img + '-'));
- proj.translate([W / 2, H / 2]).scale(R0 * zoom).rotate(rot);
+ const L = LOOKS[look], img = !!(L.img && gl && texKey.startsWith(L.img + '-')), ink = earth.ink, front = img ? Space.bodies().filter(s => s.front) : [];
+ proj.translate([earth.x, earth.y]).scale(earth.r).rotate(rot);
  if (full) base(L, img, quick);
  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height); ctx.drawImage(bcv, 0, 0);
  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
  screen = [];
  const c0 = [-rot[0], -rot[1]];
- for (const s of drawn()) {
+ for (const s of ink > .05 ? drawn() : []) {
   if (d3.geoDistance([s.lon, s.lat], c0) > Math.PI / 2 - .02) continue;
   const [x, y] = proj([s.lon, s.lat]);
-  screen.push({x, y, s});
+  if (!front.some(f => Math.hypot(x - W / 2 - f.x, y - H / 2 - f.y) < f.r)) screen.push({x, y, s});
  }
  const rank = p => p.s === sel ? 2 : p.s === hov ? 1 : 0;
  screen.sort((a, b) => rank(a) - rank(b));
+ ctx.globalAlpha = ink;
  for (const p of screen) dot(p);
  if (zoom >= 3) {   // close in, a dashed ring marks positions placed by town or district, not by the paper
   ctx.save(); ctx.setLineDash([3, 3]);
@@ -415,12 +526,19 @@ function draw(now, full = true, quick = false) {
  const ps = sel && screen.find(p => p.s === sel);
  if (ps) {
   ring(ps.x, ps.y, ps.s.r + 4.5, '#ffffff', 2);
-  if (!reduce) { const k = (now % 1800) / 1800; ctx.globalAlpha = 1 - k; ring(ps.x, ps.y, ps.s.r + 5 + k * 16, '#ffffff', 1.5); ctx.globalAlpha = 1; }
+  if (!reduce) { const k = (now % 1800) / 1800; ctx.globalAlpha = ink * (1 - k); ring(ps.x, ps.y, ps.s.r + 5 + k * 16, '#ffffff', 1.5); ctx.globalAlpha = ink; }
  }
  const ph = hov && hov !== sel && screen.find(p => p.s === hov);
  if (ph) ring(ph.x, ph.y, ph.s.r + 4, 'rgba(255,255,255,.85)', 1.5);
+ ctx.globalAlpha = 1;
+ if (front.length) {   // a planet passing in front is drawn below this canvas, so cut it free
+  ctx.globalCompositeOperation = 'destination-out';
+  for (const f of front) { ctx.beginPath(); ctx.arc(W / 2 + f.x, H / 2 + f.y, f.r, 0, 2 * Math.PI); ctx.fill(); }
+  ctx.globalCompositeOperation = 'source-over';
+ }
+ if (skyOn) names();
 }
-let prev = 0, settle = false;
+let prev = 0, settle = false, soon = false;
 function frame(now) {
  requestAnimationFrame(frame);
  const dt = prev ? Math.min(.05, (now - prev) / 1000) : 0;
@@ -429,39 +547,68 @@ function frame(now) {
  let moving = false;
  if (fly) {
   const k = Math.min(1, (now - fly.t0) / fly.ms), e = k < .5 ? 2 * k * k : 1 - ((2 - 2 * k) ** 2) / 2;
-  rot[0] = fly.r0 + fly.dl * e; rot[1] = fly.p0 + fly.dp * e; zoom = fly.z0 + (fly.z1 - fly.z0) * e;
+  rot[0] = fly.r0 + fly.dl * e; rot[1] = fly.p0 + fly.dp * e; zoom = fly.z0 * (fly.z1 / fly.z0) ** e;
+  if (fly.q !== ONE && fly.day) Q = k < 1 ? Space.between(fly.q, ONE, e) : ONE;
   if (k >= 1) { fly = null; sharpen(); laterDetail(); }
   moving = true;
  } else if (vel && !drag) {
-  rot[0] += vel[0] * dt; rot[1] = clampLat(rot[1] + vel[1] * dt);
+  if (vel.swing) orbit(vel[0] * dt, vel[1] * dt);
+  else { rot[0] += vel[0] * dt; rot[1] = clampLat(rot[1] + vel[1] * dt, Math.max(75, Math.abs(rot[1]))); }
   const f = Math.exp(-dt * 3.5); vel[0] *= f; vel[1] *= f;
   if (Math.hypot(vel[0], vel[1]) < 1.5) { vel = null; laterDetail(); }
   moving = true;
  } else if (spin && !sel && !drag && !hov && zoom < 1.6 && now - lastInput > 3000) {
   rot[0] += 4.5 * dt; moving = true;
  }
+ if (want) {   // the wheel, the keys and the buttons set a target, and the camera glides there
+  const gap = Math.log(want / zoom);
+  if (Math.abs(gap) < .004) { zoom = want; want = 0; sharpen(); laterDetail(350); }
+  else zoom *= Math.exp(gap * (1 - Math.exp(-dt * 7)));
+  moving = true;
+ }
+ if (skyOn) {
+  if (spin && zoom < 1.6 && (Q !== ONE || zoom < .97)) { Space.step(dt); moving = true; }   // the planets move, unless paused
+  const to = Math.max(.6 * night, Space.smooth(.9, .2, zoom));   // the nebula stays faint in the opening view and warms up a little beyond it
+  if (Math.abs(to - glow) > .004) { glow += (to - glow) * (reduce ? 1 : 1 - Math.exp(-dt * 2)); moving = true; }
+ }
  if (Math.abs(rot[0]) > 3600) rot[0] %= 360;
  if (moving || dirty) {   // while the globe moves, the flat look draws quick outlines, then settles on the fine ones
   const quick = moving || drag;
-  draw(now, true, quick); dirty = false;
+  dirty = soon = false;
+  aim(); if (skyOn) drawSky();
+  draw(now, true, quick);
+  if (soon) dirty = true;
   if (quick) settle = true;
- } else if (settle && !drag) { draw(now, true, false); settle = false; }
- else if (sel && !reduce) draw(now, false);   // only the pulse moves
+  if (skyOn && skyKey && dt) {   // a slow graphics card gets a coarser sky before it gets a jerky one
+   pace += (dt - pace) * .06;
+   if (pace > .034 && skyPx > .8) { skyPx *= .8; pace = .016; }
+  }
+ } else {
+  if (skyAgain) drawSky();
+  if (settle && !drag) { draw(now, true, false); settle = false; }
+  else if (sel && !reduce) draw(now, false);   // only the pulse moves
+ }
 }
-function flyTo(lon, lat, z) {
- const to0 = -lon, to1 = clampLat(-lat), dl = ((to0 - rot[0]) % 360 + 540) % 360 - 180;
- const z1 = z == null ? zoom : Math.max(1, Math.min(maxZ, z));
- vel = null;
- if (reduce) { rot[0] += dl; rot[1] = to1; zoom = z1; fly = null; dirty = true; return; }
- fly = {t0: performance.now(), ms: 1000, r0: rot[0], dl, p0: rot[1], dp: to1 - rot[1], z0: zoom, z1};
+function flyTo(lon, lat, z, day) {   // `day` also brings the camera round to the lit side
+ const to0 = -lon, to1 = clampLat(-lat, day ? 75 : 88), dl = ((to0 - rot[0]) % 360 + 540) % 360 - 180, z1 = z == null ? zoom : keepZ(z);
+ vel = null; want = 0;
+ if (reduce) { rot[0] += dl; rot[1] = to1; zoom = z1; if (day) Q = ONE; fly = null; dirty = true; return; }
+ fly = {t0: performance.now(), ms: Math.max(1000, 420 * Math.abs(Math.log(z1 / zoom))), r0: rot[0], dl, p0: rot[1], dp: to1 - rot[1], z0: zoom, z1, q: Q, day};
 }
-function setZoom(z) { zoom = Math.max(1, Math.min(maxZ, z)); fly = null; dirty = true; sharpen(); laterDetail(350); }
+// How far in and out the camera goes: out until every orbit fits, or no further than the whole globe without space.js
+const keepZ = z => Math.max(skyOn ? Space.D1 / 620 : 1, Math.min(maxZ, z));
+function setZoom(z) { zoom = keepZ(z); fly = null; want = 0; dirty = true; sharpen(); laterDetail(350); }
+function glide(z) { if (reduce) setZoom(z); else { want = keepZ(z); fly = null; } }
+function step(up) {   // the zoom buttons: small steps near the globe with a stop at the whole globe, long strides far out
+ const z = want || zoom;
+ glide(up ? z < .99 ? Math.min(1, z * 2.6) : z * 1.7 : z > 1.01 ? Math.max(1, z / 1.7) : z / (z > .6 ? 1.9 : 2.6)); input();
+}
 
 // ---------- pointer, wheel and keys ----------
 const local = e => { const r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
 const hits = (px, py) => screen.map(p => [Math.hypot(p.x - px, p.y - py), p]).filter(([d, p]) => d <= p.s.r + (p.s.reg ? 4 : 7)).sort((a, b) => a[0] - b[0]).map(([, p]) => p.s);
 function metric(s) {
- if (by === 'state') return (STATE[s.state] ? {receiving: 'still taking waste when sampled', both: 'open and closed', closed: 'closed when sampled'}[s.state] : 'not stated if still open') + (s.first_waste ? `, first waste ${yearsTxt(s.first_waste)} earlier` : '');
+ if (by === 'state') return (STATE[s.state] ? {active: 'active when sampled', mixed: 'mixed, active and inactive', inactive: 'inactive when sampled'}[s.state] : 'status not stated') + (s.first_waste ? `, first waste ${yearsTxt(s.first_waste)} earlier` : '');
  const k = s.key[by];
  return k ? `${P[by][0]} ${fmt(k.med)}${P[by][1] ? ' ' + P[by][1] : ''}${k.flagged_only ? ' (flagged)' : ''}` : P[by][0] + ' not reported';
 }
@@ -487,25 +634,31 @@ function say(t) {
  sayTimer = setTimeout(() => { el.hidden = true; }, 1600);
 }
 const ptrs = new Map();
-let moved = 0, last = null, pinch = null;
+let moved = 0, last = null, pinch = null, held = false, heldTo = -1e4;   // held: the right button is down
 function bindGlobe() {
+ const slew = () => Math.max(57.2958 / R0, .28) / Math.max(1, zoom);   // degrees of swing for each pixel
  cv.addEventListener('pointerdown', e => {
-  if (e.pointerType === 'mouse' && e.button !== 0) return;
+  const mouse = e.pointerType === 'mouse', right = mouse && (e.button === 2 || (e.button === 0 && (e.shiftKey || e.ctrlKey)));   // Shift helps on a trackpad; Ctrl and click is a right click on a Mac
+  if (mouse && e.button !== 0 && !right) return;
   cv.setPointerCapture(e.pointerId); ptrs.set(e.pointerId, [e.clientX, e.clientY]);
-  input(); fly = null; vel = null; say('');
-  if (ptrs.size === 1) { drag = true; moved = 0; last = [e.clientX, e.clientY, performance.now()]; }
-  else if (ptrs.size === 2) { drag = false; const [a, b] = [...ptrs.values()]; pinch = [Math.hypot(a[0] - b[0], a[1] - b[1]) || 1, zoom]; }
+  input(); fly = null; vel = null; say(''); $('#gtip').hidden = true;
+  if (ptrs.size === 1) { drag = true; held = swing = right; if (right) cv.style.cursor = 'move'; moved = 0; last = [e.clientX, e.clientY, performance.now()]; }
+  else if (ptrs.size === 2) { drag = swing = false; const [a, b] = [...ptrs.values()]; pinch = {d: Math.hypot(a[0] - b[0], a[1] - b[1]) || 1, z: zoom, x: (a[0] + b[0]) / 2, y: (a[1] + b[1]) / 2}; }
  });
  cv.addEventListener('pointermove', e => {
   if (ptrs.has(e.pointerId)) ptrs.set(e.pointerId, [e.clientX, e.clientY]);
-  if (pinch && ptrs.size === 2) { const [a, b] = [...ptrs.values()]; setZoom(pinch[1] * Math.hypot(a[0] - b[0], a[1] - b[1]) / pinch[0]); input(); return; }
+  if (pinch && ptrs.size === 2) {   // two fingers: apart to zoom, together to swing around
+   const [a, b] = [...ptrs.values()], x = (a[0] + b[0]) / 2, y = (a[1] + b[1]) / 2, k = slew();
+   setZoom(pinch.z * Math.hypot(a[0] - b[0], a[1] - b[1]) / pinch.d); orbit((x - pinch.x) * k, (y - pinch.y) * k);
+   pinch.x = x; pinch.y = y; input(); return;
+  }
   if (drag) {
-   const now = performance.now(), dx = e.clientX - last[0], dy = e.clientY - last[1], k = 57.2958 / (R0 * zoom);
+   const now = performance.now(), dx = e.clientX - last[0], dy = e.clientY - last[1], k = swing ? slew() : 57.2958 / (R0 * zoom);
    moved += Math.abs(dx) + Math.abs(dy);
    if (moved > 4) {
-    rot[0] += dx * k; rot[1] = clampLat(rot[1] - dy * k);
-    const dt = Math.max(8, now - last[2]) / 1000, lim = v => Math.max(-300, Math.min(300, v));
-    vel = [lim(dx * k / dt), lim(-dy * k / dt)];
+    const dt = Math.max(8, now - last[2]) / 1000, top = swing ? 110 : 300, lim = v => Math.max(-top, Math.min(top, v));
+    if (swing) { orbit(dx * k, dy * k); vel = [lim(dx * k / dt), lim(dy * k / dt)]; vel.swing = true; }
+    else { rot[0] += dx * k; rot[1] = clampLat(rot[1] - dy * k, Math.max(75, Math.abs(rot[1]))); vel = [lim(dx * k / dt), lim(-dy * k / dt)]; }
     dirty = true; $('#gtip').hidden = true;
    }
    last = [e.clientX, e.clientY, now]; input(); return;
@@ -516,32 +669,33 @@ function bindGlobe() {
   ptrs.delete(e.pointerId);
   if (ptrs.size < 2) pinch = null;
   if (!drag) return;
-  drag = false; input();
-  if (moved <= 4) { vel = null; tap(e); } else if (performance.now() - last[2] > 90) vel = null;
+  if (held) { heldTo = performance.now(); cv.style.cursor = ''; }
+  drag = swing = false; input();
+  if (moved <= 4) { vel = null; if (held) say(skyOn ? 'Hold and drag to swing around' : ''); else tap(e); } else if (reduce || performance.now() - last[2] > 90) vel = null;
   laterDetail();
  };
  cv.addEventListener('pointerup', up);
- cv.addEventListener('pointercancel', e => { ptrs.delete(e.pointerId); pinch = null; drag = false; vel = null; });
+ cv.addEventListener('pointercancel', e => { ptrs.delete(e.pointerId); pinch = null; drag = swing = false; vel = null; });
  cv.addEventListener('pointerleave', () => { if (!drag && hov) { hov = null; dirty = true; } $('#gtip').hidden = true; });
+ // no browser menu on the globe, nor where a right drag happens to end (Windows opens it on release)
+ document.addEventListener('contextmenu', e => { if (e.target === cv || (drag && held) || performance.now() - heldTo < 250) e.preventDefault(); }, true);
  cv.addEventListener('wheel', e => {
-  if (!(e.ctrlKey || e.metaKey)) { say('Hold Ctrl (or ⌘) and scroll to zoom'); return; }
-  e.preventDefault(); setZoom(zoom * Math.exp(-e.deltaY * .0025)); input();
+  if (!(e.ctrlKey || e.metaKey || (drag && held))) { say('Hold Ctrl (or ⌘) and scroll to zoom'); return; }
+  const z = want || zoom;
+  e.preventDefault(); glide(z * Math.exp(-e.deltaY * (e.deltaMode === 1 ? 30 : 1) * (z < 1 ? .004 : .0025))); input();
  }, {passive: false});
  cv.addEventListener('keydown', e => {
-  const st = 10 / zoom;
-  if (e.key === 'ArrowLeft') rot[0] += st;
-  else if (e.key === 'ArrowRight') rot[0] -= st;
-  else if (e.key === 'ArrowUp') rot[1] = clampLat(rot[1] - st);
-  else if (e.key === 'ArrowDown') rot[1] = clampLat(rot[1] + st);
-  else if (e.key === '+' || e.key === '=') setZoom(zoom * 1.4);
-  else if (e.key === '-' || e.key === '_') setZoom(zoom / 1.4);
+  const st = 10 / zoom, way = {ArrowLeft: [1, 0], ArrowRight: [-1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1]}[e.key], z = want || zoom;
+  if (way) { if (e.shiftKey) { const k = 10 / Math.max(1, zoom); orbit(way[0] * k, way[1] * k); } else { rot[0] += way[0] * st; rot[1] = clampLat(rot[1] - way[1] * st, Math.max(75, Math.abs(rot[1]))); } }
+  else if (e.key === '+' || e.key === '=') glide(z * 1.4);
+  else if (e.key === '-' || e.key === '_') glide(z / 1.4);
   else if (e.key === 'Escape') pick(null);
   else return;
   e.preventDefault(); fly = null; vel = null; input(); dirty = true; laterDetail(400);
  });
- $('#zin').addEventListener('click', () => { flyTo(-rot[0], -rot[1], zoom * 1.7); input(); });
- $('#zout').addEventListener('click', () => { flyTo(-rot[0], -rot[1], zoom / 1.7); input(); });
- $('#home').addEventListener('click', () => { pick(null); flyTo(-HOME[0], -HOME[1], 1); input(); });
+ $('#zin').addEventListener('click', () => step(true));
+ $('#zout').addEventListener('click', () => step(false));
+ $('#home').addEventListener('click', () => { pick(null); flyTo(-HOME[0], -HOME[1], 1, true); input(); });
  $('#spin').addEventListener('click', () => { spin = !spin; spinIcon(); input(); });
 }
 function spinIcon() {
@@ -596,8 +750,9 @@ function panelReg(s) {
   <p class="where">${esc(s.region)} · regulator's record</p>
   <dl class="facts">
    <dt>Waste taken</dt><dd>${esc(cap(s.waste))}</dd>
+   <dt>Status</dt><dd>${esc(STATUS[s.state] || 'Not in the records')}</dd>
    <dt>First waste</dt><dd>${s.opened ? esc(`${s.opened}, ${yearsTxt(s.first_waste)} before sampling`) : 'Not in the records'}</dd>
-   <dt>Last waste</dt><dd>${esc(s.state === 'receiving' ? 'Still coming in when sampled' + (s.closed ? `; closed ${s.closed}` : '') : s.state === 'both' ? `${s.closed} for an older part; another licence is on file for the place, so newer waste may feed the leachate` : s.state === 'closed' ? `${s.closed}, ${yearsTxt(s.last_waste)} before sampling` : 'Not in the records')}</dd>
+   <dt>Last waste</dt><dd>${esc(s.state === 'active' ? 'Still coming in when sampled' + (s.closed ? `; ended ${s.closed}` : '') : s.state === 'mixed' ? `${s.closed} for an older part; another licence is on file for the place, so newer waste may feed the leachate` : s.state === 'inactive' ? `${s.closed}, ${yearsTxt(s.last_waste)} before sampling` : 'Not in the records')}</dd>
    <dt>Sampled</dt><dd>${esc(s.first === s.last ? s.first : s.first + ' to ' + s.last)}</dd>
    <dt>Data</dt><dd>${s.values.toLocaleString('en-US')} results, ${s.samples} day${s.samples === 1 ? '' : 's'}, ${s.points} raw leachate point${s.points === 1 ? '' : 's'}</dd>
   </dl>
@@ -610,7 +765,7 @@ function panelReg(s) {
 }
 function panelSite(s) {
  const c = CTY[s.country];
- const op = s.opened && s.closed ? `${s.opened} to ${s.closed}` : s.opened ? `opened ${s.opened}` : s.closed ? `closed ${s.closed}` : 'not reported';
+ const op = s.opened && s.closed ? `${s.opened} to ${s.closed}` : s.opened ? `since ${s.opened}` : s.closed ? `until ${s.closed}` : 'not reported';
  const dates = !s.first ? 'not reported' : s.first === s.last ? s.first : `${s.first} to ${s.last}`;
  const rows = Object.keys(P).filter(p => s.key[p]).map(p => {
   const k = s.key[p], [lab, unit] = P[p];
@@ -623,8 +778,9 @@ function panelSite(s) {
   <h2 tabindex="-1">${esc(s.name)}</h2>
   <p class="where">${esc(s.region)}, ${esc(c.name)} · ${esc(s.id)}</p>
   <dl class="facts">
-   <dt>Type</dt><dd>${esc(cap(s.type))}, ${esc(s.status === 'not stated' ? 'status not stated' : s.status)}</dd>
-   <dt>Operated</dt><dd>${esc(op)}</dd>
+   <dt>Type</dt><dd>${esc(cap(s.type))}</dd>
+   <dt>Status</dt><dd>${esc(STATUS[s.state] || 'Not stated')}</dd>
+   <dt>Operated</dt><dd>${esc(cap(op))}</dd>
    <dt>First waste</dt><dd>${esc(cap(firstTxt(s)))}</dd>
    <dt>Last waste</dt><dd>${esc(cap(lastTxt(s)))}</dd>
    <dt>Sampled</dt><dd>${esc(dates)}</dd>
@@ -642,7 +798,7 @@ function chooser(list) {
  sel = null; hov = null; $('#gtip').hidden = true;
  $('#agrid').classList.add('picked');
  const lon = list.reduce((a, s) => a + s.lon, 0) / list.length, lat = list.reduce((a, s) => a + s.lat, 0) / list.length;
- flyTo(lon, lat, Math.max(zoom * 2, list.length > 8 ? 6 : 3.5));
+ flyTo(lon, lat, Math.max(zoom * 2, list.length > 8 ? 6 : 3.5), true);
  $('#panel').innerHTML = `<button class="back" type="button" data-act="all">All landfills</button><h2 class="ph" tabindex="-1" style="margin-top:4px">${cap(nw(list.length))} landfills here</h2><p class="pp">They sit close together at this zoom. Pick one, or zoom in.</p>${list.map(chip).join('')}`;
  $('#panel').scrollTop = 0;
  if (innerWidth < 900) $('#panel').scrollIntoView({block: 'nearest', behavior: reduce ? 'auto' : 'smooth'});
@@ -660,7 +816,7 @@ function pick(s, {from = ''} = {}) {
  sel = s || null; hov = null; $('#gtip').hidden = true; dirty = true;
  if (!sel) { $('#agrid').classList.remove('picked'); panelHome(); setHash(''); if (zoom > 1.01) flyTo(-rot[0], -rot[1], 1); return; }
  $('#agrid').classList.add('picked');
- if (sel.lat != null) flyTo(sel.lon, sel.lat, Math.max(zoom, sel.reg ? (sel.country === 'GB' ? 6 : 3) : 1.5));
+ if (sel.lat != null) flyTo(sel.lon, sel.lat, Math.max(zoom, sel.reg ? (sel.country === 'GB' ? 6 : 3) : 1.5), true);
  (sel.reg ? panelReg : panelSite)(sel); setHash(sel.id.toLowerCase());
  if (from === 'globe' && innerWidth < 900) $('#panel').scrollIntoView({block: 'nearest', behavior: reduce ? 'auto' : 'smooth'});
  else if (from !== 'globe' && from !== 'hash') { const h2 = $('#panel h2'); if (h2) h2.focus({preventScroll: true}); }
@@ -682,7 +838,7 @@ function sections() {
  $('#k-site').textContent = D.counts.sites + nR; $('#k-cty').textContent = D.countries.length;
  $('#nS').textContent = D.counts.sites; $('#nR').textContent = nR;
  $('#k-src').textContent = D.counts.sources; $('#k-val').textContent = th(D.counts.measurements + res);
- $('#proto').textContent = proto ? `Prototype ${v} · ${D.counts.sites} landfills from ${D.counts.sources} papers${nR ? ` and ${nR} from three regulators` : ''} · values from papers not yet verified · not for citation` : `${v} · released ${CFG.released}`;
+ $('#proto').textContent = proto ? `Prototype ${v} · ${D.counts.sites} landfills from papers${nR ? `, ${nR} from regulators` : ''} · values from papers not yet verified, not for citation` : `${v} · released ${CFG.released}`;
  $('#tag').textContent = (proto ? 'Prototype ' : '') + v;
  $('#fver').textContent = `${v} · ${CFG.released}`;
  $('#fstage').textContent = proto ? 'prototype: values not yet verified, please do not cite' : 'cite the version you use';
@@ -699,7 +855,7 @@ function sections() {
  $('#covp').textContent = `Landfills by country, from ${D.counts.sources} papers${nR ? ` and the open records of regulators in British Columbia, Canada and England` : ''}. The gaps show where the next searches go.`;
  // data and citation
  $('#dlrows').innerHTML = TABLES.map(([t, what]) => `<tr><td><code>${t}.csv</code></td><td class="num">${(D.counts[t] ?? 0).toLocaleString('en-US')}</td><td class="hold">${esc(what)}</td><td class="act">${inPreview ? '' : `<a class="btn" href="data/${t}.csv" download>Download</a>`}<button class="btn" type="button" data-copy="data/${t}.csv">Copy</button></td></tr>`).join('');
- if (REG) $('#dlrows').insertAdjacentHTML('beforeend', RTABLES.map(([f, what, n]) => `<tr><td><code>${esc(f.replace('regulators/', ''))}</code></td><td class="num">${n ? esc(n()) : ''}</td><td class="hold">${esc(what)}</td><td class="act">${inPreview ? (f.endsWith('.gz') ? '<span class="small mute">in the repository</span>' : '') : `<a class="btn" href="data/${f}" download>Download</a>`}${f.endsWith('.gz') ? '' : `<button class="btn" type="button" data-copy="data/${f}">Copy</button>`}</td></tr>`).join(''));
+ if (REG) $('#dlrows').insertAdjacentHTML('beforeend', RTABLES.map(([f, what, n]) => `<tr><td><code>${esc(f.replace('regulators/', '')).replace(/_/g, '_<wbr>')}</code></td><td class="num">${n ? esc(n()) : ''}</td><td class="hold">${esc(what)}</td><td class="act">${inPreview ? (f.endsWith('.gz') ? '<span class="small mute">in the repository</span>' : '') : `<a class="btn" href="data/${f}" download>Download</a>`}${f.endsWith('.gz') ? '' : `<button class="btn" type="button" data-copy="data/${f}">Copy</button>`}</td></tr>`).join(''));
  if (inPreview) $('#dlnote').textContent = 'Downloads are off in this preview, so copy a table instead. On the published site each table downloads directly.';
  $('#lic').innerHTML = `Data under <a href="https://creativecommons.org/licenses/by/4.0/">${esc(CFG.license_data)}</a>${proto ? ' (proposed for the first release)' : ''}, code under ${esc(CFG.license_code)}. Papers are linked by DOI and never hosted here.`;
  const year = String(CFG.released || D.generated).slice(0, 4), where = CFG.zenodo_doi ? 'https://doi.org/' + CFG.zenodo_doi : CFG.site_url || CFG.repo_url || '';
@@ -747,6 +903,9 @@ function start(topo) {
  ({land, dataLand, borders} = outlines(topo));
  proj = d3.geoOrthographic().clipAngle(90).precision(.4); bpath = d3.geoPath(proj, bctx); grat = d3.geoGraticule10();
  try { glInit(); } catch (e) { gl = null; }
+ try { skyOn = !!gl && Space.init(kv); } catch (e) { skyOn = false; }
+ kv.hidden = !skyOn;
+ kv.addEventListener('webglcontextlost', () => { dirty = true; skyKey = ''; });
  size();
  setLook('marble');
  try { localStorage.removeItem('lixiviatlas.look'); } catch (e) { /* the look menu is gone, and so is its saved choice */ }

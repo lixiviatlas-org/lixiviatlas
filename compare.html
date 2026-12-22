@@ -30,9 +30,7 @@
 
 <style>
 .chead{padding-bottom:0}
-.chead h1{font-size:clamp(30px,3.6vw,44px)}
-.chead p{max-width:68ch;margin:12px 0 0}
-.verdict{font-size:clamp(20px,2.3vw,27px);line-height:1.3;font-weight:600;max-width:44ch;margin:0 0 6px;text-wrap:balance}
+.verdict{font-size:clamp(20px,2.2vw,26px);line-height:1.3;font-weight:600;max-width:44ch;margin:0 0 6px;text-wrap:balance}
 .fset{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end;margin:22px 0 0;padding:14px 0;border-block:1px solid var(--rule)}
 .fset label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
 .fset select{min-height:44px;padding:6px 10px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);color:var(--ink)}
@@ -41,11 +39,11 @@
 </style>
 <section class="band chead"><div class="wrap">
  <h1>How does your leachate compare?</h1>
- <p>Type your results in the first column. Each strip shows the landfills in the atlas, one tick per landfill at its typical (median) value, with yours marked on top. Your numbers stay in this browser; nothing is sent anywhere.</p>
+ <p class="lede">Type your results in the first column. Each strip shows the landfills in the atlas, one tick per landfill at its typical (median) value, with yours marked on top. Your numbers stay in this browser; nothing is sent anywhere.</p>
  <div class="fset">
   <label for="grp">Compare with<select id="grp"></select></label>
   <label for="wst">Waste<select id="wst"><option value="">Any, or not stated</option><option value="m">Took household waste</option></select></label>
-  <label for="sts">When sampled<select id="sts"><option value="">Any, or not stated</option><option value="receiving">Still taking waste</option><option value="closed">Closed</option></select></label>
+  <label for="sts">Status when sampled<select id="sts"><option value="">Any, or not stated</option><option value="active">Active</option><option value="inactive">Inactive</option></select></label>
   <button class="btn" type="button" id="clear">Clear my numbers</button>
  </div>
 </div></section>
@@ -59,12 +57,12 @@
 .row input{width:100%;min-height:44px;padding:6px 10px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);font-variant-numeric:tabular-nums}
 .row input.bad{border-color:#b0101c}
 .strip{display:block;width:100%;height:58px;overflow:visible}
-.strip text{font-size:12px;fill:var(--mute)}
+.strip text{font-size:13px;fill:var(--mute)}
 .strip .you{font-size:13px;font-weight:600;fill:var(--ink)}
 .pct{font-size:15px;line-height:1.3}
-.pct b{font-size:19px;font-variant-numeric:tabular-nums}
+.pct b{font-size:18px;font-variant-numeric:tabular-nums}
 .pct span{display:block;font-size:13px;color:var(--mute)}
-.key{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13.5px;color:var(--mute);margin:0 0 16px}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13px;color:var(--mute);margin:0 0 16px}
 .key span{display:inline-flex;align-items:center;gap:7px}
 @media(max-width:860px){.row{grid-template-columns:minmax(0,1fr) 130px}.row.h{display:none}.row .sv,.row .pct{grid-column:1/-1}}
 </style>
@@ -156,7 +154,7 @@ function rows() {
 function fill() { for (const i of document.querySelectorAll('#rows input')) i.value = MINE[i.dataset.p] ?? ''; ratio(); }
 function ratio() { const r = mineOf('ratio'); $('#i-ratio').textContent = r == null ? '' : fmt(r); }
 function comparison() {
- const g = $('#grp').selectedOptions[0].textContent + ($('#wst').value ? ', took household waste' : '') + ({receiving: ', still taking waste', closed: ', closed'}[$('#sts').value] || '');
+ const g = $('#grp').selectedOptions[0].textContent + ($('#wst').value ? ', took household waste' : '') + ({active: ', active', inactive: ', inactive'}[$('#sts').value] || '');
  return `How my leachate compares, LixiviATLAS ${VER} (${g})\nParameter\tUnit\tMine\tPercentile\tLandfills\tMedian landfill\n` + Object.keys(P).filter(p => mineOf(p) != null).map(p => { const s = stand(p, mineOf(p)), v = pool(p).map(d => d.x).sort((a, b) => a - b); return [P[p][0], p === 'ratio' ? '' : P[p][1], fmt(mineOf(p)), s ? Math.round(s.pct) : '', s ? s.n : 0, v.length ? fmt(quant(v, .5)) : ''].join('\t'); }).join('\n');
 }
 function boot([reg, sites, cfg]) {
@@ -166,7 +164,7 @@ function boot([reg, sites, cfg]) {
  for (const l of L) if (l.v.cod && l.v.bod5 && !l.v.cod[1] && !l.v.bod5[1] && l.v.cod[0] > 0) l.v.ratio = [l.v.bod5[0] / l.v.cod[0], false];
  $('#grp').innerHTML = GROUPS.map(([v, t]) => { const n = L.filter(l => !v || (v === 'paper' ? l.src === 'paper' : v === 'BC' ? l.src === 'BC' : l.country === v)).length; return `<option value="${v}">${esc(t)} (${n})</option>`; }).join('');
  const un = L.filter(l => !house(l.waste)).length;
- $('#wnote').textContent = `${un} of the ${L.length} landfills took other waste, or their records do not say; the waste menu leaves them out. Landfills still taking waste usually run stronger than closed ones that opened as long ago, so set the When sampled menu too: ${L.filter(l => l.state === 'receiving').length} were still taking waste when sampled, ${L.filter(l => l.state === 'closed').length} had closed, and the rest do not say or were part closed.`;
+ $('#wnote').textContent = `${un} of the ${L.length} landfills took other waste, or their records do not say; the waste menu leaves them out. Active landfills, the ones still taking waste, usually run stronger than inactive ones that opened as long ago, so set the status menu too: ${L.filter(l => l.state === 'active').length} were active when sampled, ${L.filter(l => l.state === 'inactive').length} were inactive, and the rest do not say or were mixed.`;
  $('#src').textContent = 'Regulator data: ' + Object.values(reg.programs).map(p => `${p.owner}, ${p.name} (${p.licence})`).join('; ') + '.';
  rows();
  MINE = keep.get();

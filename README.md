@@ -5,7 +5,7 @@ An open, versioned database of landfill leachate quality, built from published s
 **Open the atlas: [lixiviatlas.org](https://lixiviatlas.org)**
 
 <!-- status -->
-**Status: prototype 0.0.7 (2026-12-21).** Pilot data from 43 papers: 55 landfills and dumpsites in 27 countries, 103 samples and 2,756 values, of which 225 are flagged by the plausibility checks. Beside them, 181 landfills from regulators' open records: 15 from British Columbia (61,699 results, 1972 to 2026), 156 from England (73,605 results, 2000 to 2016) and 10 from Canada's federal program (8,194 results, 2011 to 2023).
+**Status: prototype 0.0.8 (2026-12-21).** Pilot data from 43 papers: 55 landfills and dumpsites in 27 countries, 103 samples and 2,756 values, of which 225 are flagged by the plausibility checks. Beside them, 181 landfills from regulators' open records: 15 from British Columbia (61,699 results, 1972 to 2026), 156 from England (73,605 results, 2000 to 2016) and 10 from Canada's federal program (8,194 results, 2011 to 2023).
 <!-- end status -->
 
 Each value from a paper was extracted once, with AI assistance, and has not yet been checked by a second person. Regulators' results are shown as reported. Please do not cite the values until the first verified release, which will carry a DOI.
@@ -23,9 +23,10 @@ Each value from a paper was extracted once, with AI assistance, and has not yet 
 | `scripts/build_site_data.py` | Checks the tables, rebuilds `assets/data/`, and refreshes the version and counts in the documents |
 | `scripts/check_sources.py` | Looks up every paper on Crossref: retracted, corrected, or cited wrongly? |
 | `scripts/import_regulators.py` | Downloads and sorts the regulators' records |
-| `scripts/compare_open_closed.py` | Prints how landfills that still take waste differ from closed ones |
+| `scripts/compare_active_inactive.py` | Prints how active landfills differ from inactive ones |
 | `scripts/fetch_papers.py` | Gets the free, legal copies of the papers in a Publish or Perish search |
 | `scripts/make_tiles.py` | Rebuilds the Earth images and zoom tiles from one whole-world picture |
+| `scripts/make_lights.py` | Rebuilds the city lights on the night side of the globe from Natural Earth's list of places |
 | `atlas.json` | Release details shown on the website: name, version, links, licences |
 | `CITATION.cff`, `.zenodo.json` | Citation details for GitHub and for Zenodo releases |
 
@@ -87,7 +88,7 @@ Send a study, report an error or offer to verify values through the issue forms 
 
 - Data (`data/`, `assets/data/`): Creative Commons Attribution 4.0 (CC BY 4.0), except the regulators' records, which stay under the open government licences of British Columbia, Canada and the United Kingdom. `DATA-LICENSE.md` has the lines to keep when you reuse them.
 - Code: MIT, see `LICENSE`.
-- Third-party files keep their own licences: `assets/vendor/` (d3, topojson-client and world-atlas under ISC; country outlines from Natural Earth, public domain), `assets/fonts/` (Literata and Rajdhani, SIL Open Font License), and `assets/img/` with `assets/tiles/` (NASA Blue Marble Next Generation, public domain, by way of the MIT-licensed basemap-data package).
+- Third-party files keep their own licences: `assets/vendor/` (d3, topojson-client and world-atlas under ISC; country outlines and city positions from Natural Earth, public domain), `assets/fonts/` (IBM Plex Sans and Rajdhani, SIL Open Font License), and `assets/img/` with `assets/tiles/` (NASA Blue Marble Next Generation, public domain, by way of the MIT-licensed basemap-data package).
 
 ## Team
 

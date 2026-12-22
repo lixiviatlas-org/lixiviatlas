@@ -11,4 +11,4 @@ icon.svg, icon-32.png, icon-180.png   the LixiviATLAS icon (an amber drop drawn 
                                        project; icon-180.png is the full-square copy phones use
 
 social-preview.png   the card people see when a link to the site is shared, made for this project and set in
-                      Literata (see assets/fonts/LICENSE-Literata-OFL.txt)
+                      IBM Plex Sans (see assets/fonts/LICENSE-IBM-Plex-Sans-OFL.txt)

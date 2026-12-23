@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.0.16 (2026-12-22)
+
+Data
+
+- New: twenty closed Ontario landfills, in use between the 1920s and 1993, with PFAS, nutrients, ions and dissolved metals in 48 samples from 2018 (Propp et al. 2021, from the journal's data file). That makes 183 sources, 398 landfills from papers and reports, 1,042 samples and 25,130 values.
+- To know: 46 of the 48 samples are groundwater, seeps or drain water that carries leachate, not raw leachate. They are tier C: shown, but left out of every median. The two samples from the leachate containment system of one landfill count.
+- Flagged: three alkalinity values that the dissolved inorganic carbon of the same samples cannot support.
+- New: `search_log.csv`, with every search run to find papers and reports. Database searches carry their exact words and number of results; early web searches were not recorded word for word, and the log says so.
+
+Website
+
+- New: a landfill with only tier C samples says so in its panel.
+- Fixed: the compare page ranked against landfills that have only tier C samples. They are out.
+
 ## 0.0.15 (2026-12-22)
 
 Data

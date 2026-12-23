@@ -69,7 +69,7 @@ def sig(x, digits=4):
 
 
 def load():
-    tables = {n: read(n + ".csv") for n in ("sources", "sites", "samples", "measurements", "countries", "parameters", "screening_log")}
+    tables = {n: read(n + ".csv") for n in ("sources", "sites", "samples", "measurements", "countries", "parameters", "screening_log", "search_log")}
     for s in tables["sources"]:
         s["year"] = number(s["year"], int)
     for s in tables["sites"]:
@@ -87,7 +87,7 @@ def check(t):
     errs = []
     for name, key in (("sources", "source_id"), ("sites", "site_id"), ("samples", "sample_id"),
                       ("measurements", "measurement_id"), ("countries", "code"), ("parameters", "parameter"),
-                      ("screening_log", "candidate_id")):
+                      ("screening_log", "candidate_id"), ("search_log", "search_id")):
         seen = set()
         for row in t[name]:
             if row[key] in seen:
@@ -211,6 +211,7 @@ def site_summaries(t):
             "type": site["site_type"], "status": site["status"], "opened": site["opened"], "closed": site["closed"],
             "waste": site["waste"], "operation": site["operation"], "lat": site["lat"], "lon": site["lon"], "coord": site["coord_precision"],
             "samples": len(ss), "values": len(ms), "flagged": sum(m["qa"] == "flagged" for m in ms),
+            "tier_c": bool(ss) and all(s["tier"].startswith("C") for s in ss),   # only tier C samples: shown, but not compared
             "first": starts[0] if starts else "", "last": ends[-1] if ends else "",
             "state": waste_state(ss),   # and two clocks, in years before sampling: the first waste and, once inactive, the last
             "first_waste": {"min": min(ages), "max": max(ages), "gt": any(s["age_qual"] == ">" for s in ss)} if ages else None,

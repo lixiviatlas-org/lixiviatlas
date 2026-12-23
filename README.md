@@ -5,7 +5,7 @@ An open, versioned database of landfill leachate quality, built from published s
 **Open the atlas: [lixiviatlas.org](https://lixiviatlas.org)**
 
 <!-- status -->
-**Status: prototype 0.0.15 (2026-12-22).** Pilot data from 182 papers and reports: 378 landfills and dumpsites in 57 countries, 994 samples and 22,972 values, of which 523 are flagged by the plausibility checks. Beside them, 181 landfills from regulators' open records: 15 from British Columbia (61,699 results, 1972 to 2026), 156 from England (73,605 results, 2000 to 2016) and 10 from Canada's federal program (8,194 results, 2011 to 2023).
+**Status: prototype 0.0.16 (2026-12-22).** Pilot data from 183 papers and reports: 398 landfills and dumpsites in 57 countries, 1042 samples and 25,130 values, of which 526 are flagged by the plausibility checks. Beside them, 181 landfills from regulators' open records: 15 from British Columbia (61,699 results, 1972 to 2026), 156 from England (73,605 results, 2000 to 2016) and 10 from Canada's federal program (8,194 results, 2011 to 2023).
 <!-- end status -->
 
 Each value from a paper was extracted once, with AI assistance, and has not yet been checked by a second person. Regulators' results are shown as reported. Please do not cite the values until the first verified release, which will carry a DOI.

@@ -160,7 +160,7 @@ function comparison() {
 function boot([reg, sites, cfg]) {
  VER = 'v' + reg.version; $('#ver').textContent = VER; $('#tag').textContent = 'Prototype ' + VER;
  L = reg.landfills.map(f => ({id: f.id, name: f.name, src: f.program, country: f.country, waste: f.waste, state: f.state, v: Object.fromEntries(Object.entries(f.v).map(([k, a]) => [k, [a[4], !!a[7]]]))}));
- L = L.concat(sites.sites.map(s => ({id: s.id, name: s.name, src: 'paper', country: s.country, waste: s.waste, state: s.state, v: Object.fromEntries(Object.entries(s.key).filter(([, k]) => !k.flagged_only).map(([k, x]) => [k, [x.med, false]]))})));
+ L = L.concat(sites.sites.filter(s => !s.tier_c).map(s => ({id: s.id, name: s.name, src: 'paper', country: s.country, waste: s.waste, state: s.state, v: Object.fromEntries(Object.entries(s.key).filter(([, k]) => !k.flagged_only).map(([k, x]) => [k, [x.med, false]]))})));
  for (const l of L) if (l.v.cod && l.v.bod5 && !l.v.cod[1] && !l.v.bod5[1] && l.v.cod[0] > 0) l.v.ratio = [l.v.bod5[0] / l.v.cod[0], false];
  $('#grp').innerHTML = GROUPS.map(([v, t]) => { const n = L.filter(l => !v || (v === 'paper' ? l.src === 'paper' : v === 'BC' ? l.src === 'BC' : l.country === v)).length; return `<option value="${v}">${esc(t)} (${n})</option>`; }).join('');
  const un = L.filter(l => !house(l.waste)).length;

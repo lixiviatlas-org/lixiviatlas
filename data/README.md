@@ -1,17 +1,18 @@
 # The data
 
 <!-- version -->
-Version 0.0.15 (2026-12-22).
+Version 0.0.16 (2026-12-22).
 <!-- end version -->
 Linked CSV tables, UTF-8, comma separated, one header row. `datapackage.json` at the top of the repository describes every column (Frictionless Data Package standard), so tools such as `frictionless validate datapackage.json` can check the files.
 
 <!-- tables -->
 | File | Rows | What one row is |
 |---|---:|---|
-| `data/sources.csv` | 182 | One paper, thesis, report or dataset that reports leachate values. |
-| `data/sites.csv` | 378 | One landfill or dumpsite. One site keeps one ID across every source that reports it. |
-| `data/samples.csv` | 994 | One sampling event, or one summary of n sampling events as a source reports it. |
-| `data/measurements.csv` | 22,972 | One reported value. Long format: one row per value, never overwritten. |
+| `data/sources.csv` | 183 | One paper, thesis, report or dataset that reports leachate values. |
+| `data/sites.csv` | 398 | One landfill or dumpsite. One site keeps one ID across every source that reports it. |
+| `data/samples.csv` | 1,042 | One sampling event, or one summary of n sampling events as a source reports it. |
+| `data/measurements.csv` | 25,130 | One reported value. Long format: one row per value, never overwritten. |
+| `data/search_log.csv` | 27 | Every search run to find papers and reports: where, when, the exact words, and how many results. |
 | `data/screening_log.csv` | 312 | Every candidate source screened, with the decision and the reason, included or not. |
 | `data/countries.csv` | 57 | Countries that have at least one landfill, from papers or regulators. |
 | `data/parameters.csv` | 111 | One parameter: its code, name, and the one unit the atlas keeps it in. |
@@ -68,21 +69,21 @@ Codes used in every table, with the unit and basis the values are kept in (`para
 |---|---|---|---|---:|
 | `ph` | pH | pH units |  | 812 |
 | `ec` | Electrical conductivity | uS/cm |  | 672 |
-| `alk` | Total alkalinity | mg/L | as CaCO3 | 420 |
+| `alk` | Total alkalinity | mg/L | as CaCO3 | 468 |
 | `do` | Dissolved oxygen | mg/L |  | 34 |
 | `color` | Apparent colour | CU | apparent colour, platinum-cobalt units | 43 |
 | `temp` | Temperature | degC |  | 106 |
 | `cod` | Chemical oxygen demand | mg/L | as O2 | 607 |
 | `bod5` | Five-day biochemical oxygen demand | mg/L | as O2 | 626 |
 | `toc` | Total organic carbon | mg/L | as C | 116 |
-| `doc` | Dissolved organic carbon | mg/L | as C | 135 |
-| `nh3n` | Ammonia nitrogen | mg/L | as N | 667 |
-| `no3n` | Nitrate nitrogen | mg/L | as N | 385 |
+| `doc` | Dissolved organic carbon | mg/L | as C | 181 |
+| `nh3n` | Ammonia nitrogen | mg/L | as N | 715 |
+| `no3n` | Nitrate nitrogen | mg/L | as N | 433 |
 | `noxn` | Nitrate plus nitrite nitrogen | mg/L | as N | 2 |
 | `tkn` | Total Kjeldahl nitrogen | mg/L | as N | 351 |
 | `orgn` | Organic nitrogen | mg/L | as N | 21 |
 | `tn` | Total nitrogen (form as printed) | mg/L | as N (form as printed) | 100 |
-| `po4` | Phosphate (basis not stated) | mg/L | as reported (PO4 or P not stated) | 79 |
+| `po4` | Phosphate (basis not stated) | mg/L | as reported (PO4 or P not stated) | 127 |
 | `p` | Phosphorus (form not stated) | mg/L | form not stated | 321 |
 | `tds` | Total dissolved solids | mg/L |  | 276 |
 | `ts` | Total solids | mg/L |  | 90 |
@@ -91,58 +92,58 @@ Codes used in every table, with the unit and basis the values are kept in (`para
 | `tvs` | Total volatile solids | mg/L |  | 38 |
 | `fss` | Fixed suspended solids | mg/L |  | 19 |
 | `vss` | Volatile suspended solids | mg/L |  | 29 |
-| `cl` | Chloride | mg/L |  | 568 |
-| `so4` | Sulfate | mg/L | as SO4 | 365 |
+| `cl` | Chloride | mg/L |  | 616 |
+| `so4` | Sulfate | mg/L | as SO4 | 413 |
 | `s_tot` | Sulfur (total) | mg/L | as S | 3 |
 | `s2` | Sulfide | ug/L |  | 44 |
-| `f` | Fluoride | mg/L |  | 66 |
-| `na` | Sodium | mg/L |  | 381 |
-| `k` | Potassium | mg/L |  | 365 |
-| `ca` | Calcium | mg/L |  | 413 |
-| `mg` | Magnesium | mg/L |  | 417 |
-| `fe` | Iron | mg/L |  | 530 |
+| `f` | Fluoride | mg/L |  | 114 |
+| `na` | Sodium | mg/L |  | 429 |
+| `k` | Potassium | mg/L |  | 413 |
+| `ca` | Calcium | mg/L |  | 461 |
+| `mg` | Magnesium | mg/L |  | 465 |
+| `fe` | Iron | mg/L |  | 578 |
 | `fe2` | Iron (II) | mg/L |  | 4 |
-| `mn` | Manganese | mg/L |  | 412 |
-| `zn` | Zinc | ug/L |  | 462 |
-| `ni` | Nickel | ug/L |  | 413 |
-| `cu` | Copper | ug/L |  | 449 |
-| `pb` | Lead | ug/L |  | 452 |
-| `cr` | Chromium | ug/L |  | 467 |
+| `mn` | Manganese | mg/L |  | 460 |
+| `zn` | Zinc | ug/L |  | 510 |
+| `ni` | Nickel | ug/L |  | 461 |
+| `cu` | Copper | ug/L |  | 497 |
+| `pb` | Lead | ug/L |  | 500 |
+| `cr` | Chromium | ug/L |  | 515 |
 | `cr6` | Chromium (VI) | ug/L |  | 22 |
-| `cd` | Cadmium | ug/L |  | 436 |
-| `as` | Arsenic | ug/L |  | 154 |
+| `cd` | Cadmium | ug/L |  | 484 |
+| `as` | Arsenic | ug/L |  | 202 |
 | `hg` | Mercury | ug/L |  | 86 |
-| `se` | Selenium | ug/L |  | 56 |
-| `co` | Cobalt | ug/L |  | 237 |
-| `v` | Vanadium | ug/L |  | 181 |
-| `ba` | Barium | ug/L |  | 237 |
-| `b` | Boron | ug/L |  | 267 |
-| `sn` | Tin | ug/L |  | 104 |
-| `ag` | Silver | ug/L |  | 172 |
+| `se` | Selenium | ug/L |  | 104 |
+| `co` | Cobalt | ug/L |  | 285 |
+| `v` | Vanadium | ug/L |  | 229 |
+| `ba` | Barium | ug/L |  | 285 |
+| `b` | Boron | ug/L |  | 315 |
+| `sn` | Tin | ug/L |  | 152 |
+| `ag` | Silver | ug/L |  | 220 |
 | `tfa` | Trifluoroacetic acid (TFA) | ng/L |  |  |
 | `pfpra` | Perfluoropropanoic acid (PFPrA) | ng/L |  |  |
-| `pfba` | Perfluorobutanoic acid (PFBA) | ng/L |  | 303 |
-| `pfpea` | Perfluoropentanoic acid (PFPeA) | ng/L |  | 309 |
-| `pfhxa` | Perfluorohexanoic acid (PFHxA) | ng/L |  | 322 |
-| `pfhpa` | Perfluoroheptanoic acid (PFHpA) | ng/L |  | 302 |
-| `pfoa` | Perfluorooctanoic acid (PFOA) | ng/L |  | 376 |
-| `pfna` | Perfluorononanoic acid (PFNA) | ng/L |  | 295 |
-| `pfda` | Perfluorodecanoic acid (PFDA) | ng/L |  | 263 |
-| `pfunda` | Perfluoroundecanoic acid (PFUnDA) | ng/L |  | 245 |
-| `pfdoda` | Perfluorododecanoic acid (PFDoDA) | ng/L |  | 244 |
-| `pftrda` | Perfluorotridecanoic acid (PFTrDA) | ng/L |  | 211 |
-| `pfteda` | Perfluorotetradecanoic acid (PFTeDA) | ng/L |  | 190 |
+| `pfba` | Perfluorobutanoic acid (PFBA) | ng/L |  | 351 |
+| `pfpea` | Perfluoropentanoic acid (PFPeA) | ng/L |  | 357 |
+| `pfhxa` | Perfluorohexanoic acid (PFHxA) | ng/L |  | 370 |
+| `pfhpa` | Perfluoroheptanoic acid (PFHpA) | ng/L |  | 350 |
+| `pfoa` | Perfluorooctanoic acid (PFOA) | ng/L |  | 424 |
+| `pfna` | Perfluorononanoic acid (PFNA) | ng/L |  | 343 |
+| `pfda` | Perfluorodecanoic acid (PFDA) | ng/L |  | 311 |
+| `pfunda` | Perfluoroundecanoic acid (PFUnDA) | ng/L |  | 293 |
+| `pfdoda` | Perfluorododecanoic acid (PFDoDA) | ng/L |  | 292 |
+| `pftrda` | Perfluorotridecanoic acid (PFTrDA) | ng/L |  | 259 |
+| `pfteda` | Perfluorotetradecanoic acid (PFTeDA) | ng/L |  | 238 |
 | `pfhxda` | Perfluorohexadecanoic acid (PFHxDA) | ng/L |  | 107 |
 | `pfoda` | Perfluorooctadecanoic acid (PFODA) | ng/L |  | 107 |
 | `pfprs` | Perfluoropropane sulfonate (PFPrS) | ng/L |  | 36 |
-| `pfbs` | Perfluorobutane sulfonate (PFBS) | ng/L |  | 327 |
+| `pfbs` | Perfluorobutane sulfonate (PFBS) | ng/L |  | 375 |
 | `pfpes` | Perfluoropentane sulfonate (PFPeS) | ng/L |  | 234 |
-| `pfhxs` | Perfluorohexane sulfonate (PFHxS) | ng/L |  | 296 |
+| `pfhxs` | Perfluorohexane sulfonate (PFHxS) | ng/L |  | 344 |
 | `pfhps` | Perfluoroheptane sulfonate (PFHpS) | ng/L |  | 230 |
-| `pfos` | Perfluorooctane sulfonate (PFOS) | ng/L |  | 372 |
+| `pfos` | Perfluorooctane sulfonate (PFOS) | ng/L |  | 420 |
 | `pfns` | Perfluorononane sulfonate (PFNS) | ng/L |  | 141 |
-| `pfds` | Perfluorodecane sulfonate (PFDS) | ng/L |  | 223 |
-| `pfechs` | Perfluoroethylcyclohexane sulfonate (PFECHS) | ng/L |  | 36 |
+| `pfds` | Perfluorodecane sulfonate (PFDS) | ng/L |  | 271 |
+| `pfechs` | Perfluoroethylcyclohexane sulfonate (PFECHS) | ng/L |  | 84 |
 | `fts42` | 4:2 Fluorotelomer sulfonate (4:2 FTS) | ng/L |  | 222 |
 | `fts62` | 6:2 Fluorotelomer sulfonate (6:2 FTS) | ng/L |  | 260 |
 | `fts82` | 8:2 Fluorotelomer sulfonate (8:2 FTS) | ng/L |  | 230 |
@@ -157,7 +158,7 @@ Codes used in every table, with the unit and basis the values are kept in (`para
 | `ftuca82` | 8:2 Fluorotelomer unsaturated carboxylic acid (8:2 FTUCA) | ng/L |  | 169 |
 | `ftuca102` | 10:2 Fluorotelomer unsaturated carboxylic acid (10:2 FTUCA) | ng/L |  | 157 |
 | `fbsa` | Perfluorobutane sulfonamide (FBSA) | ng/L |  | 11 |
-| `fosa` | Perfluorooctane sulfonamide (FOSA) | ng/L |  | 129 |
+| `fosa` | Perfluorooctane sulfonamide (FOSA) | ng/L |  | 177 |
 | `fosaa` | Perfluorooctane sulfonamidoacetic acid (FOSAA) | ng/L |  | 116 |
 | `mefosaa` | N-methyl perfluorooctane sulfonamidoacetic acid (MeFOSAA) | ng/L |  | 222 |
 | `etfosaa` | N-ethyl perfluorooctane sulfonamidoacetic acid (EtFOSAA) | ng/L |  | 224 |

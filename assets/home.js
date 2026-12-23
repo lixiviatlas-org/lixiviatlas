@@ -791,7 +791,7 @@ function panelSite(s) {
    <dt>Last waste</dt><dd>${esc(cap(lastTxt(s)))}</dd>
    <dt>Sampled</dt><dd>${esc(dates)}</dd>
    <dt>Leachate handling</dt><dd>${esc(s.operation)}</dd>
-   <dt>Data</dt><dd>${s.samples} sample${s.samples === 1 ? '' : 's'}, ${s.values.toLocaleString('en-US')} values${s.flagged ? `, <span class="fl">${s.flagged} flagged</span>` : ''}</dd>
+${s.tier_c ? '   <dt>Tier C</dt><dd>Not raw leachate (for example groundwater that carries leachate), or too little is known about the sample. Shown here, but left out of the medians and the compare page.</dd>\n' : ''}   <dt>Data</dt><dd>${s.samples} sample${s.samples === 1 ? '' : 's'}, ${s.values.toLocaleString('en-US')} values${s.flagged ? `, <span class="fl">${s.flagged} flagged</span>` : ''}</dd>
   </dl>
   ${rows ? `<table class="vt"><caption>Typical values${s.samples > 1 ? ' across ' + s.samples + ' samples' : ''}</caption><thead><tr><th>Parameter</th><th class="num">Typical</th><th class="num">Reported range</th><th>Unit</th></tr></thead><tbody>${rows}</tbody></table>` : '<p class="pp">None of the headline parameters is reported for this site.</p>'}
   <p class="srcl">Source: ${srcs}</p>

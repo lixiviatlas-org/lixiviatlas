@@ -2,7 +2,7 @@
  "profile": "tabular-data-package",
  "name": "lixiviatlas",
  "title": "LixiviATLAS: an open database of landfill leachate quality",
- "version": "0.0.15",
+ "version": "0.0.16",
  "created": "2026-12-22T00:00:00Z",
  "description": "Landfill leachate quality from published studies and from regulators' open records, in long format. Each value is kept as reported beside a standardized value, with its source and its quality-check status.",
  "licenses": [
@@ -511,6 +511,74 @@
        "fields": "parameter"
       }
      }
+    ]
+   }
+  },
+  {
+   "name": "search-log",
+   "path": "data/search_log.csv",
+   "profile": "tabular-data-resource",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every search run to find papers and reports: where, when, the exact words, and how many results.",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "Creative Commons Attribution 4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "search_id",
+      "type": "string",
+      "description": "Search ID, Q plus three digits."
+     },
+     {
+      "name": "searched_on",
+      "type": "date",
+      "description": "Date of the search."
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Database or search engine."
+     },
+     {
+      "name": "topic",
+      "type": "string",
+      "description": "What the search was for."
+     },
+     {
+      "name": "query",
+      "type": "string",
+      "description": "The exact words, blank when they were not recorded."
+     },
+     {
+      "name": "limits",
+      "type": "string",
+      "description": "Filters and cut-offs."
+     },
+     {
+      "name": "hits",
+      "type": "integer",
+      "description": "Results found, counted on 22 December 2026 for the databases."
+     },
+     {
+      "name": "read",
+      "type": "string",
+      "description": "How much of the result list was read."
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "Anything else worth knowing."
+     }
+    ],
+    "missingValues": [
+     ""
     ]
    }
   },

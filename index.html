@@ -93,7 +93,7 @@
  <div class="agrid" id="agrid">
   <div class="intro">
    <h1>Landfill leachate data, mapped and traced to the source</h1>
-   <p class="lede">LixiviATLAS is an open, versioned database of landfill leachate quality, built from published studies and regulators' open records. Turn the globe, pick a landfill, and see what its leachate held. Or start with <a href="#typical">a typical landfill</a>, then <a href="compare.html">see how yours compares</a>.</p>
+   <p class="lede">LixiviATLAS is an open, versioned database of landfill leachate quality, built from published studies and open government monitoring records. Turn the globe, pick a landfill, and see what its leachate held. Or start with <a href="#typical">a typical landfill</a>, then <a href="compare.html">see how yours compares</a>.</p>
    <p class="proto" id="proto">Prototype · pilot data, single extraction, not yet verified · not for citation</p>
    <dl class="kf">
     <div><dt>Landfills</dt><dd id="k-site">·</dd></div>
@@ -121,7 +121,7 @@ Ctrl or ⌘ and scroll to zoom</p>
   </div>
   <div class="gbar">
    <label class="cb" for="colorby">Colour by <select id="colorby"></select></label>
-   <div class="lay" role="group" aria-label="Landfills shown"><label><input type="checkbox" id="layS" checked><i class="big" aria-hidden="true"></i>Papers <span id="nS"></span></label><label><input type="checkbox" id="layR" checked><i class="small" aria-hidden="true"></i>Regulators <span id="nR"></span></label></div>
+   <div class="lay" role="group" aria-label="Landfills shown"><label><input type="checkbox" id="layS" checked><i class="big" aria-hidden="true"></i>Papers <span id="nS"></span></label><label><input type="checkbox" id="layR" checked><i class="small" aria-hidden="true"></i>Government monitoring <span id="nR"></span></label></div>
    <div class="glegend" id="glegend"></div>
   </div>
   <div class="panel" id="panel" aria-live="polite"></div>
@@ -227,7 +227,7 @@ Ctrl or ⌘ and scroll to zoom</p>
  <div class="wrap">
   <h2>Built from papers, monitoring reports and public records, every number traceable</h2>
   <ol class="how">
-   <li><b>Find</b><p>Literature searches feed a screening log, and reviews are mined for their primary studies. Regulators' open records add landfills no paper covers. Every paper and sampling point gets a decision and a reason.</p></li>
+   <li><b>Find</b><p>Literature searches feed a screening log, and reviews are mined for their primary studies. Open government monitoring records add landfills no paper covers. Every paper and sampling point gets a decision and a reason.</p></li>
    <li><b>Extract</b><p>Each value is copied exactly as printed, with its unit, statistic and the table it came from, beside its sampling dates and how long before them the landfill took its first and last waste.</p></li>
    <li><b>Check</b><p>Units are standardized next to the originals. Plausibility rules, such as BOD5 no higher than COD, flag doubtful values for a second look. Nothing is deleted.</p></li>
    <li><b>Release</b><p>Each version goes on GitHub and is archived on Zenodo with its own DOI, so a paper can cite the exact data it used.</p></li>
@@ -255,7 +255,7 @@ Ctrl or ⌘ and scroll to zoom</p>
  <div class="wrap cols2">
   <div>
    <h2>Use the data</h2>
-   <p style="max-width:62ch">Linked tables in long format, as plain CSV: papers and reports first, then the regulators' records. Each value keeps the number and unit as reported beside the standardized ones, so every conversion can be checked.</p>
+   <p style="max-width:62ch">Linked tables in long format, as plain CSV: papers and reports first, then the government monitoring records. Each value keeps the number and unit as reported beside the standardized ones, so every conversion can be checked.</p>
    <table class="dl">
     <thead><tr><th>Table</th><th class="num">Rows</th><th class="hold">Holds</th><th></th></tr></thead>
     <tbody id="dlrows"></tbody>
@@ -266,7 +266,7 @@ Ctrl or ⌘ and scroll to zoom</p>
   <div>
    <h3>Licence</h3>
    <p id="lic" class="small">Data under CC BY 4.0, code under MIT.</p>
-   <p class="small">The regulators' tables contain information licensed under the Open Government Licence - British Columbia and the Open Government Licence - Canada, and public sector information licensed under the Open Government Licence v3.0 (Environment Agency). Keep that sentence with them when you reuse those tables.</p>
+   <p class="small">The government monitoring tables contain information licensed under the Open Government Licence - British Columbia and the Open Government Licence - Canada, and public sector information licensed under the Open Government Licence v3.0 (Environment Agency). Keep that sentence with them when you reuse those tables.</p>
    <h3 style="margin-top:22px">How to cite</h3>
    <p class="cite" id="cite"></p>
    <button class="btn" id="copycite" type="button">Copy the citation</button>
@@ -312,6 +312,6 @@ Ctrl or ⌘ and scroll to zoom</p>
 <script src="assets/vendor/d3-geo.min.js?v=23e574f1"></script>
 <script src="assets/vendor/topojson-client.min.js?v=25cd02ae"></script>
 <script src="assets/space.js?v=f6c84b3b"></script>
-<script src="assets/home.js?v=a4dd1406"></script>
+<script src="assets/home.js?v=bb1b518e"></script>
 </body>
 </html>

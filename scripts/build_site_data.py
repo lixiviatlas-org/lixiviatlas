@@ -353,7 +353,7 @@ def documents(t, cfg, files):
     if reg:
         who = {"BC": "British Columbia", "EA": "England", "ECCC": "Canada's federal program"}
         parts = [f"{p['landfills']} from {who.get(k, p['region'])} ({p['results']:,} results, {p['first'][:4]} to {p['last'][:4]})" for k, p in reg["programs"].items()]
-        status += (f" Beside them, {len(reg['landfills'])} landfills from regulators' open records: " + ", ".join(parts[:-1]) + " and " + parts[-1] + ".")
+        status += (f" Beside them, {len(reg['landfills'])} landfills from open government monitoring records: " + ", ".join(parts[:-1]) + " and " + parts[-1] + ".")
     pkg = json.loads((ROOT / "datapackage.json").read_text(encoding="utf-8"))
     pkg["version"], pkg["created"] = v, day + "T00:00:00Z"
     rows = {}

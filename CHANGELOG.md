@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.0.19 (2026-12-22)
+
+Data
+
+- New, from 26 papers: 61 landfills, 88 samples and 2,312 values. That makes 218 sources, 566 landfills from papers and reports in 61 countries, 1,360 samples and 29,830 values. New countries: Croatia, Denmark, France and Kuwait.
+- PFAS: 11 landfills in 11 Chinese cities (Wang et al. 2024), three in Guangzhou over three seasons (Liu et al. 2022), two samples from Aradkuh in Tehran (Rasouli et al. 2025), and the sum of 28 PFAS at 18 Michigan landfills with their years of use (Helmer et al. 2022).
+- General chemistry: 13 Spanish landfills in three age groups (Gomez et al. 2019), two in Oman before and after rain (Siddiqi et al. 2022), two active and one closed landfill in Malaysia sampled the same autumn (Hussein et al. 2019), one lined cell in Florida followed for twelve years (Statom et al. 2004), one Polish landfill from its second to its sixth year (Kulikowska & Klimiuk 2008), and 17 more papers with one or two landfills each.
+- Changed picture: the gap in ammonia nitrogen between active and inactive landfills shrank from 72% to 55%, because the new closed landfills sit high. The gaps for PFOS (48%), PFOA (63%) and COD (84%) barely moved. Read the ammonia gap with care: a handful of landfills still moves it, and resampling the landfills puts it anywhere from 11% to 85% (PFOS 25% to 67%, PFOA 34% to 80%, COD 73% to 92%).
+- Flagged: 62 values that their own source contradicts or that cannot be right. Among them, total PFAS at four Michigan landfills, where the table and the chart of the same paper differ about three to fifteen times.
+- To know: single PFAS in Helmer et al. 2022 are only drawn in charts, and the leachate table of Maiti et al. 2016 is missing from the published article, so only six averages went in.
+- To know: Kjeldsen & Christophersen 2001 average 106 old Danish landfills together. That average is not one place, so only the landfill they treat by itself is here.
+
+Website
+
+- Changed: "Regulators" is now called "Government monitoring", on the globe and everywhere else. Some government reports are listed under "Papers", because their values were extracted by hand like those of any paper. The files keep their folder, `data/regulators/`.
+
 ## 0.0.18 (2026-12-22)
 
 Data

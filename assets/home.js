@@ -25,11 +25,11 @@ const STATUS = {active: 'Active when sampled', mixed: 'Mixed: active and inactiv
 const P = {ph: ['pH', '', true], cod: ['COD', 'mg/L as O₂'], bod5: ['BOD5', 'mg/L as O₂'], nh3n: ['Ammonia nitrogen', 'mg/L as N'], cl: ['Chloride', 'mg/L'], ec: ['Conductivity', 'µS/cm'], alk: ['Total alkalinity', 'mg/L as CaCO₃'], pfos: ['PFOS', 'ng/L'], pfoa: ['PFOA', 'ng/L']};
 const BY = [['state', 'Active or inactive'], ['cod', 'COD'], ['bod5', 'BOD5'], ['nh3n', 'Ammonia nitrogen'], ['cl', 'Chloride'], ['ph', 'pH']];
 const CONTINENTS = ['Africa', 'Asia', 'Europe', 'North America', 'Oceania', 'South America'];
-// Regulator landfills list every parameter they have in the panel; papers list the headline ones in P
+// Government monitoring landfills list every parameter they have in the panel; papers list the headline ones in P
 const RP = {ph: 'pH', cod: 'COD', bod5: 'BOD5', toc: 'TOC', nh3n: 'Ammonia nitrogen', tkn: 'TKN', noxn: 'Nitrate plus nitrite', cl: 'Chloride', so4: 'Sulfate', alk: 'Alkalinity', ec: 'Conductivity', tds: 'TDS', tss: 'TSS', na: 'Sodium', k: 'Potassium', ca: 'Calcium', mg: 'Magnesium', fe: 'Iron', mn: 'Manganese', b: 'Boron', as: 'Arsenic', cd: 'Cadmium', cr: 'Chromium', cu: 'Copper', hg: 'Mercury', ni: 'Nickel', pb: 'Lead', zn: 'Zinc', mecoprop: 'Mecoprop', pfos: 'PFOS', pfoa: 'PFOA', pfhxa: 'PFHxA', pfbs: 'PFBS', ftca53: '5:3 FTCA'};
 const PREC = {withheld: 'withheld by the source', paper: 'from the paper', locality: 'approximate (town or city)', area: 'approximate (district or region)'};
 const TABLES = [['sources', 'Papers and reports, with DOI and citation'], ['sites', 'Landfills and dumpsites, with ISO codes and map positions'], ['samples', 'Sampling events, dates, and years since the first and last waste'], ['measurements', 'Every reported value, as printed and standardized'], ['parameters', 'Every parameter, with the one unit it is kept in'], ['screening_log', 'Every paper screened, with the decision and the reason']];
-const RTABLES = [['regulators/landfills.csv', 'Regulator landfills, with waste, dates and position', () => RG.length.toLocaleString('en-US')], ['regulators/status.csv', 'First and last waste, and status, looked up by hand'], ['regulators/summary.csv', 'Percentiles for each landfill and parameter'], ['regulators/points.csv', 'Every sampling point looked at, kept or not, and why', () => REG.points.seen.toLocaleString('en-US')], ['regulators/results_british_columbia.csv.gz', 'Every BC result used', () => REG.programs.BC.results.toLocaleString('en-US')], ['regulators/results_england.csv.gz', 'Every English result used', () => REG.programs.EA.results.toLocaleString('en-US')], ['regulators/results_canada_federal.csv.gz', 'Every federal Canadian result used', () => REG.programs.ECCC.results.toLocaleString('en-US')]];
+const RTABLES = [['regulators/landfills.csv', 'Landfills in government monitoring, with waste, dates and position', () => RG.length.toLocaleString('en-US')], ['regulators/status.csv', 'First and last waste, and status, looked up by hand'], ['regulators/summary.csv', 'Percentiles for each landfill and parameter'], ['regulators/points.csv', 'Every sampling point looked at, kept or not, and why', () => REG.points.seen.toLocaleString('en-US')], ['regulators/results_british_columbia.csv.gz', 'Every BC result used', () => REG.programs.BC.results.toLocaleString('en-US')], ['regulators/results_england.csv.gz', 'Every English result used', () => REG.programs.EA.results.toLocaleString('en-US')], ['regulators/results_canada_federal.csv.gz', 'Every federal Canadian result used', () => REG.programs.ECCC.results.toLocaleString('en-US')]];
 const HOME = [-35, -12, 0];
 // The globe's look: NASA Blue Marble Next Generation (public domain, resized copies in assets/img), a touch
 // darker than the original so the dots stand out. The second one is hidden: see the drop in start().
@@ -125,7 +125,7 @@ const cv = $('#globe'), ctx = cv.getContext('2d'), gcv = $('#globegl'), scv = $(
 const clampLat = (v, m = 75) => Math.max(-m, Math.min(m, v));
 const input = () => { lastInput = performance.now(); };
 const all = () => S.concat(RG);
-const drawn = () => (showR ? RG : []).concat(showS ? S : []).filter(s => s.lat != null);   // regulators first, so papers sit on top
+const drawn = () => (showR ? RG : []).concat(showS ? S : []).filter(s => s.lat != null);   // government monitoring first, so papers sit on top
 const byId = id => BYID[String(id).toUpperCase()];
 const yearsTxt = x => (x.min === x.max ? (x.gt ? 'over ' : '') + (x.max < 1 ? 'less than 1' : x.min) : `${x.min < 1 ? 'under 1' : x.min} to ${x.max}`) + (x.max <= 1 ? ' year' : ' years');
 const firstTxt = s => s.first_waste ? yearsTxt(s.first_waste) + ' before sampling' : 'not reported';
@@ -753,7 +753,7 @@ function panelReg(s) {
  $('#panel').innerHTML = `<div class="sd">
   <button class="back" type="button" data-act="all">All landfills</button>
   <h2 tabindex="-1">${esc(s.name)}</h2>
-  <p class="where">${esc(s.region)} · regulator's record</p>
+  <p class="where">${esc(s.region)} · government monitoring</p>
   <dl class="facts">
    <dt>Waste taken</dt><dd>${esc(cap(s.waste))}</dd>
    <dt>Status</dt><dd>${esc(STATUS[s.state] || 'Not in the records')}</dd>
@@ -866,7 +866,7 @@ function sections() {
  $('#k-site').textContent = D.counts.sites + nR; $('#k-cty').textContent = D.countries.length;
  $('#nS').textContent = D.counts.sites; $('#nR').textContent = nR;
  $('#k-src').textContent = D.counts.sources; $('#k-val').textContent = th(D.counts.measurements + res);
- $('#proto').textContent = proto ? `Prototype ${v} · ${D.counts.sites} landfills from papers${nR ? `, ${nR} from regulators` : ''} · values from papers not yet verified, not for citation` : `${v} · released ${CFG.released}`;
+ $('#proto').textContent = proto ? `Prototype ${v} · ${D.counts.sites} landfills from papers${nR ? `, ${nR} from government monitoring` : ''} · values from papers not yet verified, not for citation` : `${v} · released ${CFG.released}`;
  $('#tag').textContent = (proto ? 'Prototype ' : '') + v;
  $('#fver').textContent = `${v} · ${CFG.released}`;
  $('#fstage').textContent = proto ? 'prototype: values not yet verified, please do not cite' : 'cite the version you use';
@@ -882,7 +882,7 @@ function sections() {
  const have = new Set(D.countries.map(c => c.continent)), miss = CONTINENTS.filter(c => !have.has(c));
  const list = miss.length < 2 ? miss.join('') : miss.slice(0, -1).join(', ') + ' or ' + miss[miss.length - 1];
  $('#covh').textContent = `${cap(nw(D.countries.length))} countries so far` + (miss.length ? `, none yet in ${list}` : ', on every inhabited continent');
- $('#covp').textContent = `Landfills by country, from ${D.counts.sources} papers and reports${nR ? ` and the open records of regulators in British Columbia, Canada and England` : ''}. The gaps show where the next searches go.`;
+ $('#covp').textContent = `Landfills by country, from ${D.counts.sources} papers and reports${nR ? ` and the open government monitoring records of British Columbia, Canada and England` : ''}. The gaps show where the next searches go.`;
  // data and citation
  $('#dlrows').innerHTML = TABLES.map(([t, what]) => `<tr><td><code>${t}.csv</code></td><td class="num">${(D.counts[t] ?? 0).toLocaleString('en-US')}</td><td class="hold">${esc(what)}</td><td class="act">${inPreview ? '' : `<a class="btn" href="data/${t}.csv" download>Download</a>`}<button class="btn" type="button" data-copy="data/${t}.csv">Copy</button></td></tr>`).join('');
  if (REG) $('#dlrows').insertAdjacentHTML('beforeend', RTABLES.map(([f, what, n]) => `<tr><td><code>${esc(f.replace('regulators/', '')).replace(/_/g, '_<wbr>')}</code></td><td class="num">${n ? esc(n()) : ''}</td><td class="hold">${esc(what)}</td><td class="act">${inPreview ? (f.endsWith('.gz') ? '<span class="small mute">in the repository</span>' : '') : `<a class="btn" href="data/${f}" download>Download</a>`}${f.endsWith('.gz') ? '' : `<button class="btn" type="button" data-copy="data/${f}">Copy</button>`}</td></tr>`).join(''));

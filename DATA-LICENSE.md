@@ -1,12 +1,12 @@
 # Data licence
 
-The data in `data/` and `assets/data/`, apart from the regulators' records described below, are licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0): <https://creativecommons.org/licenses/by/4.0/>. The full legal code is at <https://creativecommons.org/licenses/by/4.0/legalcode>.
+The data in `data/` and `assets/data/`, apart from the government monitoring records described below, are licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0): <https://creativecommons.org/licenses/by/4.0/>. The full legal code is at <https://creativecommons.org/licenses/by/4.0/legalcode>.
 
 You may copy, share and adapt the data for any purpose, including commercial use, if you give appropriate credit: cite the LixiviATLAS version you used (see `CITATION.cff`) and indicate if you changed anything.
 
 The values are measurements reported in the studies listed in `data/sources.csv`. The compilation, the standardized values, the site and sample records and the quality checks are the work of the LixiviATLAS contributors. Where you rely on particular values, please cite the original studies as well. The studies themselves are not redistributed here.
 
-## Regulators' records
+## Government monitoring records
 
 `data/regulators/` and `assets/data/regulators.json` are made from open government data, which keep their own licences. LixiviATLAS chose the raw leachate sampling points, grouped them into landfills, put names and units on one standard and worked out the percentiles; none of the agencies has endorsed the result. When you reuse these tables, keep the lines that apply:
 

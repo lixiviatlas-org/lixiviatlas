@@ -1,28 +1,28 @@
 # LixiviATLAS: the open landfill leachate atlas
 
-An open, versioned database of landfill leachate quality, built from published studies and regulators' open records, with an interactive globe and a page to compare your own results. Every value keeps the number and unit as reported, where it came from, and its quality-check status. The name joins *lixiviat*, French for leachate, and atlas.
+An open, versioned database of landfill leachate quality, built from published studies and open government monitoring records, with an interactive globe and a page to compare your own results. Every value keeps the number and unit as reported, where it came from, and its quality-check status. The name joins *lixiviat*, French for leachate, and atlas.
 
 **Open the atlas: [lixiviatlas.org](https://lixiviatlas.org)**
 
 <!-- status -->
-**Status: prototype 0.0.18 (2026-12-22).** Pilot data from 192 papers and reports: 505 landfills and dumpsites in 57 countries, 1272 samples and 27,518 values, of which 548 are flagged by the plausibility checks. Beside them, 181 landfills from regulators' open records: 15 from British Columbia (61,699 results, 1972 to 2026), 156 from England (73,605 results, 2000 to 2016) and 10 from Canada's federal program (8,194 results, 2011 to 2023).
+**Status: prototype 0.0.19 (2026-12-22).** Pilot data from 218 papers and reports: 566 landfills and dumpsites in 61 countries, 1360 samples and 29,830 values, of which 610 are flagged by the plausibility checks. Beside them, 181 landfills from open government monitoring records: 15 from British Columbia (61,699 results, 1972 to 2026), 156 from England (73,605 results, 2000 to 2016) and 10 from Canada's federal program (8,194 results, 2011 to 2023).
 <!-- end status -->
 
-Each value from a paper was extracted once, with AI assistance, and has not yet been checked by a second person. Regulators' results are shown as reported. Please do not cite the values until the first verified release, which will carry a DOI.
+Each value from a paper was extracted once, with AI assistance, and has not yet been checked by a second person. Government monitoring results are shown as reported. Please do not cite the values until the first verified release, which will carry a DOI.
 
 ## What is in this repository
 
 | Path | What it is |
 |---|---|
 | `data/` | The dataset: linked tables as CSV, described in `data/README.md` |
-| `data/regulators/` | Landfills, sampling points, percentiles and every result from regulators' open records |
+| `data/regulators/` | Landfills, sampling points, percentiles and every result from open government monitoring records |
 | `datapackage.json` | Column-by-column description of the tables (Frictionless Data Package) |
 | `index.html`, `explore.html`, `compare.html` | The website: the globe, the explorer with every value, and the page that ranks your own leachate against the atlas |
 | `assets/` | Website styles, script, fonts, map outlines, Earth images and the built data files |
 | `assets/img/`, `assets/tiles/` | Earth images for the globe (a whole-globe image, plus tiles loaded only for the part in view once people zoom in) and the site icon, `assets/img/icon.svg` |
 | `scripts/build_site_data.py` | Checks the tables, rebuilds `assets/data/`, refreshes the version and counts in the documents, and marks changed scripts and styles so browsers fetch them |
 | `scripts/check_sources.py` | Looks up every paper on Crossref: retracted, corrected, or cited wrongly? |
-| `scripts/import_regulators.py` | Downloads and sorts the regulators' records |
+| `scripts/import_regulators.py` | Downloads and sorts the government monitoring records |
 | `scripts/compare_active_inactive.py` | Prints how active landfills differ from inactive ones |
 | `scripts/fetch_papers.py` | Gets the free, legal copies of the papers in a Publish or Perish search |
 | `scripts/make_tiles.py` | Rebuilds the Earth images and zoom tiles from one whole-world picture |
@@ -42,7 +42,7 @@ Download the CSV files in `data/`, or the whole repository as a zip. Cite the ve
 4. Commit everything the script changed. A check runs on every push and pull request and fails if the tables and the website data are out of step; another looks for new retractions on the first of each month.
 5. For a release, raise the version and date in `atlas.json`, run step 2 again (it carries them everywhere else), add a line to `CHANGELOG.md`, and publish a GitHub release; Zenodo then archives it with a DOI.
 
-To refresh the regulators' records, run `python3 scripts/import_regulators.py fetch raw` and then `build raw`, with `raw` a folder outside the repository. British Columbia's archive alone is an 8 GB read, so leave it running.
+To refresh the government monitoring records, run `python3 scripts/import_regulators.py fetch raw` and then `build raw`, with `raw` a folder outside the repository. British Columbia's archive alone is an 8 GB read, so leave it running.
 
 ## Finding papers
 
@@ -86,7 +86,7 @@ Send a study, report an error or offer to verify values through the issue forms 
 
 ## Licences
 
-- Data (`data/`, `assets/data/`): Creative Commons Attribution 4.0 (CC BY 4.0), except the regulators' records, which stay under the open government licences of British Columbia, Canada and the United Kingdom. `DATA-LICENSE.md` has the lines to keep when you reuse them.
+- Data (`data/`, `assets/data/`): Creative Commons Attribution 4.0 (CC BY 4.0), except the government monitoring records, which stay under the open government licences of British Columbia, Canada and the United Kingdom. `DATA-LICENSE.md` has the lines to keep when you reuse them.
 - Code: MIT, see `LICENSE`.
 - Third-party files keep their own licences: `assets/vendor/` (d3, topojson-client and world-atlas under ISC; country outlines and city positions from Natural Earth, public domain), `assets/fonts/` (IBM Plex Sans and Rajdhani, SIL Open Font License), and `assets/img/` with `assets/tiles/` (NASA Blue Marble Next Generation, public domain, by way of the MIT-licensed basemap-data package).
 

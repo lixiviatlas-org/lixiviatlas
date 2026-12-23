@@ -165,7 +165,7 @@ function boot([reg, sites, cfg]) {
  $('#grp').innerHTML = GROUPS.map(([v, t]) => { const n = L.filter(l => !v || (v === 'paper' ? l.src === 'paper' : v === 'BC' ? l.src === 'BC' : l.country === v)).length; return `<option value="${v}">${esc(t)} (${n})</option>`; }).join('');
  const un = L.filter(l => !house(l.waste)).length;
  $('#wnote').textContent = `${un} of the ${L.length} landfills took other waste, or their records do not say; the waste menu leaves them out. Active landfills, the ones still taking waste, usually run stronger than inactive ones that opened as long ago, so set the status menu too: ${L.filter(l => l.state === 'active').length} were active when sampled, ${L.filter(l => l.state === 'inactive').length} were inactive, and the rest do not say or were mixed.`;
- $('#src').textContent = 'Regulator data: ' + Object.values(reg.programs).map(p => `${p.owner}, ${p.name} (${p.licence})`).join('; ') + '.';
+ $('#src').textContent = 'Government monitoring data: ' + Object.values(reg.programs).map(p => `${p.owner}, ${p.name} (${p.licence})`).join('; ') + '.';
  rows();
  MINE = keep.get();
  if (!Object.keys(MINE).length) { const ex = L.find(l => l.id === 'BC-vancouver-landfill'); if (ex) { EX = true; for (const p of ['cod', 'bod5', 'nh3n', 'cl', 'ec', 'ph', 'alk', 'so4', 'fe', 'zn']) if (ex.v[p] && !ex.v[p][1]) MINE[p] = ex.v[p][0]; } }

@@ -1,13 +1,13 @@
 {
- "version": "0.0.17",
+ "version": "0.0.18",
  "generated": "2026-12-22",
  "counts": {
-  "sources": 185,
-  "sites": 465,
-  "samples": 1223,
-  "measurements": 26685,
+  "sources": 192,
+  "sites": 505,
+  "samples": 1272,
+  "measurements": 27518,
   "parameters": 111,
-  "screening_log": 312
+  "screening_log": 314
  },
  "countries": [
   {
@@ -145,8 +145,8 @@
    "iso_n3": "156",
    "name": "China",
    "continent": "Asia",
-   "sites": 26,
-   "values": 448,
+   "sites": 54,
+   "values": 814,
    "regs": 0,
    "results": 0
   },
@@ -235,8 +235,8 @@
    "iso_n3": "724",
    "name": "Spain",
    "continent": "Europe",
-   "sites": 4,
-   "values": 382,
+   "sites": 8,
+   "values": 470,
    "regs": 0,
    "results": 0
   },
@@ -255,8 +255,8 @@
    "iso_n3": "124",
    "name": "Canada",
    "continent": "North America",
-   "sites": 47,
-   "values": 10528,
+   "sites": 48,
+   "values": 10575,
    "regs": 25,
    "results": 69893
   },
@@ -265,8 +265,8 @@
    "iso_n3": "840",
    "name": "United States",
    "continent": "North America",
-   "sites": 141,
-   "values": 6469,
+   "sites": 148,
+   "values": 6585,
    "regs": 0,
    "results": 0
   },
@@ -576,7 +576,7 @@
    "name": "Norway",
    "continent": "Europe",
    "sites": 10,
-   "values": 58,
+   "values": 274,
    "regs": 0,
    "results": 0
   }
@@ -1876,6 +1876,55 @@
    "doi": "10.1016/j.scitotenv.2019.133810",
    "url": "https://doi.org/10.1016/j.scitotenv.2019.133810",
    "year": 2019
+  },
+  "S0187": {
+   "short": "Fuertes et al. 2017",
+   "citation": "Fuertes, Gómez-Lavín, Elizalde & Urtiaga 2017, Chemosphere 168:399-407 (author manuscript with its supplement, repository of the University of Cantabria)",
+   "doi": "10.1016/j.chemosphere.2016.10.072",
+   "url": "http://hdl.handle.net/10902/9609",
+   "year": 2017
+  },
+  "S0188": {
+   "short": "Huang et al. 2022",
+   "citation": "Huang, Wei, Liu, Li, Shi, Qian, Sun, Yue & Wang 2022, Environmental Science and Pollution Research 29:69588-69598 (values from the supplement, Tables S4 and S7)",
+   "doi": "10.1007/s11356-022-20754-5",
+   "url": "https://doi.org/10.1007/s11356-022-20754-5",
+   "year": 2022
+  },
+  "S0189": {
+   "short": "Johnson et al. 2023",
+   "citation": "Johnson, Obereiner & Khire 2023, Waste Management & Research (online first, 8 pages)",
+   "doi": "10.1177/0734242x231160087",
+   "url": "https://doi.org/10.1177/0734242x231160087",
+   "year": 2023
+  },
+  "S0190": {
+   "short": "Chen et al. 2025",
+   "citation": "Chen, Banayan Esfahani, Asadi Zeidabadi, Fernandes & Mohseni 2025, Journal of Environmental Management 394:127278",
+   "doi": "10.1016/j.jenvman.2025.127278",
+   "url": "https://doi.org/10.1016/j.jenvman.2025.127278",
+   "year": 2025
+  },
+  "S0191": {
+   "short": "Yan et al. 2015",
+   "citation": "Yan, Cousins, Zhang & Zhou 2015, Science of the Total Environment 524-525:23-31 (PFAS from the supplement, Table S2)",
+   "doi": "10.1016/j.scitotenv.2015.03.111",
+   "url": "https://doi.org/10.1016/j.scitotenv.2015.03.111",
+   "year": 2015
+  },
+  "S0192": {
+   "short": "Chen et al. 2026",
+   "citation": "Chen, Zhang, Li, Meng, Yeung, Danilova, Li, Fan & Zhang 2026, Journal of Environmental Management 415:130640 (values from the supplement, Tables S2 and S7)",
+   "doi": "10.1016/j.jenvman.2026.130640",
+   "url": "https://doi.org/10.1016/j.jenvman.2026.130640",
+   "year": 2026
+  },
+  "S0193": {
+   "short": "Chen et al. 2024",
+   "citation": "Chen, Zhang, Liu, Bowden, Townsend & Solo-Gabriele 2024, Chemosphere 355:141719",
+   "doi": "10.1016/j.chemosphere.2024.141719",
+   "url": "https://doi.org/10.1016/j.chemosphere.2024.141719",
+   "year": 2024
   }
  },
  "typical": {
@@ -1906,16 +1955,16 @@
   "cu": {
    "unit": "ug/L",
    "all": [
-    169,
-    15,
-    280.6,
-    26.0,
+    165,
+    11,
+    285.9,
+    25.0,
     false
    ],
    "active": [
-    81,
-    8,
-    416.0,
+    77,
+    4,
+    434.3,
     50.0,
     false
    ],
@@ -1954,40 +2003,40 @@
   "hg": {
    "unit": "ug/L",
    "all": [
-    87,
-    31,
-    0.3826,
-    0.05,
-    true
+    74,
+    18,
+    0.2392,
+    0.04025,
+    false
    ],
    "active": [
-    34,
-    12,
-    0.5057,
-    0.1,
-    true
+    26,
+    4,
+    0.4997,
+    0.06525,
+    false
    ],
    "inactive": [
-    10,
     6,
-    1.236,
-    0.056,
+    2,
+    0.1792,
+    0.014,
     false
    ]
   },
   "cd": {
    "unit": "ug/L",
    "all": [
-    149,
-    58,
-    23.16,
+    135,
+    44,
+    24.96,
     1.0,
     true
    ],
    "active": [
-    67,
-    24,
-    42.39,
+    57,
+    14,
+    49.04,
     3.5,
     false
    ],
@@ -2002,10 +2051,10 @@
   "as": {
    "unit": "ug/L",
    "all": [
-    101,
-    9,
-    82.6,
-    11.3,
+    98,
+    6,
+    77.47,
+    11.1,
     false
    ],
    "active": [
@@ -2050,24 +2099,24 @@
   "nh3n": {
    "unit": "mg/L",
    "all": [
-    285,
+    316,
     3,
-    697.7,
-    398.0,
+    792.8,
+    434.0,
     false
    ],
    "active": [
-    126,
+    144,
     0,
-    994.5,
-    757.8,
+    1121.0,
+    855.8,
     false
    ],
    "inactive": [
-    45,
+    57,
     0,
-    582.2,
-    151.3,
+    725.1,
+    236.0,
     false
    ]
   },
@@ -2098,120 +2147,120 @@
   "cod": {
    "unit": "mg/L",
    "all": [
-    294,
+    317,
     1,
-    5164.0,
-    1880.0,
+    5670.0,
+    2010.0,
     false
    ],
    "active": [
-    142,
+    157,
     0,
-    8443.0,
-    3882.0,
+    9292.0,
+    4222.0,
     false
    ],
    "inactive": [
-    73,
+    81,
     1,
-    1564.0,
-    575.0,
+    1648.0,
+    617.0,
     false
    ]
   },
   "pfos": {
    "unit": "ng/L",
    "all": [
-    257,
-    17,
-    244.3,
-    113.0,
+    264,
+    11,
+    292.1,
+    114.0,
     false
    ],
    "active": [
-    117,
-    13,
-    288.6,
+    126,
+    6,
+    339.1,
     160.0,
     false
    ],
    "inactive": [
-    62,
+    69,
     3,
-    226.4,
-    82.45,
+    290.7,
+    83.0,
     false
    ]
   },
   "pfoa": {
    "unit": "ng/L",
    "all": [
-    258,
-    9,
-    1056.0,
-    655.3,
+    265,
+    0,
+    1978.0,
+    635.0,
     false
    ],
    "active": [
-    118,
-    9,
-    1003.0,
-    845.0,
+    127,
+    0,
+    2902.0,
+    770.0,
     false
    ],
    "inactive": [
-    62,
+    69,
     0,
-    702.4,
-    310.0,
+    684.2,
+    281.0,
     false
    ]
   },
   "pfhxa": {
    "unit": "ng/L",
    "all": [
-    173,
+    199,
     1,
-    1731.0,
-    1264.0,
+    1655.0,
+    1200.0,
     false
    ],
    "active": [
-    80,
+    98,
     1,
-    1717.0,
+    1643.0,
     1200.0,
     false
    ],
    "inactive": [
-    25,
+    32,
     0,
-    1022.0,
-    490.0,
+    986.8,
+    435.0,
     false
    ]
   },
   "pfbs": {
    "unit": "ng/L",
    "all": [
-    193,
-    11,
-    2497.0,
-    340.0,
+    209,
+    12,
+    2981.0,
+    390.0,
     false
    ],
    "active": [
-    59,
+    75,
     5,
-    2406.0,
+    3001.0,
     890.0,
     false
    ],
    "inactive": [
-    52,
-    5,
-    525.7,
-    57.65,
+    59,
+    6,
+    1500.0,
+    80.5,
     false
    ]
   },
@@ -2259,24 +2308,24 @@
   "ph": {
    "unit": "pH units",
    "all": [
-    396,
+    437,
     0,
-    7.637,
-    7.6,
+    7.644,
+    7.61,
     false
    ],
    "active": [
-    187,
+    214,
     0,
-    7.713,
-    7.7,
+    7.701,
+    7.723,
     false
    ],
    "inactive": [
-    94,
+    107,
     0,
-    7.628,
-    7.625,
+    7.658,
+    7.7,
     false
    ]
   }
@@ -38648,27 +38697,49 @@
    "country": "NO",
    "region": "",
    "type": "landfill",
-   "status": "not stated",
-   "opened": null,
+   "status": "active",
+   "opened": 1970,
    "closed": null,
-   "waste": "mainly municipal, in some cases with industrial waste, contaminated soil and sewage sludge",
-   "operation": "",
+   "waste": "household and garden waste, sewage sludge, contaminated soil classed as hazardous, concrete",
+   "operation": "older parts have a liner below modern standards",
    "lat": 61.0,
    "lon": 9.0,
    "coord": "area",
-   "samples": 2,
-   "values": 12,
+   "samples": 3,
+   "values": 33,
    "flagged": 0,
    "tier_c": false,
-   "first": "2017-04",
+   "first": "2017",
    "last": "2018-05",
-   "state": "not stated",
-   "first_waste": null,
+   "state": "active",
+   "first_waste": {
+    "min": 47,
+    "max": 48,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0182"
    ],
    "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.0,
+     "lo": 7.0,
+     "hi": 7.0,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 1129.0,
+     "lo": 1129.0,
+     "hi": 1129.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 2,
      "med": 64.5,
@@ -38683,6 +38754,15 @@
      "med": 67.5,
      "lo": 66.0,
      "hi": 69.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 87.0,
+     "lo": 87.0,
+     "hi": 87.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
@@ -38704,27 +38784,49 @@
    "country": "NO",
    "region": "",
    "type": "landfill",
-   "status": "not stated",
-   "opened": null,
+   "status": "active",
+   "opened": 1998,
    "closed": null,
-   "waste": "mainly municipal, in some cases with industrial waste, contaminated soil and sewage sludge",
-   "operation": "",
+   "waste": "mostly contaminated soil",
+   "operation": "older part has a liner below modern standards",
    "lat": 61.0,
    "lon": 9.0,
    "coord": "area",
    "samples": 2,
-   "values": 8,
+   "values": 28,
    "flagged": 0,
    "tier_c": false,
    "first": "2016-04",
-   "last": "2018-04",
-   "state": "not stated",
-   "first_waste": null,
+   "last": "2018-04-09",
+   "state": "active",
+   "first_waste": {
+    "min": 18,
+    "max": 20,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0182"
    ],
    "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.7,
+     "lo": 6.7,
+     "hi": 6.7,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 2120.0,
+     "lo": 2120.0,
+     "hi": 2120.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 2,
      "med": 72.0,
@@ -38739,6 +38841,15 @@
      "med": 97.0,
      "lo": 94.0,
      "hi": 100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 110.0,
+     "lo": 110.0,
+     "hi": 110.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
@@ -38760,27 +38871,49 @@
    "country": "NO",
    "region": "",
    "type": "landfill",
-   "status": "not stated",
-   "opened": null,
+   "status": "active",
+   "opened": 1971,
    "closed": null,
-   "waste": "mainly municipal, in some cases with industrial waste, contaminated soil and sewage sludge",
+   "waste": "contaminated soil, concrete, asbestos, oil sludge and garden waste",
    "operation": "",
    "lat": 61.0,
    "lon": 9.0,
    "coord": "area",
    "samples": 2,
-   "values": 8,
+   "values": 28,
    "flagged": 0,
    "tier_c": false,
    "first": "2018-04",
-   "last": "2018-04",
-   "state": "not stated",
-   "first_waste": null,
+   "last": "2018-04-09",
+   "state": "active",
+   "first_waste": {
+    "min": 47,
+    "max": 47,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0182"
    ],
    "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.9,
+     "lo": 6.9,
+     "hi": 6.9,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 1453.0,
+     "lo": 1453.0,
+     "hi": 1453.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 2,
      "med": 67.5,
@@ -38795,6 +38928,15 @@
      "med": 125.0,
      "lo": 120.0,
      "hi": 130.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 99.0,
+     "lo": 99.0,
+     "hi": 99.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
@@ -38816,27 +38958,49 @@
    "country": "NO",
    "region": "",
    "type": "landfill",
-   "status": "not stated",
-   "opened": null,
+   "status": "active",
+   "opened": 1988,
    "closed": null,
-   "waste": "mainly municipal, in some cases with industrial waste, contaminated soil and sewage sludge",
-   "operation": "",
+   "waste": "household and industrial waste, contaminated soil, sand and oil sludge",
+   "operation": "aerated lagoon, coagulant and settling pond before the sewer",
    "lat": 61.0,
    "lon": 9.0,
    "coord": "area",
-   "samples": 1,
-   "values": 4,
+   "samples": 2,
+   "values": 25,
    "flagged": 0,
-   "tier_c": false,
-   "first": "2018-04",
-   "last": "2018-04",
-   "state": "not stated",
-   "first_waste": null,
+   "tier_c": true,
+   "first": "2017",
+   "last": "2018-04-03",
+   "state": "active",
+   "first_waste": {
+    "min": 30,
+    "max": 30,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0182"
    ],
    "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.6,
+     "lo": 7.6,
+     "hi": 7.6,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 3540.0,
+     "lo": 3540.0,
+     "hi": 3540.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 1,
      "med": 15.0,
@@ -38851,6 +39015,15 @@
      "med": 72.0,
      "lo": 72.0,
      "hi": 72.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 190.0,
+     "lo": 190.0,
+     "hi": 190.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
@@ -38872,27 +39045,70 @@
    "country": "NO",
    "region": "",
    "type": "landfill",
-   "status": "not stated",
-   "opened": null,
-   "closed": null,
-   "waste": "mainly municipal, in some cases with industrial waste, contaminated soil and sewage sludge",
-   "operation": "",
+   "status": "inactive",
+   "opened": 1962,
+   "closed": 1997,
+   "waste": "municipal, some industrial waste",
+   "operation": "no liner, natural clay",
    "lat": 61.0,
    "lon": 9.0,
    "coord": "area",
-   "samples": 1,
-   "values": 3,
+   "samples": 2,
+   "values": 24,
    "flagged": 0,
    "tier_c": false,
-   "first": "2018-05",
-   "last": "2018-05",
-   "state": "not stated",
-   "first_waste": null,
-   "last_waste": null,
+   "first": "2017",
+   "last": "2018-05-23",
+   "state": "inactive",
+   "first_waste": {
+    "min": 56,
+    "max": 56,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 21,
+    "max": 21
+   },
    "sources": [
     "S0182"
    ],
    "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.4,
+     "lo": 6.4,
+     "hi": 6.4,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 112.0,
+     "lo": 112.0,
+     "hi": 112.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 54.0,
+     "lo": 54.0,
+     "hi": 54.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 1723.0,
+     "lo": 1723.0,
+     "hi": 1723.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 1,
      "med": 51.0,
@@ -38910,6 +39126,15 @@
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 68.0,
+     "lo": 68.0,
+     "hi": 68.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
     }
    }
   },
@@ -38919,27 +39144,63 @@
    "country": "NO",
    "region": "",
    "type": "landfill",
-   "status": "not stated",
-   "opened": null,
+   "status": "active",
+   "opened": 1960,
    "closed": null,
-   "waste": "mainly municipal, in some cases with industrial waste, contaminated soil and sewage sludge",
-   "operation": "",
+   "waste": "municipal, garden and demolition waste; only inert waste since 2009",
+   "operation": "the newer part is lined",
    "lat": 61.0,
    "lon": 9.0,
    "coord": "area",
-   "samples": 2,
-   "values": 8,
+   "samples": 3,
+   "values": 32,
    "flagged": 0,
    "tier_c": false,
-   "first": "2017-09",
-   "last": "2018-04",
-   "state": "not stated",
+   "first": "2017",
+   "last": "2018-04-24",
+   "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [
     "S0182"
    ],
    "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.3,
+     "lo": 7.3,
+     "hi": 7.3,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 6046.0,
+     "lo": 6046.0,
+     "hi": 6046.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 696.0,
+     "lo": 696.0,
+     "hi": 696.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 7310.0,
+     "lo": 7310.0,
+     "hi": 7310.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 2,
      "med": 78.0,
@@ -38954,6 +39215,15 @@
      "med": 1035.0,
      "lo": 270.0,
      "hi": 1800.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1400.0,
+     "lo": 1400.0,
+     "hi": 1400.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
@@ -38975,27 +39245,67 @@
    "country": "NO",
    "region": "",
    "type": "landfill",
-   "status": "not stated",
-   "opened": null,
+   "status": "active",
+   "opened": 1962,
    "closed": null,
-   "waste": "mainly municipal, in some cases with industrial waste, contaminated soil and sewage sludge",
-   "operation": "",
+   "waste": "household waste, waste classed as hazardous, some ash and contaminated soil",
+   "operation": "natural clay barrier",
    "lat": 61.0,
    "lon": 9.0,
    "coord": "area",
-   "samples": 1,
-   "values": 4,
+   "samples": 2,
+   "values": 28,
    "flagged": 0,
    "tier_c": false,
-   "first": "2018-05",
-   "last": "2018-05",
-   "state": "not stated",
-   "first_waste": null,
+   "first": "2017",
+   "last": "2018-05-30",
+   "state": "active",
+   "first_waste": {
+    "min": 56,
+    "max": 56,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0182"
    ],
    "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.2,
+     "lo": 7.2,
+     "hi": 7.2,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 705.0,
+     "lo": 705.0,
+     "hi": 705.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 251.0,
+     "lo": 251.0,
+     "hi": 251.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 12120.0,
+     "lo": 12120.0,
+     "hi": 12120.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 1,
      "med": 65.0,
@@ -39010,6 +39320,15 @@
      "med": 660.0,
      "lo": 660.0,
      "hi": 660.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 900.0,
+     "lo": 900.0,
+     "hi": 900.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
@@ -39031,27 +39350,70 @@
    "country": "NO",
    "region": "",
    "type": "landfill",
-   "status": "not stated",
-   "opened": null,
-   "closed": null,
-   "waste": "mainly municipal, in some cases with industrial waste, contaminated soil and sewage sludge",
+   "status": "inactive",
+   "opened": 1973,
+   "closed": 2009,
+   "waste": "household, industrial and hazardous waste",
    "operation": "",
    "lat": 61.0,
    "lon": 9.0,
    "coord": "area",
-   "samples": 1,
-   "values": 3,
+   "samples": 2,
+   "values": 24,
    "flagged": 0,
-   "tier_c": false,
-   "first": "2018-05",
-   "last": "2018-05",
-   "state": "not stated",
-   "first_waste": null,
-   "last_waste": null,
+   "tier_c": true,
+   "first": "2017",
+   "last": "2018-05-29",
+   "state": "inactive",
+   "first_waste": {
+    "min": 45,
+    "max": 45,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 9,
+    "max": 9
+   },
    "sources": [
     "S0182"
    ],
    "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.2,
+     "lo": 7.2,
+     "hi": 7.2,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 189.0,
+     "lo": 189.0,
+     "hi": 189.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 17.0,
+     "lo": 17.0,
+     "hi": 17.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 1533.0,
+     "lo": 1533.0,
+     "hi": 1533.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 1,
      "med": 59.0,
@@ -39069,6 +39431,15 @@
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 95.0,
+     "lo": 95.0,
+     "hi": 95.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
     }
    }
   },
@@ -39078,27 +39449,70 @@
    "country": "NO",
    "region": "",
    "type": "landfill",
-   "status": "not stated",
-   "opened": null,
-   "closed": null,
-   "waste": "mainly municipal, in some cases with industrial waste, contaminated soil and sewage sludge",
-   "operation": "",
+   "status": "inactive",
+   "opened": 1971,
+   "closed": 1995,
+   "waste": "municipal, some industrial waste",
+   "operation": "no liner",
    "lat": 61.0,
    "lon": 9.0,
    "coord": "area",
-   "samples": 1,
-   "values": 4,
+   "samples": 2,
+   "values": 28,
    "flagged": 0,
    "tier_c": false,
-   "first": "2018-05",
-   "last": "2018-05",
-   "state": "not stated",
-   "first_waste": null,
-   "last_waste": null,
+   "first": "2017",
+   "last": "2018-05-29",
+   "state": "inactive",
+   "first_waste": {
+    "min": 47,
+    "max": 47,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 23,
+    "max": 23
+   },
    "sources": [
     "S0182"
    ],
    "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.8,
+     "lo": 6.8,
+     "hi": 6.8,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 67.0,
+     "lo": 67.0,
+     "hi": 67.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 21.0,
+     "lo": 21.0,
+     "hi": 21.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 1578.0,
+     "lo": 1578.0,
+     "hi": 1578.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 1,
      "med": 36.0,
@@ -39113,6 +39527,15 @@
      "med": 170.0,
      "lo": 170.0,
      "hi": 170.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 50.0,
+     "lo": 50.0,
+     "hi": 50.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
@@ -39134,27 +39557,49 @@
    "country": "NO",
    "region": "Svalbard",
    "type": "landfill",
-   "status": "not stated",
-   "opened": null,
+   "status": "active",
+   "opened": 1991,
    "closed": null,
-   "waste": "mainly municipal, in some cases with industrial waste, contaminated soil and sewage sludge",
+   "waste": "household, industrial, construction and mine waste, slag and ash until 2007; only inert waste since",
    "operation": "",
    "lat": 78.2,
    "lon": 15.6,
    "coord": "area",
    "samples": 1,
-   "values": 4,
+   "values": 24,
    "flagged": 0,
    "tier_c": false,
-   "first": "2018-06",
-   "last": "2018-06",
-   "state": "not stated",
-   "first_waste": null,
+   "first": "2018-06-16",
+   "last": "2018-06-16",
+   "state": "active",
+   "first_waste": {
+    "min": 27,
+    "max": 27,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0182"
    ],
    "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.8,
+     "lo": 7.8,
+     "hi": 7.8,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 2460.0,
+     "lo": 2460.0,
+     "hi": 2460.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 1,
      "med": 160.0,
@@ -39169,6 +39614,15 @@
      "med": 120.0,
      "lo": 120.0,
      "hi": 120.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 61.0,
+     "lo": 61.0,
+     "hi": 61.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
@@ -49116,6 +49570,3357 @@
      "flagged_only": false
     }
    }
+  },
+  {
+   "id": "ES-XX-0001",
+   "name": "Landfill 1 (Fuertes et al., not named)",
+   "country": "ES",
+   "region": "northern Spain",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "membrane bioreactor on site",
+   "lat": 43.2,
+   "lon": -3.5,
+   "coord": "area",
+   "samples": 1,
+   "values": 22,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2015-03",
+   "last": "2015-03",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0187"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.8,
+     "lo": 7.8,
+     "hi": 7.8,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 323.8,
+     "lo": 323.8,
+     "hi": 323.8,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 1012.0,
+     "lo": 1012.0,
+     "hi": 1012.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 7800.0,
+     "lo": 7800.0,
+     "hi": 7800.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 1003.0,
+     "lo": 1003.0,
+     "hi": 1003.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 402.3,
+     "lo": 402.3,
+     "hi": 402.3,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 257.5,
+     "lo": 257.5,
+     "hi": 257.5,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "ES-XX-0002",
+   "name": "Landfill 2 (Fuertes et al., not named)",
+   "country": "ES",
+   "region": "northern Spain",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "membrane bioreactor on site",
+   "lat": 43.2,
+   "lon": -3.5,
+   "coord": "area",
+   "samples": 1,
+   "values": 22,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2015-03",
+   "last": "2015-03",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0187"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.5,
+     "lo": 8.5,
+     "hi": 8.5,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 656.9,
+     "lo": 656.9,
+     "hi": 656.9,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 1870.0,
+     "lo": 1870.0,
+     "hi": 1870.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 9500.0,
+     "lo": 9500.0,
+     "hi": 9500.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 2613.0,
+     "lo": 2613.0,
+     "hi": 2613.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 584.1,
+     "lo": 584.1,
+     "hi": 584.1,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 692.7,
+     "lo": 692.7,
+     "hi": 692.7,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "ES-XX-0003",
+   "name": "Landfill 3 (Fuertes et al., not named)",
+   "country": "ES",
+   "region": "northern Spain",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": 2014,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 43.2,
+   "lon": -3.5,
+   "coord": "area",
+   "samples": 1,
+   "values": 22,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2015-03",
+   "last": "2015-03",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": {
+    "min": 1,
+    "max": 1
+   },
+   "sources": [
+    "S0187"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.2,
+     "lo": 8.2,
+     "hi": 8.2,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 382.0,
+     "lo": 382.0,
+     "hi": 382.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 1286.0,
+     "lo": 1286.0,
+     "hi": 1286.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 8100.0,
+     "lo": 8100.0,
+     "hi": 8100.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 741.0,
+     "lo": 741.0,
+     "hi": 741.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 43.5,
+     "lo": 43.5,
+     "hi": 43.5,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 471.3,
+     "lo": 471.3,
+     "hi": 471.3,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 102.3,
+     "lo": 102.3,
+     "hi": 102.3,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "ES-XX-0004",
+   "name": "Landfill 4 (Fuertes et al., not named)",
+   "country": "ES",
+   "region": "northern Spain",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": 2015,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 43.2,
+   "lon": -3.5,
+   "coord": "area",
+   "samples": 1,
+   "values": 22,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2015-03",
+   "last": "2015-03",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0187"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.9,
+     "lo": 7.9,
+     "hi": 7.9,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 415.4,
+     "lo": 415.4,
+     "hi": 415.4,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 967.0,
+     "lo": 967.0,
+     "hi": 967.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 4500.0,
+     "lo": 4500.0,
+     "hi": 4500.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 971.0,
+     "lo": 971.0,
+     "hi": 971.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 387.2,
+     "lo": 387.2,
+     "hi": 387.2,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 248.7,
+     "lo": 248.7,
+     "hi": 248.7,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 529.6,
+     "lo": 529.6,
+     "hi": 529.6,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-CQ-0001",
+   "name": "Landfill A (Huang et al., not named)",
+   "country": "CN",
+   "region": "Chongqing",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2016,
+   "closed": null,
+   "waste": "municipal, some sewage sludge",
+   "operation": "treated on site",
+   "lat": 29.6,
+   "lon": 107.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 25,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2018-04",
+   "last": "2018-06",
+   "state": "active",
+   "first_waste": {
+    "min": 2,
+    "max": 2,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0188"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.41,
+     "lo": 7.41,
+     "hi": 7.41,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 28920.0,
+     "lo": 28920.0,
+     "hi": 28920.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 1943.0,
+     "lo": 1943.0,
+     "hi": 1943.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 18080.0,
+     "lo": 18080.0,
+     "hi": 18080.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 7703.0,
+     "lo": 7703.0,
+     "hi": 7703.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 1136.0,
+     "lo": 1136.0,
+     "hi": 1136.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 509.0,
+     "lo": 509.0,
+     "hi": 509.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1174.0,
+     "lo": 1174.0,
+     "hi": 1174.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 3145.0,
+     "lo": 3145.0,
+     "hi": 3145.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-CQ-0002",
+   "name": "Landfill B (Huang et al., not named)",
+   "country": "CN",
+   "region": "Chongqing",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2014,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "to the sewage plant",
+   "lat": 29.6,
+   "lon": 107.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 25,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "2018-04",
+   "last": "2018-06",
+   "state": "active",
+   "first_waste": {
+    "min": 4,
+    "max": 4,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0188"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 9.2,
+     "lo": 9.2,
+     "hi": 9.2,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 1333.0,
+     "lo": 1333.0,
+     "hi": 1333.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 241.0,
+     "lo": 241.0,
+     "hi": 241.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "ec": {
+     "n": 1,
+     "med": 2601.0,
+     "lo": 2601.0,
+     "hi": 2601.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 640.0,
+     "lo": 640.0,
+     "hi": 640.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 323.0,
+     "lo": 323.0,
+     "hi": 323.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 303.0,
+     "lo": 303.0,
+     "hi": 303.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 910.0,
+     "lo": 910.0,
+     "hi": 910.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 1499.0,
+     "lo": 1499.0,
+     "hi": 1499.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-CQ-0003",
+   "name": "Landfill C (Huang et al., not named)",
+   "country": "CN",
+   "region": "Chongqing",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 2007,
+   "closed": 2017,
+   "waste": "municipal",
+   "operation": "to the sewage plant",
+   "lat": 29.6,
+   "lon": 107.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 25,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2018-04",
+   "last": "2018-06",
+   "state": "inactive",
+   "first_waste": {
+    "min": 11,
+    "max": 11,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 1,
+    "max": 1
+   },
+   "sources": [
+    "S0188"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.3,
+     "lo": 7.3,
+     "hi": 7.3,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 186.0,
+     "lo": 186.0,
+     "hi": 186.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 66.0,
+     "lo": 66.0,
+     "hi": 66.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 1265.0,
+     "lo": 1265.0,
+     "hi": 1265.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 141.0,
+     "lo": 141.0,
+     "hi": 141.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 139.0,
+     "lo": 139.0,
+     "hi": 139.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 97.0,
+     "lo": 97.0,
+     "hi": 97.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 310.0,
+     "lo": 310.0,
+     "hi": 310.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 146.0,
+     "lo": 146.0,
+     "hi": 146.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-CQ-0004",
+   "name": "Landfill D (Huang et al., not named)",
+   "country": "CN",
+   "region": "Chongqing",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 2003,
+   "closed": 2016,
+   "waste": "municipal, some sewage sludge",
+   "operation": "treated on site",
+   "lat": 29.6,
+   "lon": 107.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 25,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "2018-04",
+   "last": "2018-06",
+   "state": "inactive",
+   "first_waste": {
+    "min": 15,
+    "max": 15,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 2,
+    "max": 2
+   },
+   "sources": [
+    "S0188"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.0,
+     "lo": 8.0,
+     "hi": 8.0,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 2247.0,
+     "lo": 2247.0,
+     "hi": 2247.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 1232.0,
+     "lo": 1232.0,
+     "hi": 1232.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 7411.0,
+     "lo": 7411.0,
+     "hi": 7411.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 1596.0,
+     "lo": 1596.0,
+     "hi": 1596.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "pfos": {
+     "n": 1,
+     "med": 3966.0,
+     "lo": 3966.0,
+     "hi": 3966.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 2350.0,
+     "lo": 2350.0,
+     "hi": 2350.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 5029.0,
+     "lo": 5029.0,
+     "hi": 5029.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 13630.0,
+     "lo": 13630.0,
+     "hi": 13630.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-CQ-0005",
+   "name": "Landfill E (Huang et al., not named)",
+   "country": "CN",
+   "region": "Chongqing",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 2003,
+   "closed": 2017,
+   "waste": "municipal",
+   "operation": "to the sewage plant",
+   "lat": 29.6,
+   "lon": 107.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 25,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "2018-04",
+   "last": "2018-06",
+   "state": "inactive",
+   "first_waste": {
+    "min": 15,
+    "max": 15,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 1,
+    "max": 1
+   },
+   "sources": [
+    "S0188"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.32,
+     "lo": 7.32,
+     "hi": 7.32,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 5808.0,
+     "lo": 5808.0,
+     "hi": 5808.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 438.0,
+     "lo": 438.0,
+     "hi": 438.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 10180.0,
+     "lo": 10180.0,
+     "hi": 10180.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 780.0,
+     "lo": 780.0,
+     "hi": 780.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "pfos": {
+     "n": 1,
+     "med": 334.0,
+     "lo": 334.0,
+     "hi": 334.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 194.0,
+     "lo": 194.0,
+     "hi": 194.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 322.0,
+     "lo": 322.0,
+     "hi": 322.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 657.0,
+     "lo": 657.0,
+     "hi": 657.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-CQ-0006",
+   "name": "Landfill F (Huang et al., not named)",
+   "country": "CN",
+   "region": "Chongqing",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2003,
+   "closed": null,
+   "waste": "municipal, some sewage sludge",
+   "operation": "to the sewage plant",
+   "lat": 29.6,
+   "lon": 107.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 25,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2018-04",
+   "last": "2018-06",
+   "state": "active",
+   "first_waste": {
+    "min": 15,
+    "max": 15,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0188"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.78,
+     "lo": 7.78,
+     "hi": 7.78,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 8837.0,
+     "lo": 8837.0,
+     "hi": 8837.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 1423.0,
+     "lo": 1423.0,
+     "hi": 1423.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 10390.0,
+     "lo": 10390.0,
+     "hi": 10390.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 4104.0,
+     "lo": 4104.0,
+     "hi": 4104.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 581.0,
+     "lo": 581.0,
+     "hi": 581.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 1179.0,
+     "lo": 1179.0,
+     "hi": 1179.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 2170.0,
+     "lo": 2170.0,
+     "hi": 2170.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 5558.0,
+     "lo": 5558.0,
+     "hi": 5558.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-XX-0031",
+   "name": "Landfill A (Johnson et al., not named)",
+   "country": "US",
+   "region": "Upper Midwest",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1986,
+   "closed": null,
+   "waste": "municipal, less than 8% construction and demolition waste",
+   "operation": "leachate collected in sumps",
+   "lat": 44.5,
+   "lon": -91.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 37,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2010-01",
+   "last": "2019-12",
+   "state": "active",
+   "first_waste": {
+    "min": 29,
+    "max": 29,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0189"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 1480.0,
+     "lo": 460.0,
+     "hi": 5100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 3590.0,
+     "lo": 2000.0,
+     "hi": 12000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 3760.0,
+     "lo": 1000.0,
+     "hi": 18000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 1950.0,
+     "lo": 210.0,
+     "hi": 9300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-XX-0032",
+   "name": "Landfill B (Johnson et al., not named)",
+   "country": "US",
+   "region": "Upper Midwest",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1993,
+   "closed": null,
+   "waste": "municipal, less than 8% construction and demolition waste",
+   "operation": "leachate collected in sumps",
+   "lat": 44.5,
+   "lon": -91.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 37,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2010-01",
+   "last": "2019-12",
+   "state": "active",
+   "first_waste": {
+    "min": 22,
+    "max": 22,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0189"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 620.0,
+     "lo": 90.0,
+     "hi": 1200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 2240.0,
+     "lo": 160.0,
+     "hi": 3700.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 2320.0,
+     "lo": 130.0,
+     "hi": 4800.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 1360.0,
+     "lo": 30.0,
+     "hi": 7700.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-XX-0033",
+   "name": "Landfill C (Johnson et al., not named)",
+   "country": "US",
+   "region": "Upper Midwest",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1995,
+   "closed": null,
+   "waste": "municipal, less than 8% construction and demolition waste",
+   "operation": "leachate collected in sumps",
+   "lat": 44.5,
+   "lon": -91.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 37,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2010-01",
+   "last": "2019-12",
+   "state": "active",
+   "first_waste": {
+    "min": 20,
+    "max": 20,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0189"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 1100.0,
+     "lo": 250.0,
+     "hi": 1900.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 2310.0,
+     "lo": 1100.0,
+     "hi": 3900.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 2680.0,
+     "lo": 300.0,
+     "hi": 4900.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 890.0,
+     "lo": 200.0,
+     "hi": 4100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0002",
+   "name": "Municipal landfill (Chen et al., not named)",
+   "country": "CA",
+   "region": "",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": 1966,
+   "closed": null,
+   "waste": "municipal; one area took construction and demolition waste",
+   "operation": "vertical gas wells with pumps; leachate goes to the sewer",
+   "lat": 60.0,
+   "lon": -96.0,
+   "coord": "area",
+   "samples": 3,
+   "values": 47,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2023-06",
+   "last": "2023-12",
+   "state": "inactive",
+   "first_waste": {
+    "min": 27,
+    "max": 43,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 2,
+    "max": 9
+   },
+   "sources": [
+    "S0190"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 8.725,
+     "lo": 8.47,
+     "hi": 8.98,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 1550.0,
+     "lo": 1200.0,
+     "hi": 1900.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 881.0,
+     "lo": 630.0,
+     "hi": 1132.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 1742.0,
+     "lo": 1512.0,
+     "hi": 1971.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 2,
+     "med": 10620.0,
+     "lo": 8670.0,
+     "hi": 12560.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 2,
+     "med": 5750.0,
+     "lo": 4600.0,
+     "hi": 6900.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 2.75,
+     "lo": 2.3,
+     "hi": 3.2,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 2,
+     "med": 1082.0,
+     "lo": 829.0,
+     "hi": 1336.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 2,
+     "med": 582.5,
+     "lo": 516.0,
+     "hi": 649.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 2,
+     "med": 97.5,
+     "lo": 87.0,
+     "hi": 108.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-JS-0001",
+   "name": "Landfill CZ (Yan et al., not named)",
+   "country": "CN",
+   "region": "Changzhou, Jiangsu",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "membrane bioreactor, then nanofiltration or reverse osmosis",
+   "lat": 31.81,
+   "lon": 119.97,
+   "coord": "locality",
+   "samples": 1,
+   "values": 18,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2013-03",
+   "last": "2013-05",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0191"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.33,
+     "lo": 7.33,
+     "hi": 7.33,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 18690.0,
+     "lo": 18690.0,
+     "hi": 18690.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 4093.0,
+     "lo": 4093.0,
+     "hi": 4093.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 1150.0,
+     "lo": 1150.0,
+     "hi": 1150.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 990.0,
+     "lo": 990.0,
+     "hi": 990.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 269.0,
+     "lo": 269.0,
+     "hi": 269.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 2440.0,
+     "lo": 2440.0,
+     "hi": 2440.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-GD-0001",
+   "name": "Landfill GZ (Yan et al., not named)",
+   "country": "CN",
+   "region": "Guangzhou, Guangdong",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": 2004,
+   "waste": "municipal",
+   "operation": "membrane bioreactor, then nanofiltration or reverse osmosis",
+   "lat": 23.13,
+   "lon": 113.26,
+   "coord": "locality",
+   "samples": 1,
+   "values": 18,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2013-03",
+   "last": "2013-05",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": {
+    "min": 9,
+    "max": 9
+   },
+   "sources": [
+    "S0191"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.95,
+     "lo": 7.95,
+     "hi": 7.95,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 22200.0,
+     "lo": 22200.0,
+     "hi": 22200.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 4566.0,
+     "lo": 4566.0,
+     "hi": 4566.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 1450.0,
+     "lo": 1450.0,
+     "hi": 1450.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 281.0,
+     "lo": 281.0,
+     "hi": 281.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 146.0,
+     "lo": 146.0,
+     "hi": 146.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 9240.0,
+     "lo": 9240.0,
+     "hi": 9240.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-JS-0002",
+   "name": "Landfill NJ (Yan et al., not named)",
+   "country": "CN",
+   "region": "Nanjing, Jiangsu",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "membrane bioreactor, then nanofiltration or reverse osmosis",
+   "lat": 32.06,
+   "lon": 118.8,
+   "coord": "locality",
+   "samples": 1,
+   "values": 18,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2013-03",
+   "last": "2013-05",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0191"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.63,
+     "lo": 8.63,
+     "hi": 8.63,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 20400.0,
+     "lo": 20400.0,
+     "hi": 20400.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 2838.0,
+     "lo": 2838.0,
+     "hi": 2838.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 1740.0,
+     "lo": 1740.0,
+     "hi": 1740.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 2260.0,
+     "lo": 2260.0,
+     "hi": 2260.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 233.0,
+     "lo": 233.0,
+     "hi": 233.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 1600.0,
+     "lo": 1600.0,
+     "hi": 1600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-SH-0001",
+   "name": "Landfill SH (Yan et al., not named)",
+   "country": "CN",
+   "region": "Shanghai",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "membrane bioreactor, then nanofiltration or reverse osmosis",
+   "lat": 31.23,
+   "lon": 121.47,
+   "coord": "locality",
+   "samples": 1,
+   "values": 18,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2013-03",
+   "last": "2013-05",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0191"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.44,
+     "lo": 8.44,
+     "hi": 8.44,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 18200.0,
+     "lo": 18200.0,
+     "hi": 18200.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 4340.0,
+     "lo": 4340.0,
+     "hi": 4340.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 6020.0,
+     "lo": 6020.0,
+     "hi": 6020.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 214000.0,
+     "lo": 214000.0,
+     "hi": 214000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 4430.0,
+     "lo": 4430.0,
+     "hi": 4430.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 41600.0,
+     "lo": 41600.0,
+     "hi": 41600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-JS-0003",
+   "name": "Landfill SZ (Yan et al., not named)",
+   "country": "CN",
+   "region": "Suzhou, Jiangsu",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "membrane bioreactor, then nanofiltration or reverse osmosis",
+   "lat": 31.3,
+   "lon": 120.58,
+   "coord": "locality",
+   "samples": 1,
+   "values": 18,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2013-03",
+   "last": "2013-05",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0191"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.06,
+     "lo": 8.06,
+     "hi": 8.06,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 16010.0,
+     "lo": 16010.0,
+     "hi": 16010.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 2529.0,
+     "lo": 2529.0,
+     "hi": 2529.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 3220.0,
+     "lo": 3220.0,
+     "hi": 3220.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 28700.0,
+     "lo": 28700.0,
+     "hi": 28700.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 2070.0,
+     "lo": 2070.0,
+     "hi": 2070.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 21300.0,
+     "lo": 21300.0,
+     "hi": 21300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-HL-0001",
+   "name": "Landfill in Qiqihar (Chen et al., not named)",
+   "country": "CN",
+   "region": "Qiqihar, Heilongjiang",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2010,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 47.36,
+   "lon": 123.92,
+   "coord": "locality",
+   "samples": 1,
+   "values": 7,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2021-09-03",
+   "last": "2021-09-03",
+   "state": "active",
+   "first_waste": {
+    "min": 11,
+    "max": 11,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0192"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.66,
+     "lo": 7.66,
+     "hi": 7.66,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 11950.0,
+     "lo": 11950.0,
+     "hi": 11950.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 2659.0,
+     "lo": 2659.0,
+     "hi": 2659.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 49000.0,
+     "lo": 49000.0,
+     "hi": 49000.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 3286.0,
+     "lo": 3286.0,
+     "hi": 3286.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-HL-0002",
+   "name": "Landfill in Harbin (Chen et al., not named)",
+   "country": "CN",
+   "region": "Harbin, Heilongjiang",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2019,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 45.81,
+   "lon": 126.55,
+   "coord": "locality",
+   "samples": 1,
+   "values": 7,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2021-09-04",
+   "last": "2021-09-04",
+   "state": "active",
+   "first_waste": {
+    "min": 2,
+    "max": 2,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0192"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.22,
+     "lo": 6.22,
+     "hi": 6.22,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 78940.0,
+     "lo": 78940.0,
+     "hi": 78940.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 2087.0,
+     "lo": 2087.0,
+     "hi": 2087.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 51800.0,
+     "lo": 51800.0,
+     "hi": 51800.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 20390.0,
+     "lo": 20390.0,
+     "hi": 20390.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-LN-0001",
+   "name": "Landfill in Liaoyang (Chen et al., not named)",
+   "country": "CN",
+   "region": "Liaoyang, Liaoning",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 2001,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 41.28,
+   "lon": 123.25,
+   "coord": "locality",
+   "samples": 1,
+   "values": 7,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2021-09-04",
+   "last": "2021-09-04",
+   "state": "inactive",
+   "first_waste": {
+    "min": 20,
+    "max": 20,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0192"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.03,
+     "lo": 8.03,
+     "hi": 8.03,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 3687.0,
+     "lo": 3687.0,
+     "hi": 3687.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 1949.0,
+     "lo": 1949.0,
+     "hi": 1949.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 37400.0,
+     "lo": 37400.0,
+     "hi": 37400.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 828.0,
+     "lo": 828.0,
+     "hi": 828.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-LN-0002",
+   "name": "Landfill in Anshan (Chen et al., not named)",
+   "country": "CN",
+   "region": "Anshan, Liaoning",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1999,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 41.12,
+   "lon": 123.0,
+   "coord": "locality",
+   "samples": 1,
+   "values": 7,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2021-09-04",
+   "last": "2021-09-04",
+   "state": "inactive",
+   "first_waste": {
+    "min": 22,
+    "max": 22,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0192"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.68,
+     "lo": 8.68,
+     "hi": 8.68,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 7145.0,
+     "lo": 7145.0,
+     "hi": 7145.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 4203.0,
+     "lo": 4203.0,
+     "hi": 4203.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 70400.0,
+     "lo": 70400.0,
+     "hi": 70400.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 2650.0,
+     "lo": 2650.0,
+     "hi": 2650.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-BJ-0006",
+   "name": "Landfill in Beijing (Chen et al., not named)",
+   "country": "CN",
+   "region": "Beijing",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1994,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 39.91,
+   "lon": 116.41,
+   "coord": "locality",
+   "samples": 1,
+   "values": 7,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2021-10-17",
+   "last": "2021-10-17",
+   "state": "active",
+   "first_waste": {
+    "min": 27,
+    "max": 27,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0192"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.51,
+     "lo": 8.51,
+     "hi": 8.51,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 8134.0,
+     "lo": 8134.0,
+     "hi": 8134.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 5051.0,
+     "lo": 5051.0,
+     "hi": 5051.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 56300.0,
+     "lo": 56300.0,
+     "hi": 56300.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 2462.0,
+     "lo": 2462.0,
+     "hi": 2462.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-SX-0001",
+   "name": "Landfill in Taiyuan (Chen et al., not named)",
+   "country": "CN",
+   "region": "Taiyuan, Shanxi",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 2009,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.88,
+   "lon": 112.56,
+   "coord": "locality",
+   "samples": 1,
+   "values": 8,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2021-09-28",
+   "last": "2021-09-28",
+   "state": "inactive",
+   "first_waste": {
+    "min": 12,
+    "max": 12,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0192"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.23,
+     "lo": 8.23,
+     "hi": 8.23,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 1050.0,
+     "lo": 1050.0,
+     "hi": 1050.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 554.0,
+     "lo": 554.0,
+     "hi": 554.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 12100.0,
+     "lo": 12100.0,
+     "hi": 12100.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 288.0,
+     "lo": 288.0,
+     "hi": 288.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-GS-0001",
+   "name": "Landfill in Lanzhou (Chen et al., not named)",
+   "country": "CN",
+   "region": "Lanzhou, Gansu",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2014,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 36.07,
+   "lon": 103.84,
+   "coord": "locality",
+   "samples": 1,
+   "values": 7,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2021-10-10",
+   "last": "2021-10-10",
+   "state": "active",
+   "first_waste": {
+    "min": 7,
+    "max": 7,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0192"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.81,
+     "lo": 7.81,
+     "hi": 7.81,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 11550.0,
+     "lo": 11550.0,
+     "hi": 11550.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 2037.0,
+     "lo": 2037.0,
+     "hi": 2037.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 40500.0,
+     "lo": 40500.0,
+     "hi": 40500.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 3303.0,
+     "lo": 3303.0,
+     "hi": 3303.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-SN-0001",
+   "name": "Landfill in Xi'an (Chen et al., not named)",
+   "country": "CN",
+   "region": "Xi'an, Shaanxi",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2016,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 34.35,
+   "lon": 108.95,
+   "coord": "locality",
+   "samples": 1,
+   "values": 8,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "2021-09-06",
+   "last": "2021-09-06",
+   "state": "active",
+   "first_waste": {
+    "min": 5,
+    "max": 5,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0192"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.82,
+     "lo": 7.82,
+     "hi": 7.82,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 5120.0,
+     "lo": 5120.0,
+     "hi": 5120.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 96.7,
+     "lo": 96.7,
+     "hi": 96.7,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 4720.0,
+     "lo": 4720.0,
+     "hi": 4720.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 104.0,
+     "lo": 104.0,
+     "hi": 104.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    }
+   }
+  },
+  {
+   "id": "CN-SD-0003",
+   "name": "Landfill in Jinan (Chen et al., not named)",
+   "country": "CN",
+   "region": "Jinan, Shandong",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1999,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 36.66,
+   "lon": 117.12,
+   "coord": "locality",
+   "samples": 1,
+   "values": 7,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2021-09-01",
+   "last": "2021-09-01",
+   "state": "active",
+   "first_waste": {
+    "min": 22,
+    "max": 22,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0192"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.31,
+     "lo": 8.31,
+     "hi": 8.31,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 6929.0,
+     "lo": 6929.0,
+     "hi": 6929.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 3945.0,
+     "lo": 3945.0,
+     "hi": 3945.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 62100.0,
+     "lo": 62100.0,
+     "hi": 62100.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 1277.0,
+     "lo": 1277.0,
+     "hi": 1277.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-JS-0004",
+   "name": "Landfill in Xuzhou (Chen et al., not named)",
+   "country": "CN",
+   "region": "Xuzhou, Jiangsu",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2011,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 34.21,
+   "lon": 117.29,
+   "coord": "locality",
+   "samples": 1,
+   "values": 7,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2021-09-06",
+   "last": "2021-09-06",
+   "state": "active",
+   "first_waste": {
+    "min": 10,
+    "max": 10,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0192"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.09,
+     "lo": 8.09,
+     "hi": 8.09,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 6891.0,
+     "lo": 6891.0,
+     "hi": 6891.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 4049.0,
+     "lo": 4049.0,
+     "hi": 4049.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 62300.0,
+     "lo": 62300.0,
+     "hi": 62300.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 1249.0,
+     "lo": 1249.0,
+     "hi": 1249.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-JS-0005",
+   "name": "Landfill in Suzhou (Chen et al., not named)",
+   "country": "CN",
+   "region": "Suzhou, Jiangsu",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2015,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 31.31,
+   "lon": 120.59,
+   "coord": "locality",
+   "samples": 1,
+   "values": 7,
+   "flagged": 3,
+   "tier_c": false,
+   "first": "2021-09-04",
+   "last": "2021-09-04",
+   "state": "active",
+   "first_waste": {
+    "min": 6,
+    "max": 6,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0192"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.71,
+     "lo": 7.71,
+     "hi": 7.71,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 6872.0,
+     "lo": 6872.0,
+     "hi": 6872.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 2997.0,
+     "lo": 2997.0,
+     "hi": 2997.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 54100.0,
+     "lo": 54100.0,
+     "hi": 54100.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 997.0,
+     "lo": 997.0,
+     "hi": 997.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    }
+   }
+  },
+  {
+   "id": "CN-SH-0002",
+   "name": "Landfill in Shanghai (Chen et al., not named)",
+   "country": "CN",
+   "region": "Shanghai",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2003,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 31.24,
+   "lon": 121.48,
+   "coord": "locality",
+   "samples": 1,
+   "values": 7,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2021-10-08",
+   "last": "2021-10-08",
+   "state": "active",
+   "first_waste": {
+    "min": 18,
+    "max": 18,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0192"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.73,
+     "lo": 7.73,
+     "hi": 7.73,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 11070.0,
+     "lo": 11070.0,
+     "hi": 11070.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 2122.0,
+     "lo": 2122.0,
+     "hi": 2122.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 39900.0,
+     "lo": 39900.0,
+     "hi": 39900.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 3156.0,
+     "lo": 3156.0,
+     "hi": 3156.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-HB-0002",
+   "name": "Landfill in Wuhan (Chen et al., not named)",
+   "country": "CN",
+   "region": "Wuhan, Hubei",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2007,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 30.6,
+   "lon": 114.31,
+   "coord": "locality",
+   "samples": 1,
+   "values": 8,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2021-05-28",
+   "last": "2021-05-28",
+   "state": "active",
+   "first_waste": {
+    "min": 14,
+    "max": 14,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0192"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.9,
+     "lo": 7.9,
+     "hi": 7.9,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 9412.0,
+     "lo": 9412.0,
+     "hi": 9412.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 3424.0,
+     "lo": 3424.0,
+     "hi": 3424.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 80900.0,
+     "lo": 80900.0,
+     "hi": 80900.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 1962.0,
+     "lo": 1962.0,
+     "hi": 1962.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-CQ-0007",
+   "name": "Landfill in Chongqing (Chen et al., not named)",
+   "country": "CN",
+   "region": "Chongqing",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 2008,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 29.57,
+   "lon": 106.56,
+   "coord": "locality",
+   "samples": 1,
+   "values": 7,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "2021-08-30",
+   "last": "2021-08-30",
+   "state": "inactive",
+   "first_waste": {
+    "min": 13,
+    "max": 13,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0192"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.31,
+     "lo": 8.31,
+     "hi": 8.31,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 7416.0,
+     "lo": 7416.0,
+     "hi": 7416.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 2919.0,
+     "lo": 2919.0,
+     "hi": 2919.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 104000.0,
+     "lo": 104000.0,
+     "hi": 104000.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 1131.0,
+     "lo": 1131.0,
+     "hi": 1131.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    }
+   }
+  },
+  {
+   "id": "CN-GD-0002",
+   "name": "Landfill in Qingyuan (Chen et al., not named)",
+   "country": "CN",
+   "region": "Qingyuan, Guangdong",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2011,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 23.69,
+   "lon": 113.06,
+   "coord": "locality",
+   "samples": 1,
+   "values": 7,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2021-09-18",
+   "last": "2021-09-18",
+   "state": "active",
+   "first_waste": {
+    "min": 10,
+    "max": 10,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0192"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.35,
+     "lo": 8.35,
+     "hi": 8.35,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 5117.0,
+     "lo": 5117.0,
+     "hi": 5117.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 2009.0,
+     "lo": 2009.0,
+     "hi": 2009.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 29000.0,
+     "lo": 29000.0,
+     "hi": 29000.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 1083.0,
+     "lo": 1083.0,
+     "hi": 1083.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-GD-0003",
+   "name": "Landfill in Guangzhou (Chen et al., not named)",
+   "country": "CN",
+   "region": "Guangzhou, Guangdong",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1990,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 22.95,
+   "lon": 113.39,
+   "coord": "locality",
+   "samples": 1,
+   "values": 9,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2021-09-18",
+   "last": "2021-09-18",
+   "state": "inactive",
+   "first_waste": {
+    "min": 31,
+    "max": 31,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0192"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.39,
+     "lo": 8.39,
+     "hi": 8.39,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 5534.0,
+     "lo": 5534.0,
+     "hi": 5534.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 2434.0,
+     "lo": 2434.0,
+     "hi": 2434.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 28800.0,
+     "lo": 28800.0,
+     "hi": 28800.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 1283.0,
+     "lo": 1283.0,
+     "hi": 1283.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 37400.0,
+     "lo": 37400.0,
+     "hi": 37400.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-GD-0004",
+   "name": "Landfill in Shenzhen (Chen et al., not named)",
+   "country": "CN",
+   "region": "Shenzhen, Guangdong",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2012,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 22.55,
+   "lon": 114.07,
+   "coord": "locality",
+   "samples": 1,
+   "values": 9,
+   "flagged": 3,
+   "tier_c": false,
+   "first": "2021-09-04",
+   "last": "2021-09-04",
+   "state": "active",
+   "first_waste": {
+    "min": 9,
+    "max": 9,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0192"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 3.56,
+     "lo": 3.56,
+     "hi": 3.56,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 64010.0,
+     "lo": 64010.0,
+     "hi": 64010.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 363.0,
+     "lo": 363.0,
+     "hi": 363.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 23000.0,
+     "lo": 23000.0,
+     "hi": 23000.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 14370.0,
+     "lo": 14370.0,
+     "hi": 14370.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-PA-0001",
+   "name": "Landfill L01 (Chen et al., not named)",
+   "country": "US",
+   "region": "Pennsylvania",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1968,
+   "closed": null,
+   "waste": "70% municipal, 26% residual waste, 4% construction and demolition",
+   "operation": "composite liners; leachate treated on site",
+   "lat": 40.9,
+   "lon": -77.8,
+   "coord": "area",
+   "samples": 1,
+   "values": 1,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-03-11",
+   "last": "2020-03-11",
+   "state": "not stated",
+   "first_waste": {
+    "min": 52,
+    "max": 52,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0193"
+   ],
+   "key": {}
+  },
+  {
+   "id": "US-CO-0001",
+   "name": "Landfill L02 (Chen et al., not named)",
+   "country": "US",
+   "region": "Colorado",
+   "type": "unlined landfill",
+   "status": "active",
+   "opened": 1964,
+   "closed": null,
+   "waste": "46% municipal, 54% construction and demolition",
+   "operation": "no liner; leachate runs in open trenches along a slope",
+   "lat": 39.0,
+   "lon": -105.5,
+   "coord": "area",
+   "samples": 1,
+   "values": 2,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-11-05",
+   "last": "2020-11-05",
+   "state": "active",
+   "first_waste": {
+    "min": 80,
+    "max": 80,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0193"
+   ],
+   "key": {
+    "na": {
+     "n": 1,
+     "med": 410.0,
+     "lo": 410.0,
+     "hi": 410.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-WI-0001",
+   "name": "Landfill L03 (Chen et al., not named)",
+   "country": "US",
+   "region": "Wisconsin",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1974,
+   "closed": null,
+   "waste": "57% municipal, 29% pulp and paper mill waste",
+   "operation": "part synthetic liner, part clay",
+   "lat": 44.5,
+   "lon": -89.8,
+   "coord": "area",
+   "samples": 1,
+   "values": 1,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-11-05",
+   "last": "2020-11-05",
+   "state": "inactive",
+   "first_waste": {
+    "min": 46,
+    "max": 46,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0193"
+   ],
+   "key": {}
+  },
+  {
+   "id": "US-WI-0002",
+   "name": "Landfill L04 (Chen et al., not named)",
+   "country": "US",
+   "region": "Wisconsin",
+   "type": "lined landfill",
+   "status": "inactive",
+   "opened": 1974,
+   "closed": null,
+   "waste": "47% municipal, 36% pulp and paper mill waste",
+   "operation": "synthetic and clay liners",
+   "lat": 44.5,
+   "lon": -89.8,
+   "coord": "area",
+   "samples": 1,
+   "values": 1,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-11-04",
+   "last": "2020-11-04",
+   "state": "inactive",
+   "first_waste": {
+    "min": 46,
+    "max": 46,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0193"
+   ],
+   "key": {}
   }
  ]
 }

@@ -236,7 +236,8 @@ def typical(t):
     [landfills, how many sit below detection, mean, median, is the median below detection].
 
     Every landfill counts once on a side, at the median of its samples' central values. Left out: flagged values, samples
-    that are not raw leachate (tier C) and hazardous waste landfills. A result below detection counts at its limit."""
+    that are not raw leachate (tier C) and hazardous waste landfills. A result below detection counts at its limit,
+    unless that limit is above the median of the landfills with a measured result: then it says too little to count."""
     def middle(rows):   # rows of (value, below detection)
         rows = sorted(rows)
         a, b = rows[(len(rows) - 1) // 2], rows[len(rows) // 2]
@@ -273,8 +274,10 @@ def typical(t):
     out = {}
     for p, sides in pool.items():
         out[p] = {"unit": unit[p]}
+        seen = [v for v, b in map(middle, sides["all"].values()) if not b]
+        top = statistics.median(seen) if seen else float("inf")
         for side, fills in sides.items():
-            mids = [middle(v) for v in fills.values()]
+            mids = [(v, b) for v, b in map(middle, fills.values()) if not (b and v > top)]
             if mids:
                 m, below = middle(mids)
                 out[p][side] = [len(mids), sum(b for _, b in mids), sig(statistics.mean(v for v, _ in mids)), sig(m), below]

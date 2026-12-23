@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.0.18 (2026-12-22)
+
+Data
+
+- New, from seven papers: 28 landfills in China (Yan et al. 2015, Huang et al. 2022, Chen et al. 2026), four in northern Spain (Fuertes et al. 2017), three in the upper Midwest of the United States with ten years of quarterly samples each (Johnson et al. 2023), four in Pennsylvania, Colorado and Wisconsin (Chen et al. 2024) and one in Canada (Chen et al. 2025). That makes 192 sources, 505 landfills from papers and reports, 1,272 samples and 27,518 values.
+- Norway: the supplement of Knutsen et al. 2019 adds 13 more PFAS, general chemistry, opening and closing years and waste types to the ten landfills already here.
+- Corrected: two of the Norwegian landfills are now tier C and out of the medians. The supplement shows that one was sampled after aeration and a coagulant, and the other from the top of the groundwater.
+- Flagged: 21 values that their own source contradicts, such as total nitrogen below ammonia nitrogen, or COD many times what the organic carbon can use.
+- To know: Chen et al. 2026 and Chen et al. 2024 print single PFAS only as ranges or charts, so most of what they add is general chemistry and totals.
+- To know: Huang et al. 2022 and Chen et al. 2026 did not find less PFAS in closed Chinese landfills. In both, the highest total came from a closed one.
+
+Website
+
+- Fixed: a result below detection no longer counts in the front page averages and medians when its limit is higher than what the median landfill measures. Five Bulgarian landfills with a limit of 1,000 ng/L had been counted as if they held 1,000 ng/L, which made active landfills look higher.
+
 ## 0.0.17 (2026-12-22)
 
 Data

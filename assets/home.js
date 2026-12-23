@@ -23,7 +23,7 @@ const inPreview = !!window.claude;   // claude.ai previews block downloads, so o
 const STRENGTH = ['#fff3b0', '#fdc04e', '#f57f33', '#dc2f2a', '#8a0f45'];
 const ACIDITY = ['#d9541e', '#f7ad66', '#f4f1e6', '#79cbc3', '#1c8f8c'];
 const CLASSES = {cod: [500, 2000, 5000, 10000], bod5: [50, 200, 1000, 5000], nh3n: [50, 200, 500, 1000], cl: [250, 1000, 2000, 4000], ph: [6.5, 7, 7.5, 8]};
-const G = {ocean: '#103459', land: '#2a4561', landData: '#36597d', border: 'rgba(255,255,255,.17)', grat: 'rgba(255,255,255,.07)', rim: 'rgba(150,200,255,.5)', none: '#c9d6e3', edge: '#071526', lit: 'rgba(255,255,255,.85)'};
+const G = {ocean: '#103459', land: '#2a4561', landData: '#36597d', border: 'rgba(255,255,255,.17)', grat: 'rgba(255,255,255,.07)', rim: 'rgba(150,200,255,.5)', none: 'rgba(172,188,208,.62)', edge: '#071526', lit: 'rgba(255,255,255,.85)'};
 // Active means waste was still going in when the leachate was sampled. Years since opening cannot say that, so the map leads with it.
 const STATE = {active: ['#f7b34b', 'Active'], mixed: ['#f4efe2', 'Mixed'], inactive: ['#3fc7b4', 'Inactive']};
 const STATUS = {active: 'Active when sampled', mixed: 'Mixed: active and inactive parts or dates', inactive: 'Inactive when sampled'};
@@ -432,11 +432,11 @@ function dot({x, y, s}) {
  const c = colourOf(s);
  ctx.beginPath(); ctx.arc(x, y, s.reg ? s.r * Math.min(1.7, .82 + zoom * .11) : s.r, 0, 2 * Math.PI);
  if (s.reg) {   // small and flat: there are many of them
-  ctx.fillStyle = c || 'rgba(201,214,227,.5)'; ctx.fill(); ctx.lineWidth = .8; ctx.strokeStyle = c ? G.lit : LOOKS[look].edge || G.edge; ctx.stroke();
+  ctx.fillStyle = c || 'rgba(172,188,208,.35)'; ctx.fill(); ctx.lineWidth = .8; ctx.strokeStyle = c ? G.lit : LOOKS[look].edge || G.edge; ctx.stroke();
   return;
  }
  if (c) { ctx.save(); ctx.shadowColor = c; ctx.shadowBlur = 4; ctx.fillStyle = c; ctx.fill(); ctx.restore(); ctx.lineWidth = 1.2; ctx.strokeStyle = G.lit; ctx.stroke(); }
- else { ctx.fillStyle = 'rgba(7,21,38,.6)'; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = G.none; ctx.stroke(); }
+ else { ctx.fillStyle = 'rgba(7,21,38,.35)'; ctx.fill(); ctx.lineWidth = 1.2; ctx.strokeStyle = G.none; ctx.stroke(); }   // nothing to show: a quiet ring
 }
 function base(L, img, quick) {   // everything under the dots, redrawn only when the view changes
  const b = bctx, P = bpath, {x: cx, y: cy, r, ink} = earth;
@@ -506,13 +506,13 @@ function draw(now, full = true, quick = false) {
   const [x, y] = proj([s.lon, s.lat]);
   if (!front.some(f => Math.hypot(x - W / 2 - f.x, y - H / 2 - f.y) < f.r)) screen.push({x, y, s});
  }
- const rank = p => p.s === sel ? 2 : p.s === hov ? 1 : 0;
+ const rank = p => p.s === sel ? 2 : p.s === hov ? 1 : colourOf(p.s) ? 0 : -1;   // landfills with nothing to show lie under the others
  screen.sort((a, b) => rank(a) - rank(b));
  ctx.globalAlpha = ink;
  for (const p of screen) dot(p);
  if (zoom >= 3) {   // close in, a dashed ring marks positions placed by town or district, not by the paper
   ctx.save(); ctx.setLineDash([3, 3]);
-  for (const p of screen) if (p.s.coord !== 'paper' && !p.s.reg) ring(p.x, p.y, p.s.r + 6, L.approx, 1.2);
+  for (const p of screen) if (p.s.coord !== 'paper' && !p.s.reg) ring(p.x, p.y, p.s.r + 6, colourOf(p.s) ? L.approx : G.none, colourOf(p.s) ? 1.2 : .8);
   ctx.restore();
  }
  const ps = sel && screen.find(p => p.s === sel);

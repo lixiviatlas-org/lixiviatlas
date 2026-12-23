@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.0.21 (2026-12-23)
+
+Website
+
+- Changed: landfills with nothing to show for the chosen parameter are now thin grey rings on the globe, so they no longer compete with the coloured dots.
+- Fixed: those empty rings could be drawn on top of a landfill that does have a value and hide its colour. They now lie underneath.
+- No data changed.
+
 ## 0.0.20 (2026-12-23)
 
 Website

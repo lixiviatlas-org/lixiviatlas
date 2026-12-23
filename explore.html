@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Explore the data · LixiviATLAS</title>
-<meta name="description" content="Explore landfill leachate quality: chart any parameter by years since the last waste, browse every value with its source, and copy or download the data.">
+<meta name="description" content="Explore landfill leachate quality: plot parameters by years since the last waste, view each value with its source, and copy or download the data.">
 <link rel="canonical" href="https://lixiviatlas.org/explore.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LixiviATLAS">
 <meta property="og:title" content="Explore the data · LixiviATLAS">
-<meta property="og:description" content="Explore landfill leachate quality: chart any parameter by years since the last waste, browse every value with its source, and copy or download the data.">
+<meta property="og:description" content="Explore landfill leachate quality: plot parameters by years since the last waste, view each value with its source, and copy or download the data.">
 <meta property="og:url" content="https://lixiviatlas.org/explore.html">
 <meta property="og:image" content="https://lixiviatlas.org/assets/img/social-preview.png">
 <meta property="og:image:width" content="1280">
@@ -36,14 +36,14 @@
 .nav a:hover{border-bottom-color:var(--link)}
 @media(min-width:900px){.navbar{position:sticky;top:0;z-index:5;background:var(--bg)}}
 @media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr)}}
-.head .kf{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.head .kf{grid-template-columns:repeat(5,minmax(max-content,1fr));gap:12px}
 @media(max-width:600px){.head{padding-bottom:12px}.head .kf{gap:8px}}
 </style>
 <header class="band head">
  <div class="wrap hgrid">
   <div>
    <h1>Explore the data</h1>
-   <p class="lede">Every value taken from a paper, plotted against the age of the waste and listed with the table it came from, then <a href="#regulators">the landfills in government monitoring</a>. Pick a landfill on the <a href="index.html">globe</a> to start from there.</p>
+   <p class="lede">Values from papers and reports, plotted by landfill age and listed with their source tables, followed by <a href="#regulators">the landfills in government monitoring</a>. Landfills can also be selected on the <a href="index.html">globe</a>.</p>
    <p class="proto" id="proto">Prototype · pilot data from open access papers · single extraction, not yet verified · not for citation</p>
   </div>
   <dl class="kf" id="kf">
@@ -82,12 +82,12 @@
 </style>
 <section id="explore" class="band">
  <div class="wrap ex">
-  <div class="ehead"><h2>Explore values against the age of the waste</h2><p class="small mute" style="margin:0">Pilot data: single extraction, not yet verified by a second person.</p></div>
+  <div class="ehead"><h2>Values by landfill age</h2><p class="small mute" style="margin:0">Pilot data: single extraction, not yet verified by a second person.</p></div>
   <div class="controls">
    <label for="par" class="small mute">Parameter</label>
    <select id="par"></select>
-   <label for="clk" class="small mute">Years since the</label>
-   <select id="clk"><option value="last">last waste went in</option><option value="first">first waste went in</option></select>
+   <label for="clk" class="small mute">Years since</label>
+   <select id="clk"><option value="last">last waste placement</option><option value="first">first waste placement</option></select>
    <label class="chk"><input type="checkbox" id="flg" checked> Show flagged values</label>
    <label class="chk"><input type="checkbox" id="lg" checked> Log scale</label>
    <label class="chk" id="rgpl" hidden><input type="checkbox" id="rgp" checked> Landfills from government monitoring</label>
@@ -101,9 +101,9 @@
    <span><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="6" fill="var(--mute)"/><path d="M4 7H10" stroke="var(--bg)" stroke-width="2"/></svg>Inactive when sampled</span>
    <span id="lgt" hidden><svg width="22" height="10" aria-hidden="true"><path d="M2 5H18M14 1L19 5L14 9" fill="none" stroke="var(--mute)" stroke-width="1.5"/></svg>Age is a lower bound</span>
   </div>
-  <p class="note">Colour shows the continent; hover or tap a point for its country, sample and source. Each point is one sample's central value as reported: a median, a mean or a single measurement. Bars span the reported minimum to maximum, across sampling sets or analytical replicates. Small pale marks are landfills from government monitoring, one per landfill at its median. A landfill sampled more than 20 times gets smaller points, so that one long record does not hide the others.</p>
-  <p class="note"><b>Why two clocks?</b> Years since opening is only the age of the oldest waste. A landfill that opened 50 years ago and is still active, meaning that it still takes waste, keeps making fresh leachate, or a blend of fresh and old. So the chart counts from the last waste: active landfills stand together on the left, one column each with the longest running to the right, and inactive ones follow by years since their last load. Switch the clock to see years since opening.</p>
-  <p class="note"><b>Read the gap with care.</b> An active landfill can still look old: where new waste goes on top of old, the old waste treats the fresh leachate on its way down (<a href="https://doi.org/10.1177/0734242X8300100125">Stegmann 1983</a>). Inactive landfills with a known last-waste date are still few, and about a third of them are small English ones with weak, diluted leachate, so part of the gap is dilution and not age. Samples whose paper does not say whether the landfill was active stay in the table but are not plotted.</p>
+  <p class="note">Colour indicates the continent. Hover over or tap a point for its country, sample and source. Each point is the central value of one sample as reported: a median, a mean or a single measurement. Bars show the reported minimum to maximum, across sampling sets or analytical replicates. Small pale marks are landfills from government monitoring, one per landfill at its median. Landfills sampled more than 20 times are shown with smaller points, so that long records do not obscure the others.</p>
+  <p class="note"><b>Two measures of age.</b> Years since opening describes only the oldest waste. A landfill that opened 50 years ago and still receives waste continues to generate fresh leachate, or a mixture of fresh and old leachate. By default, the chart therefore uses years since the last waste placement. Active landfills are grouped on the left, one column each, with the longest running to the right. Inactive landfills follow by years since their last waste placement. Years since opening can be selected instead.</p>
+  <p class="note"><b>Interpretation.</b> Leachate from an active landfill can resemble old leachate, because older waste beneath new waste partially treats the leachate as it percolates downward (<a href="https://doi.org/10.1177/0734242X8300100125">Stegmann 1983</a>). Few inactive landfills have a known date for the last waste, and about one third of these are small English landfills with dilute leachate, so part of the difference reflects dilution and not age. Samples with no reported operating status are listed in the table but are not plotted.</p>
  </div>
 </section>
 
@@ -128,8 +128,8 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:now
 </style>
 <section id="records" class="band" style="background:var(--panel)">
  <div class="wrap">
-  <h2>Every value, with its source</h2>
-  <p class="mute" style="max-width:70ch">One row per reported value, in long format. The value as printed and its unit stay beside the harmonized value, and each row names the table it came from.</p>
+  <h2>Reported values and sources</h2>
+  <p class="mute" style="max-width:70ch">Each row is one reported value, in long format. The value and unit as reported are shown beside the standardized value, and each row identifies the source table.</p>
   <div class="filters">
    <label for="fpar">Parameter<select id="fpar"></select></label>
    <label for="fcty">Country<select id="fcty"><option value="">All</option></select></label>
@@ -139,7 +139,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:now
    <button class="btn" id="cps" type="button">Copy landfills as CSV</button>
    <span id="cpmsg" class="small mute" role="status"></span>
   </div>
-  <div class="scroll"><table class="stack" id="rtab"><thead><tr><th>Landfill</th><th class="num">Years since first waste</th><th>Parameter</th><th>Statistic</th><th class="num">Value</th><th>Unit</th><th>As printed</th><th>Source</th><th>QA</th></tr></thead><tbody></tbody></table></div>
+  <div class="scroll"><table class="stack" id="rtab"><thead><tr><th>Landfill</th><th class="num">Years since first waste</th><th>Parameter</th><th>Statistic</th><th class="num">Value</th><th>Unit</th><th>As reported</th><th>Source</th><th>QA</th></tr></thead><tbody></tbody></table></div>
   <div class="pager"><button class="btn" id="prev" type="button">Previous</button><button class="btn" id="next" type="button">Next</button><span id="pinfo" class="small mute"></span></div>
   <textarea id="copybox" hidden aria-label="CSV text to copy"></textarea>
  </div>
@@ -148,7 +148,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:now
 <section id="sites" class="band">
  <div class="wrap">
   <h2>Landfills from papers</h2>
-  <p class="mute" style="max-width:70ch"><span id="sitecount">Landfills and dumpsites</span>. Site IDs use ISO 3166 country and subdivision codes, so one site keeps one ID across every paper that reports it; XX marks a subdivision not yet confirmed.</p>
+  <p class="mute" style="max-width:70ch"><span id="sitecount">Landfills and dumpsites</span>. Site IDs use ISO 3166 country and subdivision codes, so that a site keeps the same ID in every paper that reports it. XX indicates a subdivision that has not been confirmed.</p>
   <div class="filters"><label for="sfind">Find a landfill, place or country<input id="sfind" type="search" autocomplete="off" placeholder="Morocco"></label></div>
   <div class="scroll"><table class="stack" id="stab"><thead><tr><th>Site ID</th><th>Name</th><th>Region</th><th>Type</th><th>Status</th><th>Operated</th><th>Leachate handling</th><th>Notes</th><th>Source</th></tr></thead><tbody></tbody></table></div>
   <div class="pager"><button class="btn" id="sprev" type="button">Previous</button><button class="btn" id="snext" type="button">Next</button><span id="sinfo" class="small mute" role="status"></span></div>
@@ -168,12 +168,12 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:now
 <section id="regulators" class="band" style="background:var(--panel)">
  <div class="wrap">
   <h2>Landfills in government monitoring</h2>
-  <p class="mute" style="max-width:74ch" id="gintro">Raw leachate results that governments publish.</p>
+  <p class="mute" style="max-width:74ch" id="gintro">Raw leachate results published by governments.</p>
   <div class="filters">
    <label for="gpar">Parameter<select id="gpar"></select></label>
    <label for="gsite">Landfill<select id="gsite"></select></label>
    <label for="gprog">Records<select id="gprog"></select></label>
-   <label for="gwst">Waste<select id="gwst"><option value="">Any, or not stated</option><option value="m">Took household waste</option></select></label>
+   <label for="gwst">Waste<select id="gwst"><option value="">Any, or not stated</option><option value="m">Received household waste</option></select></label>
    <label for="gst">Status when sampled<select id="gst"><option value="">Any, or not stated</option><option value="active">Active</option><option value="inactive">Inactive</option><option value="mixed">Mixed</option></select></label>
    <button class="btn" id="cpg" type="button">Copy these rows as CSV</button>
    <span id="cpgmsg" class="small mute" role="status"></span>
@@ -182,7 +182,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:now
   <div class="scroll"><table class="stack rg" id="gtab"><thead><tr><th>Landfill</th><th>Parameter</th><th class="num">Results</th><th class="num">Lowest</th><th class="num">25%</th><th class="num">Median</th><th class="num">75%</th><th class="num">Highest</th><th>Unit</th><th id="gscale">Spread</th><th>Sampled</th></tr></thead><tbody></tbody></table></div>
   <div class="pager"><button class="btn" id="gprev" type="button">Previous</button><button class="btn" id="gnext" type="button">Next</button><span id="ginfo" class="small mute"></span></div>
   <textarea id="copybox3" class="copybox" hidden aria-label="CSV text to copy"></textarea>
-  <p class="note">A percentile with "&lt;" fell among results below the detection limit; no number is put in their place. In the spread, the line runs from the lowest to the highest result, the box covers the middle half and the bar marks the median, or an open circle when the median is below detection. Every single result is in the <a href="index.html#data">download files</a>.</p>
+  <p class="note">A percentile shown with "&lt;" falls among results below the detection limit, and no value is substituted. In the spread, the line runs from the lowest to the highest result, the box covers the interquartile range, and the bar marks the median, or an open circle when the median is below detection. Individual results are available in the <a href="index.html#data">download files</a>.</p>
  </div>
 </section>
 
@@ -200,14 +200,14 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:now
 </style>
 <section id="schema" class="band">
  <div class="wrap">
-  <h2>One schema for every study</h2>
-  <p class="mute" style="max-width:72ch">Linked tables in long format for papers, with the government monitoring records beside them. Every value traces back through its sample to a site and a source; reported values are never overwritten.</p>
+  <h2>Database schema</h2>
+  <p class="mute" style="max-width:72ch">The tables for papers are linked and in long format, and the government monitoring records are stored separately. Each value can be traced through its sample to a site and a source. Reported values are not altered.</p>
   <div class="tgrid">
    <div class="tcard"><h3>sources</h3><p>One paper, report, thesis or dataset</p><ul><li>DOI or URL, citation, year</li><li>Type and licence</li></ul></div>
    <div class="tcard"><h3>sites</h3><p>One landfill or dumpsite</p><ul><li>ISO country and subdivision</li><li>Site type, waste, operation, liner</li><li>Years of the first and last waste</li></ul></div>
    <div class="tcard"><h3>samples</h3><p>One sampling event, or a summary of n samples</p><ul><li>Sample point, kind, n, dates</li><li>Years since the first and last waste, active or inactive</li><li>Quality tier</li></ul></div>
-   <div class="tcard key"><h3>measurements</h3><p>One reported value</p><ul><li>Parameter, statistic</li><li>Value and unit as printed</li><li>Harmonized value and unit</li><li>Censoring, method, location in source</li><li>Extractor, verifier, QA flag</li></ul></div>
-   <div class="tcard"><h3>regulators</h3><p>One result in an open government monitoring record</p><ul><li>Landfill, sampling point, date</li><li>Name, code, value and unit as reported</li><li>Harmonized value, detection limit</li><li>Why a point or result was set aside</li></ul></div>
+   <div class="tcard key"><h3>measurements</h3><p>One reported value</p><ul><li>Parameter, statistic</li><li>Value and unit as reported</li><li>Standardized value and unit</li><li>Censoring, method, location in source</li><li>Extractor, verifier, QA flag</li></ul></div>
+   <div class="tcard"><h3>regulators</h3><p>One result in an open government monitoring record</p><ul><li>Landfill, sampling point, date</li><li>Name, code, value and unit as reported</li><li>Standardized value, detection limit</li><li>Reason for excluding a point or result</li></ul></div>
    <div class="tcard p2"><h3>treatment systems</h3><p>Phase 2: one reactor or treatment train</p><ul><li>Process, scale, volume, media</li><li>HRT, SRT, temperature, loading</li><li>Linked influent and effluent samples</li></ul></div>
   </div>
   <div class="cols2">
@@ -220,7 +220,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:now
       <tr><td>Nitrate, nitrite</td><td>mg/L</td><td>as N</td><td>NO3 × 0.2259; NO2 × 0.3045</td></tr>
       <tr><td>Orthophosphate</td><td>mg/L</td><td>as P</td><td>PO4 × 0.3261</td></tr>
       <tr><td>Alkalinity</td><td>mg/L</td><td>as CaCO3</td><td>HCO3 × 0.8202; meq/L × 50.04</td></tr>
-      <tr><td>COD, BOD5, CBOD5</td><td>mg/L</td><td>as O2</td><td>g/L × 1000; BOD5 and CBOD5 kept apart</td></tr>
+      <tr><td>COD, BOD5, CBOD5</td><td>mg/L</td><td>as O2</td><td>g/L × 1000; BOD5 and CBOD5 kept separate</td></tr>
       <tr><td>Conductivity</td><td>µS/cm</td><td>at 25 °C</td><td>mS/cm × 1000</td></tr>
       <tr><td>Fe, Mn, major ions</td><td>mg/L</td><td></td><td>as reported</td></tr>
       <tr><td>Trace metals</td><td>µg/L</td><td>total or dissolved</td><td>mg/L × 1000</td></tr>
@@ -228,19 +228,19 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:now
     </table></div>
    </div>
    <div>
-    <h3>Checks on every change</h3>
+    <h3>Quality checks</h3>
     <ol class="checks">
      <li>pH between 3 and 11</li>
-     <li>BOD5 no more than COD, CBOD5 no more than BOD5, DOC no more than TOC</li>
-     <li>NH3-N no more than TKN, TKN no more than TN</li>
+     <li>BOD5 not above COD, CBOD5 not above BOD5, DOC not above TOC</li>
+     <li>NH3-N not above TKN, TKN not above TN</li>
      <li>Minimum, median and maximum in order</li>
      <li>TDS to conductivity ratio between 0.4 and 1.0</li>
-     <li>Unit slips, such as raw leachate COD under 1 mg/L</li>
-     <li>COD not implausibly low for the sample's chloride or conductivity</li>
-     <li>Printed means agree with the printed replicates</li>
+     <li>Unit errors, such as raw leachate COD under 1 mg/L</li>
+     <li>COD not implausibly low relative to the chloride or conductivity of the sample</li>
+     <li>Reported means consistent with the reported replicates</li>
     </ol>
-    <p class="small" style="margin-top:10px">These checks already earned their keep. Legnica's median ammonia nitrogen (460.91 mg/L) exceeds its median TKN (300.91 mg/L). Port Harcourt's active dumpsite reports COD of 14.87 mg/L beside chloride of 2,261 mg/L and conductivity of 9,197 µS/cm, which real leachate does not do, and one of its printed means disagrees with its own replicates. All are flagged for a check against the paper. A failed check flags a value; it never deletes it.</p>
-    <p class="small">Values below detection keep the printed "&lt;" and the limit; no number is substituted for them.</p>
+    <p class="small" style="margin-top:10px">For example, the reported median ammonia nitrogen at Legnica (460.91 mg/L) exceeds the median TKN (300.91 mg/L). At the active dumpsite in Port Harcourt, the reported COD of 14.87 mg/L is not consistent with chloride of 2,261 mg/L and conductivity of 9,197 µS/cm, and one reported mean does not agree with its replicates. These values are flagged for review against the paper. Flagged values are retained.</p>
+    <p class="small">Values below detection retain the "&lt;" and the reported limit, and no value is substituted.</p>
    </div>
   </div>
  </div>
@@ -255,13 +255,13 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:now
 <section id="contribute" class="band" style="background:var(--panel)">
  <div class="wrap cols2">
   <div>
-   <h2>Add a study</h2>
+   <h2>Submit a study</h2>
    <ol class="steps">
-    <li><span><b>Check it is new.</b> Search the records for the DOI first; a repeat report of the same data is linked, not entered twice.</span></li>
-    <li><span><b>Fill the template.</b> One row per reported value, with the table or figure it came from. Keep the value and unit exactly as printed.</span></li>
-    <li><span><b>Open a pull request.</b> Once the GitHub repository is live, new rows arrive as pull requests or issue forms.</span></li>
-    <li><span><b>Pass the checks.</b> Schema validation and the plausibility rules run automatically, then a second person verifies the values against the paper.</span></li>
-    <li><span><b>Get credit.</b> Merged rows appear here and in the next release, archived on Zenodo with its own DOI and your name in the contributor list.</span></li>
+    <li><span><b>Check for duplicates.</b> Search the records for the DOI first. Repeat reports of the same data are linked and are not entered twice.</span></li>
+    <li><span><b>Complete the template.</b> Use one row per reported value, with the source table or figure. Enter the value and unit exactly as reported.</span></li>
+    <li><span><b>Submit the data.</b> New rows can be submitted on GitHub, as a pull request or through an issue form.</span></li>
+    <li><span><b>Review.</b> Schema validation and the plausibility rules run automatically. A second person then verifies the values against the paper.</span></li>
+    <li><span><b>Acknowledgement.</b> Accepted rows appear here and in the next release, and contributors are named in the contributor list. Verified releases will be archived on Zenodo, each with its own DOI.</span></li>
    </ol>
    <button class="btn" id="cpt" type="button">Copy the CSV template</button>
    <span id="cptmsg" class="small mute" role="status" style="margin-left:10px"></span>
@@ -271,8 +271,8 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:now
    <div id="planbox" hidden><h3>Project plan</h3>
    <p class="small">Scope, search protocol, data model, QA rules, publication plan and timeline live in the project plan.</p>
    <p class="small"><a id="planlink" href="index.html">Read the project plan</a> (private to the project team)</p></div>
-   <h3 style="margin-top:22px">What counts as a source</h3>
-   <p class="small">Primary measurements of leachate from landfills and dumpsites, with units and at least one of landfill age, sampling date or location. Open government monitoring records count too. Reviews are mined for their primary sources, never entered as data.</p>
+   <h3 style="margin-top:22px">Eligible sources</h3>
+   <p class="small">Primary measurements of leachate from landfills and dumpsites, reported with units and at least one of landfill age, sampling date or location. Open government monitoring records are also eligible. Reviews are used to identify primary sources and are not entered as data.</p>
   </div>
  </div>
 </section>
@@ -286,8 +286,8 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:now
  <div class="wrap cols2">
   <div>
    <h2>Status and use</h2>
-   <p>This prototype shows the database design working on pilot data from <span id="nsrc">a few</span> papers and reports, open access or supplied by the project team; they are linked and never hosted. Every value was extracted once with AI assistance and has not yet been checked by a second person, so treat the numbers as provisional and do not cite them. Papers screened and held out are kept in a screening log with the reason.</p>
-   <p>Everything on this site is also open on GitHub, and the first verified release will be archived on Zenodo under its own DOI. Data are released under CC BY 4.0 and code under MIT, both proposed for the first release. Papers are linked by DOI and never hosted.</p>
+   <p>This prototype demonstrates the database design with pilot data from <span id="nsrc">a few</span> papers and reports, which are open access or supplied by the project team. They are linked and not hosted. Each value was extracted once with AI assistance and has not yet been checked by a second person. The values are provisional and should not be cited. Papers that were screened and excluded are listed in a screening log with the reason.</p>
+   <p>All content on this site is available on GitHub. Verified releases will be archived on Zenodo, each with its own DOI. Data are released under CC BY 4.0 and code under MIT, both proposed for the first release. Papers are linked by DOI and are not hosted.</p>
   </div>
   <div>
    <h3>Pilot sources</h3>
@@ -330,7 +330,7 @@ function stat(sid, p, st) { const m = M.find(x => x.sample_id === sid && x.param
 let noAge = 0;
 const isLast = () => $('#clk').value === 'last', plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
 const lastTxt = s => s.waste_status === 'active' ? 'active' : s.waste_status === 'inactive' ? (s.last_waste_y == null ? 'inactive' : +s.last_waste_y < 1 ? 'inactive under a year' : `inactive ${plural(+(+s.last_waste_y).toFixed(1), 'year')}`) : '';
-const whenTxt = s => isLast() ? (s.waste_status === 'active' ? 'while active' : undated(s) ? 'while inactive, last waste not dated' : +s.last_waste_y < 1 ? 'within a year of the last waste' : `${plural(+(+s.last_waste_y).toFixed(1), 'year')} after the last waste`) : `${ageTxt(s)} after the first waste`;
+const whenTxt = s => isLast() ? (s.waste_status === 'active' ? 'when active' : undated(s) ? 'when inactive, last waste not dated' : +s.last_waste_y < 1 ? 'within a year of the last waste' : `${plural(+(+s.last_waste_y).toFixed(1), 'year')} after the last waste`) : `${ageTxt(s)} after the first waste`;
 const undated = s => s.waste_status === 'inactive' && s.last_waste_y == null;
 const onClock = s => isLast() ? s.waste_status !== 'not stated' : hasAge(s);
 function points(p) {
@@ -378,7 +378,7 @@ function draw() {
  svg.setAttribute('aria-label', `${P[p][0]} against years since the ${last ? 'last' : 'first'} waste, ${pts.length} samples`);
  $('#lgt').hidden = last || !pts.some(d => d.s.age_qual === '>');
  CONT.forEach((c, i) => { const el = $('#n-c' + i); if (el) el.textContent = '(' + pts.filter(d => (CTY[d.site.country] || {}).continent === c).length + ')'; });
- const ageNote = noAge ? ` · ${plural(noAge, 'sample')} not plotted, ${last ? 'no word on whether the landfill was active' : 'no opening date given'}` : '';
+ const ageNote = noAge ? ` · ${plural(noAge, 'sample')} not plotted, ${last ? 'operating status not reported' : 'opening date not reported'}` : '';
  if (!pts.length) { svg.innerHTML = `<text x="${W / 2}" y="${H / 2}" text-anchor="middle" class="ax">No plottable values for this parameter${hidden ? ' (all flagged)' : ''}</text>`; $('#readout').textContent = ageNote.replace(/^ · /, ''); screen = []; return; }
  if (W < 160) return;   // not laid out yet, or the page is going away
  const narrow = W < 520, mg = {l: narrow ? 50 : 72, r: narrow ? 14 : 28, t: 18, b: 50};
@@ -416,7 +416,7 @@ function draw() {
  for (let a = 0; a <= xmax; a += xstep) g += `<line x1="${X(a)}" x2="${X(a)}" y1="${mg.t + ih}" y2="${mg.t + ih + 5}" stroke="var(--mute)"/><text class="ax" x="${X(a)}" y="${mg.t + ih + 20}" text-anchor="middle">${a}</text>`;
  if (last) g += `<line x1="${mg.l}" x2="${mg.l + band}" y1="${mg.t + ih}" y2="${mg.t + ih}" stroke="var(--mute)"/><text class="ax" x="${mg.l + band / 2}" y="${mg.t + ih + 20}" text-anchor="middle" style="fill:var(--ink);font-weight:600">Active</text>` + (strip ? `<line x1="${sx}" x2="${sx + strip}" y1="${mg.t + ih}" y2="${mg.t + ih}" stroke="var(--mute)"/><text class="ax" x="${sx + strip / 2}" y="${mg.t + ih + 20}" text-anchor="middle">${narrow ? 'no date' : 'Inactive, no date'}</text>` : '');
  g += `<line x1="${last ? bx : mg.l}" x2="${bx + bw}" y1="${mg.t + ih}" y2="${mg.t + ih}" stroke="var(--mute)"/>`;
- g += `<text class="ax" x="${bx + bw / 2}" y="${H - 8}" text-anchor="middle">${last ? (narrow ? 'Years since last waste' : 'Inactive: years since the last waste went in') : narrow ? 'Years since first waste' : 'Years since the first waste went in, at sampling (the oldest waste, not the average)'}</text>`;
+ g += `<text class="ax" x="${bx + bw / 2}" y="${H - 8}" text-anchor="middle">${last ? (narrow ? 'Years since last waste' : 'Inactive: years since last waste placement') : narrow ? 'Years since first waste' : 'Years since first waste placement, at sampling (oldest waste, not the average)'}</text>`;
  g += `<text class="ax" transform="translate(14 ${mg.t + ih / 2}) rotate(-90)" text-anchor="middle">${esc(P[p][0] + (U ? ' (' + U + ')' : ''))}${lin ? '' : ', log scale'}</text>`;
  screen = [];
  for (const d of rp) {
@@ -456,7 +456,7 @@ function draw() {
  const sites = new Set(pts.map(d => d.s.site_id)).size, ctys = new Set(pts.map(d => d.site.country)).size, u = U ? ' ' + U : '';
  const from = `${plural(pts.length, 'sample')} from ${plural(sites, 'landfill')} in ${ctys} ${ctys === 1 ? 'country' : 'countries'}${rp.length ? `, plus ${rp.length} from government monitoring` : ''}`;
  const kept = `${hidden ? ` · ${plural(hidden, 'flagged value')} hidden` : ''}${ageNote}`;
- $('#readout').textContent = last && mo.n > 2 && mc.n > 2 ? `Median landfill: ${fmt(mo.m)}${u} while active (${mo.n} landfills), ${fmt(mc.m)}${u} once inactive (${mc.n}) · ${from}${kept}`
+ $('#readout').textContent = last && mo.n > 2 && mc.n > 2 ? `Median landfill: ${fmt(mo.m)}${u} when active (${mo.n} landfills), ${fmt(mc.m)}${u} when inactive (${mc.n}) · ${from}${kept}`
   : `${from} · highest: ${short(hiP.site.name)}, ${fmt(hiP.v)}${u} ${whenTxt(hiP.s)} · lowest: ${short(loP.site.name)}, ${fmt(loP.v)}${u} ${whenTxt(loP.s)}${kept}`;
 }
 function tip(e) {
@@ -468,7 +468,7 @@ function tip(e) {
  const d = best.d, p = $('#par').value;
  if (best.r) { const f = best.r.f; hl.setAttribute('cx', best.x); hl.setAttribute('cy', best.y); hl.setAttribute('visibility', 'visible'); t.innerHTML = `<b>${esc(f.name)}</b>, ${esc(program(f))}, government monitoring<br>Median <b>${best.r.below ? '&lt;' : ''}${esc(fmt(best.r.v))} ${esc(unitOf(p))}</b> of ${best.r.n} result${best.r.n === 1 ? '' : 's'}<br>${esc({active: 'Active', inactive: 'Inactive, last waste ' + f.closed, mixed: 'Mixed: older part inactive, last waste ' + f.closed, 'not stated': 'Status not stated'}[f.state])}${f.opened ? ', first waste ' + esc(f.opened) : ''}<br>Sampled ${esc(f.first.slice(0, 4))}${f.last.slice(0, 4) === f.first.slice(0, 4) ? '' : ' to ' + esc(f.last.slice(0, 4))}<br>Waste: ${esc(f.waste)}`; t.hidden = false; place(best, t); return; }
  hl.setAttribute('cx', best.x); hl.setAttribute('cy', best.y); hl.setAttribute('visibility', 'visible');
- t.innerHTML = `<b>${esc(d.site.name)}</b>, ${esc(cname(d.site.country))}<br>${esc(sdesc(d.s))}<br>${esc(hasAge(d.s) ? 'First waste ' + ageTxt(d.s) + ' before' : 'First waste not dated')}${lastTxt(d.s) ? '; ' + esc(lastTxt(d.s)) : ''}<br><b>${esc(fmt(d.v))} ${esc(unitOf(p) || d.u || '')}</b> (${esc(d.statName)})${d.lo != null ? `<br>Range ${esc(fmt(d.lo))} to ${esc(fmt(d.hi))}` : ''}<br>As printed: ${esc(d.rep)}<br>${esc(srcShort(d.s.source_id))}, ${esc(d.loc)}${d.flag ? `<br><span class="q">Flagged: ${esc(d.note)}</span>` : '<br>Unverified'}`;
+ t.innerHTML = `<b>${esc(d.site.name)}</b>, ${esc(cname(d.site.country))}<br>${esc(sdesc(d.s))}<br>${esc(hasAge(d.s) ? 'First waste ' + ageTxt(d.s) + ' before' : 'First waste not dated')}${lastTxt(d.s) ? '; ' + esc(lastTxt(d.s)) : ''}<br><b>${esc(fmt(d.v))} ${esc(unitOf(p) || d.u || '')}</b> (${esc(d.statName)})${d.lo != null ? `<br>Range ${esc(fmt(d.lo))} to ${esc(fmt(d.hi))}` : ''}<br>As reported: ${esc(d.rep)}<br>${esc(srcShort(d.s.source_id))}, ${esc(d.loc)}${d.flag ? `<br><span class="q">Flagged: ${esc(d.note)}</span>` : '<br>Unverified'}`;
  t.hidden = false; place(best, t);
 }
 function place(best, t) {
@@ -489,7 +489,7 @@ function renderRecords() {
  const slice = R.slice(page * per, page * per + per);
  $('#rtab tbody').innerHTML = slice.map(m => {
   const s = SMP[m.sample_id], site = SITE[s.site_id], src = SRC[m.source_id];
-  return `<tr><td data-l="Landfill">${esc(short(site.name))}<span class="small mute" style="display:block">${esc(sdesc(s))}</span></td><td class="num" data-l="Years since first waste">${hasAge(s) ? esc((s.age_qual === '>' ? '>' : '') + (+(+s.age_y).toFixed(1))) : '<span class="mute">not reported</span>'}${lastTxt(s) ? `<span class="small mute" style="display:block">${esc(lastTxt(s))}</span>` : ''}</td><td data-l="Parameter">${esc(P[m.parameter] ? P[m.parameter][0] : m.parameter)}</td><td data-l="Statistic">${esc(m.statistic)}</td><td class="num" data-l="Value">${esc(valTxt(m))}</td><td data-l="Unit">${esc(m.value_std == null && m.dl_std == null ? '' : unitOf(m.parameter, m))}</td><td data-l="As printed">${esc(m.value_reported)} ${esc(m.unit_reported === '-' ? '' : m.unit_reported)}</td><td data-l="Source"><a href="${esc(srcLink(src))}">${esc(srcShort(m.source_id))}</a>, ${esc(m.location)}</td><td data-l="QA">${m.qa === 'flagged' ? `<span class="pill f">Flagged</span><span class="qn">${esc(m.note)}</span>` : '<span class="pill">Unverified</span>'}</td></tr>`;
+  return `<tr><td data-l="Landfill">${esc(short(site.name))}<span class="small mute" style="display:block">${esc(sdesc(s))}</span></td><td class="num" data-l="Years since first waste">${hasAge(s) ? esc((s.age_qual === '>' ? '>' : '') + (+(+s.age_y).toFixed(1))) : '<span class="mute">not reported</span>'}${lastTxt(s) ? `<span class="small mute" style="display:block">${esc(lastTxt(s))}</span>` : ''}</td><td data-l="Parameter">${esc(P[m.parameter] ? P[m.parameter][0] : m.parameter)}</td><td data-l="Statistic">${esc(m.statistic)}</td><td class="num" data-l="Value">${esc(valTxt(m))}</td><td data-l="Unit">${esc(m.value_std == null && m.dl_std == null ? '' : unitOf(m.parameter, m))}</td><td data-l="As reported">${esc(m.value_reported)} ${esc(m.unit_reported === '-' ? '' : m.unit_reported)}</td><td data-l="Source"><a href="${esc(srcLink(src))}">${esc(srcShort(m.source_id))}</a>, ${esc(m.location)}</td><td data-l="QA">${m.qa === 'flagged' ? `<span class="pill f">Flagged</span><span class="qn">${esc(m.note)}</span>` : '<span class="pill">Unverified</span>'}</td></tr>`;
  }).join('');
  $('#pinfo').textContent = R.length ? `Rows ${page * per + 1} to ${page * per + slice.length} of ${R.length}` : 'No rows match these filters';
  $('#prev').disabled = page === 0; $('#next').disabled = page >= pages - 1;
@@ -500,7 +500,7 @@ function renderSites() {
  SROWS ||= META.sites.map(s => { const smps = META.samples.filter(x => x.site_id === s.site_id), srcs = [...new Set(smps.map(x => x.source_id))]; return {s, smp: smps[0], srcs, text: plain([s.site_id, s.name, s.region, cname(s.country), s.site_type, s.status, ...srcs.map(srcShort)].join(' '))}; });
  const want = plain($('#sfind').value).split(/\s+/).filter(Boolean), L = SROWS.filter(r => want.every(w => r.text.includes(w))), per = window.innerWidth <= 600 ? 6 : 20, pages = Math.max(1, Math.ceil(L.length / per));
  spage = Math.max(0, Math.min(spage, pages - 1));
- $('#sinfo').textContent = L.length ? `Landfills ${spage * per + 1} to ${Math.min(L.length, spage * per + per)} of ${L.length}` : 'No landfill matches. Try a country or a town.';
+ $('#sinfo').textContent = L.length ? `Landfills ${spage * per + 1} to ${Math.min(L.length, spage * per + per)} of ${L.length}` : 'No matching landfill found. Try a country or a town.';
  $('#sprev').disabled = spage === 0; $('#snext').disabled = spage >= pages - 1;
  $('#stab tbody').innerHTML = L.slice(spage * per, spage * per + per).map(({s, smp, srcs}) => {
   const op = s.opened && s.closed ? `${s.opened} to ${s.closed}` : s.opened ? (s.status === 'active' ? `${s.opened} to present` : `opened ${s.opened}`)
@@ -553,7 +553,7 @@ function loadReg() {
   for (const f of reg.landfills) GF[f.id] = f;
   GS = parseCsv(csv).filter(r => GF[r.landfill_id]).map(r => Object.assign(r, {q: ['min', 'p25', 'median', 'p75', 'max'].map(k => lim(r[k]))}));
   const P3 = Object.values(reg.programs), n = P3.reduce((a, p) => a + p.results, 0);
-  $('#gintro').textContent = `${reg.landfills.length} landfills and ${n.toLocaleString('en-US')} raw leachate results, from ${P3.map(p => p.owner.replace('Province of British Columbia, ', 'British Columbia\'s ')).join('; ')}. Each row sums up every result for one parameter at one landfill. These are laboratory results as reported to the regulator; LixiviATLAS sorted the sampling points and set the units straight, and nobody has checked them against lab certificates.`;
+  $('#gintro').textContent = `${reg.landfills.length} landfills and ${n.toLocaleString('en-US')} raw leachate results, from ${P3.map(p => p.owner.replace('Province of British Columbia, ', 'British Columbia\'s ')).join('; ')}. Each row summarizes all results for one parameter at one landfill. These are laboratory results as reported to the regulator. LixiviATLAS classified the sampling points and standardized the units. The results have not been checked against laboratory certificates.`;
   const groups = {};
   for (const r of GS) { const g = groups[r.group] ||= new Map(), k = gkey(r), o = g.get(k) || {label: r.label, n: 0}; o.n++; g.set(k, o); }
   const first = Object.keys(reg.params);
@@ -582,7 +582,7 @@ function renderReg() {
   return `<tr><td data-l="Landfill"><a href="index.html#${esc(r.landfill_id.toLowerCase())}">${esc(f0.name)}</a><span class="small mute" style="display:block">${esc(program(f0))}${f0.state === 'not stated' ? '' : ' · ' + esc({active: 'active', inactive: 'inactive, last waste ' + f0.closed, mixed: 'mixed, older part ended ' + f0.closed}[f0.state])}</span></td><td data-l="Parameter">${esc(r.label)}</td><td class="num" data-l="Results">${esc(Number(r.n).toLocaleString('en-US'))}${+r.n_below ? `<span class="small mute" style="display:block">${esc(r.n_below)} below</span>` : ''}</td><td class="num" data-l="Lowest">${esc(gtxt(mn))}</td><td class="num" data-l="25%">${esc(gtxt(q1))}</td><td class="num" data-l="Median"><b>${esc(gtxt(md))}</b></td><td class="num" data-l="75%">${esc(gtxt(q3))}</td><td class="num" data-l="Highest">${esc(gtxt(mx))}</td><td data-l="Unit">${esc(r.unit === 'pH units' ? '' : r.unit.replace(/^u/, 'µ'))}</td><td data-l="Spread">${svg}</td><td data-l="Sampled">${esc(r.first.slice(0, 4) === r.last.slice(0, 4) ? r.first.slice(0, 4) : r.first.slice(0, 4) + ' to ' + r.last.slice(0, 4))}</td></tr>`;
  }).join('');
  const lab = p && R.length ? R[0].label : '', un = R.length ? R[0].unit.replace(/^u/, 'µ') : '', md = R.filter(r => !r.q[2].below).map(r => r.q[2].v).sort((x, y) => x - y);
- $('#gread').textContent = !R.length ? 'No landfill matches these filters.' : one ? `${lab}: ${R.length} landfills. Median of their medians: ${R.length - md.length > R.length / 2 ? 'below detection' : fmt(quantile(R.map(r => r.q[2].v).sort((x, y) => x - y), .5)) + ' ' + un}. Highest median: ${GF[R[0].landfill_id].name}, ${gtxt(R[0].q[2])} ${un}.` : `${R.length.toLocaleString('en-US')} rows. Pick a parameter to rank the landfills.`;
+ $('#gread').textContent = !R.length ? 'No landfill matches these filters.' : one ? `${lab}: ${R.length} landfills. Median of landfill medians: ${R.length - md.length > R.length / 2 ? 'below detection' : fmt(quantile(R.map(r => r.q[2].v).sort((x, y) => x - y), .5)) + ' ' + un}. Highest median: ${GF[R[0].landfill_id].name}, ${gtxt(R[0].q[2])} ${un}.` : `${R.length.toLocaleString('en-US')} rows. Select a parameter to rank the landfills.`;
  $('#ginfo').textContent = R.length ? `Rows ${gpage * per + 1} to ${Math.min(R.length, gpage * per + per)} of ${R.length.toLocaleString('en-US')}` : '';
  $('#gprev').disabled = gpage === 0; $('#gnext').disabled = gpage >= pages - 1;
 }
@@ -620,7 +620,7 @@ function init([meta, ms, cfg]) {
  regJson().then(r => {
   RL = r.landfills.filter(f => f.fy != null || f.state === 'active' || f.ly != null);
   if (!RL.length) return;
-  $('#legend').insertAdjacentHTML('beforeend', '<span><i class="sw" style="width:7px;height:7px;background:var(--c-eu);opacity:.6"></i>Landfill in government monitoring, hollow once inactive <b id="n-rg" class="mute"></b></span><span><svg width="10" height="16" aria-hidden="true"><circle cx="5" cy="4" r="3" fill="var(--c-eu)" opacity=".6"/><path d="M5 8v6m-2.5 -2.5l2.5 2.5l2.5 -2.5" fill="none" stroke="var(--c-eu)" stroke-width="1.3"/></svg>Median below detection, shown at its limit</span>');
+  $('#legend').insertAdjacentHTML('beforeend', '<span><i class="sw" style="width:7px;height:7px;background:var(--c-eu);opacity:.6"></i>Landfill in government monitoring, hollow when inactive <b id="n-rg" class="mute"></b></span><span><svg width="10" height="16" aria-hidden="true"><circle cx="5" cy="4" r="3" fill="var(--c-eu)" opacity=".6"/><path d="M5 8v6m-2.5 -2.5l2.5 2.5l2.5 -2.5" fill="none" stroke="var(--c-eu)" stroke-width="1.3"/></svg>Median below detection, shown at its limit</span>');
   $('#rgpl').hidden = false; draw();
  }).catch(() => { /* the chart stands without them */ });
  addEventListener('hashchange', fromHash);

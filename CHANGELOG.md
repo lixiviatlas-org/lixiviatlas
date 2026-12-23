@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.0.22 (2026-12-23)
+
+Website
+
+- Changed: the text on the front page, the Explore page and the Compare page was edited for a plainer and more consistent technical style.
+- Fixed: the front page said that each version is archived on Zenodo. No version has been archived there yet. The text now says that verified releases will be.
+- Fixed: the Explore page still said that the GitHub repository was not yet live.
+- Fixed: the counts of values and flagged values ran together at the top of the Explore page.
+- No data changed.
+
 ## 0.0.21 (2026-12-23)
 
 Website

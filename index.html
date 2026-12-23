@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LixiviATLAS: the open landfill leachate atlas</title>
-<meta name="description" content="LixiviATLAS, the open landfill leachate atlas: an open, versioned database of landfill leachate quality built from published studies, on an interactive globe.">
+<meta name="description" content="LixiviATLAS, the open landfill leachate atlas: an open, versioned database of landfill leachate quality compiled from published studies and government monitoring records.">
 <link rel="canonical" href="https://lixiviatlas.org/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LixiviATLAS">
 <meta property="og:title" content="LixiviATLAS: the open landfill leachate atlas">
-<meta property="og:description" content="LixiviATLAS, the open landfill leachate atlas: an open, versioned database of landfill leachate quality built from published studies, on an interactive globe.">
+<meta property="og:description" content="LixiviATLAS, the open landfill leachate atlas: an open, versioned database of landfill leachate quality compiled from published studies and government monitoring records.">
 <meta property="og:url" content="https://lixiviatlas.org/">
 <meta property="og:image" content="https://lixiviatlas.org/assets/img/social-preview.png">
 <meta property="og:image:width" content="1280">
@@ -90,8 +90,8 @@
  <canvas id="stars" aria-hidden="true"></canvas>
  <div class="agrid" id="agrid">
   <div class="intro">
-   <h1>Landfill leachate data, mapped and traced to the source</h1>
-   <p class="lede">LixiviATLAS is an open, versioned database of landfill leachate quality, built from published studies and open government monitoring records. Turn the globe, pick a landfill, and see what its leachate held. Or start with <a href="#typical">a typical landfill</a>, then <a href="compare.html">see how yours compares</a>.</p>
+   <h1>An open database of landfill leachate quality</h1>
+   <p class="lede">LixiviATLAS compiles landfill leachate quality data from published studies and open government monitoring records in one versioned database. Select a landfill on the globe to view its results, see <a href="#typical">typical landfill leachate</a>, or <a href="compare.html">compare your own results</a>.</p>
    <p class="proto" id="proto">Prototype · pilot data, single extraction, not yet verified · not for citation</p>
    <dl class="kf">
     <div><dt>Landfills</dt><dd id="k-site">·</dd></div>
@@ -185,11 +185,11 @@ Ctrl or ⌘ and scroll to zoom</p>
 </style>
 <section id="typical" class="band" style="background:var(--panel)">
  <div class="wrap">
-  <h2>What a typical landfill's leachate holds</h2>
-  <p class="mute" style="max-width:72ch;margin:10px 0 0">In the order treatment plants care about them: 32 decision makers ranked what weighs most when they are asked to accept leachate (<a href="https://engrxiv.org/preprint/view/9033">D'Aoust et al. 2026, preprint</a>). A few very strong leachates pull most of the means up, so the median is the better guess at a typical landfill.</p>
+  <h2>Typical landfill leachate composition</h2>
+  <p class="mute" style="max-width:72ch;margin:10px 0 0">Parameters are listed in the order of importance assigned by 32 treatment plant decision-makers when considering whether to accept leachate (<a href="https://engrxiv.org/preprint/view/9033">D'Aoust et al. 2026, preprint</a>). Means are raised by a small number of high-strength leachates, so the median is a better indicator of a typical landfill.</p>
   <div class="synh"><div class="seg" id="synseg" role="group" aria-label="Landfills counted"><button type="button" data-s="all" aria-pressed="true">All landfills</button><button type="button" data-s="active" aria-pressed="false">Active</button><button type="button" data-s="inactive" aria-pressed="false">Inactive</button></div><div class="key" aria-hidden="true"><span><i class="md"></i>Median</span><span><i class="mn"></i>Mean</span></div></div>
   <div class="syn" id="syn" aria-live="polite"></div>
-  <p class="small mute" style="max-width:84ch;margin:4px 0 0">Each landfill counts once, at its own median. Flagged values and hazardous waste landfills are left out. A result below detection counts at its limit, or is left out when that limit is above the median of the measured landfills, and &lt; marks a median that sits there. Bars in one group share a scale. 5:3 FTCA forms in a landfill as stain and grease repellents break down. Arsenic was not on the survey's list of metals; it is here because it came up in the answers. Three of the nine things ranked have no bar: leachate's share of the plant's flow (4th) and the fee (7th) are not concentrations, and volatile organic compounds (5th) are not in the atlas yet.</p>
+  <p class="small mute" style="max-width:84ch;margin:4px 0 0">Each landfill is counted once, at its own median. Flagged values and hazardous waste landfills are excluded. A result below detection is counted at its limit, or excluded when that limit is above the median of the landfills with measured results; &lt; marks a median at a detection limit. Bars within a group share a scale. 5:3 FTCA forms in landfills through the breakdown of stain and grease repellents. Arsenic was not on the survey's list of metals but was raised in the responses. Three of the nine ranked factors are not shown: leachate's share of the plant's flow (4th) and the fee (7th) are not concentrations, and volatile organic compounds (5th) are not yet included in the atlas.</p>
  </div>
 </section>
 
@@ -205,7 +205,7 @@ Ctrl or ⌘ and scroll to zoom</p>
 </style>
 <section id="coverage" class="band">
  <div class="wrap">
-  <h2 id="covh">Where the pilot data come from</h2>
+  <h2 id="covh">Data coverage</h2>
   <p class="mute" style="max-width:68ch;margin:10px 0 0" id="covp">Values in the pilot data, by country.</p>
   <div class="bars" id="bars"></div>
   <button class="btn" id="morebars" type="button" style="margin-top:16px" hidden>Show every country</button>
@@ -223,14 +223,14 @@ Ctrl or ⌘ and scroll to zoom</p>
 </style>
 <section id="how" class="band" style="background:var(--panel)">
  <div class="wrap">
-  <h2>Built from papers, monitoring reports and public records, every number traceable</h2>
+  <h2>How the database is compiled</h2>
   <ol class="how">
-   <li><b>Find</b><p>Literature searches feed a screening log, and reviews are mined for their primary studies. Open government monitoring records add landfills no paper covers. Every paper and sampling point gets a decision and a reason.</p></li>
-   <li><b>Extract</b><p>Each value is copied exactly as printed, with its unit, statistic and the table it came from, beside its sampling dates and how long before them the landfill took its first and last waste.</p></li>
-   <li><b>Check</b><p>Units are standardized next to the originals. Plausibility rules, such as BOD5 no higher than COD, flag doubtful values for a second look. Nothing is deleted.</p></li>
-   <li><b>Release</b><p>Each version goes on GitHub and is archived on Zenodo with its own DOI, so a paper can cite the exact data it used.</p></li>
+   <li><b>Find</b><p>Literature searches and screening decisions are logged, and reviews are used to identify primary studies. Open government monitoring records add landfills that are not covered by papers. A decision and reason are recorded for each paper and sampling point.</p></li>
+   <li><b>Extract</b><p>Each value is recorded as reported, with its unit, statistic and source table, together with the sampling dates and the time since the first and last waste placement.</p></li>
+   <li><b>Check</b><p>Standardized values are stored beside the reported values. Plausibility rules, such as BOD5 not exceeding COD, flag questionable values for review. Flagged values are retained.</p></li>
+   <li><b>Release</b><p>Each version is published on GitHub. Verified releases will be archived on Zenodo, each with its own DOI, so that a paper can cite the exact data it used.</p></li>
   </ol>
-  <p class="small" style="margin-top:20px"><a href="explore.html">Explore every value against the age of the waste</a> · <a href="explore.html#schema">Read the schema and the checks</a></p>
+  <p class="small" style="margin-top:20px"><a href="explore.html">Explore values by landfill age</a> · <a href="explore.html#schema">View the schema and quality checks</a></p>
  </div>
 </section>
 
@@ -253,7 +253,7 @@ Ctrl or ⌘ and scroll to zoom</p>
  <div class="wrap cols2">
   <div>
    <h2>Use the data</h2>
-   <p style="max-width:62ch">Linked tables in long format, as plain CSV: papers and reports first, then the government monitoring records. Each value keeps the number and unit as reported beside the standardized ones, so every conversion can be checked.</p>
+   <p style="max-width:62ch">The data are provided as linked CSV tables in long format: papers and reports first, followed by the government monitoring records. The number and unit as reported are stored beside the standardized values, so that each conversion can be verified.</p>
    <table class="dl">
     <thead><tr><th>Table</th><th class="num">Rows</th><th class="hold">Holds</th><th></th></tr></thead>
     <tbody id="dlrows"></tbody>
@@ -264,7 +264,7 @@ Ctrl or ⌘ and scroll to zoom</p>
   <div>
    <h3>Licence</h3>
    <p id="lic" class="small">Data under CC BY 4.0, code under MIT.</p>
-   <p class="small">The government monitoring tables contain information licensed under the Open Government Licence - British Columbia and the Open Government Licence - Canada, and public sector information licensed under the Open Government Licence v3.0 (Environment Agency). Keep that sentence with them when you reuse those tables.</p>
+   <p class="small">The government monitoring tables contain information licensed under the Open Government Licence - British Columbia and the Open Government Licence - Canada, and public sector information licensed under the Open Government Licence v3.0 (Environment Agency). Please include this statement when reusing those tables.</p>
    <h3 style="margin-top:22px">How to cite</h3>
    <p class="cite" id="cite"></p>
    <button class="btn" id="copycite" type="button">Copy the citation</button>
@@ -281,19 +281,19 @@ Ctrl or ⌘ and scroll to zoom</p>
 <section id="contribute" class="band" style="background:var(--panel)">
  <div class="wrap cols2">
   <div>
-   <h2>Help fill the map</h2>
+   <h2>Contribute</h2>
    <ul class="steps">
-    <li><b>Send a study.</b> Know a paper, thesis or report with leachate data? Send its DOI or link. It gets screened and the decision is logged either way.</li>
-    <li><b>Check values.</b> Every value needs a second person to compare it with the paper. Verifiers are named in each release.</li>
-    <li><b>Report an error.</b> A wrong number or a misplaced site gets fixed in the next version, and the change is logged.</li>
+    <li><b>Submit a study.</b> Papers, theses and reports with leachate data can be submitted by DOI or link. Each submission is screened, and the decision is logged.</li>
+    <li><b>Verify values.</b> Each value must be compared with its source by a second person. Verifiers are named in each release.</li>
+    <li><b>Report an error.</b> Incorrect values and site locations are corrected in the next version, and the change is logged.</li>
    </ul>
    <p id="contrib"></p>
   </div>
   <div id="about">
    <h2>About</h2>
-   <p>Leachate data sit in hundreds of papers, in different units, with the sampling details that make them comparable easy to lose. LixiviATLAS gathers them into one open, versioned dataset so engineers and researchers can compare sites, size treatment and see where the gaps are.</p>
-   <p>The name joins <i lang="fr">lixiviat</i>, French for leachate, and atlas: one name in both languages.</p>
-   <p>Phase 1 covers leachate quality, PFAS included. Treatment performance comes next.</p>
+   <p>Leachate data are distributed across hundreds of papers, in different units and with varying detail on how samples were collected. LixiviATLAS compiles them in one open, versioned dataset to help engineers and researchers compare sites, support preliminary treatment design and identify data gaps.</p>
+   <p>The name combines <i lang="fr">lixiviat</i>, the French word for leachate, and atlas, and is the same in both languages.</p>
+   <p>Phase 1 covers leachate quality, including PFAS. Treatment performance is planned for a later phase.</p>
    <h3 style="margin-top:20px">Team</h3>
    <p id="team">Led by Patrick D'Aoust, P.Eng., Polytechnique Montréal. Collaborators welcome.</p>
    <p id="plan" class="small" hidden></p>
@@ -310,6 +310,6 @@ Ctrl or ⌘ and scroll to zoom</p>
 <script src="assets/vendor/d3-geo.min.js?v=23e574f1"></script>
 <script src="assets/vendor/topojson-client.min.js?v=25cd02ae"></script>
 <script src="assets/space.js?v=f6c84b3b"></script>
-<script src="assets/home.js?v=1941e373"></script>
+<script src="assets/home.js?v=7f8fd132"></script>
 </body>
 </html>

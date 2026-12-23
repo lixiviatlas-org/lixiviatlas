@@ -227,7 +227,7 @@ PFAS_CODE = {"4:2 FTS": "fts42", "6:2 FTS": "fts62", "8:2 FTS": "fts82", "3:3 FT
              "PFDA": "pfda", "PFUnA": "pfunda", "PFDoA": "pfdoda", "PFTrDA": "pftrda", "PFTeDA": "pfteda", "PFBS": "pfbs", 
              "PFPeS": "pfpes", "PFHxS": "pfhxs", "PFHpS": "pfhps", "PFOS": "pfos", "PFNS": "pfns", "PFDS": "pfds", 
              "PFOSA": "fosa"}
-TYPICAL = ["zn", "cu", "ni", "hg", "cd", "tkn", "nh3n", "bod5", "cod", "pfos", "pfoa", "pfhxa", "pfbs", "ftca53", "s2", "ph"]
+TYPICAL = ["zn", "cu", "ni", "hg", "cd", "as", "tkn", "nh3n", "bod5", "cod", "pfos", "pfoa", "pfhxa", "pfbs", "ftca53", "s2", "ph"]
 
 
 def typical(t):

@@ -842,7 +842,7 @@ async function copyText(text, label, note) {
 // accept leachate (D'Aoust et al. 2026, https://engrxiv.org/preprint/view/9033, Table 2). The numbers come worked out
 // from scripts/build_site_data.py: [landfills, how many below detection, mean, median, is the median below detection].
 const RANKED = [
- ['Metals', '1st', 'µg/L', [['zn', 'Zinc'], ['cu', 'Copper'], ['ni', 'Nickel'], ['hg', 'Mercury'], ['cd', 'Cadmium']]],
+ ['Metals', '1st', 'µg/L', [['zn', 'Zinc'], ['cu', 'Copper'], ['ni', 'Nickel'], ['hg', 'Mercury'], ['cd', 'Cadmium'], ['as', 'Arsenic']]],
  ['Nitrogen', '2nd', 'mg/L as N', [['tkn', 'Total Kjeldahl nitrogen'], ['nh3n', 'Ammonia nitrogen']]],
  ['Organic strength', '3rd', 'mg/L as O₂', [['bod5', 'BOD5'], ['cod', 'COD']]],
  ['PFAS', '6th', 'ng/L', [['pfos', 'PFOS'], ['pfoa', 'PFOA'], ['pfhxa', 'PFHxA'], ['pfbs', 'PFBS'], ['ftca53', '5:3 FTCA']]],

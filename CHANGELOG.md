@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.0.14 (2026-12-22)
+
+Website
+
+- New: arsenic joins the metals in the mean and median landfill on the front page: a median of 11 and a mean of 83 µg/L over 100 landfills. It was not on the survey's list of metals, but it came up in the answers.
+
 ## 0.0.13 (2026-12-22)
 
 Data

@@ -1,11 +1,11 @@
 {
- "version": "0.0.12",
+ "version": "0.0.13",
  "generated": "2026-12-22",
  "counts": {
-  "sources": 180,
-  "sites": 366,
-  "samples": 974,
-  "measurements": 22830,
+  "sources": 181,
+  "sites": 376,
+  "samples": 988,
+  "measurements": 22888,
   "parameters": 111,
   "screening_log": 310
  },
@@ -567,6 +567,16 @@
    "continent": "Europe",
    "sites": 10,
    "values": 121,
+   "regs": 0,
+   "results": 0
+  },
+  {
+   "code": "NO",
+   "iso_n3": "578",
+   "name": "Norway",
+   "continent": "Europe",
+   "sites": 10,
+   "values": 58,
    "regs": 0,
    "results": 0
   }
@@ -1831,6 +1841,13 @@
    "doi": "10.3390/molecules31111788",
    "url": "https://doi.org/10.3390/molecules31111788",
    "year": 2026
+  },
+  "S0182": {
+   "short": "Knutsen et al. 2019",
+   "citation": "Knutsen, Mæhlum, Haarstad, Slinde & Arp 2019, Environmental Science: Processes & Impacts 21(11):1970-1979",
+   "doi": "10.1039/c9em00170k",
+   "url": "https://doi.org/10.1039/c9em00170k",
+   "year": 2019
   }
  },
  "typical": {
@@ -2053,10 +2070,10 @@
   "pfos": {
    "unit": "ng/L",
    "all": [
-    177,
+    187,
     14,
-    249.3,
-    147.5,
+    239.5,
+    140.0,
     false
    ],
    "active": [
@@ -2077,10 +2094,10 @@
   "pfoa": {
    "unit": "ng/L",
    "all": [
-    178,
+    188,
     9,
-    1250.0,
-    845.0,
+    1197.0,
+    806.4,
     false
    ],
    "active": [
@@ -2125,10 +2142,10 @@
   "pfbs": {
    "unit": "ng/L",
    "all": [
-    142,
+    150,
     6,
-    3051.0,
-    543.0,
+    2913.0,
+    482.4,
     false
    ],
    "active": [
@@ -38201,6 +38218,538 @@
      "med": 67520.0,
      "lo": 44370.0,
      "hi": 68640.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NO-XX-0001",
+   "name": "Landfill I (Knutsen et al., not named)",
+   "country": "NO",
+   "region": "",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "mainly municipal, in some cases with industrial waste, contaminated soil and sewage sludge",
+   "operation": "",
+   "lat": 61.0,
+   "lon": 9.0,
+   "coord": "area",
+   "samples": 2,
+   "values": 12,
+   "flagged": 0,
+   "first": "2017-04",
+   "last": "2018-05",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0182"
+   ],
+   "key": {
+    "pfos": {
+     "n": 2,
+     "med": 64.5,
+     "lo": 29.0,
+     "hi": 100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 67.5,
+     "lo": 66.0,
+     "hi": 69.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 27.0,
+     "lo": 24.0,
+     "hi": 30.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NO-XX-0002",
+   "name": "Landfill II (Knutsen et al., not named)",
+   "country": "NO",
+   "region": "",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "mainly municipal, in some cases with industrial waste, contaminated soil and sewage sludge",
+   "operation": "",
+   "lat": 61.0,
+   "lon": 9.0,
+   "coord": "area",
+   "samples": 2,
+   "values": 8,
+   "flagged": 0,
+   "first": "2016-04",
+   "last": "2018-04",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0182"
+   ],
+   "key": {
+    "pfos": {
+     "n": 2,
+     "med": 72.0,
+     "lo": 70.0,
+     "hi": 74.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 97.0,
+     "lo": 94.0,
+     "hi": 100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 290.0,
+     "lo": 260.0,
+     "hi": 320.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NO-XX-0003",
+   "name": "Landfill III (Knutsen et al., not named)",
+   "country": "NO",
+   "region": "",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "mainly municipal, in some cases with industrial waste, contaminated soil and sewage sludge",
+   "operation": "",
+   "lat": 61.0,
+   "lon": 9.0,
+   "coord": "area",
+   "samples": 2,
+   "values": 8,
+   "flagged": 0,
+   "first": "2018-04",
+   "last": "2018-04",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0182"
+   ],
+   "key": {
+    "pfos": {
+     "n": 2,
+     "med": 67.5,
+     "lo": 65.0,
+     "hi": 70.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 125.0,
+     "lo": 120.0,
+     "hi": 130.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 105.0,
+     "lo": 100.0,
+     "hi": 110.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NO-XX-0004",
+   "name": "Landfill IV (Knutsen et al., not named)",
+   "country": "NO",
+   "region": "",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "mainly municipal, in some cases with industrial waste, contaminated soil and sewage sludge",
+   "operation": "",
+   "lat": 61.0,
+   "lon": 9.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 4,
+   "flagged": 0,
+   "first": "2018-04",
+   "last": "2018-04",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0182"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 15.0,
+     "lo": 15.0,
+     "hi": 15.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 72.0,
+     "lo": 72.0,
+     "hi": 72.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 47.0,
+     "lo": 47.0,
+     "hi": 47.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NO-XX-0005",
+   "name": "Landfill V (Knutsen et al., not named)",
+   "country": "NO",
+   "region": "",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "mainly municipal, in some cases with industrial waste, contaminated soil and sewage sludge",
+   "operation": "",
+   "lat": 61.0,
+   "lon": 9.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 3,
+   "flagged": 0,
+   "first": "2018-05",
+   "last": "2018-05",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0182"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 51.0,
+     "lo": 51.0,
+     "hi": 51.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 98.0,
+     "lo": 98.0,
+     "hi": 98.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NO-XX-0006",
+   "name": "Landfill VI (Knutsen et al., not named)",
+   "country": "NO",
+   "region": "",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "mainly municipal, in some cases with industrial waste, contaminated soil and sewage sludge",
+   "operation": "",
+   "lat": 61.0,
+   "lon": 9.0,
+   "coord": "area",
+   "samples": 2,
+   "values": 8,
+   "flagged": 0,
+   "first": "2017-09",
+   "last": "2018-04",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0182"
+   ],
+   "key": {
+    "pfos": {
+     "n": 2,
+     "med": 78.0,
+     "lo": 36.0,
+     "hi": 120.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 1035.0,
+     "lo": 270.0,
+     "hi": 1800.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 2430.0,
+     "lo": 660.0,
+     "hi": 4200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NO-XX-0007",
+   "name": "Landfill VII (Knutsen et al., not named)",
+   "country": "NO",
+   "region": "",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "mainly municipal, in some cases with industrial waste, contaminated soil and sewage sludge",
+   "operation": "",
+   "lat": 61.0,
+   "lon": 9.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 4,
+   "flagged": 0,
+   "first": "2018-05",
+   "last": "2018-05",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0182"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 65.0,
+     "lo": 65.0,
+     "hi": 65.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 660.0,
+     "lo": 660.0,
+     "hi": 660.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 850.0,
+     "lo": 850.0,
+     "hi": 850.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NO-XX-0008",
+   "name": "Landfill VIII (Knutsen et al., not named)",
+   "country": "NO",
+   "region": "",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "mainly municipal, in some cases with industrial waste, contaminated soil and sewage sludge",
+   "operation": "",
+   "lat": 61.0,
+   "lon": 9.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 3,
+   "flagged": 0,
+   "first": "2018-05",
+   "last": "2018-05",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0182"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 59.0,
+     "lo": 59.0,
+     "hi": 59.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 200.0,
+     "lo": 200.0,
+     "hi": 200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NO-XX-0009",
+   "name": "Landfill IX (Knutsen et al., not named)",
+   "country": "NO",
+   "region": "",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "mainly municipal, in some cases with industrial waste, contaminated soil and sewage sludge",
+   "operation": "",
+   "lat": 61.0,
+   "lon": 9.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 4,
+   "flagged": 0,
+   "first": "2018-05",
+   "last": "2018-05",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0182"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 36.0,
+     "lo": 36.0,
+     "hi": 36.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 170.0,
+     "lo": 170.0,
+     "hi": 170.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 7.3,
+     "lo": 7.3,
+     "hi": 7.3,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NO-XX-0010",
+   "name": "Landfill X (Knutsen et al., not named)",
+   "country": "NO",
+   "region": "Svalbard",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "mainly municipal, in some cases with industrial waste, contaminated soil and sewage sludge",
+   "operation": "",
+   "lat": 78.2,
+   "lon": 15.6,
+   "coord": "area",
+   "samples": 1,
+   "values": 4,
+   "flagged": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0182"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 160.0,
+     "lo": 160.0,
+     "hi": 160.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 120.0,
+     "lo": 120.0,
+     "hi": 120.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 7.2,
+     "lo": 7.2,
+     "hi": 7.2,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false

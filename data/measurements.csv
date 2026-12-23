@@ -22829,3 +22829,61 @@ M22827,IT-XX-0002-S0181,S0181,pfos,SD,9857,ng/L,9857.0,ng/L,,,,Table with inlet 
 M22828,IT-XX-0002-S0181,S0181,fts62,mean,438,ng/L,438.0,ng/L,,,,Table with inlet and outlet of the biofilter,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
 M22829,IT-XX-0002-S0181,S0181,fts62,SD,423,ng/L,423.0,ng/L,,,,Table with inlet and outlet of the biofilter,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
 M22830,IT-XX-0002-S0181,S0181,pfas_sum,mean,419161,ng/L,419161.0,ng/L,,,,Table with inlet and outlet of the biofilter,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,sum of 12 compounds
+M22831,NO-XX-0001-S0182,S0182,pfos,single,29,ng/L,29.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22832,NO-XX-0001-S0182,S0182,pfoa,single,66,ng/L,66.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22833,NO-XX-0001-S0182,S0182,pfbs,single,30,ng/L,30.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,"printed as the sum of short-chain sulfonates, which the footnote gives as PFBS alone"
+M22834,NO-XX-0001-S0182,S0182,pfas_sum,single,320,ng/L,320.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,sum of up to 28 compounds; values under the limit left out
+M22835,NO-XX-0001-S0182-S,S0182,pfos,mean,100,ng/L,100.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22836,NO-XX-0001-S0182-S,S0182,pfos,SD,140,ng/L,140.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22837,NO-XX-0001-S0182-S,S0182,pfoa,mean,69,ng/L,69.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22838,NO-XX-0001-S0182-S,S0182,pfoa,SD,10,ng/L,10.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22839,NO-XX-0001-S0182-S,S0182,pfbs,mean,24,ng/L,24.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,"printed as the sum of short-chain sulfonates, which the footnote gives as PFBS alone"
+M22840,NO-XX-0001-S0182-S,S0182,pfbs,SD,10,ng/L,10.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,"printed as the sum of short-chain sulfonates, which the footnote gives as PFBS alone"
+M22841,NO-XX-0001-S0182-S,S0182,pfas_sum,mean,470,ng/L,470.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,sum of up to 28 compounds; values under the limit left out
+M22842,NO-XX-0001-S0182-S,S0182,pfas_sum,SD,240,ng/L,240.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,sum of up to 28 compounds; values under the limit left out
+M22843,NO-XX-0002-S0182,S0182,pfos,single,70,ng/L,70.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22844,NO-XX-0002-S0182,S0182,pfoa,single,94,ng/L,94.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22845,NO-XX-0002-S0182,S0182,pfbs,single,260,ng/L,260.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,"printed as the sum of short-chain sulfonates, which the footnote gives as PFBS alone"
+M22846,NO-XX-0002-S0182,S0182,pfas_sum,single,780,ng/L,780.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,sum of up to 28 compounds; values under the limit left out
+M22847,NO-XX-0002-S0182-S,S0182,pfos,single,74,ng/L,74.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22848,NO-XX-0002-S0182-S,S0182,pfoa,single,100,ng/L,100.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22849,NO-XX-0002-S0182-S,S0182,pfbs,single,320,ng/L,320.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,"printed as the sum of short-chain sulfonates, which the footnote gives as PFBS alone"
+M22850,NO-XX-0002-S0182-S,S0182,pfas_sum,single,900,ng/L,900.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,sum of up to 28 compounds; values under the limit left out
+M22851,NO-XX-0003-S0182,S0182,pfos,single,70,ng/L,70.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22852,NO-XX-0003-S0182,S0182,pfoa,single,120,ng/L,120.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22853,NO-XX-0003-S0182,S0182,pfbs,single,100,ng/L,100.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,"printed as the sum of short-chain sulfonates, which the footnote gives as PFBS alone"
+M22854,NO-XX-0003-S0182,S0182,pfas_sum,single,670,ng/L,670.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,sum of up to 28 compounds; values under the limit left out
+M22855,NO-XX-0003-S0182-S,S0182,pfos,single,65,ng/L,65.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22856,NO-XX-0003-S0182-S,S0182,pfoa,single,130,ng/L,130.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22857,NO-XX-0003-S0182-S,S0182,pfbs,single,110,ng/L,110.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,"printed as the sum of short-chain sulfonates, which the footnote gives as PFBS alone"
+M22858,NO-XX-0003-S0182-S,S0182,pfas_sum,single,740,ng/L,740.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,sum of up to 28 compounds; values under the limit left out
+M22859,NO-XX-0004-S0182,S0182,pfos,single,15,ng/L,15.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22860,NO-XX-0004-S0182,S0182,pfoa,single,72,ng/L,72.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22861,NO-XX-0004-S0182,S0182,pfbs,single,47,ng/L,47.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,"printed as the sum of short-chain sulfonates, which the footnote gives as PFBS alone"
+M22862,NO-XX-0004-S0182,S0182,pfas_sum,single,590,ng/L,590.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,sum of up to 28 compounds; values under the limit left out
+M22863,NO-XX-0005-S0182,S0182,pfos,single,51,ng/L,51.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22864,NO-XX-0005-S0182,S0182,pfoa,single,98,ng/L,98.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22865,NO-XX-0005-S0182,S0182,pfas_sum,single,432,ng/L,432.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,sum of up to 28 compounds; values under the limit left out
+M22866,NO-XX-0006-S0182,S0182,pfos,single,120,ng/L,120.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22867,NO-XX-0006-S0182,S0182,pfoa,single,1800,ng/L,1800.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22868,NO-XX-0006-S0182,S0182,pfbs,single,4200,ng/L,4200.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,"printed as the sum of short-chain sulfonates, which the footnote gives as PFBS alone"
+M22869,NO-XX-0006-S0182,S0182,pfas_sum,single,11000,ng/L,11000.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,sum of up to 28 compounds; values under the limit left out
+M22870,NO-XX-0006-S0182-S,S0182,pfos,single,36,ng/L,36.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22871,NO-XX-0006-S0182-S,S0182,pfoa,single,270,ng/L,270.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22872,NO-XX-0006-S0182-S,S0182,pfbs,single,660,ng/L,660.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,"printed as the sum of short-chain sulfonates, which the footnote gives as PFBS alone"
+M22873,NO-XX-0006-S0182-S,S0182,pfas_sum,single,2500,ng/L,2500.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,sum of up to 28 compounds; values under the limit left out
+M22874,NO-XX-0007-S0182,S0182,pfos,single,65,ng/L,65.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22875,NO-XX-0007-S0182,S0182,pfoa,single,660,ng/L,660.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22876,NO-XX-0007-S0182,S0182,pfbs,single,850,ng/L,850.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,"printed as the sum of short-chain sulfonates, which the footnote gives as PFBS alone"
+M22877,NO-XX-0007-S0182,S0182,pfas_sum,single,4200,ng/L,4200.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,sum of up to 28 compounds; values under the limit left out
+M22878,NO-XX-0008-S0182,S0182,pfos,single,59,ng/L,59.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22879,NO-XX-0008-S0182,S0182,pfoa,single,200,ng/L,200.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22880,NO-XX-0008-S0182,S0182,pfas_sum,single,590,ng/L,590.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,sum of up to 28 compounds; values under the limit left out
+M22881,NO-XX-0009-S0182,S0182,pfos,single,36,ng/L,36.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22882,NO-XX-0009-S0182,S0182,pfoa,single,170,ng/L,170.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22883,NO-XX-0009-S0182,S0182,pfbs,single,7.3,ng/L,7.3,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,"printed as the sum of short-chain sulfonates, which the footnote gives as PFBS alone"
+M22884,NO-XX-0009-S0182,S0182,pfas_sum,single,420,ng/L,420.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,sum of up to 28 compounds; values under the limit left out
+M22885,NO-XX-0010-S0182,S0182,pfos,single,160,ng/L,160.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22886,NO-XX-0010-S0182,S0182,pfoa,single,120,ng/L,120.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,
+M22887,NO-XX-0010-S0182,S0182,pfbs,single,7.2,ng/L,7.2,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,"printed as the sum of short-chain sulfonates, which the footnote gives as PFBS alone"
+M22888,NO-XX-0010-S0182,S0182,pfas_sum,single,540,ng/L,540.0,ng/L,,,,Table 1,"LLM-assisted (open access full text, publisher XML), single extraction",unverified,sum of up to 28 compounds; values under the limit left out

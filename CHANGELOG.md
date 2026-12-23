@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.0.13 (2026-12-22)
+
+Data
+
+- New: ten Norwegian landfills, one of them on Svalbard, with PFOS, PFOA, PFBS and total PFAS from 14 samples (Knutsen et al. 2019). One source, 58 values and a new country, for 181 sources, 376 landfills in 57 countries, 988 samples and 22,888 values.
+- To know: the source keeps the landfill names confidential, so the points on the globe mark Norway and Svalbard, not the landfills. It also says that some samples were diluted by storm water or groundwater.
+
 ## 0.0.12 (2026-12-22)
 
 PFAS. The atlas had PFAS from 11 landfills; it now has them from 211, almost all entered landfill by landfill from state, federal and university data that anyone can open.

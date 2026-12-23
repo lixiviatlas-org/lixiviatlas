@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.0.15 (2026-12-22)
+
+Data
+
+- New: two closed landfills in York Region, Ontario, with 14 PFAS in three samples each from 2019 (Payne et al. 2023). That makes 182 sources, 378 landfills from papers and reports, 994 samples and 22,972 values.
+- Flagged: in one of those samples the source's own figure gives eight results to the wrong compounds, so its figure shows 660 ng/L of PFBS where the laboratory reported 660 ng/L of PFBA. The laboratory's results are entered, and flagged until the authors confirm.
+- Screened: the 20 closed Ontario landfills of Propp et al. 2021 are mostly groundwater that carries leachate, not leachate. Once their data file is in hand they can be entered, but they will stay out of the medians.
+
 ## 0.0.14 (2026-12-22)
 
 Website

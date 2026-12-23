@@ -1,18 +1,18 @@
 # The data
 
 <!-- version -->
-Version 0.0.14 (2026-12-22).
+Version 0.0.15 (2026-12-22).
 <!-- end version -->
 Linked CSV tables, UTF-8, comma separated, one header row. `datapackage.json` at the top of the repository describes every column (Frictionless Data Package standard), so tools such as `frictionless validate datapackage.json` can check the files.
 
 <!-- tables -->
 | File | Rows | What one row is |
 |---|---:|---|
-| `data/sources.csv` | 181 | One paper, thesis, report or dataset that reports leachate values. |
-| `data/sites.csv` | 376 | One landfill or dumpsite. One site keeps one ID across every source that reports it. |
-| `data/samples.csv` | 988 | One sampling event, or one summary of n sampling events as a source reports it. |
-| `data/measurements.csv` | 22,888 | One reported value. Long format: one row per value, never overwritten. |
-| `data/screening_log.csv` | 310 | Every candidate source screened, with the decision and the reason, included or not. |
+| `data/sources.csv` | 182 | One paper, thesis, report or dataset that reports leachate values. |
+| `data/sites.csv` | 378 | One landfill or dumpsite. One site keeps one ID across every source that reports it. |
+| `data/samples.csv` | 994 | One sampling event, or one summary of n sampling events as a source reports it. |
+| `data/measurements.csv` | 22,972 | One reported value. Long format: one row per value, never overwritten. |
+| `data/screening_log.csv` | 312 | Every candidate source screened, with the decision and the reason, included or not. |
 | `data/countries.csv` | 57 | Countries that have at least one landfill, from papers or regulators. |
 | `data/parameters.csv` | 111 | One parameter: its code, name, and the one unit the atlas keeps it in. |
 | `data/regulators/landfills.csv` | 181 | One landfill in a regulator's open records. |
@@ -121,27 +121,27 @@ Codes used in every table, with the unit and basis the values are kept in (`para
 | `ag` | Silver | ug/L |  | 172 |
 | `tfa` | Trifluoroacetic acid (TFA) | ng/L |  |  |
 | `pfpra` | Perfluoropropanoic acid (PFPrA) | ng/L |  |  |
-| `pfba` | Perfluorobutanoic acid (PFBA) | ng/L |  | 297 |
-| `pfpea` | Perfluoropentanoic acid (PFPeA) | ng/L |  | 303 |
-| `pfhxa` | Perfluorohexanoic acid (PFHxA) | ng/L |  | 316 |
-| `pfhpa` | Perfluoroheptanoic acid (PFHpA) | ng/L |  | 296 |
-| `pfoa` | Perfluorooctanoic acid (PFOA) | ng/L |  | 370 |
-| `pfna` | Perfluorononanoic acid (PFNA) | ng/L |  | 289 |
-| `pfda` | Perfluorodecanoic acid (PFDA) | ng/L |  | 257 |
-| `pfunda` | Perfluoroundecanoic acid (PFUnDA) | ng/L |  | 239 |
-| `pfdoda` | Perfluorododecanoic acid (PFDoDA) | ng/L |  | 238 |
+| `pfba` | Perfluorobutanoic acid (PFBA) | ng/L |  | 303 |
+| `pfpea` | Perfluoropentanoic acid (PFPeA) | ng/L |  | 309 |
+| `pfhxa` | Perfluorohexanoic acid (PFHxA) | ng/L |  | 322 |
+| `pfhpa` | Perfluoroheptanoic acid (PFHpA) | ng/L |  | 302 |
+| `pfoa` | Perfluorooctanoic acid (PFOA) | ng/L |  | 376 |
+| `pfna` | Perfluorononanoic acid (PFNA) | ng/L |  | 295 |
+| `pfda` | Perfluorodecanoic acid (PFDA) | ng/L |  | 263 |
+| `pfunda` | Perfluoroundecanoic acid (PFUnDA) | ng/L |  | 245 |
+| `pfdoda` | Perfluorododecanoic acid (PFDoDA) | ng/L |  | 244 |
 | `pftrda` | Perfluorotridecanoic acid (PFTrDA) | ng/L |  | 211 |
 | `pfteda` | Perfluorotetradecanoic acid (PFTeDA) | ng/L |  | 190 |
 | `pfhxda` | Perfluorohexadecanoic acid (PFHxDA) | ng/L |  | 107 |
 | `pfoda` | Perfluorooctadecanoic acid (PFODA) | ng/L |  | 107 |
 | `pfprs` | Perfluoropropane sulfonate (PFPrS) | ng/L |  | 36 |
-| `pfbs` | Perfluorobutane sulfonate (PFBS) | ng/L |  | 321 |
+| `pfbs` | Perfluorobutane sulfonate (PFBS) | ng/L |  | 327 |
 | `pfpes` | Perfluoropentane sulfonate (PFPeS) | ng/L |  | 234 |
-| `pfhxs` | Perfluorohexane sulfonate (PFHxS) | ng/L |  | 290 |
+| `pfhxs` | Perfluorohexane sulfonate (PFHxS) | ng/L |  | 296 |
 | `pfhps` | Perfluoroheptane sulfonate (PFHpS) | ng/L |  | 230 |
-| `pfos` | Perfluorooctane sulfonate (PFOS) | ng/L |  | 366 |
+| `pfos` | Perfluorooctane sulfonate (PFOS) | ng/L |  | 372 |
 | `pfns` | Perfluorononane sulfonate (PFNS) | ng/L |  | 141 |
-| `pfds` | Perfluorodecane sulfonate (PFDS) | ng/L |  | 217 |
+| `pfds` | Perfluorodecane sulfonate (PFDS) | ng/L |  | 223 |
 | `pfechs` | Perfluoroethylcyclohexane sulfonate (PFECHS) | ng/L |  | 36 |
 | `fts42` | 4:2 Fluorotelomer sulfonate (4:2 FTS) | ng/L |  | 222 |
 | `fts62` | 6:2 Fluorotelomer sulfonate (6:2 FTS) | ng/L |  | 260 |
@@ -157,7 +157,7 @@ Codes used in every table, with the unit and basis the values are kept in (`para
 | `ftuca82` | 8:2 Fluorotelomer unsaturated carboxylic acid (8:2 FTUCA) | ng/L |  | 169 |
 | `ftuca102` | 10:2 Fluorotelomer unsaturated carboxylic acid (10:2 FTUCA) | ng/L |  | 157 |
 | `fbsa` | Perfluorobutane sulfonamide (FBSA) | ng/L |  | 11 |
-| `fosa` | Perfluorooctane sulfonamide (FOSA) | ng/L |  | 123 |
+| `fosa` | Perfluorooctane sulfonamide (FOSA) | ng/L |  | 129 |
 | `fosaa` | Perfluorooctane sulfonamidoacetic acid (FOSAA) | ng/L |  | 116 |
 | `mefosaa` | N-methyl perfluorooctane sulfonamidoacetic acid (MeFOSAA) | ng/L |  | 222 |
 | `etfosaa` | N-ethyl perfluorooctane sulfonamidoacetic acid (EtFOSAA) | ng/L |  | 224 |

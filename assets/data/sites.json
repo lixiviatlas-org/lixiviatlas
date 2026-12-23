@@ -1,13 +1,13 @@
 {
- "version": "0.0.14",
+ "version": "0.0.15",
  "generated": "2026-12-22",
  "counts": {
-  "sources": 181,
-  "sites": 376,
-  "samples": 988,
-  "measurements": 22888,
+  "sources": 182,
+  "sites": 378,
+  "samples": 994,
+  "measurements": 22972,
   "parameters": 111,
-  "screening_log": 310
+  "screening_log": 312
  },
  "countries": [
   {
@@ -255,8 +255,8 @@
    "iso_n3": "124",
    "name": "Canada",
    "continent": "North America",
-   "sites": 25,
-   "values": 8286,
+   "sites": 27,
+   "values": 8370,
    "regs": 25,
    "results": 69893
   },
@@ -1848,6 +1848,13 @@
    "doi": "10.1039/c9em00170k",
    "url": "https://doi.org/10.1039/c9em00170k",
    "year": 2019
+  },
+  "S0183": {
+   "short": "Payne et al. 2023",
+   "citation": "Payne, Kleywegt & Ng 2023, Research Square preprint (journal version: Environmental Science and Pollution Research 2024, 10.1007/s11356-024-32206-3)",
+   "doi": "10.21203/rs.3.rs-2859570/v1",
+   "url": "https://doi.org/10.21203/rs.3.rs-2859570/v1",
+   "year": 2023
   }
  },
  "typical": {
@@ -2094,10 +2101,10 @@
   "pfos": {
    "unit": "ng/L",
    "all": [
-    187,
+    189,
     14,
-    239.5,
-    140.0,
+    237.2,
+    130.0,
     false
    ],
    "active": [
@@ -2108,20 +2115,20 @@
     false
    ],
    "inactive": [
-    13,
+    15,
     1,
-    128.0,
-    117.0,
+    113.2,
+    107.5,
     false
    ]
   },
   "pfoa": {
    "unit": "ng/L",
    "all": [
-    188,
+    190,
     9,
-    1197.0,
-    806.4,
+    1185.0,
+    800.0,
     false
    ],
    "active": [
@@ -2132,20 +2139,20 @@
     false
    ],
    "inactive": [
-    13,
+    15,
     0,
-    964.8,
-    748.0,
+    844.2,
+    620.0,
     false
    ]
   },
   "pfhxa": {
    "unit": "ng/L",
    "all": [
-    143,
+    145,
     1,
-    1838.0,
-    1310.0,
+    1813.0,
+    1300.0,
     false
    ],
    "active": [
@@ -2156,20 +2163,20 @@
     false
    ],
    "inactive": [
-    13,
+    15,
     0,
-    1334.0,
-    1310.0,
+    1164.0,
+    950.0,
     false
    ]
   },
   "pfbs": {
    "unit": "ng/L",
    "all": [
-    150,
+    152,
     6,
-    2913.0,
-    482.4,
+    2875.0,
+    452.9,
     false
    ],
    "active": [
@@ -2180,10 +2187,10 @@
     false
    ],
    "inactive": [
-    12,
+    14,
     0,
-    342.5,
-    141.5,
+    295.4,
+    111.0,
     false
    ]
   },
@@ -38774,6 +38781,134 @@
      "med": 7.2,
      "lo": 7.2,
      "hi": 7.2,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-ON-0010",
+   "name": "Closed landfill, site 6 (Payne et al., not named)",
+   "country": "CA",
+   "region": "Ontario",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "leachate kept in a holding tank and trucked to the sewage system",
+   "lat": 44.0,
+   "lon": -79.45,
+   "coord": "area",
+   "samples": 3,
+   "values": 42,
+   "flagged": 8,
+   "first": "2019-05-08",
+   "last": "2019-08-13",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0183"
+   ],
+   "key": {
+    "pfos": {
+     "n": 3,
+     "med": 31.0,
+     "lo": 29.0,
+     "hi": 39.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 104.5,
+     "lo": 59.0,
+     "hi": 150.0,
+     "u": "ng/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 2,
+     "med": 64.5,
+     "lo": 33.0,
+     "hi": 96.0,
+     "u": "ng/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 5.65,
+     "lo": 3.4,
+     "hi": 7.9,
+     "u": "ng/L",
+     "left_out": 1,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-ON-0011",
+   "name": "Closed landfill, site 7 (Payne et al., not named)",
+   "country": "CA",
+   "region": "Ontario",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "leachate goes to the sewer",
+   "lat": 44.0,
+   "lon": -79.45,
+   "coord": "area",
+   "samples": 3,
+   "values": 42,
+   "flagged": 0,
+   "first": "2019-07-04",
+   "last": "2019-07-18",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0183"
+   ],
+   "key": {
+    "pfos": {
+     "n": 2,
+     "med": 3.75,
+     "lo": 3.4,
+     "hi": 4.1,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 3,
+     "med": 15.0,
+     "lo": 14.0,
+     "hi": 18.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 3,
+     "med": 60.0,
+     "lo": 57.0,
+     "hi": 65.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 3,
+     "med": 19.0,
+     "lo": 17.0,
+     "hi": 30.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false

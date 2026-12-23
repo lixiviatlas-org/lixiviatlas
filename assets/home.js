@@ -782,7 +782,7 @@ function panelSite(s) {
  $('#panel').innerHTML = `<div class="sd">
   <button class="back" type="button" data-act="all">All landfills</button>
   <h2 tabindex="-1">${esc(s.name)}</h2>
-  <p class="where">${esc(s.region)}, ${esc(c.name)} · ${esc(s.id)}</p>
+  <p class="where">${esc([s.region, c.name].filter(Boolean).join(', '))} · ${esc(s.id)}</p>
   <dl class="facts">
    <dt>Type</dt><dd>${esc(cap(s.type))}</dd>
    <dt>Status</dt><dd>${esc(STATUS[s.state] || 'Not stated')}</dd>
@@ -790,13 +790,12 @@ function panelSite(s) {
    <dt>First waste</dt><dd>${esc(cap(firstTxt(s)))}</dd>
    <dt>Last waste</dt><dd>${esc(cap(lastTxt(s)))}</dd>
    <dt>Sampled</dt><dd>${esc(dates)}</dd>
-   <dt>Leachate handling</dt><dd>${esc(s.operation)}</dd>
-${s.tier_c ? '   <dt>Tier C</dt><dd>Not raw leachate (for example groundwater that carries leachate), or too little is known about the sample. Shown here, but left out of the medians and the compare page.</dd>\n' : ''}   <dt>Data</dt><dd>${s.samples} sample${s.samples === 1 ? '' : 's'}, ${s.values.toLocaleString('en-US')} values${s.flagged ? `, <span class="fl">${s.flagged} flagged</span>` : ''}</dd>
+${s.operation ? `   <dt>Leachate handling</dt><dd>${esc(s.operation)}</dd>\n` : ''}${s.tier_c ? '   <dt>Tier C</dt><dd>Not raw leachate (for example groundwater that carries leachate), or too little is known about the sample. Shown here, but left out of the medians and the compare page.</dd>\n' : ''}   <dt>Data</dt><dd>${s.samples} sample${s.samples === 1 ? '' : 's'}, ${s.values.toLocaleString('en-US')} values${s.flagged ? `, <span class="fl">${s.flagged} flagged</span>` : ''}</dd>
   </dl>
   ${rows ? `<table class="vt"><caption>Typical values${s.samples > 1 ? ' across ' + s.samples + ' samples' : ''}</caption><thead><tr><th>Parameter</th><th class="num">Typical</th><th class="num">Reported range</th><th>Unit</th></tr></thead><tbody>${rows}</tbody></table>` : '<p class="pp">None of the headline parameters is reported for this site.</p>'}
   <p class="srcl">Source: ${srcs}</p>
   <a class="go" href="explore.html#${esc(s.id.toLowerCase())}">See all ${s.values.toLocaleString('en-US')} values with their tables</a>
-  <p class="fine">Typical is the median of the samples' central values (the median, mean or single value each reports), leaving out values flagged by the checks unless every value is flagged; the range runs from the lowest to the highest value used. Map position ${esc(PREC[s.coord] || 'approximate')}.</p>
+  <p class="fine">Typical is the median of the samples' central values (the median, mean or single value each reports), leaving out values flagged by the checks unless every value is flagged; the range runs from the lowest to the highest value used. Map position ${esc(s.coord === 'area' && !s.region ? 'not known: the source gives only the country' : PREC[s.coord] || 'approximate')}.</p>
  </div>`;
  $('#panel').scrollTop = 0;
 }

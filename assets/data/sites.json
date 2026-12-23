@@ -1,11 +1,11 @@
 {
- "version": "0.0.16",
+ "version": "0.0.17",
  "generated": "2026-12-22",
  "counts": {
-  "sources": 183,
-  "sites": 398,
-  "samples": 1042,
-  "measurements": 25130,
+  "sources": 185,
+  "sites": 465,
+  "samples": 1223,
+  "measurements": 26685,
   "parameters": 111,
   "screening_log": 312
  },
@@ -535,8 +535,8 @@
    "iso_n3": "036",
    "name": "Australia",
    "continent": "Oceania",
-   "sites": 1,
-   "values": 27,
+   "sites": 28,
+   "values": 1083,
    "regs": 0,
    "results": 0
   },
@@ -555,8 +555,8 @@
    "iso_n3": "372",
    "name": "Ireland",
    "continent": "Europe",
-   "sites": 6,
-   "values": 561,
+   "sites": 46,
+   "values": 1060,
    "regs": 0,
    "results": 0
   },
@@ -1862,6 +1862,20 @@
    "doi": "10.1016/j.envpol.2021.116474",
    "url": "https://doi.org/10.1016/j.envpol.2021.116474",
    "year": 2021
+  },
+  "S0185": {
+   "short": "Gallen et al. 2017",
+   "citation": "Gallen, Drage, Eaglesham, Grant, Bowman & Mueller 2017, Journal of Hazardous Materials 331:132-141 (values from the supplement, Tables S1 and S5)",
+   "doi": "10.1016/j.jhazmat.2017.02.006",
+   "url": "https://doi.org/10.1016/j.jhazmat.2017.02.006",
+   "year": 2017
+  },
+  "S0186": {
+   "short": "Harrad et al. 2019",
+   "citation": "Harrad, Drage, Sharkey & Berresheim 2019, Science of the Total Environment 695:133810 (values from the supplement, Tables S1 and S3)",
+   "doi": "10.1016/j.scitotenv.2019.133810",
+   "url": "https://doi.org/10.1016/j.scitotenv.2019.133810",
+   "year": 2019
   }
  },
  "typical": {
@@ -2084,120 +2098,120 @@
   "cod": {
    "unit": "mg/L",
    "all": [
-    259,
-    0,
-    5715.0,
-    2140.0,
+    294,
+    1,
+    5164.0,
+    1880.0,
     false
    ],
    "active": [
-    139,
+    142,
     0,
-    8488.0,
-    3805.0,
+    8443.0,
+    3882.0,
     false
    ],
    "inactive": [
-    43,
-    0,
-    2280.0,
-    1344.0,
+    73,
+    1,
+    1564.0,
+    575.0,
     false
    ]
   },
   "pfos": {
    "unit": "ng/L",
    "all": [
-    190,
-    14,
-    236.3,
-    130.0,
+    257,
+    17,
+    244.3,
+    113.0,
     false
    ],
    "active": [
-    92,
-    12,
-    287.1,
-    165.0,
+    117,
+    13,
+    288.6,
+    160.0,
     false
    ],
    "inactive": [
-    16,
-    1,
-    110.0,
-    90.7,
+    62,
+    3,
+    226.4,
+    82.45,
     false
    ]
   },
   "pfoa": {
    "unit": "ng/L",
    "all": [
-    191,
+    258,
     9,
-    1179.0,
-    797.0,
+    1056.0,
+    655.3,
     false
    ],
    "active": [
-    93,
+    118,
     9,
-    1065.0,
-    920.0,
+    1003.0,
+    845.0,
     false
    ],
    "inactive": [
-    16,
+    62,
     0,
-    794.9,
-    567.5,
+    702.4,
+    310.0,
     false
    ]
   },
   "pfhxa": {
    "unit": "ng/L",
    "all": [
-    146,
+    173,
     1,
-    1801.0,
-    1300.0,
+    1731.0,
+    1264.0,
     false
    ],
    "active": [
-    58,
+    80,
     1,
-    1788.0,
-    1295.0,
+    1717.0,
+    1200.0,
     false
    ],
    "inactive": [
-    16,
+    25,
     0,
-    1094.0,
-    700.0,
+    1022.0,
+    490.0,
     false
    ]
   },
   "pfbs": {
    "unit": "ng/L",
    "all": [
-    153,
-    6,
-    2856.0,
-    450.9,
+    193,
+    11,
+    2497.0,
+    340.0,
     false
    ],
    "active": [
-    56,
+    59,
     5,
-    2145.0,
-    780.0,
+    2406.0,
+    890.0,
     false
    ],
    "inactive": [
-    15,
-    0,
-    276.2,
-    109.0,
+    52,
+    5,
+    525.7,
+    57.65,
     false
    ]
   },
@@ -2245,24 +2259,24 @@
   "ph": {
    "unit": "pH units",
    "all": [
-    338,
+    396,
     0,
-    7.607,
+    7.637,
     7.6,
     false
    ],
    "active": [
-    162,
+    187,
     0,
-    7.61,
-    7.6,
+    7.713,
+    7.7,
     false
    ],
    "inactive": [
-    60,
+    94,
     0,
-    7.746,
-    7.9,
+    7.628,
+    7.625,
     false
    ]
   }
@@ -43956,6 +43970,5147 @@
      "med": 17.65,
      "lo": 17.06,
      "hi": 18.24,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0001",
+   "name": "Site 1 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1981,
+   "closed": null,
+   "waste": "41% municipal, 57% commercial and industrial, 2% construction and demolition",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 16,
+   "values": 172,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-08-27",
+   "last": "2014-12-01",
+   "state": "mixed",
+   "first_waste": {
+    "min": 14,
+    "max": 33,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 8,
+    "max": 19
+   },
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 12,
+     "med": 8.15,
+     "lo": 7.56,
+     "hi": 8.66,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 16,
+     "med": 500.0,
+     "lo": 18.0,
+     "hi": 770.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 16,
+     "med": 245.0,
+     "lo": 33.0,
+     "hi": 2000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 16,
+     "med": 390.0,
+     "lo": 17.0,
+     "hi": 1100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 16,
+     "med": 460.0,
+     "lo": 73.0,
+     "hi": 1300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0002",
+   "name": "Site 2 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2005,
+   "closed": null,
+   "waste": "85% municipal, 15% commercial and industrial",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 24,
+   "values": 259,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-08-21",
+   "last": "2014-11-26",
+   "state": "mixed",
+   "first_waste": {
+    "min": 4,
+    "max": 9,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 4,
+    "max": 4
+   },
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 21,
+     "med": 8.42,
+     "lo": 7.98,
+     "hi": 8.87,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 24,
+     "med": 2750.0,
+     "lo": 890.0,
+     "hi": 4900.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 24,
+     "med": 450.0,
+     "lo": 170.0,
+     "hi": 1100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 22,
+     "med": 1250.0,
+     "lo": 650.0,
+     "hi": 2100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 24,
+     "med": 2300.0,
+     "lo": 970.0,
+     "hi": 3100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0003",
+   "name": "Site 3 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1985,
+   "closed": null,
+   "waste": "30% municipal, 25% commercial and industrial, 5% construction and demolition, 33% inert",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 12,
+   "values": 132,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-09-10",
+   "last": "2014-10-22",
+   "state": "not stated",
+   "first_waste": {
+    "min": 29,
+    "max": 29,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 12,
+     "med": 8.17,
+     "lo": 7.52,
+     "hi": 9.01,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 12,
+     "med": 135.0,
+     "lo": 42.0,
+     "hi": 280.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 12,
+     "med": 91.5,
+     "lo": 68.0,
+     "hi": 150.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 12,
+     "med": 270.0,
+     "lo": 130.0,
+     "hi": 7500.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 12,
+     "med": 480.0,
+     "lo": 210.0,
+     "hi": 8400.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0004",
+   "name": "Site 4 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1996,
+   "closed": null,
+   "waste": "60% municipal, 25% commercial and industrial, 15% construction and demolition, 1% hazardous, 0.5% slightly contaminated soil",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-12-03",
+   "last": "2014-12-03",
+   "state": "active",
+   "first_waste": {
+    "min": 18,
+    "max": 18,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.98,
+     "lo": 8.98,
+     "hi": 8.98,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 330.0,
+     "lo": 330.0,
+     "hi": 330.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 77.0,
+     "lo": 77.0,
+     "hi": 77.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 190.0,
+     "lo": 190.0,
+     "hi": 190.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 650.0,
+     "lo": 650.0,
+     "hi": 650.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0005",
+   "name": "Site 5 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2003,
+   "closed": null,
+   "waste": "20% municipal, 20% commercial and industrial, 20% construction and demolition, 10% hazardous, sludge, contaminated soil and shredder waste",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-10-16",
+   "last": "2014-10-16",
+   "state": "active",
+   "first_waste": {
+    "min": 11,
+    "max": 11,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.36,
+     "lo": 8.36,
+     "hi": 8.36,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 3700.0,
+     "lo": 3700.0,
+     "hi": 3700.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 620.0,
+     "lo": 620.0,
+     "hi": 620.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 1100.0,
+     "lo": 1100.0,
+     "hi": 1100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 2700.0,
+     "lo": 2700.0,
+     "hi": 2700.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0006",
+   "name": "Site 6 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1995,
+   "closed": null,
+   "waste": "60% municipal, 35% construction and demolition",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 6,
+   "values": 65,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-08-13",
+   "last": "2014-08-13",
+   "state": "mixed",
+   "first_waste": {
+    "min": 13,
+    "max": 19,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 3,
+    "max": 3
+   },
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 5,
+     "med": 8.75,
+     "lo": 8.32,
+     "hi": 8.79,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 6,
+     "med": 260.0,
+     "lo": 120.0,
+     "hi": 380.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 6,
+     "med": 290.0,
+     "lo": 120.0,
+     "hi": 700.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 6,
+     "med": 555.0,
+     "lo": 300.0,
+     "hi": 820.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 6,
+     "med": 1050.0,
+     "lo": 790.0,
+     "hi": 1100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0007",
+   "name": "Site 7 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal (putrescible)",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 3,
+   "values": 33,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-08-19",
+   "last": "2014-08-19",
+   "state": "mixed",
+   "first_waste": {
+    "min": 25,
+    "max": 25,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 7,
+    "max": 7
+   },
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 3,
+     "med": 8.52,
+     "lo": 7.56,
+     "hi": 8.53,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 3,
+     "med": 74.0,
+     "lo": 64.0,
+     "hi": 80.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 3,
+     "med": 24.0,
+     "lo": 22.0,
+     "hi": 26.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 3,
+     "med": 130.0,
+     "lo": 94.0,
+     "hi": 140.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 3,
+     "med": 380.0,
+     "lo": 290.0,
+     "hi": 380.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0008",
+   "name": "Site 8 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "60% municipal, 15% commercial and industrial, 10% construction and demolition, some hazardous waste and contaminated soil",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-08-22",
+   "last": "2014-08-22",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.67,
+     "lo": 8.67,
+     "hi": 8.67,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 96.0,
+     "lo": 96.0,
+     "hi": 96.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 60.0,
+     "lo": 60.0,
+     "hi": 60.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 380.0,
+     "lo": 380.0,
+     "hi": 380.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 580.0,
+     "lo": 580.0,
+     "hi": 580.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0009",
+   "name": "Site 9 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1995,
+   "closed": null,
+   "waste": "66% municipal, 29% commercial and industrial, 3% hazardous, 1% sludge",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-10-27",
+   "last": "2014-10-27",
+   "state": "active",
+   "first_waste": {
+    "min": 19,
+    "max": 19,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.48,
+     "lo": 8.48,
+     "hi": 8.48,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 250.0,
+     "lo": 250.0,
+     "hi": 250.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 72.0,
+     "lo": 72.0,
+     "hi": 72.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 270.0,
+     "lo": 270.0,
+     "hi": 270.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 740.0,
+     "lo": 740.0,
+     "hi": 740.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0010",
+   "name": "Site 10 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1971,
+   "closed": null,
+   "waste": "54% municipal, 32% commercial and industrial, 7% construction and demolition, 7% slightly contaminated soil",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-08-19",
+   "last": "2014-08-19",
+   "state": "active",
+   "first_waste": {
+    "min": 43,
+    "max": 43,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.38,
+     "lo": 8.38,
+     "hi": 8.38,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 150.0,
+     "lo": 150.0,
+     "hi": 150.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 13.0,
+     "lo": 13.0,
+     "hi": 13.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 150.0,
+     "lo": 150.0,
+     "hi": 150.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 270.0,
+     "lo": 270.0,
+     "hi": 270.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0011",
+   "name": "Site 11 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1984,
+   "closed": null,
+   "waste": "60% municipal, 40% commercial and industrial",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 4,
+   "values": 44,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-08-25",
+   "last": "2014-08-25",
+   "state": "mixed",
+   "first_waste": {
+    "min": 21,
+    "max": 30,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 21,
+    "max": 21
+   },
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 4,
+     "med": 7.56,
+     "lo": 6.14,
+     "hi": 8.69,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 4,
+     "med": 250.0,
+     "lo": 240.0,
+     "hi": 880.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 4,
+     "med": 76.5,
+     "lo": 37.0,
+     "hi": 680.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 4,
+     "med": 265.0,
+     "lo": 97.0,
+     "hi": 1100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 4,
+     "med": 1600.0,
+     "lo": 490.0,
+     "hi": 2600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0012",
+   "name": "Site 12 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2007,
+   "closed": null,
+   "waste": "construction and demolition 50%, commercial and industrial 49%, municipal 1%",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-10-27",
+   "last": "2014-10-27",
+   "state": "active",
+   "first_waste": {
+    "min": 7,
+    "max": 7,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 9.38,
+     "lo": 9.38,
+     "hi": 9.38,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 98.0,
+     "lo": 98.0,
+     "hi": 98.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 1000.0,
+     "lo": 1000.0,
+     "hi": 1000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 260.0,
+     "lo": 260.0,
+     "hi": 260.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1200.0,
+     "lo": 1200.0,
+     "hi": 1200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0013",
+   "name": "Site 13 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2002,
+   "closed": null,
+   "waste": "commercial and industrial 50%, construction and demolition 50%",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-10-27",
+   "last": "2014-10-27",
+   "state": "active",
+   "first_waste": {
+    "min": 12,
+    "max": 12,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 9.56,
+     "lo": 9.56,
+     "hi": 9.56,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 860.0,
+     "lo": 860.0,
+     "hi": 860.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 1300.0,
+     "lo": 1300.0,
+     "hi": 1300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 2400.0,
+     "lo": 2400.0,
+     "hi": 2400.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 2200.0,
+     "lo": 2200.0,
+     "hi": 2200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0014",
+   "name": "Site 14 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1978,
+   "closed": null,
+   "waste": "commercial and industrial 60%, electronic waste 30%, slightly contaminated soil 10%",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 4,
+   "values": 44,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-12-04",
+   "last": "2014-12-04",
+   "state": "active",
+   "first_waste": {
+    "min": 4,
+    "max": 36,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 4,
+     "med": 8.505,
+     "lo": 8.34,
+     "hi": 8.69,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 4,
+     "med": 729.0,
+     "lo": 46.0,
+     "hi": 1700.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 4,
+     "med": 370.0,
+     "lo": 130.0,
+     "hi": 2700.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 4,
+     "med": 1345.0,
+     "lo": 160.0,
+     "hi": 2600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 4,
+     "med": 1675.0,
+     "lo": 450.0,
+     "hi": 4900.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0015",
+   "name": "Site 15 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2001,
+   "closed": null,
+   "waste": "70% municipal, and inert waste",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 4,
+   "values": 44,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-11-06",
+   "last": "2014-11-06",
+   "state": "inactive",
+   "first_waste": {
+    "min": 2,
+    "max": 13,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 2,
+    "max": 8
+   },
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 4,
+     "med": 7.4,
+     "lo": 6.56,
+     "hi": 7.44,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 4,
+     "med": 175.0,
+     "lo": 93.0,
+     "hi": 210.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 4,
+     "med": 115.0,
+     "lo": 88.0,
+     "hi": 510.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 4,
+     "med": 490.0,
+     "lo": 270.0,
+     "hi": 600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 4,
+     "med": 880.0,
+     "lo": 190.0,
+     "hi": 1100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0016",
+   "name": "Site 16 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1978,
+   "closed": null,
+   "waste": "39.5% municipal, 23% commercial and industrial, 37% construction and demolition, 0.7% hazardous",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-11-13",
+   "last": "2014-11-13",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.95,
+     "lo": 7.95,
+     "hi": 7.95,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 970.0,
+     "lo": 970.0,
+     "hi": 970.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 130.0,
+     "lo": 130.0,
+     "hi": 130.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 740.0,
+     "lo": 740.0,
+     "hi": 740.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1800.0,
+     "lo": 1800.0,
+     "hi": 1800.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0017",
+   "name": "Site 17 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1997,
+   "closed": null,
+   "waste": "65.3% municipal, 28.3% commercial and industrial, 6.4% construction and demolition",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-10-30",
+   "last": "2014-10-30",
+   "state": "active",
+   "first_waste": {
+    "min": 17,
+    "max": 17,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.8,
+     "lo": 8.8,
+     "hi": 8.8,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 300.0,
+     "lo": 300.0,
+     "hi": 300.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 61.0,
+     "lo": 61.0,
+     "hi": 61.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 270.0,
+     "lo": 270.0,
+     "hi": 270.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 490.0,
+     "lo": 490.0,
+     "hi": 490.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0018",
+   "name": "Site 18 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1987,
+   "closed": null,
+   "waste": "46% municipal, 49% commercial and industrial, 5% construction and demolition",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-10-29",
+   "last": "2014-10-29",
+   "state": "active",
+   "first_waste": {
+    "min": 27,
+    "max": 27,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.7,
+     "lo": 8.7,
+     "hi": 8.7,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 360.0,
+     "lo": 360.0,
+     "hi": 360.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 200.0,
+     "lo": 200.0,
+     "hi": 200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 530.0,
+     "lo": 530.0,
+     "hi": 530.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1200.0,
+     "lo": 1200.0,
+     "hi": 1200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0019",
+   "name": "Site 19 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1999,
+   "closed": null,
+   "waste": "41.6% municipal, 58.2% commercial and industrial, and some construction and demolition",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-11-19",
+   "last": "2014-11-19",
+   "state": "active",
+   "first_waste": {
+    "min": 15,
+    "max": 15,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.86,
+     "lo": 8.86,
+     "hi": 8.86,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 850.0,
+     "lo": 850.0,
+     "hi": 850.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 220.0,
+     "lo": 220.0,
+     "hi": 220.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 1300.0,
+     "lo": 1300.0,
+     "hi": 1300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 3300.0,
+     "lo": 3300.0,
+     "hi": 3300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0020",
+   "name": "Site 20 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2008,
+   "closed": null,
+   "waste": "95% municipal, 5% slightly contaminated soil",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 6,
+   "values": 66,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-11-19",
+   "last": "2014-11-19",
+   "state": "active",
+   "first_waste": {
+    "min": 6,
+    "max": 6,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 6,
+     "med": 9.24,
+     "lo": 8.94,
+     "hi": 9.5,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 6,
+     "med": 385.0,
+     "lo": 280.0,
+     "hi": 11000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 6,
+     "med": 435.0,
+     "lo": 110.0,
+     "hi": 1600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 6,
+     "med": 1650.0,
+     "lo": 1100.0,
+     "hi": 2000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 6,
+     "med": 8050.0,
+     "lo": 4100.0,
+     "hi": 25000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0021",
+   "name": "Site 21 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1980,
+   "closed": null,
+   "waste": "most likely municipal",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-11-26",
+   "last": "2014-11-26",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.67,
+     "lo": 7.67,
+     "hi": 7.67,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 86.0,
+     "lo": 86.0,
+     "hi": 86.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 28.0,
+     "lo": 28.0,
+     "hi": 28.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 130.0,
+     "lo": 130.0,
+     "hi": 130.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 190.0,
+     "lo": 190.0,
+     "hi": 190.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0022",
+   "name": "Site 22 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1971,
+   "closed": null,
+   "waste": "21% municipal, 34% commercial and industrial, 13% construction and demolition, 8% animal products",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-11-17",
+   "last": "2014-11-17",
+   "state": "active",
+   "first_waste": {
+    "min": 43,
+    "max": 43,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.5,
+     "lo": 7.5,
+     "hi": 7.5,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 91.0,
+     "lo": 91.0,
+     "hi": 91.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 91.0,
+     "lo": 91.0,
+     "hi": 91.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 190.0,
+     "lo": 190.0,
+     "hi": 190.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 400.0,
+     "lo": 400.0,
+     "hi": 400.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0023",
+   "name": "Site 23 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1989,
+   "closed": null,
+   "waste": "25% municipal, 35% commercial and industrial, 28% construction and demolition, 3% hazardous, 4% slightly contaminated soil",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-10-10",
+   "last": "2014-10-10",
+   "state": "active",
+   "first_waste": {
+    "min": 25,
+    "max": 25,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.22,
+     "lo": 8.22,
+     "hi": 8.22,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 570.0,
+     "lo": 570.0,
+     "hi": 570.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 250.0,
+     "lo": 250.0,
+     "hi": 250.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 630.0,
+     "lo": 630.0,
+     "hi": 630.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 780.0,
+     "lo": 780.0,
+     "hi": 780.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0024",
+   "name": "Site 24 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2006,
+   "closed": null,
+   "waste": "35% municipal, 41% commercial and industrial, 24% construction and demolition",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-11-21",
+   "last": "2014-11-21",
+   "state": "active",
+   "first_waste": {
+    "min": 8,
+    "max": 8,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.75,
+     "lo": 7.75,
+     "hi": 7.75,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 330.0,
+     "lo": 330.0,
+     "hi": 330.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 96.0,
+     "lo": 96.0,
+     "hi": 96.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 450.0,
+     "lo": 450.0,
+     "hi": 450.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1200.0,
+     "lo": 1200.0,
+     "hi": 1200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0025",
+   "name": "Site 25 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1984,
+   "closed": 2009,
+   "waste": "municipal, commercial, industrial, construction, hazardous, sludge and slightly contaminated soil",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-11-20",
+   "last": "2014-11-20",
+   "state": "inactive",
+   "first_waste": {
+    "min": 30,
+    "max": 30,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 5,
+    "max": 5
+   },
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.9,
+     "lo": 7.9,
+     "hi": 7.9,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 82.0,
+     "lo": 82.0,
+     "hi": 82.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 44.0,
+     "lo": 44.0,
+     "hi": 44.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 180.0,
+     "lo": 180.0,
+     "hi": 180.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 450.0,
+     "lo": 450.0,
+     "hi": 450.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0026",
+   "name": "Site 26 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1969,
+   "closed": 1993,
+   "waste": "municipal, green waste, clean fill and contaminated waste",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 10,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-10-08",
+   "last": "2014-10-08",
+   "state": "inactive",
+   "first_waste": {
+    "min": 45,
+    "max": 45,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 21,
+    "max": 21
+   },
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "toc": {
+     "n": 1,
+     "med": 230.0,
+     "lo": 230.0,
+     "hi": 230.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 36.0,
+     "lo": 36.0,
+     "hi": 36.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 35.0,
+     "lo": 35.0,
+     "hi": 35.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 130.0,
+     "lo": 130.0,
+     "hi": 130.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "AU-XX-0027",
+   "name": "Site 27 (Gallen et al., not named)",
+   "country": "AU",
+   "region": "",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": 2009,
+   "waste": "not stated",
+   "operation": "",
+   "lat": -25.3,
+   "lon": 134.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-11-26",
+   "last": "2014-11-26",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": {
+    "min": 5,
+    "max": 5
+   },
+   "sources": [
+    "S0185"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.33,
+     "lo": 8.33,
+     "hi": 8.33,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 390.0,
+     "lo": 390.0,
+     "hi": 390.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 310.0,
+     "lo": 310.0,
+     "hi": 310.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 1100.0,
+     "lo": 1100.0,
+     "hi": 1100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1400.0,
+     "lo": 1400.0,
+     "hi": 1400.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0007",
+   "name": "Landfill of sample 1 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1980,
+   "closed": 2012,
+   "waste": "municipal",
+   "operation": "part lined, part unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 10,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "not stated",
+   "state": "inactive",
+   "first_waste": {
+    "min": 37,
+    "max": 37,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 5,
+    "max": 5
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.2,
+     "lo": 8.2,
+     "hi": 8.2,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 19.1,
+     "lo": 19.1,
+     "hi": 19.1,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 105.0,
+     "lo": 105.0,
+     "hi": 105.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 104.0,
+     "lo": 104.0,
+     "hi": 104.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0008",
+   "name": "Landfill of samples 2 and 11 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "lined landfill",
+   "status": "inactive",
+   "opened": 1994,
+   "closed": 2014,
+   "waste": "municipal",
+   "operation": "lined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 3,
+   "values": 20,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-09",
+   "state": "inactive",
+   "first_waste": {
+    "min": 23,
+    "max": 24,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 3,
+    "max": 4
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.08,
+     "lo": 8.08,
+     "hi": 8.08,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 307.0,
+     "lo": 307.0,
+     "hi": 307.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 2,
+     "med": 47.45,
+     "lo": 32.1,
+     "hi": 62.8,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 238.0,
+     "lo": 225.0,
+     "hi": 251.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 342.5,
+     "lo": 188.0,
+     "hi": 497.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0009",
+   "name": "Landfill of sample 3 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "unlined landfill",
+   "status": "inactive",
+   "opened": 1975,
+   "closed": 2003,
+   "waste": "municipal",
+   "operation": "unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-07",
+   "last": "2017-11",
+   "state": "inactive",
+   "first_waste": {
+    "min": 39,
+    "max": 42,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 11,
+    "max": 14
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.1,
+     "lo": 7.1,
+     "hi": 7.1,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 33.0,
+     "lo": 33.0,
+     "hi": 33.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 8.98,
+     "lo": 8.98,
+     "hi": 8.98,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 4.77,
+     "lo": 4.77,
+     "hi": 4.77,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0010",
+   "name": "Landfill of samples 4 and 38 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "lined landfill",
+   "status": "inactive",
+   "opened": 2002,
+   "closed": 2011,
+   "waste": "municipal",
+   "operation": "lined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 3,
+   "values": 20,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-09",
+   "state": "inactive",
+   "first_waste": {
+    "min": 15,
+    "max": 16,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 6,
+    "max": 7
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.48,
+     "lo": 7.48,
+     "hi": 7.48,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 308.0,
+     "lo": 308.0,
+     "hi": 308.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 2,
+     "med": 103.5,
+     "lo": 15.9,
+     "hi": 191.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 1058.0,
+     "lo": 125.0,
+     "hi": 1990.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 3556.0,
+     "lo": 303.0,
+     "hi": 6810.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0011",
+   "name": "Landfill of sample 5 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1998,
+   "closed": 2012,
+   "waste": "municipal",
+   "operation": "part lined, part unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-06",
+   "state": "inactive",
+   "first_waste": {
+    "min": 19,
+    "max": 20,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 5,
+    "max": 6
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.13,
+     "lo": 7.13,
+     "hi": 7.13,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 142.0,
+     "lo": 142.0,
+     "hi": 142.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 94.2,
+     "lo": 94.2,
+     "hi": 94.2,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 186.0,
+     "lo": 186.0,
+     "hi": 186.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0012",
+   "name": "Landfill of samples 6, 17, 30 and 34 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1984,
+   "closed": 2001,
+   "waste": "municipal",
+   "operation": "samples from lined and unlined parts",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 5,
+   "values": 38,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-12",
+   "state": "inactive",
+   "first_waste": {
+    "min": 33,
+    "max": 34,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 16,
+    "max": 17
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.45,
+     "lo": 7.45,
+     "hi": 7.45,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 858.8,
+     "lo": 858.8,
+     "hi": 858.8,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 4,
+     "med": 155.0,
+     "lo": 141.0,
+     "hi": 175.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 4,
+     "med": 608.5,
+     "lo": 263.0,
+     "hi": 1130.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 509.8,
+     "lo": 33.5,
+     "hi": 986.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0013",
+   "name": "Landfill of samples 7 and 41 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1985,
+   "closed": 2005,
+   "waste": "municipal",
+   "operation": "samples from lined and unlined parts",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 3,
+   "values": 20,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-12",
+   "state": "inactive",
+   "first_waste": {
+    "min": 32,
+    "max": 33,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 12,
+    "max": 13
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.08,
+     "lo": 7.08,
+     "hi": 7.08,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 59.0,
+     "lo": 59.0,
+     "hi": 59.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 2,
+     "med": 36.5,
+     "lo": 30.4,
+     "hi": 42.6,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 135.1,
+     "lo": 86.2,
+     "hi": 184.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 283.9,
+     "lo": 77.9,
+     "hi": 490.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0014",
+   "name": "Landfill of sample 8 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1985,
+   "closed": 2010,
+   "waste": "municipal",
+   "operation": "part lined, part unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018",
+   "state": "inactive",
+   "first_waste": {
+    "min": 32,
+    "max": 33,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 7,
+    "max": 8
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.9,
+     "lo": 6.9,
+     "hi": 6.9,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 788.0,
+     "lo": 788.0,
+     "hi": 788.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 12.9,
+     "lo": 12.9,
+     "hi": 12.9,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 26.1,
+     "lo": 26.1,
+     "hi": 26.1,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 46.6,
+     "lo": 46.6,
+     "hi": 46.6,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0015",
+   "name": "Landfill of sample 9 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1959,
+   "closed": 2012,
+   "waste": "municipal",
+   "operation": "part lined, part unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 1,
+   "values": 9,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2017-11",
+   "state": "inactive",
+   "first_waste": {
+    "min": 58,
+    "max": 58,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 5,
+    "max": 5
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 143.0,
+     "lo": 143.0,
+     "hi": 143.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 828.0,
+     "lo": 828.0,
+     "hi": 828.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 873.0,
+     "lo": 873.0,
+     "hi": 873.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0016",
+   "name": "Landfill of sample 10 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "unlined landfill",
+   "status": "inactive",
+   "opened": 1963,
+   "closed": 2002,
+   "waste": "municipal",
+   "operation": "unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 10,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-12",
+   "state": "inactive",
+   "first_waste": {
+    "min": 54,
+    "max": 55,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 15,
+    "max": 16
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 204.0,
+     "lo": 204.0,
+     "hi": 204.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 98.0,
+     "lo": 98.0,
+     "hi": 98.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 11400.0,
+     "lo": 11400.0,
+     "hi": 11400.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 33.0,
+     "lo": 33.0,
+     "hi": 33.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0017",
+   "name": "Landfill of samples 12 and 36 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "lined landfill",
+   "status": "inactive",
+   "opened": 1994,
+   "closed": 2014,
+   "waste": "municipal",
+   "operation": "lined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 3,
+   "values": 19,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-12",
+   "state": "inactive",
+   "first_waste": {
+    "min": 23,
+    "max": 24,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 3,
+    "max": 4
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 2005.0,
+     "lo": 2005.0,
+     "hi": 2005.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 2,
+     "med": 672.5,
+     "lo": 255.0,
+     "hi": 1090.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 3840.0,
+     "lo": 2880.0,
+     "hi": 4800.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 1592.0,
+     "lo": 283.0,
+     "hi": 2900.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0018",
+   "name": "Landfill of sample 13 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1996,
+   "closed": 2013,
+   "waste": "municipal",
+   "operation": "part lined, part unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-12",
+   "state": "inactive",
+   "first_waste": {
+    "min": 21,
+    "max": 22,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 4,
+    "max": 5
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.37,
+     "lo": 7.37,
+     "hi": 7.37,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 669.0,
+     "lo": 669.0,
+     "hi": 669.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 651.0,
+     "lo": 651.0,
+     "hi": 651.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 7280.0,
+     "lo": 7280.0,
+     "hi": 7280.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0019",
+   "name": "Landfill of sample 14 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 2005,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "lined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-12",
+   "state": "active",
+   "first_waste": {
+    "min": 12,
+    "max": 13,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.91,
+     "lo": 7.91,
+     "hi": 7.91,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 3050.0,
+     "lo": 3050.0,
+     "hi": 3050.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 413.0,
+     "lo": 413.0,
+     "hi": 413.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 2790.0,
+     "lo": 2790.0,
+     "hi": 2790.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 2300.0,
+     "lo": 2300.0,
+     "hi": 2300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0020",
+   "name": "Landfill of samples 15 and 26 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "unlined landfill",
+   "status": "inactive",
+   "opened": 1970,
+   "closed": 1999,
+   "waste": "municipal",
+   "operation": "unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 3,
+   "values": 20,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-09",
+   "state": "inactive",
+   "first_waste": {
+    "min": 47,
+    "max": 48,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 18,
+    "max": 19
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.99,
+     "lo": 6.99,
+     "hi": 6.99,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 115.0,
+     "lo": 115.0,
+     "hi": 115.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 2,
+     "med": 261.5,
+     "lo": 122.0,
+     "hi": 401.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 235.8,
+     "lo": 91.5,
+     "hi": 380.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 27.0,
+     "lo": 19.1,
+     "hi": 34.9,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0021",
+   "name": "Landfill of sample 16 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "unlined landfill",
+   "status": "inactive",
+   "opened": 1998,
+   "closed": 2001,
+   "waste": "municipal",
+   "operation": "unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-12",
+   "state": "inactive",
+   "first_waste": {
+    "min": 19,
+    "max": 20,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 16,
+    "max": 17
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.26,
+     "lo": 6.26,
+     "hi": 6.26,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 32.0,
+     "lo": 32.0,
+     "hi": 32.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 24.5,
+     "lo": 24.5,
+     "hi": 24.5,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 48.7,
+     "lo": 48.7,
+     "hi": 48.7,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 28.7,
+     "lo": 28.7,
+     "hi": 28.7,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0022",
+   "name": "Landfill of sample 18 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 2004,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "lined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-09",
+   "state": "active",
+   "first_waste": {
+    "min": 13,
+    "max": 14,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.8,
+     "lo": 7.8,
+     "hi": 7.8,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 4127.0,
+     "lo": 4127.0,
+     "hi": 4127.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 142.0,
+     "lo": 142.0,
+     "hi": 142.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 1040.0,
+     "lo": 1040.0,
+     "hi": 1040.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 2620.0,
+     "lo": 2620.0,
+     "hi": 2620.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0023",
+   "name": "Landfill of sample 19 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1990,
+   "closed": 2014,
+   "waste": "municipal",
+   "operation": "part lined, part unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 10,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-12",
+   "state": "inactive",
+   "first_waste": {
+    "min": 27,
+    "max": 28,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 3,
+    "max": 4
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 2430.0,
+     "lo": 2430.0,
+     "hi": 2430.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 96.9,
+     "lo": 96.9,
+     "hi": 96.9,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 1130.0,
+     "lo": 1130.0,
+     "hi": 1130.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 952.0,
+     "lo": 952.0,
+     "hi": 952.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0024",
+   "name": "Landfill of sample 20 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1989,
+   "closed": 2010,
+   "waste": "municipal",
+   "operation": "part lined, part unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014-07",
+   "last": "2017-11",
+   "state": "inactive",
+   "first_waste": {
+    "min": 25,
+    "max": 28,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 4,
+    "max": 7
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.6,
+     "lo": 7.6,
+     "hi": 7.6,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 767.0,
+     "lo": 767.0,
+     "hi": 767.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 46.2,
+     "lo": 46.2,
+     "hi": 46.2,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 169.0,
+     "lo": 169.0,
+     "hi": 169.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 42.3,
+     "lo": 42.3,
+     "hi": 42.3,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0025",
+   "name": "Landfill of sample 21 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "unlined landfill",
+   "status": "inactive",
+   "opened": 1970,
+   "closed": 2001,
+   "waste": "municipal",
+   "operation": "unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2011-01",
+   "last": "2017-11",
+   "state": "inactive",
+   "first_waste": {
+    "min": 41,
+    "max": 47,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 10,
+    "max": 16
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.02,
+     "lo": 7.02,
+     "hi": 7.02,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 39.0,
+     "lo": 39.0,
+     "hi": 39.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 61.7,
+     "lo": 61.7,
+     "hi": 61.7,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 82.9,
+     "lo": 82.9,
+     "hi": 82.9,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 12.9,
+     "lo": 12.9,
+     "hi": 12.9,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0026",
+   "name": "Landfill of sample 22 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "lined landfill",
+   "status": "inactive",
+   "opened": 2001,
+   "closed": 2016,
+   "waste": "municipal",
+   "operation": "lined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 1,
+   "values": 9,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2017-11",
+   "state": "inactive",
+   "first_waste": {
+    "min": 16,
+    "max": 16,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 1,
+    "max": 1
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 238.0,
+     "lo": 238.0,
+     "hi": 238.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 647.0,
+     "lo": 647.0,
+     "hi": 647.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 5460.0,
+     "lo": 5460.0,
+     "hi": 5460.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0027",
+   "name": "Landfill of sample 23 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1986,
+   "closed": 2007,
+   "waste": "municipal",
+   "operation": "part lined, part unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-06",
+   "state": "inactive",
+   "first_waste": {
+    "min": 31,
+    "max": 32,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 10,
+    "max": 11
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.77,
+     "lo": 7.77,
+     "hi": 7.77,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 344.0,
+     "lo": 344.0,
+     "hi": 344.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 7370.0,
+     "lo": 7370.0,
+     "hi": 7370.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 809.0,
+     "lo": 809.0,
+     "hi": 809.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 703.0,
+     "lo": 703.0,
+     "hi": 703.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0028",
+   "name": "Landfill of sample 24 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "unlined landfill",
+   "status": "inactive",
+   "opened": 1965,
+   "closed": 2005,
+   "waste": "municipal",
+   "operation": "unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-01",
+   "last": "2017-12",
+   "state": "inactive",
+   "first_waste": {
+    "min": 52,
+    "max": 52,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 12,
+    "max": 12
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.98,
+     "lo": 6.98,
+     "hi": 6.98,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 42.0,
+     "lo": 42.0,
+     "hi": 42.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 10.0,
+     "lo": 10.0,
+     "hi": 10.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 11.9,
+     "lo": 11.9,
+     "hi": 11.9,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0029",
+   "name": "Landfill of sample 25 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "lined landfill",
+   "status": "inactive",
+   "opened": 1980,
+   "closed": 2010,
+   "waste": "municipal",
+   "operation": "lined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2010-08",
+   "last": "2017-11",
+   "state": "inactive",
+   "first_waste": {
+    "min": 30,
+    "max": 37,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 7,
+    "max": 7
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.58,
+     "lo": 7.58,
+     "hi": 7.58,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 1765.0,
+     "lo": 1765.0,
+     "hi": 1765.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 23.6,
+     "lo": 23.6,
+     "hi": 23.6,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 113.0,
+     "lo": 113.0,
+     "hi": 113.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 170.0,
+     "lo": 170.0,
+     "hi": 170.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0030",
+   "name": "Landfill of sample 27 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "unlined landfill",
+   "status": "inactive",
+   "opened": 1998,
+   "closed": 2001,
+   "waste": "municipal",
+   "operation": "unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-12",
+   "state": "inactive",
+   "first_waste": {
+    "min": 19,
+    "max": 20,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 16,
+    "max": 17
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.73,
+     "lo": 6.73,
+     "hi": 6.73,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 32.0,
+     "lo": 32.0,
+     "hi": 32.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 84.4,
+     "lo": 84.4,
+     "hi": 84.4,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 39.1,
+     "lo": 39.1,
+     "hi": 39.1,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 13.2,
+     "lo": 13.2,
+     "hi": 13.2,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0031",
+   "name": "Landfill of sample 28 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1950,
+   "closed": 2010,
+   "waste": "municipal",
+   "operation": "part lined, part unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 1,
+   "values": 9,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2017-11",
+   "state": "inactive",
+   "first_waste": {
+    "min": 67,
+    "max": 67,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 7,
+    "max": 7
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 74.4,
+     "lo": 74.4,
+     "hi": 74.4,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 561.0,
+     "lo": 561.0,
+     "hi": 561.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 101.0,
+     "lo": 101.0,
+     "hi": 101.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0032",
+   "name": "Landfill of sample 29 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "lined landfill",
+   "status": "inactive",
+   "opened": 1999,
+   "closed": 2011,
+   "waste": "municipal",
+   "operation": "lined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-09",
+   "state": "inactive",
+   "first_waste": {
+    "min": 18,
+    "max": 19,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 6,
+    "max": 7
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.4,
+     "lo": 7.4,
+     "hi": 7.4,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 104.5,
+     "lo": 104.5,
+     "hi": 104.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 103.0,
+     "lo": 103.0,
+     "hi": 103.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 473.0,
+     "lo": 473.0,
+     "hi": 473.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 80.5,
+     "lo": 80.5,
+     "hi": 80.5,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0033",
+   "name": "Landfill of sample 31 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "unlined landfill",
+   "status": "inactive",
+   "opened": 1965,
+   "closed": 2005,
+   "waste": "municipal",
+   "operation": "unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-01",
+   "last": "2017-12",
+   "state": "inactive",
+   "first_waste": {
+    "min": 52,
+    "max": 52,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 12,
+    "max": 12
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.0,
+     "lo": 7.0,
+     "hi": 7.0,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 31.67,
+     "lo": 31.67,
+     "hi": 31.67,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 50.4,
+     "lo": 50.4,
+     "hi": 50.4,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 25.9,
+     "lo": 25.9,
+     "hi": 25.9,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 10.5,
+     "lo": 10.5,
+     "hi": 10.5,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0034",
+   "name": "Landfill of sample 32 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "unlined landfill",
+   "status": "inactive",
+   "opened": 1975,
+   "closed": 2005,
+   "waste": "municipal",
+   "operation": "unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-09",
+   "state": "inactive",
+   "first_waste": {
+    "min": 42,
+    "max": 43,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 12,
+    "max": 13
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.5,
+     "lo": 8.5,
+     "hi": 8.5,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 226.0,
+     "lo": 226.0,
+     "hi": 226.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 110.0,
+     "lo": 110.0,
+     "hi": 110.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 271.0,
+     "lo": 271.0,
+     "hi": 271.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0035",
+   "name": "Landfill of sample 33 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 2003,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "lined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-12",
+   "state": "active",
+   "first_waste": {
+    "min": 14,
+    "max": 15,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.95,
+     "lo": 7.95,
+     "hi": 7.95,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 12000.0,
+     "lo": 12000.0,
+     "hi": 12000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 591.0,
+     "lo": 591.0,
+     "hi": 591.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 16900.0,
+     "lo": 16900.0,
+     "hi": 16900.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0036",
+   "name": "Landfill of sample 35 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1988,
+   "closed": 2012,
+   "waste": "municipal",
+   "operation": "part lined, part unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-06",
+   "state": "inactive",
+   "first_waste": {
+    "min": 29,
+    "max": 30,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 5,
+    "max": 6
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.6,
+     "lo": 6.6,
+     "hi": 6.6,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 617.0,
+     "lo": 617.0,
+     "hi": 617.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 122.0,
+     "lo": 122.0,
+     "hi": 122.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 1110.0,
+     "lo": 1110.0,
+     "hi": 1110.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 929.0,
+     "lo": 929.0,
+     "hi": 929.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0037",
+   "name": "Landfill of sample 37 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1990,
+   "closed": 2001,
+   "waste": "municipal",
+   "operation": "part lined, part unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2016-06",
+   "last": "2017-11",
+   "state": "inactive",
+   "first_waste": {
+    "min": 26,
+    "max": 27,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 15,
+    "max": 16
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.0,
+     "lo": 8.0,
+     "hi": 8.0,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 75.0,
+     "lo": 75.0,
+     "hi": 75.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 33.4,
+     "lo": 33.4,
+     "hi": 33.4,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 41.4,
+     "lo": 41.4,
+     "hi": 41.4,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 130.0,
+     "lo": 130.0,
+     "hi": 130.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0038",
+   "name": "Landfill of sample 39 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "unlined landfill",
+   "status": "inactive",
+   "opened": 1995,
+   "closed": 2004,
+   "waste": "municipal",
+   "operation": "unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-12",
+   "state": "inactive",
+   "first_waste": {
+    "min": 22,
+    "max": 23,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 13,
+    "max": 14
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.55,
+     "lo": 6.55,
+     "hi": 6.55,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 18.15,
+     "lo": 18.15,
+     "hi": 18.15,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 3.76,
+     "lo": 3.76,
+     "hi": 3.76,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 9.37,
+     "lo": 9.37,
+     "hi": 9.37,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0039",
+   "name": "Landfill of sample 40 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1974,
+   "closed": 2012,
+   "waste": "municipal",
+   "operation": "part lined, part unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 1,
+   "values": 9,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2017-11",
+   "state": "inactive",
+   "first_waste": {
+    "min": 43,
+    "max": 43,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 5,
+    "max": 5
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 50.2,
+     "lo": 50.2,
+     "hi": 50.2,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 141.0,
+     "lo": 141.0,
+     "hi": 141.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 107.0,
+     "lo": 107.0,
+     "hi": 107.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0040",
+   "name": "Landfill of sample 42 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1989,
+   "closed": 2014,
+   "waste": "municipal",
+   "operation": "part lined, part unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-01",
+   "last": "2017-12",
+   "state": "inactive",
+   "first_waste": {
+    "min": 28,
+    "max": 28,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 3,
+    "max": 3
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.6,
+     "lo": 7.6,
+     "hi": 7.6,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 2260.0,
+     "lo": 2260.0,
+     "hi": 2260.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 23.2,
+     "lo": 23.2,
+     "hi": 23.2,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 68.9,
+     "lo": 68.9,
+     "hi": 68.9,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 50.6,
+     "lo": 50.6,
+     "hi": 50.6,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0041",
+   "name": "Landfill of sample 43 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1974,
+   "closed": 2010,
+   "waste": "municipal",
+   "operation": "part lined, part unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-12",
+   "state": "inactive",
+   "first_waste": {
+    "min": 43,
+    "max": 44,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 7,
+    "max": 8
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.85,
+     "lo": 7.85,
+     "hi": 7.85,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 324.0,
+     "lo": 324.0,
+     "hi": 324.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 95.7,
+     "lo": 95.7,
+     "hi": 95.7,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 505.0,
+     "lo": 505.0,
+     "hi": 505.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 51.6,
+     "lo": 51.6,
+     "hi": 51.6,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0042",
+   "name": "Landfill of sample 44 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "lined landfill",
+   "status": "inactive",
+   "opened": 1979,
+   "closed": 2001,
+   "waste": "municipal",
+   "operation": "lined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-09",
+   "state": "inactive",
+   "first_waste": {
+    "min": 38,
+    "max": 39,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 16,
+    "max": 17
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.67,
+     "lo": 6.67,
+     "hi": 6.67,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 54.1,
+     "lo": 54.1,
+     "hi": 54.1,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 114.0,
+     "lo": 114.0,
+     "hi": 114.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 122.0,
+     "lo": 122.0,
+     "hi": 122.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0043",
+   "name": "Landfill of sample 45 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "unlined landfill",
+   "status": "inactive",
+   "opened": 1998,
+   "closed": 2000,
+   "waste": "municipal",
+   "operation": "unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-12",
+   "state": "inactive",
+   "first_waste": {
+    "min": 19,
+    "max": 20,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 17,
+    "max": 18
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.45,
+     "lo": 6.45,
+     "hi": 6.45,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 248.0,
+     "lo": 248.0,
+     "hi": 248.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 114.0,
+     "lo": 114.0,
+     "hi": 114.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 228.0,
+     "lo": 228.0,
+     "hi": 228.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 52.1,
+     "lo": 52.1,
+     "hi": 52.1,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0044",
+   "name": "Landfill of sample 46 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "lined landfill",
+   "status": "inactive",
+   "opened": 1948,
+   "closed": 2011,
+   "waste": "municipal",
+   "operation": "lined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 10,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "2018-06",
+   "state": "inactive",
+   "first_waste": {
+    "min": 69,
+    "max": 70,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 6,
+    "max": 7
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 682.0,
+     "lo": 682.0,
+     "hi": 682.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 8.61,
+     "lo": 8.61,
+     "hi": 8.61,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 51.7,
+     "lo": 51.7,
+     "hi": 51.7,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 5.85,
+     "lo": 5.85,
+     "hi": 5.85,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0045",
+   "name": "Landfill of sample 47 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1972,
+   "closed": 1999,
+   "waste": "municipal",
+   "operation": "part lined, part unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-06",
+   "last": "not stated",
+   "state": "inactive",
+   "first_waste": {
+    "min": 45,
+    "max": 45,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 18,
+    "max": 18
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.04,
+     "lo": 8.04,
+     "hi": 8.04,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 796.0,
+     "lo": 796.0,
+     "hi": 796.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 108.0,
+     "lo": 108.0,
+     "hi": 108.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 80.1,
+     "lo": 80.1,
+     "hi": 80.1,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 10.7,
+     "lo": 10.7,
+     "hi": 10.7,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0046",
+   "name": "Landfill of sample 48 (Harrad et al., not named)",
+   "country": "IE",
+   "region": "",
+   "type": "unlined landfill",
+   "status": "inactive",
+   "opened": 1980,
+   "closed": 2002,
+   "waste": "municipal",
+   "operation": "unlined",
+   "lat": 53.2,
+   "lon": -7.9,
+   "coord": "area",
+   "samples": 2,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-01",
+   "last": "2017-12",
+   "state": "inactive",
+   "first_waste": {
+    "min": 37,
+    "max": 37,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 15,
+    "max": 15
+   },
+   "sources": [
+    "S0186"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.0,
+     "lo": 7.0,
+     "hi": 7.0,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 2385.0,
+     "lo": 2385.0,
+     "hi": 2385.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 81.9,
+     "lo": 81.9,
+     "hi": 81.9,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 112.0,
+     "lo": 112.0,
+     "hi": 112.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false

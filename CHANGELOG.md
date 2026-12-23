@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.0.17 (2026-12-22)
+
+Data
+
+- New: 27 Australian landfills with nine PFAS, total organic carbon and pH in 97 samples from 2014 (Gallen et al. 2017), and 40 Irish landfills with nine PFAS in 48 samples from 2017, plus pH and COD from the operators (Harrad et al. 2019). Both come from the supplements of the articles. That makes 185 sources, 465 landfills from papers and reports, 1,223 samples and 26,685 values.
+- Changed picture: landfills with PFOA that no longer take waste went from 16 to 62. The median inactive landfill now has 48% less PFOS and 63% less PFOA than the median active one, against 85% less COD and 80% less ammonia nitrogen. Earlier versions, with 16 inactive landfills, showed a smaller drop for PFOA.
+- To know: neither article names its landfills, so they sit at the middle of their country. Some of the Irish ones may be landfills that the atlas already has by name.
+- To know: the Irish supplement numbers samples, not landfills. Samples with the same opening year, closing year, pH and COD were put together, which gives the 40 landfills that the article reports.
+- Flagged: one FOSA value printed below the detection limit of its own table.
+- Noted: at one Australian landfill, two sampling points seem to have swapped labels between September and October; at two others, the article and its supplement give different opening years, so no age is given.
+- Not entered yet: the flame retardants in the Irish supplement.
+
+Website
+
+- Fixed: the panel of a landfill whose source gives only the country now says so, without a stray comma or an empty row.
+
 ## 0.0.16 (2026-12-22)
 
 Data

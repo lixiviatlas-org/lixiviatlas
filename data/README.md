@@ -1,17 +1,17 @@
 # The data
 
 <!-- version -->
-Version 0.0.16 (2026-12-22).
+Version 0.0.17 (2026-12-22).
 <!-- end version -->
 Linked CSV tables, UTF-8, comma separated, one header row. `datapackage.json` at the top of the repository describes every column (Frictionless Data Package standard), so tools such as `frictionless validate datapackage.json` can check the files.
 
 <!-- tables -->
 | File | Rows | What one row is |
 |---|---:|---|
-| `data/sources.csv` | 183 | One paper, thesis, report or dataset that reports leachate values. |
-| `data/sites.csv` | 398 | One landfill or dumpsite. One site keeps one ID across every source that reports it. |
-| `data/samples.csv` | 1,042 | One sampling event, or one summary of n sampling events as a source reports it. |
-| `data/measurements.csv` | 25,130 | One reported value. Long format: one row per value, never overwritten. |
+| `data/sources.csv` | 185 | One paper, thesis, report or dataset that reports leachate values. |
+| `data/sites.csv` | 465 | One landfill or dumpsite. One site keeps one ID across every source that reports it. |
+| `data/samples.csv` | 1,223 | One sampling event, or one summary of n sampling events as a source reports it. |
+| `data/measurements.csv` | 26,685 | One reported value. Long format: one row per value, never overwritten. |
 | `data/search_log.csv` | 27 | Every search run to find papers and reports: where, when, the exact words, and how many results. |
 | `data/screening_log.csv` | 312 | Every candidate source screened, with the decision and the reason, included or not. |
 | `data/countries.csv` | 57 | Countries that have at least one landfill, from papers or regulators. |
@@ -67,15 +67,15 @@ Codes used in every table, with the unit and basis the values are kept in (`para
 <!-- parameters -->
 | Code | Parameter | Standard unit | Basis | Values from papers |
 |---|---|---|---|---:|
-| `ph` | pH | pH units |  | 812 |
+| `ph` | pH | pH units |  | 932 |
 | `ec` | Electrical conductivity | uS/cm |  | 672 |
 | `alk` | Total alkalinity | mg/L | as CaCO3 | 468 |
 | `do` | Dissolved oxygen | mg/L |  | 34 |
 | `color` | Apparent colour | CU | apparent colour, platinum-cobalt units | 43 |
 | `temp` | Temperature | degC |  | 106 |
-| `cod` | Chemical oxygen demand | mg/L | as O2 | 607 |
+| `cod` | Chemical oxygen demand | mg/L | as O2 | 642 |
 | `bod5` | Five-day biochemical oxygen demand | mg/L | as O2 | 626 |
-| `toc` | Total organic carbon | mg/L | as C | 116 |
+| `toc` | Total organic carbon | mg/L | as C | 213 |
 | `doc` | Dissolved organic carbon | mg/L | as C | 181 |
 | `nh3n` | Ammonia nitrogen | mg/L | as N | 715 |
 | `no3n` | Nitrate nitrogen | mg/L | as N | 433 |
@@ -124,23 +124,23 @@ Codes used in every table, with the unit and basis the values are kept in (`para
 | `pfpra` | Perfluoropropanoic acid (PFPrA) | ng/L |  |  |
 | `pfba` | Perfluorobutanoic acid (PFBA) | ng/L |  | 351 |
 | `pfpea` | Perfluoropentanoic acid (PFPeA) | ng/L |  | 357 |
-| `pfhxa` | Perfluorohexanoic acid (PFHxA) | ng/L |  | 370 |
-| `pfhpa` | Perfluoroheptanoic acid (PFHpA) | ng/L |  | 350 |
-| `pfoa` | Perfluorooctanoic acid (PFOA) | ng/L |  | 424 |
-| `pfna` | Perfluorononanoic acid (PFNA) | ng/L |  | 343 |
-| `pfda` | Perfluorodecanoic acid (PFDA) | ng/L |  | 311 |
-| `pfunda` | Perfluoroundecanoic acid (PFUnDA) | ng/L |  | 293 |
-| `pfdoda` | Perfluorododecanoic acid (PFDoDA) | ng/L |  | 292 |
+| `pfhxa` | Perfluorohexanoic acid (PFHxA) | ng/L |  | 467 |
+| `pfhpa` | Perfluoroheptanoic acid (PFHpA) | ng/L |  | 447 |
+| `pfoa` | Perfluorooctanoic acid (PFOA) | ng/L |  | 567 |
+| `pfna` | Perfluorononanoic acid (PFNA) | ng/L |  | 488 |
+| `pfda` | Perfluorodecanoic acid (PFDA) | ng/L |  | 408 |
+| `pfunda` | Perfluoroundecanoic acid (PFUnDA) | ng/L |  | 390 |
+| `pfdoda` | Perfluorododecanoic acid (PFDoDA) | ng/L |  | 389 |
 | `pftrda` | Perfluorotridecanoic acid (PFTrDA) | ng/L |  | 259 |
 | `pfteda` | Perfluorotetradecanoic acid (PFTeDA) | ng/L |  | 238 |
 | `pfhxda` | Perfluorohexadecanoic acid (PFHxDA) | ng/L |  | 107 |
 | `pfoda` | Perfluorooctadecanoic acid (PFODA) | ng/L |  | 107 |
 | `pfprs` | Perfluoropropane sulfonate (PFPrS) | ng/L |  | 36 |
-| `pfbs` | Perfluorobutane sulfonate (PFBS) | ng/L |  | 375 |
+| `pfbs` | Perfluorobutane sulfonate (PFBS) | ng/L |  | 423 |
 | `pfpes` | Perfluoropentane sulfonate (PFPeS) | ng/L |  | 234 |
-| `pfhxs` | Perfluorohexane sulfonate (PFHxS) | ng/L |  | 344 |
+| `pfhxs` | Perfluorohexane sulfonate (PFHxS) | ng/L |  | 489 |
 | `pfhps` | Perfluoroheptane sulfonate (PFHpS) | ng/L |  | 230 |
-| `pfos` | Perfluorooctane sulfonate (PFOS) | ng/L |  | 420 |
+| `pfos` | Perfluorooctane sulfonate (PFOS) | ng/L |  | 565 |
 | `pfns` | Perfluorononane sulfonate (PFNS) | ng/L |  | 141 |
 | `pfds` | Perfluorodecane sulfonate (PFDS) | ng/L |  | 271 |
 | `pfechs` | Perfluoroethylcyclohexane sulfonate (PFECHS) | ng/L |  | 84 |
@@ -158,15 +158,15 @@ Codes used in every table, with the unit and basis the values are kept in (`para
 | `ftuca82` | 8:2 Fluorotelomer unsaturated carboxylic acid (8:2 FTUCA) | ng/L |  | 169 |
 | `ftuca102` | 10:2 Fluorotelomer unsaturated carboxylic acid (10:2 FTUCA) | ng/L |  | 157 |
 | `fbsa` | Perfluorobutane sulfonamide (FBSA) | ng/L |  | 11 |
-| `fosa` | Perfluorooctane sulfonamide (FOSA) | ng/L |  | 177 |
+| `fosa` | Perfluorooctane sulfonamide (FOSA) | ng/L |  | 225 |
 | `fosaa` | Perfluorooctane sulfonamidoacetic acid (FOSAA) | ng/L |  | 116 |
 | `mefosaa` | N-methyl perfluorooctane sulfonamidoacetic acid (MeFOSAA) | ng/L |  | 222 |
 | `etfosaa` | N-ethyl perfluorooctane sulfonamidoacetic acid (EtFOSAA) | ng/L |  | 224 |
 | `mefbsaa` | N-methyl perfluorobutane sulfonamidoacetic acid (MeFBSAA) | ng/L |  | 90 |
-| `mefosa` | N-methyl perfluorooctane sulfonamide (MeFOSA) | ng/L |  | 17 |
-| `etfosa` | N-ethyl perfluorooctane sulfonamide (EtFOSA) | ng/L |  | 17 |
+| `mefosa` | N-methyl perfluorooctane sulfonamide (MeFOSA) | ng/L |  | 65 |
+| `etfosa` | N-ethyl perfluorooctane sulfonamide (EtFOSA) | ng/L |  | 65 |
 | `mefose` | N-methyl perfluorooctane sulfonamidoethanol (MeFOSE) | ng/L |  | 39 |
-| `etfose` | N-ethyl perfluorooctane sulfonamidoethanol (EtFOSE) | ng/L |  | 37 |
+| `etfose` | N-ethyl perfluorooctane sulfonamidoethanol (EtFOSE) | ng/L |  | 85 |
 | `hfpoda` | Hexafluoropropylene oxide dimer acid (HFPO-DA, GenX) | ng/L |  | 38 |
 | `adona` | 4,8-Dioxa-3H-perfluorononanoic acid (ADONA) | ng/L |  | 6 |
 | `f53b` | 9Cl-PF3ONS (F-53B major component) | ng/L |  | 20 |

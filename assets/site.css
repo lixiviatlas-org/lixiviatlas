@@ -1,8 +1,8 @@
 /* LixiviATLAS, shared styles for every page
    VOICE an open scientific data portal, dense and exact
    COLOUR white ground, ink #10131a, prussian links #155ea5; night #0f1217.
-          The atlas band is a night object in both themes: navy field, deep-blue globe, amber data points
-          (amber ramp validated as an ordinal scale against the globe's land colours)
+          The atlas band is a night object in both themes: navy field, deep-blue globe, amber accents.
+          Its data points take their colours from assets/home.js (STRENGTH, ACIDITY and STATE)
    TYPE IBM Plex Sans for everything, 600 for headings and 400 for text, self-hosted (assets/fonts, SIL Open Font
         License). One scale on every page: 13 notes and units, 14 labels and tables, 15 dense text, 16 body, 18 intro
         and small headings, 20 and 26 figures, then h2 and h1. Rajdhani belongs to the hidden look of the globe. */

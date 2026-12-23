@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.0.20 (2026-12-23)
+
+Website
+
+- Changed: new colours on the globe. Concentrations now fall into five fixed classes, from pale yellow to dark red, with the limits written in the key. Before, one amber scale ran from the lowest landfill to the highest, so a single ammonia nitrogen median of 0.015 mg/L pushed 334 of 367 landfills into its top half and most dots looked alike.
+- Class limits, in mg/L: ammonia nitrogen 50, 200, 500 and 1,000; COD 500, 2,000, 5,000 and 10,000; BOD5 50, 200, 1,000 and 5,000; chloride 250, 1,000, 2,000 and 4,000. They were chosen so that each class holds a fair number of landfills. They are not regulatory limits.
+- Changed: pH has its own colours, orange below 7, near white from 7 to 7.5 and teal above.
+- Changed: active landfills are amber, inactive ones teal and mixed ones white. They used to share the shades that meant low and high concentrations.
+- No data changed.
+
 ## 0.0.19 (2026-12-22)
 
 Data

@@ -15,12 +15,17 @@ const cap = t => String(t).charAt(0).toUpperCase() + String(t).slice(1);
 const short = n => String(n).replace(/\s*\(.*\)$/, '');
 const inPreview = !!window.claude;   // claude.ai previews block downloads, so only the copy buttons show there
 
-// The globe looks the same in both themes. The amber ramp runs dim to bright and was validated
-// as an ordinal scale against both land colours (lightest-on-land contrast above 2:1).
-const RAMP = ['#d9822a', '#f7b34b', '#ffe7a3'];
-const G = {ocean: '#103459', land: '#2a4561', landData: '#36597d', border: 'rgba(255,255,255,.17)', grat: 'rgba(255,255,255,.07)', rim: 'rgba(150,200,255,.5)', none: '#c9d6e3', edge: '#071526'};
+// The globe looks the same in both themes. Concentrations fall into five fixed classes, pale yellow to dark red,
+// with the limits in the unit of P: on dots this small nobody can read a sliding scale, and one odd value stretches it.
+// pH turns round neutral instead: orange is acidic, near white is 7 to 7.5, teal is alkaline.
+// Neighbouring classes stay apart for the common kinds of colour blindness, and the white ring (G.lit) keeps the dark
+// ones off the land and the sea.
+const STRENGTH = ['#fff3b0', '#fdc04e', '#f57f33', '#dc2f2a', '#8a0f45'];
+const ACIDITY = ['#d9541e', '#f7ad66', '#f4f1e6', '#79cbc3', '#1c8f8c'];
+const CLASSES = {cod: [500, 2000, 5000, 10000], bod5: [50, 200, 1000, 5000], nh3n: [50, 200, 500, 1000], cl: [250, 1000, 2000, 4000], ph: [6.5, 7, 7.5, 8]};
+const G = {ocean: '#103459', land: '#2a4561', landData: '#36597d', border: 'rgba(255,255,255,.17)', grat: 'rgba(255,255,255,.07)', rim: 'rgba(150,200,255,.5)', none: '#c9d6e3', edge: '#071526', lit: 'rgba(255,255,255,.85)'};
 // Active means waste was still going in when the leachate was sampled. Years since opening cannot say that, so the map leads with it.
-const STATE = {active: [RAMP[2], 'Active'], mixed: [RAMP[1], 'Mixed'], inactive: [RAMP[0], 'Inactive']};
+const STATE = {active: ['#f7b34b', 'Active'], mixed: ['#f4efe2', 'Mixed'], inactive: ['#3fc7b4', 'Inactive']};
 const STATUS = {active: 'Active when sampled', mixed: 'Mixed: active and inactive parts or dates', inactive: 'Inactive when sampled'};
 const P = {ph: ['pH', '', true], cod: ['COD', 'mg/L as O₂'], bod5: ['BOD5', 'mg/L as O₂'], nh3n: ['Ammonia nitrogen', 'mg/L as N'], cl: ['Chloride', 'mg/L'], ec: ['Conductivity', 'µS/cm'], alk: ['Total alkalinity', 'mg/L as CaCO₃'], pfos: ['PFOS', 'ng/L'], pfoa: ['PFOA', 'ng/L']};
 const BY = [['state', 'Active or inactive'], ['cod', 'COD'], ['bod5', 'BOD5'], ['nh3n', 'Ammonia nitrogen'], ['cl', 'Chloride'], ['ph', 'pH']];
@@ -120,7 +125,7 @@ let look = 'marble', gl = null, glTex = null, texKey = '', PE = null, PL = null,
 let detTex = null, det = null, detBusy = false, detTimer = 0, maxTex = 4096, maxZ = 8;
 const TS = {}, tiles = new Map();
 const loading = {};
-let spin = !reduce, sel = null, hov = null, by = 'state', dom = null, fly = null, vel = null, drag = false, swing = false, lastInput = 0, dirty = true, onScreen = true, screen = [];
+let spin = !reduce, sel = null, hov = null, by = 'state', fly = null, vel = null, drag = false, swing = false, lastInput = 0, dirty = true, onScreen = true, screen = [];
 const cv = $('#globe'), ctx = cv.getContext('2d'), gcv = $('#globegl'), scv = $('#stars'), sctx = scv.getContext('2d'), kv = $('#sky');
 const clampLat = (v, m = 75) => Math.max(-m, Math.min(m, v));
 const input = () => { lastInput = performance.now(); };
@@ -133,28 +138,14 @@ const lastTxt = s => s.state === 'active' ? 'still coming in when sampled' : s.s
 
 // ---------- colour ----------
 const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
-const RGB = RAMP.map(hex);
-function rampAt(t) {
- t = Math.max(0, Math.min(1, t));
- const x = t * 2, i = Math.min(1, Math.floor(x)), f = x - i, a = RGB[i], b = RGB[i + 1];
- return 'rgb(' + a.map((v, k) => Math.round(v + (b[k] - v) * f)).join(',') + ')';
-}
+const classOf = (p, v) => CLASSES[p].filter(x => v >= x).length;   // a value on a limit goes in the class above it
+const paint = p => p === 'ph' ? ACIDITY : STRENGTH;
 function colourOf(s) {
  if (by === 'state') return STATE[s.state] ? STATE[s.state][0] : null;
  const k = s.key[by];
- if (!k || k.flagged_only || !dom || (dom.log && k.med <= 0)) return null;
- const x = dom.log ? Math.log10(k.med) : k.med;
- return rampAt(dom.hi > dom.lo ? (x - dom.lo) / (dom.hi - dom.lo) : .5);
+ return !k || k.flagged_only || k.med == null ? null : paint(by)[classOf(by, k.med)];
 }
-function setBy(v) {
- by = v;
- if (v !== 'state') {
-  const lin = !!P[v][2], vals = all().map(s => s.key[v] && !s.key[v].flagged_only ? s.key[v].med : null).filter(x => x != null && (lin || x > 0));
-  const t = lin ? vals : vals.map(Math.log10);
-  dom = {lo: Math.min(...t), hi: Math.max(...t), log: !lin, n: vals.length};
- }
- legend(); chipDots(); dirty = true;
-}
+function setBy(v) { by = v; legend(); chipDots(); dirty = true; }
 function legend() {
  const L = $('#glegend'), set = drawn();
  if (by === 'state') {
@@ -163,9 +154,10 @@ function legend() {
    + (used.has('none') ? '<span><i class="sw none"></i>Not stated</span>' : '') + '<span class="note">Status when sampled. Active: still taking waste.</span>';
   return;
  }
- const [lab, unit, lin] = P[by], lo = dom.log ? 10 ** dom.lo : dom.lo, hi = dom.log ? 10 ** dom.hi : dom.hi, missing = set.filter(s => !s.key[by] || s.key[by].flagged_only).length;
- L.innerHTML = `<div class="ramp"><span>${esc(fmt(lo))}</span><i aria-hidden="true"></i><span>${esc(fmt(hi))}</span></div>`
-  + `<span class="note">${esc(lab)}${unit ? ', ' + esc(unit) : ''}${lin ? '' : ', log scale'}: each landfill's median, flagged values left out (${dom.n} landfills).</span>`
+ const [lab, unit] = P[by], c = CLASSES[by].map(fmt), missing = set.filter(s => !colourOf(s)).length;
+ const names = ['Under ' + c[0], ...c.slice(1).map((x, i) => c[i] + ' to ' + x), c[c.length - 1] + ' and up'];
+ L.innerHTML = names.map((t, i) => `<span><i class="sw" style="background:${paint(by)[i]}"></i>${esc(t)}</span>`).join('')
+  + `<span class="note">${esc(lab)}${unit ? ', ' + esc(unit) : ''}: each landfill's median, flagged values left out (${set.length - missing} landfills).</span>`
   + (missing ? `<span><i class="sw none"></i>Not reported, or only flagged values (${missing})</span>` : '');
 }
 
@@ -440,10 +432,10 @@ function dot({x, y, s}) {
  const c = colourOf(s);
  ctx.beginPath(); ctx.arc(x, y, s.reg ? s.r * Math.min(1.7, .82 + zoom * .11) : s.r, 0, 2 * Math.PI);
  if (s.reg) {   // small and flat: there are many of them
-  ctx.fillStyle = c || 'rgba(201,214,227,.5)'; ctx.fill(); ctx.lineWidth = .8; ctx.strokeStyle = LOOKS[look].edge || G.edge; ctx.stroke();
+  ctx.fillStyle = c || 'rgba(201,214,227,.5)'; ctx.fill(); ctx.lineWidth = .8; ctx.strokeStyle = c ? G.lit : LOOKS[look].edge || G.edge; ctx.stroke();
   return;
  }
- if (c) { ctx.save(); ctx.shadowColor = c; ctx.shadowBlur = 12; ctx.fillStyle = c; ctx.fill(); ctx.restore(); ctx.lineWidth = 1.5; ctx.strokeStyle = LOOKS[look].edge || G.edge; ctx.stroke(); }
+ if (c) { ctx.save(); ctx.shadowColor = c; ctx.shadowBlur = 4; ctx.fillStyle = c; ctx.fill(); ctx.restore(); ctx.lineWidth = 1.2; ctx.strokeStyle = G.lit; ctx.stroke(); }
  else { ctx.fillStyle = 'rgba(7,21,38,.6)'; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = G.none; ctx.stroke(); }
 }
 function base(L, img, quick) {   // everything under the dots, redrawn only when the view changes

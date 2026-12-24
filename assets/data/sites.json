@@ -1,13 +1,13 @@
 {
- "version": "0.0.27",
+ "version": "0.0.28",
  "generated": "2026-12-23",
  "counts": {
-  "sources": 245,
-  "sites": 629,
-  "samples": 1489,
-  "measurements": 32868,
-  "parameters": 111,
-  "screening_log": 367
+  "sources": 247,
+  "sites": 632,
+  "samples": 1519,
+  "measurements": 40542,
+  "parameters": 145,
+  "screening_log": 368
  },
  "countries": [
   {
@@ -16,7 +16,7 @@
    "name": "Poland",
    "continent": "Europe",
    "sites": 16,
-   "values": 635,
+   "values": 649,
    "regs": 0,
    "results": 0
   },
@@ -36,7 +36,7 @@
    "name": "Malaysia",
    "continent": "Asia",
    "sites": 15,
-   "values": 793,
+   "values": 809,
    "regs": 0,
    "results": 0
   },
@@ -136,7 +136,7 @@
    "name": "Oman",
    "continent": "Asia",
    "sites": 2,
-   "values": 263,
+   "values": 267,
    "regs": 0,
    "results": 0
   },
@@ -146,7 +146,7 @@
    "name": "China",
    "continent": "Asia",
    "sites": 73,
-   "values": 1604,
+   "values": 1616,
    "regs": 0,
    "results": 0
   },
@@ -156,7 +156,7 @@
    "name": "India",
    "continent": "Asia",
    "sites": 19,
-   "values": 648,
+   "values": 651,
    "regs": 0,
    "results": 0
   },
@@ -226,7 +226,7 @@
    "name": "Sweden",
    "continent": "Europe",
    "sites": 4,
-   "values": 22,
+   "values": 52,
    "regs": 0,
    "results": 0
   },
@@ -255,8 +255,8 @@
    "iso_n3": "124",
    "name": "Canada",
    "continent": "North America",
-   "sites": 49,
-   "values": 10715,
+   "sites": 50,
+   "values": 17854,
    "regs": 25,
    "results": 69893
   },
@@ -265,8 +265,8 @@
    "iso_n3": "840",
    "name": "United States",
    "continent": "North America",
-   "sites": 161,
-   "values": 7151,
+   "sites": 163,
+   "values": 7169,
    "regs": 0,
    "results": 0
   },
@@ -526,7 +526,7 @@
    "name": "New Zealand",
    "continent": "Oceania",
    "sites": 2,
-   "values": 356,
+   "values": 380,
    "regs": 0,
    "results": 0
   },
@@ -536,7 +536,7 @@
    "name": "Australia",
    "continent": "Oceania",
    "sites": 36,
-   "values": 1321,
+   "values": 1327,
    "regs": 0,
    "results": 0
   },
@@ -556,7 +556,7 @@
    "name": "Ireland",
    "continent": "Europe",
    "sites": 46,
-   "values": 1060,
+   "values": 1468,
    "regs": 0,
    "results": 0
   },
@@ -2376,23 +2376,37 @@
    "doi": "10.1016/j.chemosphere.2023.138924",
    "url": "https://doi.org/10.1016/j.chemosphere.2023.138924",
    "year": 2023
+  },
+  "S0247": {
+   "short": "Andrews et al. 2012",
+   "citation": "Andrews, Masoner & Cozzarelli 2012, Ground Water Monitoring & Remediation 32(1):120-130",
+   "doi": "10.1111/j.1745-6592.2011.01373.x",
+   "url": "https://doi.org/10.1111/j.1745-6592.2011.01373.x",
+   "year": 2012
+  },
+  "S0248": {
+   "short": "GHD 2024 (Kincardine WMC)",
+   "citation": "GHD 2024, 2023 Annual Monitoring Report, Kincardine Waste Management Centre, for the Municipality of Kincardine",
+   "doi": "",
+   "url": "https://kincardine.ca/media/ausgfmlq/004074-rpt-122-kwmc-2023-annual-monitoring-report.pdf",
+   "year": 2024
   }
  },
  "typical": {
   "zn": {
    "unit": "ug/L",
    "all": [
-    230,
-    12,
-    956.5,
+    232,
+    13,
+    949.7,
     235.0,
     false
    ],
    "active": [
-    103,
+    104,
     7,
-    1461.0,
-    430.0,
+    1448.0,
+    425.1,
     false
    ],
    "inactive": [
@@ -2406,17 +2420,17 @@
   "cu": {
    "unit": "ug/L",
    "all": [
-    207,
-    11,
-    431.1,
-    34.0,
+    208,
+    12,
+    429.1,
+    33.45,
     false
    ],
    "active": [
-    99,
-    3,
-    462.4,
-    55.0,
+    100,
+    4,
+    457.8,
+    54.5,
     false
    ],
    "inactive": [
@@ -2454,17 +2468,17 @@
   "hg": {
    "unit": "ug/L",
    "all": [
-    74,
-    18,
-    0.2392,
-    0.04025,
+    72,
+    15,
+    0.2444,
+    0.036,
     false
    ],
    "active": [
-    26,
-    4,
-    0.4997,
-    0.06525,
+    24,
+    1,
+    0.5368,
+    0.07125,
     false
    ],
    "inactive": [
@@ -2478,17 +2492,17 @@
   "cd": {
    "unit": "ug/L",
    "all": [
-    174,
+    175,
     50,
-    46.53,
+    46.27,
     1.0,
     true
    ],
    "active": [
-    77,
+    78,
     19,
-    68.16,
-    3.5,
+    67.29,
+    3.25,
     false
    ],
    "inactive": [
@@ -2502,17 +2516,17 @@
   "as": {
    "unit": "ug/L",
    "all": [
-    107,
+    109,
     8,
-    76.73,
+    77.8,
     11.3,
     false
    ],
    "active": [
-    44,
+    45,
     3,
-    141.5,
-    23.75,
+    138.6,
+    20.0,
     false
    ],
    "inactive": [
@@ -2526,17 +2540,17 @@
   "tkn": {
    "unit": "mg/L",
    "all": [
-    60,
+    61,
     0,
-    1152.0,
-    582.7,
+    1136.0,
+    597.9,
     false
    ],
    "active": [
-    34,
+    35,
     0,
-    1466.0,
-    1004.0,
+    1429.0,
+    978.0,
     false
    ],
    "inactive": [
@@ -2550,17 +2564,17 @@
   "nh3n": {
    "unit": "mg/L",
    "all": [
-    374,
+    375,
     3,
-    876.4,
-    501.1,
+    874.4,
+    486.3,
     false
    ],
    "active": [
-    170,
+    171,
     0,
-    1093.0,
-    794.4,
+    1087.0,
+    768.7,
     false
    ],
    "inactive": [
@@ -2574,17 +2588,17 @@
   "bod5": {
    "unit": "mg/L",
    "all": [
-    320,
+    321,
     21,
-    1627.0,
-    159.0,
+    1622.0,
+    158.0,
     false
    ],
    "active": [
-    160,
+    161,
     4,
-    2594.0,
-    474.2,
+    2579.0,
+    471.0,
     false
    ],
    "inactive": [
@@ -2598,17 +2612,17 @@
   "cod": {
    "unit": "mg/L",
    "all": [
-    384,
+    385,
     1,
-    5815.0,
-    2056.0,
+    5802.0,
+    2044.0,
     false
    ],
    "active": [
-    189,
+    190,
     0,
-    8895.0,
-    3805.0,
+    8851.0,
+    3799.0,
     false
    ],
    "inactive": [
@@ -2739,6 +2753,150 @@
     false
    ]
   },
+  "toluene": {
+   "unit": "ug/L",
+   "all": [
+    23,
+    4,
+    82.54,
+    17.0,
+    false
+   ],
+   "active": [
+    14,
+    1,
+    155.2,
+    58.92,
+    false
+   ],
+   "inactive": [
+    10,
+    4,
+    5.736,
+    1.27,
+    false
+   ]
+  },
+  "ethylbenzene": {
+   "unit": "ug/L",
+   "all": [
+    20,
+    5,
+    37.52,
+    6.58,
+    false
+   ],
+   "active": [
+    10,
+    1,
+    58.77,
+    30.3,
+    false
+   ],
+   "inactive": [
+    11,
+    6,
+    21.6,
+    5.0,
+    true
+   ]
+  },
+  "xylmp": {
+   "unit": "ug/L",
+   "all": [
+    13,
+    3,
+    17.12,
+    8.35,
+    false
+   ],
+   "active": [
+    4,
+    0,
+    88.88,
+    76.5,
+    false
+   ],
+   "inactive": [
+    10,
+    3,
+    9.623,
+    5.078,
+    false
+   ]
+  },
+  "benzene": {
+   "unit": "ug/L",
+   "all": [
+    18,
+    3,
+    9.011,
+    3.0,
+    false
+   ],
+   "active": [
+    8,
+    1,
+    5.691,
+    4.08,
+    false
+   ],
+   "inactive": [
+    11,
+    3,
+    12.21,
+    2.5,
+    true
+   ]
+  },
+  "dcb14": {
+   "unit": "ug/L",
+   "all": [
+    15,
+    1,
+    3.052,
+    2.025,
+    false
+   ],
+   "active": [
+    8,
+    1,
+    5.782,
+    2.895,
+    false
+   ],
+   "inactive": [
+    8,
+    0,
+    2.363,
+    1.643,
+    false
+   ]
+  },
+  "dioxane14": {
+   "unit": "ug/L",
+   "all": [
+    13,
+    0,
+    158.3,
+    157.0,
+    false
+   ],
+   "active": [
+    11,
+    0,
+    156.5,
+    157.0,
+    false
+   ],
+   "inactive": [
+    2,
+    0,
+    168.0,
+    168.0,
+    false
+   ]
+  },
   "s2": {
    "unit": "ug/L",
    "all": [
@@ -2759,17 +2917,17 @@
   "ph": {
    "unit": "pH units",
    "all": [
-    506,
+    507,
     0,
     7.662,
     7.7,
     false
    ],
    "active": [
-    250,
+    251,
     0,
-    7.71,
-    7.775,
+    7.709,
+    7.77,
     false
    ],
    "inactive": [
@@ -6439,7 +6597,7 @@
    "lon": 58.5,
    "coord": "locality",
    "samples": 3,
-   "values": 167,
+   "values": 169,
    "flagged": 8,
    "tier_c": false,
    "first": "2019-01",
@@ -6646,6 +6804,15 @@
      "med": 220.0,
      "lo": 10.0,
      "hi": 930.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 1,
+     "med": 371.0,
+     "lo": 371.0,
+     "hi": 371.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
@@ -7966,7 +8133,7 @@
    "lon": 77.328,
    "coord": "locality",
    "samples": 5,
-   "values": 110,
+   "values": 111,
    "flagged": 0,
    "tier_c": false,
    "first": "2012-05",
@@ -12769,7 +12936,7 @@
    "lon": 77.16,
    "coord": "locality",
    "samples": 2,
-   "values": 34,
+   "values": 35,
    "flagged": 1,
    "tier_c": false,
    "first": "2012-05",
@@ -12952,7 +13119,7 @@
    "lon": 77.28,
    "coord": "locality",
    "samples": 4,
-   "values": 66,
+   "values": 67,
    "flagged": 5,
    "tier_c": false,
    "first": "2012-05",
@@ -22100,7 +22267,7 @@
    "lon": 174.12,
    "coord": "locality",
    "samples": 22,
-   "values": 332,
+   "values": 356,
    "flagged": 3,
    "tier_c": false,
    "first": "2013-08-09",
@@ -22332,6 +22499,33 @@
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
+    },
+    "benzene": {
+     "n": 1,
+     "med": 5.0,
+     "lo": 5.0,
+     "hi": 5.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 6.0,
+     "lo": 6.0,
+     "hi": 6.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 1,
+     "med": 10.0,
+     "lo": 10.0,
+     "hi": 10.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
     }
    }
   },
@@ -22463,7 +22657,7 @@
    "lon": 144.13,
    "coord": "locality",
    "samples": 1,
-   "values": 27,
+   "values": 33,
    "flagged": 0,
    "tier_c": false,
    "first": "2026-02-02",
@@ -22683,15 +22877,15 @@
    "lat": 43.33,
    "lon": -79.86,
    "coord": "locality",
-   "samples": 149,
-   "values": 4052,
+   "samples": 157,
+   "values": 7212,
    "flagged": 16,
    "tier_c": false,
-   "first": "1985-05",
+   "first": "1984-04",
    "last": "2022-12",
    "state": "mixed",
    "first_waste": {
-    "min": 14,
+    "min": 13,
     "max": 51,
     "gt": false
    },
@@ -22900,6 +23094,42 @@
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
+    },
+    "benzene": {
+     "n": 103,
+     "med": 3.0,
+     "lo": 0.1,
+     "hi": 58.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 98,
+     "med": 22.9,
+     "lo": 0.4,
+     "hi": 7513.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 97,
+     "med": 12.0,
+     "lo": 0.1,
+     "hi": 129.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 119,
+     "med": 28.5,
+     "lo": 0.2,
+     "hi": 377.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
     }
    }
   },
@@ -22917,8 +23147,8 @@
    "lat": 44.27,
    "lon": -77.09,
    "coord": "locality",
-   "samples": 59,
-   "values": 1363,
+   "samples": 63,
+   "values": 2450,
    "flagged": 0,
    "tier_c": false,
    "first": "1997-05-01",
@@ -23135,6 +23365,42 @@
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
+    },
+    "benzene": {
+     "n": 43,
+     "med": 7.0,
+     "lo": 0.65,
+     "hi": 14.7,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 43,
+     "med": 51.6,
+     "lo": 2.0,
+     "hi": 2200.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 42,
+     "med": 37.0,
+     "lo": 2.2,
+     "hi": 122.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 55,
+     "med": 60.0,
+     "lo": 0.86,
+     "hi": 170.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
     }
    }
   },
@@ -23153,7 +23419,7 @@
    "lon": -81.2,
    "coord": "locality",
    "samples": 18,
-   "values": 448,
+   "values": 933,
    "flagged": 4,
    "tier_c": false,
    "first": "2008-05",
@@ -23338,6 +23604,42 @@
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
+    },
+    "benzene": {
+     "n": 17,
+     "med": 5.89,
+     "lo": 1.3,
+     "hi": 8.2,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 13,
+     "med": 1.98,
+     "lo": 0.72,
+     "hi": 17.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 16,
+     "med": 10.65,
+     "lo": 0.76,
+     "hi": 16.9,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 16,
+     "med": 9.35,
+     "lo": 0.46,
+     "hi": 39.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
     }
    }
   },
@@ -23356,7 +23658,7 @@
    "lon": -81.63,
    "coord": "locality",
    "samples": 31,
-   "values": 786,
+   "values": 1351,
    "flagged": 9,
    "tier_c": false,
    "first": "2019-05-22",
@@ -23573,6 +23875,42 @@
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
+    },
+    "benzene": {
+     "n": 16,
+     "med": 1.45,
+     "lo": 0.6,
+     "hi": 2.9,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 2,
+     "med": 2.8,
+     "lo": 2.0,
+     "hi": 3.6,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 2.3,
+     "lo": 2.3,
+     "hi": 2.3,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 5,
+     "med": 2.0,
+     "lo": 0.6,
+     "hi": 6.6,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
     }
    }
   },
@@ -23590,9 +23928,9 @@
    "lat": 42.87,
    "lon": -81.33,
    "coord": "locality",
-   "samples": 12,
-   "values": 216,
-   "flagged": 0,
+   "samples": 16,
+   "values": 362,
+   "flagged": 2,
    "tier_c": false,
    "first": "2017-01-05",
    "last": "2017-12-06",
@@ -23604,89 +23942,98 @@
    ],
    "key": {
     "ph": {
-     "n": 12,
-     "med": 7.59,
+     "n": 16,
+     "med": 7.67,
      "lo": 7.43,
-     "hi": 7.99,
+     "hi": 8.37,
      "u": "pH units",
      "left_out": 0,
      "flagged_only": false
     },
     "cod": {
-     "n": 12,
+     "n": 16,
      "med": 1470.0,
      "lo": 572.0,
-     "hi": 2050.0,
+     "hi": 10600.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "bod5": {
-     "n": 12,
-     "med": 205.0,
-     "lo": 81.0,
+     "n": 15,
+     "med": 191.0,
+     "lo": 72.0,
      "hi": 493.0,
      "u": "mg/L",
-     "left_out": 0,
+     "left_out": 1,
      "flagged_only": false
     },
     "nh3n": {
-     "n": 12,
-     "med": 523.5,
+     "n": 15,
+     "med": 524.0,
      "lo": 311.0,
-     "hi": 682.0,
+     "hi": 1110.0,
      "u": "mg/L",
-     "left_out": 0,
+     "left_out": 1,
      "flagged_only": false
     },
     "cl": {
-     "n": 12,
-     "med": 1225.0,
+     "n": 16,
+     "med": 1240.0,
      "lo": 597.0,
-     "hi": 1490.0,
+     "hi": 2790.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ec": {
-     "n": 12,
-     "med": 9315.0,
+     "n": 16,
+     "med": 9540.0,
      "lo": 7030.0,
-     "hi": 11920.0,
+     "hi": 27100.0,
      "u": "uS/cm",
      "left_out": 0,
      "flagged_only": false
     },
     "alk": {
-     "n": 12,
-     "med": 3595.0,
+     "n": 16,
+     "med": 3700.0,
      "lo": 2230.0,
-     "hi": 4760.0,
+     "hi": 11800.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "so4": {
-     "n": 11,
-     "med": 35.0,
+     "n": 14,
+     "med": 36.5,
      "lo": 13.0,
-     "hi": 218.0,
+     "hi": 263.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "na": {
-     "n": 12,
-     "med": 1125.0,
+     "n": 16,
+     "med": 1165.0,
      "lo": 599.0,
-     "hi": 1290.0,
+     "hi": 2620.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 4,
+     "med": 424.5,
+     "lo": 386.0,
+     "hi": 1090.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ca": {
-     "n": 12,
-     "med": 83.0,
+     "n": 16,
+     "med": 76.15,
      "lo": 63.3,
      "hi": 114.0,
      "u": "mg/L",
@@ -23694,19 +24041,28 @@
      "flagged_only": false
     },
     "mg": {
-     "n": 12,
-     "med": 109.0,
+     "n": 16,
+     "med": 109.5,
      "lo": 76.4,
-     "hi": 123.0,
+     "hi": 174.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "fe": {
-     "n": 12,
-     "med": 1.44,
+     "n": 16,
+     "med": 1.815,
      "lo": 0.82,
-     "hi": 8.6,
+     "hi": 10.9,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 4,
+     "med": 0.13,
+     "lo": 0.11,
+     "hi": 0.16,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -23717,6 +24073,69 @@
      "lo": 39.0,
      "hi": 90.0,
      "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 4,
+     "med": 4940.0,
+     "lo": 4110.0,
+     "hi": 12100.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 4,
+     "med": 7350.0,
+     "lo": 4890.0,
+     "hi": 13000.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 4,
+     "med": 205.0,
+     "lo": 150.0,
+     "hi": 550.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "as": {
+     "n": 3,
+     "med": 290.0,
+     "lo": 230.0,
+     "hi": 450.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "benzene": {
+     "n": 1,
+     "med": 12.0,
+     "lo": 12.0,
+     "hi": 12.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 2,
+     "med": 16.6,
+     "lo": 2.2,
+     "hi": 31.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 3,
+     "med": 10.0,
+     "lo": 2.7,
+     "hi": 13.0,
+     "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     }
@@ -23820,7 +24239,7 @@
    "lon": -97.2,
    "coord": "locality",
    "samples": 5,
-   "values": 152,
+   "values": 177,
    "flagged": 4,
    "tier_c": false,
    "first": "2020",
@@ -24060,7 +24479,7 @@
    "lon": -81.87,
    "coord": "locality",
    "samples": 3,
-   "values": 90,
+   "values": 120,
    "flagged": 0,
    "tier_c": false,
    "first": "2008",
@@ -28083,7 +28502,7 @@
    "lon": -6.87,
    "coord": "locality",
    "samples": 4,
-   "values": 132,
+   "values": 228,
    "flagged": 0,
    "tier_c": false,
    "first": "2020-11-30",
@@ -28095,6 +28514,42 @@
     "S0162"
    ],
    "key": {
+    "benzene": {
+     "n": 4,
+     "med": 5.65,
+     "lo": 3.7,
+     "hi": 8.01,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 3,
+     "med": 38.5,
+     "lo": 23.9,
+     "hi": 61.4,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 4,
+     "med": 21.0,
+     "lo": 6.78,
+     "hi": 35.1,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 4,
+     "med": 46.9,
+     "lo": 8.02,
+     "hi": 70.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 4,
      "med": 65.5,
@@ -28148,7 +28603,7 @@
    "lon": -6.22,
    "coord": "locality",
    "samples": 2,
-   "values": 66,
+   "values": 114,
    "flagged": 0,
    "tier_c": false,
    "first": "2020-12-01",
@@ -28163,6 +28618,33 @@
     "S0162"
    ],
    "key": {
+    "benzene": {
+     "n": 2,
+     "med": 0.76,
+     "lo": 0.75,
+     "hi": 0.77,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 2.0,
+     "lo": 2.0,
+     "hi": 2.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 2,
+     "med": 5.155,
+     "lo": 0.34,
+     "hi": 9.97,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 2,
      "med": 107.5,
@@ -28216,7 +28698,7 @@
    "lon": -6.57,
    "coord": "locality",
    "samples": 3,
-   "values": 99,
+   "values": 171,
    "flagged": 0,
    "tier_c": false,
    "first": "2020-12-03",
@@ -28232,6 +28714,42 @@
     "S0162"
    ],
    "key": {
+    "benzene": {
+     "n": 3,
+     "med": 2.82,
+     "lo": 2.67,
+     "hi": 10.1,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 3,
+     "med": 17.5,
+     "lo": 7.5,
+     "hi": 88.4,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 3,
+     "med": 11.4,
+     "lo": 5.62,
+     "hi": 50.6,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 3,
+     "med": 15.3,
+     "lo": 6.26,
+     "hi": 80.6,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 3,
      "med": 67.0,
@@ -28285,7 +28803,7 @@
    "lon": -6.13,
    "coord": "locality",
    "samples": 4,
-   "values": 132,
+   "values": 228,
    "flagged": 0,
    "tier_c": false,
    "first": "2020-12-04",
@@ -28301,6 +28819,42 @@
     "S0162"
    ],
    "key": {
+    "benzene": {
+     "n": 4,
+     "med": 4.42,
+     "lo": 3.96,
+     "hi": 6.48,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 4,
+     "med": 34.35,
+     "lo": 24.1,
+     "hi": 37.7,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 4,
+     "med": 17.3,
+     "lo": 10.1,
+     "hi": 63.3,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 4,
+     "med": 45.2,
+     "lo": 25.4,
+     "hi": 333.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 4,
      "med": 120.0,
@@ -28354,7 +28908,7 @@
    "lon": -6.64,
    "coord": "locality",
    "samples": 1,
-   "values": 33,
+   "values": 57,
    "flagged": 0,
    "tier_c": false,
    "first": "2020-12-07",
@@ -28369,6 +28923,24 @@
     "S0162"
    ],
    "key": {
+    "benzene": {
+     "n": 1,
+     "med": 1.26,
+     "lo": 1.26,
+     "hi": 1.26,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 1,
+     "med": 0.37,
+     "lo": 0.37,
+     "hi": 0.37,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 1,
      "med": 30.0,
@@ -28422,7 +28994,7 @@
    "lon": -6.56,
    "coord": "locality",
    "samples": 3,
-   "values": 99,
+   "values": 171,
    "flagged": 0,
    "tier_c": false,
    "first": "2020-12-08",
@@ -28437,6 +29009,42 @@
     "S0162"
    ],
    "key": {
+    "benzene": {
+     "n": 3,
+     "med": 3.44,
+     "lo": 1.67,
+     "hi": 5.07,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 3,
+     "med": 6.3,
+     "lo": 1.33,
+     "hi": 19.8,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 3,
+     "med": 8.06,
+     "lo": 0.18,
+     "hi": 20.1,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 3,
+     "med": 12.3,
+     "lo": 1.19,
+     "hi": 38.2,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 3,
      "med": 120.0,
@@ -31827,7 +32435,7 @@
    "lon": -78.85,
    "coord": "locality",
    "samples": 1,
-   "values": 24,
+   "values": 25,
    "flagged": 0,
    "tier_c": false,
    "first": "2019-09-18",
@@ -31896,7 +32504,7 @@
    "lon": -81.593,
    "coord": "locality",
    "samples": 1,
-   "values": 24,
+   "values": 25,
    "flagged": 0,
    "tier_c": false,
    "first": "2019-09-16",
@@ -31965,7 +32573,7 @@
    "lon": -80.683,
    "coord": "locality",
    "samples": 1,
-   "values": 24,
+   "values": 25,
    "flagged": 0,
    "tier_c": false,
    "first": "2019-09-16",
@@ -32034,7 +32642,7 @@
    "lon": -80.257,
    "coord": "locality",
    "samples": 1,
-   "values": 24,
+   "values": 25,
    "flagged": 0,
    "tier_c": false,
    "first": "2019-09-16",
@@ -32103,7 +32711,7 @@
    "lon": -79.961,
    "coord": "locality",
    "samples": 1,
-   "values": 24,
+   "values": 25,
    "flagged": 0,
    "tier_c": false,
    "first": "2019-09-17",
@@ -32172,7 +32780,7 @@
    "lon": -79.752,
    "coord": "locality",
    "samples": 1,
-   "values": 24,
+   "values": 25,
    "flagged": 0,
    "tier_c": false,
    "first": "2019-09-17",
@@ -32241,7 +32849,7 @@
    "lon": -77.072,
    "coord": "locality",
    "samples": 1,
-   "values": 24,
+   "values": 25,
    "flagged": 0,
    "tier_c": false,
    "first": "2019-09-19",
@@ -32310,7 +32918,7 @@
    "lon": -78.832,
    "coord": "locality",
    "samples": 1,
-   "values": 24,
+   "values": 25,
    "flagged": 0,
    "tier_c": false,
    "first": "2019-09-17",
@@ -32379,7 +32987,7 @@
    "lon": -78.457,
    "coord": "locality",
    "samples": 1,
-   "values": 25,
+   "values": 26,
    "flagged": 0,
    "tier_c": false,
    "first": "2019-09-18",
@@ -41229,7 +41837,7 @@
    "lon": -79.5,
    "coord": "area",
    "samples": 2,
-   "values": 88,
+   "values": 142,
    "flagged": 0,
    "tier_c": true,
    "first": "2018-05",
@@ -41463,7 +42071,7 @@
    "lon": -79.5,
    "coord": "area",
    "samples": 2,
-   "values": 90,
+   "values": 144,
    "flagged": 0,
    "tier_c": true,
    "first": "2018-05",
@@ -41688,7 +42296,7 @@
    "lon": -79.5,
    "coord": "area",
    "samples": 2,
-   "values": 90,
+   "values": 144,
    "flagged": 0,
    "tier_c": true,
    "first": "2018-05",
@@ -41869,6 +42477,15 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "benzene": {
+     "n": 1,
+     "med": 0.16,
+     "lo": 0.16,
+     "hi": 0.16,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 2,
      "med": 0.08641,
@@ -41922,7 +42539,7 @@
    "lon": -79.5,
    "coord": "area",
    "samples": 3,
-   "values": 135,
+   "values": 216,
    "flagged": 0,
    "tier_c": true,
    "first": "2018-05",
@@ -42103,6 +42720,42 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "benzene": {
+     "n": 2,
+     "med": 0.16,
+     "lo": 0.1,
+     "hi": 0.22,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 3,
+     "med": 0.07,
+     "lo": 0.06,
+     "hi": 0.09,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 0.05,
+     "lo": 0.05,
+     "hi": 0.05,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 2,
+     "med": 0.145,
+     "lo": 0.14,
+     "hi": 0.15,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 3,
      "med": 2.462,
@@ -42156,8 +42809,8 @@
    "lon": -79.5,
    "coord": "area",
    "samples": 4,
-   "values": 180,
-   "flagged": 0,
+   "values": 288,
+   "flagged": 1,
    "tier_c": true,
    "first": "2018-05",
    "last": "2018-12",
@@ -42337,6 +42990,42 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "benzene": {
+     "n": 3,
+     "med": 2.832,
+     "lo": 0.24,
+     "hi": 6.51,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 2,
+     "med": 0.399,
+     "lo": 0.15,
+     "hi": 0.6479,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 2,
+     "med": 0.275,
+     "lo": 0.07,
+     "hi": 0.48,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 3,
+     "med": 1.212,
+     "lo": 0.19,
+     "hi": 3.264,
+     "u": "ug/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 4,
      "med": 53.55,
@@ -42390,7 +43079,7 @@
    "lon": -79.5,
    "coord": "area",
    "samples": 2,
-   "values": 90,
+   "values": 144,
    "flagged": 0,
    "tier_c": true,
    "first": "2018-05",
@@ -42571,6 +43260,42 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "benzene": {
+     "n": 2,
+     "med": 7.953,
+     "lo": 7.035,
+     "hi": 8.871,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 2,
+     "med": 0.22,
+     "lo": 0.14,
+     "hi": 0.3,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 2,
+     "med": 0.075,
+     "lo": 0.06,
+     "hi": 0.09,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 2,
+     "med": 10.2,
+     "lo": 4.754,
+     "hi": 15.64,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 2,
      "med": 1124.0,
@@ -42624,7 +43349,7 @@
    "lon": -79.5,
    "coord": "area",
    "samples": 2,
-   "values": 90,
+   "values": 144,
    "flagged": 0,
    "tier_c": true,
    "first": "2018-05",
@@ -42805,6 +43530,42 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "benzene": {
+     "n": 2,
+     "med": 14.19,
+     "lo": 8.683,
+     "hi": 19.69,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 2,
+     "med": 0.17,
+     "lo": 0.12,
+     "hi": 0.22,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 2,
+     "med": 0.08,
+     "lo": 0.06,
+     "hi": 0.1,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 2,
+     "med": 12.81,
+     "lo": 5.878,
+     "hi": 19.75,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 2,
      "med": 269.2,
@@ -42858,7 +43619,7 @@
    "lon": -79.5,
    "coord": "area",
    "samples": 2,
-   "values": 90,
+   "values": 144,
    "flagged": 0,
    "tier_c": true,
    "first": "2018-05",
@@ -43039,6 +43800,42 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "benzene": {
+     "n": 2,
+     "med": 14.58,
+     "lo": 12.05,
+     "hi": 17.1,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 2,
+     "med": 0.205,
+     "lo": 0.2,
+     "hi": 0.21,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 2,
+     "med": 0.095,
+     "lo": 0.08,
+     "hi": 0.11,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 2,
+     "med": 19.33,
+     "lo": 11.46,
+     "hi": 27.2,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 2,
      "med": 2270.0,
@@ -43092,7 +43889,7 @@
    "lon": -79.5,
    "coord": "area",
    "samples": 2,
-   "values": 90,
+   "values": 144,
    "flagged": 1,
    "tier_c": true,
    "first": "2018-05",
@@ -43273,6 +44070,42 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "benzene": {
+     "n": 2,
+     "med": 13.12,
+     "lo": 10.38,
+     "hi": 15.87,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 2,
+     "med": 2.663,
+     "lo": 1.18,
+     "hi": 4.147,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 2,
+     "med": 2.854,
+     "lo": 0.47,
+     "hi": 5.238,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 2,
+     "med": 11.45,
+     "lo": 1.026,
+     "hi": 21.88,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 2,
      "med": 16.17,
@@ -43326,7 +44159,7 @@
    "lon": -79.5,
    "coord": "area",
    "samples": 2,
-   "values": 90,
+   "values": 144,
    "flagged": 0,
    "tier_c": true,
    "first": "2018-05",
@@ -43507,6 +44340,42 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "benzene": {
+     "n": 2,
+     "med": 0.2,
+     "lo": 0.14,
+     "hi": 0.26,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 1,
+     "med": 0.07,
+     "lo": 0.07,
+     "hi": 0.07,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 0.0231,
+     "lo": 0.0231,
+     "hi": 0.0231,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 2,
+     "med": 0.36,
+     "lo": 0.32,
+     "hi": 0.4,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 2,
      "med": 6.362,
@@ -43560,7 +44429,7 @@
    "lon": -79.5,
    "coord": "area",
    "samples": 2,
-   "values": 90,
+   "values": 134,
    "flagged": 0,
    "tier_c": true,
    "first": "2018-05",
@@ -43741,6 +44610,42 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "benzene": {
+     "n": 2,
+     "med": 1.505,
+     "lo": 0.71,
+     "hi": 2.3,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 1,
+     "med": 2.2,
+     "lo": 2.2,
+     "hi": 2.2,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 0.24,
+     "lo": 0.24,
+     "hi": 0.24,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 1,
+     "med": 1.6,
+     "lo": 1.6,
+     "hi": 1.6,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 2,
      "med": 145.2,
@@ -43794,7 +44699,7 @@
    "lon": -79.5,
    "coord": "area",
    "samples": 5,
-   "values": 225,
+   "values": 360,
    "flagged": 0,
    "tier_c": true,
    "first": "2018-05",
@@ -43975,6 +44880,24 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "benzene": {
+     "n": 3,
+     "med": 0.305,
+     "lo": 0.084,
+     "hi": 0.49,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 2,
+     "med": 0.08,
+     "lo": 0.06,
+     "hi": 0.1,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 5,
      "med": 18.26,
@@ -44028,7 +44951,7 @@
    "lon": -79.5,
    "coord": "area",
    "samples": 3,
-   "values": 135,
+   "values": 216,
    "flagged": 1,
    "tier_c": true,
    "first": "2018-05",
@@ -44209,6 +45132,42 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "benzene": {
+     "n": 3,
+     "med": 7.862,
+     "lo": 5.697,
+     "hi": 13.23,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 3,
+     "med": 0.348,
+     "lo": 0.292,
+     "hi": 3.684,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 2,
+     "med": 5.608,
+     "lo": 0.066,
+     "hi": 11.15,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 3,
+     "med": 6.925,
+     "lo": 3.038,
+     "hi": 38.42,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 3,
      "med": 38.59,
@@ -44262,7 +45221,7 @@
    "lon": -79.5,
    "coord": "area",
    "samples": 2,
-   "values": 90,
+   "values": 144,
    "flagged": 0,
    "tier_c": false,
    "first": "2018-05",
@@ -44443,6 +45402,33 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "benzene": {
+     "n": 2,
+     "med": 0.265,
+     "lo": 0.19,
+     "hi": 0.34,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 2,
+     "med": 0.065,
+     "lo": 0.06,
+     "hi": 0.07,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 1,
+     "med": 0.05,
+     "lo": 0.05,
+     "hi": 0.05,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 2,
      "med": 62.43,
@@ -44496,7 +45482,7 @@
    "lon": -79.5,
    "coord": "area",
    "samples": 2,
-   "values": 90,
+   "values": 144,
    "flagged": 0,
    "tier_c": true,
    "first": "2018-05",
@@ -44677,6 +45663,33 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "benzene": {
+     "n": 2,
+     "med": 7.215,
+     "lo": 2.24,
+     "hi": 12.19,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 2,
+     "med": 0.625,
+     "lo": 0.47,
+     "hi": 0.78,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 2,
+     "med": 1.015,
+     "lo": 0.63,
+     "hi": 1.4,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 2,
      "med": 235.4,
@@ -44730,7 +45743,7 @@
    "lon": -79.5,
    "coord": "area",
    "samples": 2,
-   "values": 90,
+   "values": 144,
    "flagged": 0,
    "tier_c": true,
    "first": "2018-05",
@@ -44902,6 +45915,42 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "benzene": {
+     "n": 2,
+     "med": 17.04,
+     "lo": 11.44,
+     "hi": 22.64,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 2,
+     "med": 0.5558,
+     "lo": 0.251,
+     "hi": 0.8607,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 2,
+     "med": 19.74,
+     "lo": 18.0,
+     "hi": 21.48,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 2,
+     "med": 8.138,
+     "lo": 4.986,
+     "hi": 11.29,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 2,
      "med": 40.05,
@@ -44955,7 +46004,7 @@
    "lon": -79.5,
    "coord": "area",
    "samples": 3,
-   "values": 135,
+   "values": 216,
    "flagged": 0,
    "tier_c": true,
    "first": "2018-05",
@@ -45136,6 +46185,42 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "benzene": {
+     "n": 3,
+     "med": 2.181,
+     "lo": 1.085,
+     "hi": 44.95,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 2,
+     "med": 1.147,
+     "lo": 0.06,
+     "hi": 2.233,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 137.1,
+     "lo": 137.1,
+     "hi": 137.1,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 2,
+     "med": 188.3,
+     "lo": 0.07,
+     "hi": 376.5,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 3,
      "med": 88.25,
@@ -45189,7 +46274,7 @@
    "lon": -79.5,
    "coord": "area",
    "samples": 2,
-   "values": 90,
+   "values": 144,
    "flagged": 1,
    "tier_c": true,
    "first": "2018-05",
@@ -45370,6 +46455,42 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "benzene": {
+     "n": 2,
+     "med": 1.555,
+     "lo": 0.8667,
+     "hi": 2.244,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 2,
+     "med": 0.2887,
+     "lo": 0.08,
+     "hi": 0.4974,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 16.71,
+     "lo": 16.71,
+     "hi": 16.71,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 2,
+     "med": 11.83,
+     "lo": 1.188,
+     "hi": 22.48,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 2,
      "med": 66.44,
@@ -45423,7 +46544,7 @@
    "lon": -79.5,
    "coord": "area",
    "samples": 2,
-   "values": 90,
+   "values": 144,
    "flagged": 0,
    "tier_c": true,
    "first": "2018-05",
@@ -45604,6 +46725,42 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "benzene": {
+     "n": 2,
+     "med": 12.6,
+     "lo": 11.72,
+     "hi": 13.48,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 2,
+     "med": 0.5413,
+     "lo": 0.37,
+     "hi": 0.7125,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 2,
+     "med": 13.45,
+     "lo": 8.6,
+     "hi": 18.29,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 2,
+     "med": 30.34,
+     "lo": 29.99,
+     "hi": 30.69,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "pfos": {
      "n": 2,
      "med": 23.27,
@@ -45657,7 +46814,7 @@
    "lon": -79.5,
    "coord": "area",
    "samples": 2,
-   "values": 90,
+   "values": 144,
    "flagged": 0,
    "tier_c": true,
    "first": "2018-05",
@@ -55837,8 +56994,8 @@
    "lon": 101.66,
    "coord": "locality",
    "samples": 1,
-   "values": 55,
-   "flagged": 8,
+   "values": 71,
+   "flagged": 16,
    "tier_c": false,
    "first": "not stated",
    "last": "not stated",
@@ -56028,6 +57185,33 @@
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
+    },
+    "benzene": {
+     "n": 1,
+     "med": 0.22,
+     "lo": 0.22,
+     "hi": 0.22,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "toluene": {
+     "n": 1,
+     "med": 1.2,
+     "lo": 1.2,
+     "hi": 1.2,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 0.86,
+     "lo": 0.86,
+     "hi": 0.86,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": true
     }
    }
   },
@@ -56582,7 +57766,7 @@
    "lon": 20.81,
    "coord": "locality",
    "samples": 1,
-   "values": 71,
+   "values": 85,
    "flagged": 4,
    "tier_c": false,
    "first": "not stated",
@@ -56696,6 +57880,24 @@
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": true
+    },
+    "toluene": {
+     "n": 1,
+     "med": 61.1,
+     "lo": 0.3,
+     "hi": 182.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 31.4,
+     "lo": 2.4,
+     "hi": 89.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
     }
    }
   },
@@ -60098,7 +61300,7 @@
    "lon": 57.89,
    "coord": "locality",
    "samples": 2,
-   "values": 96,
+   "values": 98,
    "flagged": 4,
    "tier_c": false,
    "first": "2019-01",
@@ -60268,6 +61470,15 @@
      "med": 8850.0,
      "lo": 7290.0,
      "hi": 10410.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 1,
+     "med": 377.0,
+     "lo": 377.0,
+     "hi": 377.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
@@ -63847,7 +65058,7 @@
    "lon": 12.0,
    "coord": "area",
    "samples": 1,
-   "values": 2,
+   "values": 12,
    "flagged": 0,
    "tier_c": false,
    "first": "not stated",
@@ -63876,6 +65087,33 @@
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
+    },
+    "benzene": {
+     "n": 1,
+     "med": 4.0,
+     "lo": 4.0,
+     "hi": 4.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 1,
+     "med": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 0.2,
+     "lo": 0.2,
+     "hi": 0.2,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
     }
    }
   },
@@ -63894,7 +65132,7 @@
    "lon": 12.0,
    "coord": "area",
    "samples": 1,
-   "values": 1,
+   "values": 11,
    "flagged": 0,
    "tier_c": false,
    "first": "not stated",
@@ -63918,6 +65156,33 @@
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
+    },
+    "benzene": {
+     "n": 1,
+     "med": 3.0,
+     "lo": 3.0,
+     "hi": 3.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 1,
+     "med": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 2.0,
+     "lo": 2.0,
+     "hi": 2.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
     }
    }
   },
@@ -63936,7 +65201,7 @@
    "lon": 12.0,
    "coord": "area",
    "samples": 1,
-   "values": 2,
+   "values": 12,
    "flagged": 0,
    "tier_c": false,
    "first": "not stated",
@@ -63970,6 +65235,33 @@
      "lo": 77.0,
      "hi": 77.0,
      "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "benzene": {
+     "n": 1,
+     "med": 110.0,
+     "lo": 110.0,
+     "hi": 110.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 1,
+     "med": 17.0,
+     "lo": 17.0,
+     "hi": 17.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 179.0,
+     "lo": 179.0,
+     "hi": 179.0,
+     "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     }
@@ -68051,7 +69343,7 @@
    "lon": 120.1,
    "coord": "area",
    "samples": 1,
-   "values": 20,
+   "values": 24,
    "flagged": 0,
    "tier_c": false,
    "first": "not stated",
@@ -68201,6 +69493,15 @@
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
+    },
+    "toluene": {
+     "n": 1,
+     "med": 88.5,
+     "lo": 88.5,
+     "hi": 88.5,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
     }
    }
   },
@@ -68219,7 +69520,7 @@
    "lon": 120.1,
    "coord": "area",
    "samples": 1,
-   "values": 20,
+   "values": 24,
    "flagged": 10,
    "tier_c": false,
    "first": "not stated",
@@ -68369,6 +69670,24 @@
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": true
+    },
+    "toluene": {
+     "n": 1,
+     "med": 728.4,
+     "lo": 728.4,
+     "hi": 728.4,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 213.8,
+     "lo": 213.8,
+     "hi": 213.8,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
     }
    }
   },
@@ -68387,7 +69706,7 @@
    "lon": 120.1,
    "coord": "area",
    "samples": 1,
-   "values": 20,
+   "values": 24,
    "flagged": 10,
    "tier_c": false,
    "first": "not stated",
@@ -68537,6 +69856,24 @@
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": true
+    },
+    "toluene": {
+     "n": 1,
+     "med": 47.6,
+     "lo": 47.6,
+     "hi": 47.6,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 210.2,
+     "lo": 210.2,
+     "hi": 210.2,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
     }
    }
   },
@@ -68661,6 +69998,314 @@
      "lo": 20.4,
      "hi": 215.4,
      "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-OK-0001",
+   "name": "Norman",
+   "country": "US",
+   "region": "Oklahoma",
+   "type": "unlined landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": 1985,
+   "waste": "municipal",
+   "operation": "no liner and no leachate collection",
+   "lat": 35.17,
+   "lon": -97.45,
+   "coord": "locality",
+   "samples": 1,
+   "values": 3,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2009-02",
+   "last": "2009-02",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": {
+    "min": 24,
+    "max": 24
+   },
+   "sources": [
+    "S0247"
+   ],
+   "key": {}
+  },
+  {
+   "id": "US-OK-0002",
+   "name": "Landfill 2, Oklahoma City area (Andrews et al., not named)",
+   "country": "US",
+   "region": "Oklahoma",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "liner and leachate collection",
+   "lat": 35.47,
+   "lon": -97.52,
+   "coord": "area",
+   "samples": 2,
+   "values": 6,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2009-02",
+   "last": "2009-02",
+   "state": "active",
+   "first_waste": {
+    "min": 4,
+    "max": 16,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0247"
+   ],
+   "key": {}
+  },
+  {
+   "id": "CA-ON-0032",
+   "name": "Kincardine Waste Management Centre",
+   "country": "CA",
+   "region": "Ontario",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal and other solid non-hazardous waste",
+   "operation": "leachate from the new phase 2 area drains to a holding tank and is treated on site",
+   "lat": 44.2,
+   "lon": -81.55,
+   "coord": "locality",
+   "samples": 11,
+   "values": 355,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2012-12-05",
+   "last": "2023-05-18",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0248"
+   ],
+   "key": {
+    "ph": {
+     "n": 11,
+     "med": 7.44,
+     "lo": 6.6,
+     "hi": 7.66,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 10,
+     "med": 650.0,
+     "lo": 119.0,
+     "hi": 3100.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 10,
+     "med": 108.0,
+     "lo": 18.0,
+     "hi": 1680.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 10,
+     "med": 154.5,
+     "lo": 49.0,
+     "hi": 215.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 11,
+     "med": 350.0,
+     "lo": 116.0,
+     "hi": 627.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 11,
+     "med": 4110.0,
+     "lo": 2180.0,
+     "hi": 7070.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 11,
+     "med": 2090.0,
+     "lo": 961.0,
+     "hi": 3670.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 8,
+     "med": 71.7,
+     "lo": 15.0,
+     "hi": 110.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 10,
+     "med": 267.5,
+     "lo": 97.0,
+     "hi": 474.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 10,
+     "med": 172.5,
+     "lo": 51.0,
+     "hi": 322.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 11,
+     "med": 271.0,
+     "lo": 206.0,
+     "hi": 637.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 11,
+     "med": 107.0,
+     "lo": 67.1,
+     "hi": 170.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 11,
+     "med": 1.28,
+     "lo": 0.49,
+     "hi": 9.22,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 11,
+     "med": 0.958,
+     "lo": 0.724,
+     "hi": 3.45,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 9,
+     "med": 2600.0,
+     "lo": 1080.0,
+     "hi": 4290.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 11,
+     "med": 3040.0,
+     "lo": 680.0,
+     "hi": 5530.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 11,
+     "med": 145.0,
+     "lo": 30.0,
+     "hi": 956.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 4,
+     "med": 8.8,
+     "lo": 1.6,
+     "hi": 26.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 5,
+     "med": 2.52,
+     "lo": 1.24,
+     "hi": 8.34,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 11,
+     "med": 29.6,
+     "lo": 8.6,
+     "hi": 61.5,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 7,
+     "med": 0.75,
+     "lo": 0.066,
+     "hi": 1.82,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "as": {
+     "n": 9,
+     "med": 11.0,
+     "lo": 4.7,
+     "hi": 36.5,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "benzene": {
+     "n": 8,
+     "med": 3.045,
+     "lo": 1.28,
+     "hi": 6.5,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 9,
+     "med": 66.3,
+     "lo": 3.5,
+     "hi": 435.0,
+     "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     }

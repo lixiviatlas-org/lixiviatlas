@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.0.28 (2026-12-23)
+
+Data
+
+- New group: volatile organic compounds, 34 parameters in µg/L. 7,253 values from 60 landfills and 21 papers and reports: benzene, toluene, ethylbenzene, xylenes, chlorinated solvents, chlorobenzenes, ketones, 1,4-dioxane and others.
+- Long series: Burlington, Ontario, 1984 to 2022; Richmond Landfill, Ontario, 1997 to 2024; Fullarton, Ontario, 2008 to 2025.
+- About two thirds of these values are below detection. They are kept with their detection limits. Compounds that were almost never detected, such as bromoform, carbon tetrachloride and 1,1-dichloroethene, are not entered.
+- New landfills: Kincardine Waste Management Centre, Ontario, with 11 dates from 2012 to 2023; Norman, Oklahoma, closed in 1985, and a second landfill near Oklahoma City (Andrews et al. 2012).
+- Green Lane, Ontario: four more sampling points with full chemistry.
+- The database now holds 247 sources, 632 landfills from papers and reports in 65 countries and territories, 1,519 samples and 40,542 values.
+- Flagged: 12 values, most of them from one paper whose table and text give different units for the same five compounds.
+
+Website
+
+- Changed: a name label in the age chart no longer runs into the inactive side.
+- New: a volatile organics group on the front page and in the explorer; benzene, toluene, ethylbenzene and m+p-xylene on the compare page.
+
 ## 0.0.27 (2026-12-23)
 
 Data

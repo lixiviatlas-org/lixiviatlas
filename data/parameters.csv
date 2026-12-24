@@ -110,3 +110,37 @@ oilgrease,Hexane-extractable material (oil and grease),mg/L,,Other organics
 mecoprop,Mecoprop (MCPP),ug/L,,Other organics
 ecoli,E. coli,MPN/100 mL,,Microbiology
 tcoli,Total coliforms,MPN/100 mL,,Microbiology
+benzene,Benzene,ug/L,,Volatile organics
+toluene,Toluene,ug/L,,Volatile organics
+ethylbenzene,Ethylbenzene,ug/L,,Volatile organics
+xylmp,m+p-Xylene,ug/L,,Volatile organics
+xylo,o-Xylene,ug/L,,Volatile organics
+xylenes,"Xylenes, total",ug/L,,Volatile organics
+styrene,Styrene,ug/L,,Volatile organics
+cumene,Isopropylbenzene (cumene),ug/L,,Volatile organics
+tmb124,"1,2,4-Trimethylbenzene",ug/L,,Volatile organics
+tmb135,"1,3,5-Trimethylbenzene",ug/L,,Volatile organics
+naphthalene,Naphthalene,ug/L,,Volatile organics
+clbz,Chlorobenzene,ug/L,,Volatile organics
+dcb12,"1,2-Dichlorobenzene",ug/L,,Volatile organics
+dcb13,"1,3-Dichlorobenzene",ug/L,,Volatile organics
+dcb14,"1,4-Dichlorobenzene",ug/L,,Volatile organics
+vc,Vinyl chloride,ug/L,,Volatile organics
+clethane,Chloroethane,ug/L,,Volatile organics
+dca11,"1,1-Dichloroethane",ug/L,,Volatile organics
+dca12,"1,2-Dichloroethane",ug/L,,Volatile organics
+dce12c,"cis-1,2-Dichloroethene",ug/L,,Volatile organics
+dce12t,"trans-1,2-Dichloroethene",ug/L,,Volatile organics
+tca111,"1,1,1-Trichloroethane",ug/L,,Volatile organics
+tce,Trichloroethene (TCE),ug/L,,Volatile organics
+pce,Tetrachloroethene (PCE),ug/L,,Volatile organics
+dcm,Dichloromethane,ug/L,,Volatile organics
+chcl3,Chloroform,ug/L,,Volatile organics
+dcp12,"1,2-Dichloropropane",ug/L,,Volatile organics
+acetone,Acetone,ug/L,,Volatile organics
+mek,2-Butanone (MEK),ug/L,,Volatile organics
+mibk,4-Methyl-2-pentanone (MIBK),ug/L,,Volatile organics
+mtbe,Methyl tert-butyl ether (MTBE),ug/L,,Volatile organics
+tba,tert-Butyl alcohol,ug/L,,Volatile organics
+thf,Tetrahydrofuran,ug/L,,Volatile organics
+dioxane14,"1,4-Dioxane",ug/L,,Volatile organics

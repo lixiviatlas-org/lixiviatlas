@@ -42,7 +42,7 @@ OUT = ROOT / "assets" / "data"
 CENTRAL = ["median", "mean", "single", "not stated"]   # first one present is the sample's central value
 KEY = ["ph", "cod", "bod5", "nh3n", "cl", "ec", "alk",   # parameters summarised per site for the globe
        "so4", "na", "k", "ca", "mg", "fe", "mn", "tss", "tds", "toc", "b", "zn", "ni", "cu", "pb", "cr", "cd", "as",   # and for the compare page
-       "pfos", "pfoa", "pfhxa", "pfbs", "ftca53"]
+       "benzene", "toluene", "ethylbenzene", "xylmp", "pfos", "pfoa", "pfhxa", "pfbs", "ftca53"]
 PRECISION = {"paper", "locality", "area", "withheld"}
 QA = {"unverified", "flagged", "verified"}
 WASTE = {"active", "inactive", "not stated"}   # active: waste was still going in when sampled
@@ -228,7 +228,7 @@ PFAS_CODE = {"4:2 FTS": "fts42", "6:2 FTS": "fts62", "8:2 FTS": "fts82", "3:3 FT
              "PFDA": "pfda", "PFUnA": "pfunda", "PFDoA": "pfdoda", "PFTrDA": "pftrda", "PFTeDA": "pfteda", "PFBS": "pfbs", 
              "PFPeS": "pfpes", "PFHxS": "pfhxs", "PFHpS": "pfhps", "PFOS": "pfos", "PFNS": "pfns", "PFDS": "pfds", 
              "PFOSA": "fosa"}
-TYPICAL = ["zn", "cu", "ni", "hg", "cd", "as", "tkn", "nh3n", "bod5", "cod", "pfos", "pfoa", "pfhxa", "pfbs", "ftca53", "s2", "ph"]
+TYPICAL = ["zn", "cu", "ni", "hg", "cd", "as", "tkn", "nh3n", "bod5", "cod", "pfos", "pfoa", "pfhxa", "pfbs", "ftca53", "toluene", "ethylbenzene", "xylmp", "benzene", "dcb14", "dioxane14", "s2", "ph"]
 
 
 def typical(t):

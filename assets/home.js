@@ -837,6 +837,7 @@ const RANKED = [
  ['Nitrogen', 'mg/L as N', [['tkn', 'Total Kjeldahl nitrogen'], ['nh3n', 'Ammonia nitrogen']]],
  ['Organic strength', 'mg/L as O₂', [['bod5', 'BOD5'], ['cod', 'COD']]],
  ['PFAS', 'ng/L', [['pfos', 'PFOS'], ['pfoa', 'PFOA'], ['pfhxa', 'PFHxA'], ['pfbs', 'PFBS'], ['ftca53', '5:3 FTCA']]],
+ ['Volatile organics', 'µg/L', [['toluene', 'Toluene'], ['ethylbenzene', 'Ethylbenzene'], ['xylmp', 'm+p-Xylene'], ['benzene', 'Benzene'], ['dcb14', '1,4-Dichlorobenzene'], ['dioxane14', '1,4-Dioxane']]],
  ['Hydrogen sulfide', 'mg/L', [['s2', 'Sulfide']], .001],
  ['pH', 'scale of 0 to 14', [['ph', 'pH']], 1, 14]
 ];

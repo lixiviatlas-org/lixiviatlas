@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.0.29 (2026-12-23)
+
+Data
+
+- New, from five papers and a thesis: 42 landfills and dumps, 53 samples and 1,424 values. The database now holds 252 sources, 674 landfills from papers and reports in 66 countries and territories, 1,572 samples and 41,966 values.
+- PFAS across Canada: 27 landfills and northern dumps from coast to coast, sampled in 2005 and 2006, and one more landfill (Li 2011, thesis). The thesis withholds the locations, and so does the database. It also replaces results below detection by a number; those results are entered as below detection.
+- Denmark: solvents, one herbicide and general chemistry at ten landfills (Baun et al. 2004). Two were sampled in the groundwater just below the waste; they are shown, but not counted in the medians.
+- New country: the Democratic Republic of the Congo, Mpasa landfill in Kinshasa, dry and rainy season (Mavakala et al. 2016).
+- Also new: three dumps in and around Chandigarh, India, before and after the monsoon (Mor et al. 2018), and six dumps in Lagos and Ibadan, Nigeria (Oketola & Akpotu 2015).
+- Flagged: 106 values, among them calcium and magnesium above what the hardness in the same table allows, fluoride above what water with that much calcium can hold, and salts far above what the conductivity allows.
+- Changed: opening years added for three Danish landfills.
+
 ## 0.0.28 (2026-12-23)
 
 Data

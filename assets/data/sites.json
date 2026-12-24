@@ -1,13 +1,13 @@
 {
- "version": "0.0.28",
+ "version": "0.0.29",
  "generated": "2026-12-23",
  "counts": {
-  "sources": 247,
-  "sites": 632,
-  "samples": 1519,
-  "measurements": 40542,
+  "sources": 252,
+  "sites": 674,
+  "samples": 1572,
+  "measurements": 41966,
   "parameters": 145,
-  "screening_log": 368
+  "screening_log": 373
  },
  "countries": [
   {
@@ -65,8 +65,8 @@
    "iso_n3": "566",
    "name": "Nigeria",
    "continent": "Africa",
-   "sites": 9,
-   "values": 286,
+   "sites": 12,
+   "values": 484,
    "regs": 0,
    "results": 0
   },
@@ -155,8 +155,8 @@
    "iso_n3": "356",
    "name": "India",
    "continent": "Asia",
-   "sites": 19,
-   "values": 651,
+   "sites": 22,
+   "values": 1107,
    "regs": 0,
    "results": 0
   },
@@ -255,8 +255,8 @@
    "iso_n3": "124",
    "name": "Canada",
    "continent": "North America",
-   "sites": 50,
-   "values": 17854,
+   "sites": 78,
+   "values": 18353,
    "regs": 25,
    "results": 69893
   },
@@ -595,8 +595,8 @@
    "iso_n3": "208",
    "name": "Denmark",
    "continent": "Europe",
-   "sites": 5,
-   "values": 100,
+   "sites": 12,
+   "values": 284,
    "regs": 0,
    "results": 0
   },
@@ -657,6 +657,16 @@
    "continent": "Asia",
    "sites": 1,
    "values": 126,
+   "regs": 0,
+   "results": 0
+  },
+  {
+   "code": "CD",
+   "iso_n3": "180",
+   "name": "Democratic Republic of the Congo",
+   "continent": "Africa",
+   "sites": 1,
+   "values": 87,
    "regs": 0,
    "results": 0
   }
@@ -2390,23 +2400,58 @@
    "doi": "",
    "url": "https://kincardine.ca/media/ausgfmlq/004074-rpt-122-kwmc-2023-annual-monitoring-report.pdf",
    "year": 2024
+  },
+  "S0249": {
+   "short": "Baun et al. 2004",
+   "citation": "Baun, Ledin, Reitzel, Bjerg & Christensen 2004, Water Research 38(18):3845-3858",
+   "doi": "10.1016/j.watres.2004.07.006",
+   "url": "https://doi.org/10.1016/j.watres.2004.07.006",
+   "year": 2004
+  },
+  "S0250": {
+   "short": "Mor et al. 2018",
+   "citation": "Mor, Negi & Khaiwal 2018, Environmental Nanotechnology, Monitoring & Management 10:467-476",
+   "doi": "10.1016/j.enmm.2018.09.002",
+   "url": "https://doi.org/10.1016/j.enmm.2018.09.002",
+   "year": 2018
+  },
+  "S0251": {
+   "short": "Li 2011",
+   "citation": "Li B. 2011, Perfluorinated compounds in landfill leachate and their effect on the performance of sodium bentonite landfill liners, MASc thesis, University of British Columbia",
+   "doi": "",
+   "url": "http://hdl.handle.net/2429/37095",
+   "year": 2011
+  },
+  "S0252": {
+   "short": "Oketola & Akpotu 2015",
+   "citation": "Oketola & Akpotu 2015, Chemistry and Ecology 31(2):134-146",
+   "doi": "10.1080/02757540.2014.907280",
+   "url": "https://doi.org/10.1080/02757540.2014.907280",
+   "year": 2015
+  },
+  "S0253": {
+   "short": "Mavakala et al. 2016",
+   "citation": "Mavakala, Le Faucheur, Mulaji, Laffite, Devarajan, Biey, Giuliani, Otamonga, Kabatusuila, Mpiana & Pote 2016, Waste Management 55:238-248",
+   "doi": "10.1016/j.wasman.2016.04.028",
+   "url": "https://doi.org/10.1016/j.wasman.2016.04.028",
+   "year": 2016
   }
  },
  "typical": {
   "zn": {
    "unit": "ug/L",
    "all": [
-    232,
+    239,
     13,
-    949.7,
-    235.0,
+    1058.0,
+    280.0,
     false
    ],
    "active": [
-    104,
+    112,
     7,
-    1448.0,
-    425.1,
+    1676.0,
+    470.0,
     false
    ],
    "inactive": [
@@ -2420,17 +2465,17 @@
   "cu": {
    "unit": "ug/L",
    "all": [
-    208,
+    212,
     12,
-    429.1,
-    33.45,
+    442.7,
+    36.0,
     false
    ],
    "active": [
-    100,
+    104,
     4,
-    457.8,
-    54.5,
+    484.6,
+    57.95,
     false
    ],
    "inactive": [
@@ -2444,16 +2489,16 @@
   "ni": {
    "unit": "ug/L",
    "all": [
-    198,
+    203,
     12,
-    328.9,
-    115.2,
+    329.3,
+    125.0,
     false
    ],
    "active": [
-    93,
+    99,
     4,
-    451.0,
+    446.7,
     180.0,
     false
    ],
@@ -2492,17 +2537,17 @@
   "cd": {
    "unit": "ug/L",
    "all": [
-    175,
+    178,
     50,
-    46.27,
+    53.19,
     1.0,
     true
    ],
    "active": [
-    78,
+    81,
     19,
-    67.29,
-    3.25,
+    81.72,
+    3.5,
     false
    ],
    "inactive": [
@@ -2516,17 +2561,17 @@
   "as": {
    "unit": "ug/L",
    "all": [
-    109,
+    110,
     8,
-    77.8,
-    11.3,
+    77.14,
+    11.25,
     false
    ],
    "active": [
-    45,
+    46,
     3,
-    138.6,
-    20.0,
+    135.7,
+    19.93,
     false
    ],
    "inactive": [
@@ -2564,41 +2609,41 @@
   "nh3n": {
    "unit": "mg/L",
    "all": [
-    375,
+    384,
     3,
-    874.4,
-    486.3,
+    875.0,
+    486.1,
     false
    ],
    "active": [
-    171,
+    177,
     0,
-    1087.0,
+    1093.0,
     768.7,
     false
    ],
    "inactive": [
-    67,
+    69,
     0,
-    707.8,
-    382.0,
+    691.9,
+    363.0,
     false
    ]
   },
   "bod5": {
    "unit": "mg/L",
    "all": [
-    321,
+    330,
     21,
-    1622.0,
-    158.0,
+    1615.0,
+    163.1,
     false
    ],
    "active": [
-    161,
+    170,
     4,
-    2579.0,
-    471.0,
+    2514.0,
+    485.6,
     false
    ],
    "inactive": [
@@ -2612,17 +2657,17 @@
   "cod": {
    "unit": "mg/L",
    "all": [
-    385,
+    391,
     1,
-    5802.0,
-    2044.0,
+    5810.0,
+    2100.0,
     false
    ],
    "active": [
-    190,
+    197,
     0,
-    8851.0,
-    3799.0,
+    8748.0,
+    3805.0,
     false
    ],
    "inactive": [
@@ -2636,10 +2681,10 @@
   "pfos": {
    "unit": "ng/L",
    "all": [
-    296,
-    12,
-    277.6,
-    110.0,
+    324,
+    19,
+    277.1,
+    107.2,
     false
    ],
    "active": [
@@ -2660,10 +2705,10 @@
   "pfoa": {
    "unit": "ng/L",
    "all": [
-    297,
+    325,
     0,
-    1835.0,
-    591.0,
+    1714.0,
+    538.0,
     false
    ],
    "active": [
@@ -2684,10 +2729,10 @@
   "pfhxa": {
    "unit": "ng/L",
    "all": [
-    230,
-    0,
-    1538.0,
-    955.0,
+    258,
+    1,
+    1446.0,
+    886.0,
     false
    ],
    "active": [
@@ -2708,10 +2753,10 @@
   "pfbs": {
    "unit": "ng/L",
    "all": [
-    245,
-    13,
-    3171.0,
-    426.8,
+    273,
+    19,
+    2858.0,
+    294.8,
     false
    ],
    "active": [
@@ -2756,47 +2801,47 @@
   "toluene": {
    "unit": "ug/L",
    "all": [
-    23,
+    31,
     4,
-    82.54,
-    17.0,
+    71.2,
+    15.4,
     false
    ],
    "active": [
-    14,
+    20,
     1,
-    155.2,
-    58.92,
+    123.8,
+    49.6,
     false
    ],
    "inactive": [
-    10,
+    12,
     4,
-    5.736,
-    1.27,
+    5.28,
+    1.72,
     false
    ]
   },
   "ethylbenzene": {
    "unit": "ug/L",
    "all": [
-    20,
+    28,
     5,
-    37.52,
-    6.58,
+    38.07,
+    10.38,
     false
    ],
    "active": [
-    10,
+    16,
     1,
-    58.77,
-    30.3,
+    54.28,
+    29.6,
     false
    ],
    "inactive": [
-    11,
+    13,
     6,
-    21.6,
+    20.94,
     5.0,
     true
    ]
@@ -2804,48 +2849,48 @@
   "xylmp": {
    "unit": "ug/L",
    "all": [
-    13,
+    21,
     3,
-    17.12,
-    8.35,
+    137.8,
+    19.4,
     false
    ],
    "active": [
-    4,
+    10,
     0,
-    88.88,
-    76.5,
+    80.2,
+    60.75,
     false
    ],
    "inactive": [
-    10,
+    12,
     3,
-    9.623,
-    5.078,
+    193.5,
+    5.277,
     false
    ]
   },
   "benzene": {
    "unit": "ug/L",
    "all": [
-    18,
-    3,
-    9.011,
-    3.0,
+    26,
+    4,
+    8.37,
+    3.205,
     false
    ],
    "active": [
-    8,
-    1,
-    5.691,
+    14,
+    2,
+    5.747,
     4.08,
     false
    ],
    "inactive": [
-    11,
+    13,
     3,
-    12.21,
-    2.5,
+    11.91,
+    3.0,
     true
    ]
   },
@@ -2917,24 +2962,24 @@
   "ph": {
    "unit": "pH units",
    "all": [
-    507,
+    520,
     0,
-    7.662,
-    7.7,
+    7.648,
+    7.697,
     false
    ],
    "active": [
-    251,
+    262,
     0,
-    7.709,
-    7.77,
+    7.695,
+    7.728,
     false
    ],
    "inactive": [
-    120,
+    122,
     0,
-    7.621,
-    7.72,
+    7.611,
+    7.697,
     false
    ]
   }
@@ -20621,51 +20666,83 @@
    "lat": 6.57,
    "lon": 3.25,
    "coord": "locality",
-   "samples": 1,
-   "values": 19,
+   "samples": 2,
+   "values": 52,
    "flagged": 2,
    "tier_c": false,
    "first": "2015-07",
-   "last": "2015-07",
-   "state": "inactive",
-   "first_waste": null,
+   "last": "not stated",
+   "state": "mixed",
+   "first_waste": {
+    "min": 19,
+    "max": 19,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
-    "S0131"
+    "S0131",
+    "S0252"
    ],
    "key": {
     "ph": {
-     "n": 1,
-     "med": 7.5,
-     "lo": 7.5,
+     "n": 2,
+     "med": 7.18,
+     "lo": 6.86,
      "hi": 7.5,
      "u": "pH units",
      "left_out": 0,
      "flagged_only": false
     },
     "cod": {
-     "n": 1,
-     "med": 1171.0,
+     "n": 2,
+     "med": 3756.0,
      "lo": 1171.0,
-     "hi": 1171.0,
+     "hi": 6340.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 1340.0,
+     "lo": 1340.0,
+     "hi": 1340.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "cl": {
      "n": 1,
-     "med": 3998.0,
-     "lo": 3998.0,
-     "hi": 3998.0,
+     "med": 1050.0,
+     "lo": 1050.0,
+     "hi": 1050.0,
      "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 15500.0,
+     "lo": 15500.0,
+     "hi": 15500.0,
+     "u": "uS/cm",
      "left_out": 0,
-     "flagged_only": true
+     "flagged_only": false
     },
     "alk": {
      "n": 1,
      "med": 70.0,
      "lo": 70.0,
      "hi": 70.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 35.0,
+     "lo": 35.0,
+     "hi": 35.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -20680,37 +20757,37 @@
      "flagged_only": false
     },
     "tss": {
-     "n": 1,
-     "med": 745.0,
+     "n": 2,
+     "med": 897.5,
      "lo": 745.0,
-     "hi": 745.0,
+     "hi": 1050.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "tds": {
-     "n": 1,
-     "med": 3255.0,
+     "n": 2,
+     "med": 7478.0,
      "lo": 3255.0,
-     "hi": 3255.0,
+     "hi": 11700.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "zn": {
-     "n": 1,
-     "med": 89.0,
+     "n": 2,
+     "med": 4520.0,
      "lo": 89.0,
-     "hi": 89.0,
+     "hi": 8950.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ni": {
-     "n": 1,
-     "med": 16.0,
+     "n": 2,
+     "med": 553.0,
      "lo": 16.0,
-     "hi": 16.0,
+     "hi": 1090.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
@@ -20725,10 +20802,10 @@
      "flagged_only": false
     },
     "pb": {
-     "n": 1,
-     "med": 14.0,
+     "n": 2,
+     "med": 697.0,
      "lo": 14.0,
-     "hi": 14.0,
+     "hi": 1380.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
@@ -20749,51 +20826,83 @@
    "lat": 6.57,
    "lon": 3.25,
    "coord": "locality",
-   "samples": 1,
-   "values": 19,
+   "samples": 2,
+   "values": 52,
    "flagged": 2,
    "tier_c": false,
    "first": "2015-07",
-   "last": "2015-07",
+   "last": "not stated",
    "state": "active",
-   "first_waste": null,
+   "first_waste": {
+    "min": 19,
+    "max": 19,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
-    "S0131"
+    "S0131",
+    "S0252"
    ],
    "key": {
     "ph": {
-     "n": 1,
-     "med": 6.8,
-     "lo": 6.8,
+     "n": 2,
+     "med": 6.7,
+     "lo": 6.6,
      "hi": 6.8,
      "u": "pH units",
      "left_out": 0,
      "flagged_only": false
     },
     "cod": {
-     "n": 1,
-     "med": 247.0,
+     "n": 2,
+     "med": 1224.0,
      "lo": 247.0,
-     "hi": 247.0,
+     "hi": 2200.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 523.0,
+     "lo": 523.0,
+     "hi": 523.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "cl": {
      "n": 1,
-     "med": 1000.0,
-     "lo": 1000.0,
-     "hi": 1000.0,
+     "med": 26.0,
+     "lo": 26.0,
+     "hi": 26.0,
      "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 4980.0,
+     "lo": 4980.0,
+     "hi": 4980.0,
+     "u": "uS/cm",
      "left_out": 0,
-     "flagged_only": true
+     "flagged_only": false
     },
     "alk": {
      "n": 1,
      "med": 21.0,
      "lo": 21.0,
      "hi": 21.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 32.5,
+     "lo": 32.5,
+     "hi": 32.5,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -20808,28 +20917,37 @@
      "flagged_only": false
     },
     "tss": {
-     "n": 1,
-     "med": 295.0,
+     "n": 2,
+     "med": 351.0,
      "lo": 295.0,
-     "hi": 295.0,
+     "hi": 407.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "tds": {
-     "n": 1,
-     "med": 705.0,
+     "n": 2,
+     "med": 2252.0,
      "lo": 705.0,
-     "hi": 705.0,
+     "hi": 3800.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "zn": {
-     "n": 1,
-     "med": 12.0,
+     "n": 2,
+     "med": 731.0,
      "lo": 12.0,
-     "hi": 12.0,
+     "hi": 1450.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 230.0,
+     "lo": 230.0,
+     "hi": 230.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
@@ -20844,10 +20962,10 @@
      "flagged_only": false
     },
     "pb": {
-     "n": 1,
-     "med": 3.0,
+     "n": 2,
+     "med": 36.5,
      "lo": 3.0,
-     "hi": 3.0,
+     "hi": 70.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
@@ -21003,47 +21121,66 @@
    "lat": 6.597,
    "lon": 3.38,
    "coord": "locality",
-   "samples": 1,
-   "values": 19,
+   "samples": 2,
+   "values": 52,
    "flagged": 0,
    "tier_c": false,
    "first": "2015-07",
-   "last": "2015-07",
+   "last": "not stated",
    "state": "active",
    "first_waste": {
     "min": 23,
-    "max": 23,
+    "max": 33,
     "gt": false
    },
    "last_waste": null,
    "sources": [
-    "S0131"
+    "S0131",
+    "S0252"
    ],
    "key": {
     "ph": {
-     "n": 1,
-     "med": 7.1,
+     "n": 2,
+     "med": 7.255,
      "lo": 7.1,
-     "hi": 7.1,
+     "hi": 7.41,
      "u": "pH units",
      "left_out": 0,
      "flagged_only": false
     },
     "cod": {
-     "n": 1,
-     "med": 3962.0,
+     "n": 2,
+     "med": 6246.0,
      "lo": 3962.0,
-     "hi": 3962.0,
+     "hi": 8530.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 2620.0,
+     "lo": 2620.0,
+     "hi": 2620.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "cl": {
-     "n": 1,
-     "med": 249.0,
+     "n": 2,
+     "med": 934.5,
      "lo": 249.0,
-     "hi": 249.0,
+     "hi": 1620.0,
      "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 22300.0,
+     "lo": 22300.0,
+     "hi": 22300.0,
+     "u": "uS/cm",
      "left_out": 0,
      "flagged_only": false
     },
@@ -21052,6 +21189,15 @@
      "med": 117.0,
      "lo": 117.0,
      "hi": 117.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 105.0,
+     "lo": 105.0,
+     "hi": 105.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -21066,37 +21212,37 @@
      "flagged_only": false
     },
     "tss": {
-     "n": 1,
-     "med": 1905.0,
+     "n": 2,
+     "med": 2578.0,
      "lo": 1905.0,
-     "hi": 1905.0,
+     "hi": 3250.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "tds": {
-     "n": 1,
-     "med": 2175.0,
+     "n": 2,
+     "med": 10040.0,
      "lo": 2175.0,
-     "hi": 2175.0,
+     "hi": 17900.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "zn": {
-     "n": 1,
-     "med": 128.0,
+     "n": 2,
+     "med": 5964.0,
      "lo": 128.0,
-     "hi": 128.0,
+     "hi": 11800.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ni": {
-     "n": 1,
-     "med": 39.0,
+     "n": 2,
+     "med": 214.5,
      "lo": 39.0,
-     "hi": 39.0,
+     "hi": 390.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
@@ -21111,10 +21257,10 @@
      "flagged_only": false
     },
     "pb": {
-     "n": 1,
-     "med": 1680.0,
+     "n": 2,
+     "med": 1940.0,
      "lo": 1680.0,
-     "hi": 1680.0,
+     "hi": 2200.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
@@ -36709,17 +36855,18 @@
    "lat": 56.1,
    "lon": -106.3,
    "coord": "area",
-   "samples": 10,
-   "values": 277,
-   "flagged": 0,
+   "samples": 11,
+   "values": 338,
+   "flagged": 8,
    "tier_c": false,
-   "first": "2010-02-02",
-   "last": "2010-06-22",
+   "first": "2009-12-02",
+   "last": "2011-03-22",
    "state": "not stated",
    "first_waste": null,
    "last_waste": null,
    "sources": [
-    "S0173"
+    "S0173",
+    "S0251"
    ],
    "key": {
     "ph": {
@@ -36731,12 +36878,93 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "nh3n": {
+     "n": 1,
+     "med": 123.0,
+     "lo": 60.0,
+     "hi": 209.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 180.0,
+     "lo": 180.0,
+     "hi": 180.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "ec": {
      "n": 10,
      "med": 2340.0,
      "lo": 1190.0,
      "hi": 3280.0,
      "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 5.1,
+     "lo": 0.9,
+     "hi": 8.4,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 24.3,
+     "lo": 23.1,
+     "hi": 25.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 32.4,
+     "lo": 31.6,
+     "hi": 33.3,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 47.7,
+     "lo": 46.5,
+     "hi": 49.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 1,
+     "med": 142.0,
+     "lo": 138.0,
+     "hi": 148.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 145.0,
+     "lo": 140.0,
+     "hi": 151.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 0.3,
+     "lo": 0.29,
+     "hi": 0.31,
+     "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
@@ -36755,6 +36983,51 @@
      "lo": 73.0,
      "hi": 152.0,
      "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 1,
+     "med": 820.0,
+     "lo": 690.0,
+     "hi": 910.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 50.0,
+     "lo": 45.0,
+     "hi": 55.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "cu": {
+     "n": 1,
+     "med": 80.0,
+     "lo": 66.0,
+     "hi": 105.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "pb": {
+     "n": 1,
+     "med": 3.0,
+     "lo": 2.0,
+     "hi": 6.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 30.0,
+     "lo": 8.0,
+     "hi": 43.0,
+     "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     },
@@ -68753,67 +69026,72 @@
    "region": "Syddanmark",
    "type": "lined landfill",
    "status": "active",
-   "opened": null,
+   "opened": 1977,
    "closed": null,
    "waste": "municipal, with organic waste at least in the early years",
    "operation": "bottom liner and drains",
    "lat": 55.2,
    "lon": 10.35,
    "coord": "locality",
-   "samples": 1,
-   "values": 21,
+   "samples": 2,
+   "values": 37,
    "flagged": 0,
    "tier_c": false,
-   "first": "not stated",
+   "first": "1999-03",
    "last": "not stated",
    "state": "active",
-   "first_waste": null,
+   "first_waste": {
+    "min": 22,
+    "max": 22,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
-    "S0242"
+    "S0242",
+    "S0249"
    ],
    "key": {
     "ph": {
-     "n": 1,
-     "med": 6.7,
+     "n": 2,
+     "med": 7.35,
      "lo": 6.7,
-     "hi": 6.7,
+     "hi": 8.0,
      "u": "pH units",
      "left_out": 0,
      "flagged_only": false
     },
     "nh3n": {
-     "n": 1,
-     "med": 260.0,
+     "n": 2,
+     "med": 403.0,
      "lo": 260.0,
-     "hi": 260.0,
+     "hi": 546.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "cl": {
-     "n": 1,
-     "med": 1440.0,
+     "n": 2,
+     "med": 2085.0,
      "lo": 1440.0,
-     "hi": 1440.0,
+     "hi": 2730.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ec": {
-     "n": 1,
-     "med": 7100.0,
+     "n": 2,
+     "med": 11200.0,
      "lo": 7100.0,
-     "hi": 7100.0,
+     "hi": 15300.0,
      "u": "uS/cm",
      "left_out": 0,
      "flagged_only": false
     },
     "alk": {
-     "n": 1,
-     "med": 1657.0,
+     "n": 2,
+     "med": 2815.0,
      "lo": 1657.0,
-     "hi": 1657.0,
+     "hi": 3973.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -68934,6 +69212,33 @@
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
+    },
+    "toluene": {
+     "n": 1,
+     "med": 16.6,
+     "lo": 16.6,
+     "hi": 16.6,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 10.4,
+     "lo": 10.4,
+     "hi": 10.4,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 1,
+     "med": 51.4,
+     "lo": 51.4,
+     "hi": 51.4,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
     }
    }
   },
@@ -68944,66 +69249,71 @@
    "region": "Nordjylland",
    "type": "lined landfill",
    "status": "active",
-   "opened": null,
+   "opened": 1978,
    "closed": null,
    "waste": "municipal, with organic waste at least in the early years",
    "operation": "bottom liner and drains",
    "lat": 56.97,
    "lon": 9.25,
    "coord": "locality",
-   "samples": 1,
-   "values": 21,
+   "samples": 2,
+   "values": 40,
    "flagged": 0,
    "tier_c": false,
-   "first": "not stated",
+   "first": "1999-03",
    "last": "not stated",
    "state": "active",
-   "first_waste": null,
+   "first_waste": {
+    "min": 21,
+    "max": 21,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
-    "S0242"
+    "S0242",
+    "S0249"
    ],
    "key": {
     "ph": {
-     "n": 1,
-     "med": 7.3,
+     "n": 2,
+     "med": 7.5,
      "lo": 7.3,
-     "hi": 7.3,
+     "hi": 7.7,
      "u": "pH units",
      "left_out": 0,
      "flagged_only": false
     },
     "nh3n": {
-     "n": 1,
-     "med": 580.0,
-     "lo": 580.0,
+     "n": 2,
+     "med": 460.0,
+     "lo": 340.0,
      "hi": 580.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "cl": {
-     "n": 1,
-     "med": 1060.0,
+     "n": 2,
+     "med": 2635.0,
      "lo": 1060.0,
-     "hi": 1060.0,
+     "hi": 4210.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ec": {
-     "n": 1,
-     "med": 8900.0,
+     "n": 2,
+     "med": 12550.0,
      "lo": 8900.0,
-     "hi": 8900.0,
+     "hi": 16200.0,
      "u": "uS/cm",
      "left_out": 0,
      "flagged_only": false
     },
     "alk": {
-     "n": 1,
-     "med": 2977.0,
-     "lo": 2977.0,
+     "n": 2,
+     "med": 2667.0,
+     "lo": 2357.0,
      "hi": 2977.0,
      "u": "mg/L",
      "left_out": 0,
@@ -69125,6 +69435,42 @@
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
+    },
+    "benzene": {
+     "n": 1,
+     "med": 2.3,
+     "lo": 2.3,
+     "hi": 2.3,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 1,
+     "med": 5.9,
+     "lo": 5.9,
+     "hi": 5.9,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 7.8,
+     "lo": 7.8,
+     "hi": 7.8,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 1,
+     "med": 19.4,
+     "lo": 19.4,
+     "hi": 19.4,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
     }
    }
   },
@@ -69135,66 +69481,71 @@
    "region": "Syddanmark",
    "type": "lined landfill",
    "status": "active",
-   "opened": null,
+   "opened": 1983,
    "closed": null,
    "waste": "municipal, with organic waste at least in the early years",
    "operation": "bottom liner and drains",
    "lat": 54.96,
    "lon": 8.69,
    "coord": "locality",
-   "samples": 1,
-   "values": 21,
+   "samples": 2,
+   "values": 37,
    "flagged": 0,
    "tier_c": false,
-   "first": "not stated",
+   "first": "1999-03",
    "last": "not stated",
    "state": "active",
-   "first_waste": null,
+   "first_waste": {
+    "min": 16,
+    "max": 16,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
-    "S0242"
+    "S0242",
+    "S0249"
    ],
    "key": {
     "ph": {
-     "n": 1,
-     "med": 7.5,
-     "lo": 7.5,
+     "n": 2,
+     "med": 7.3,
+     "lo": 7.1,
      "hi": 7.5,
      "u": "pH units",
      "left_out": 0,
      "flagged_only": false
     },
     "nh3n": {
-     "n": 1,
-     "med": 820.0,
-     "lo": 820.0,
+     "n": 2,
+     "med": 721.5,
+     "lo": 623.0,
      "hi": 820.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "cl": {
-     "n": 1,
-     "med": 1300.0,
+     "n": 2,
+     "med": 1930.0,
      "lo": 1300.0,
-     "hi": 1300.0,
+     "hi": 2560.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ec": {
-     "n": 1,
-     "med": 12000.0,
-     "lo": 12000.0,
+     "n": 2,
+     "med": 11050.0,
+     "lo": 10100.0,
      "hi": 12000.0,
      "u": "uS/cm",
      "left_out": 0,
      "flagged_only": false
     },
     "alk": {
-     "n": 1,
-     "med": 4774.0,
-     "lo": 4774.0,
+     "n": 2,
+     "med": 4363.0,
+     "lo": 3953.0,
      "hi": 4774.0,
      "u": "mg/L",
      "left_out": 0,
@@ -69322,6 +69673,42 @@
      "med": 3.6,
      "lo": 3.6,
      "hi": 3.6,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "benzene": {
+     "n": 1,
+     "med": 6.9,
+     "lo": 6.9,
+     "hi": 6.9,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 1,
+     "med": 241.0,
+     "lo": 241.0,
+     "hi": 241.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 66.1,
+     "lo": 66.1,
+     "hi": 66.1,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 1,
+     "med": 118.0,
+     "lo": 118.0,
+     "hi": 118.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
@@ -70305,6 +70692,4204 @@
      "med": 66.3,
      "lo": 3.5,
      "hi": 435.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "DK-85-0001",
+   "name": "Forlev",
+   "country": "DK",
+   "region": "Zealand",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1978,
+   "closed": null,
+   "waste": "municipal, with sewage sludge, industrial and demolition waste, combustion cinders",
+   "operation": "bottom liner and drains",
+   "lat": 55.37,
+   "lon": 11.26,
+   "coord": "locality",
+   "samples": 1,
+   "values": 19,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1999-03",
+   "last": "1999-05",
+   "state": "active",
+   "first_waste": {
+    "min": 21,
+    "max": 21,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0249"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.0,
+     "lo": 7.0,
+     "hi": 7.0,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 860.0,
+     "lo": 860.0,
+     "hi": 860.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 18400.0,
+     "lo": 18400.0,
+     "hi": 18400.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 54100.0,
+     "lo": 54100.0,
+     "hi": 54100.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 2787.0,
+     "lo": 2787.0,
+     "hi": 2787.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "benzene": {
+     "n": 1,
+     "med": 8.5,
+     "lo": 8.5,
+     "hi": 8.5,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 1,
+     "med": 15.4,
+     "lo": 15.4,
+     "hi": 15.4,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 30.0,
+     "lo": 30.0,
+     "hi": 30.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 1,
+     "med": 33.5,
+     "lo": 33.5,
+     "hi": 33.5,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "DK-81-0002",
+   "name": "Skovsted",
+   "country": "DK",
+   "region": "Nordjylland",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1987,
+   "closed": null,
+   "waste": "municipal, with sewage sludge, asbestos, shredder waste, demolition waste and contaminated soil",
+   "operation": "bottom liner and drains",
+   "lat": 57.0,
+   "lon": 8.75,
+   "coord": "area",
+   "samples": 1,
+   "values": 19,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1999-03",
+   "last": "1999-05",
+   "state": "active",
+   "first_waste": {
+    "min": 12,
+    "max": 12,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0249"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.7,
+     "lo": 7.7,
+     "hi": 7.7,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 340.0,
+     "lo": 340.0,
+     "hi": 340.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 3770.0,
+     "lo": 3770.0,
+     "hi": 3770.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 14500.0,
+     "lo": 14500.0,
+     "hi": 14500.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 1786.0,
+     "lo": 1786.0,
+     "hi": 1786.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "benzene": {
+     "n": 1,
+     "med": 3.0,
+     "lo": 3.0,
+     "hi": 3.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 1,
+     "med": 4.7,
+     "lo": 4.7,
+     "hi": 4.7,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 16.5,
+     "lo": 16.5,
+     "hi": 16.5,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 1,
+     "med": 23.2,
+     "lo": 23.2,
+     "hi": 23.2,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "DK-83-0003",
+   "name": "Esbjerg",
+   "country": "DK",
+   "region": "Syddanmark",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1986,
+   "closed": null,
+   "waste": "municipal, with sewage sludge, bulky waste, asbestos and contaminated soil",
+   "operation": "bottom liner and drains",
+   "lat": 55.48,
+   "lon": 8.45,
+   "coord": "locality",
+   "samples": 1,
+   "values": 19,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1999-03",
+   "last": "1999-05",
+   "state": "active",
+   "first_waste": {
+    "min": 13,
+    "max": 13,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0249"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.0,
+     "lo": 7.0,
+     "hi": 7.0,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 546.0,
+     "lo": 546.0,
+     "hi": 546.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 3470.0,
+     "lo": 3470.0,
+     "hi": 3470.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 14300.0,
+     "lo": 14300.0,
+     "hi": 14300.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 3233.0,
+     "lo": 3233.0,
+     "hi": 3233.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "benzene": {
+     "n": 1,
+     "med": 14.1,
+     "lo": 14.1,
+     "hi": 14.1,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 1,
+     "med": 19.1,
+     "lo": 19.1,
+     "hi": 19.1,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 150.0,
+     "lo": 150.0,
+     "hi": 150.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 1,
+     "med": 201.0,
+     "lo": 201.0,
+     "hi": 201.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "DK-83-0004",
+   "name": "Grindsted",
+   "country": "DK",
+   "region": "Syddanmark",
+   "type": "unlined landfill",
+   "status": "inactive",
+   "opened": 1930,
+   "closed": 1977,
+   "waste": "municipal, with sewage sludge, demolition, industrial, chemical and bulky waste",
+   "operation": "no liner and no leachate collection",
+   "lat": 55.76,
+   "lon": 8.93,
+   "coord": "locality",
+   "samples": 1,
+   "values": 19,
+   "flagged": 0,
+   "tier_c": true,
+   "first": "1999-03",
+   "last": "1999-05",
+   "state": "inactive",
+   "first_waste": {
+    "min": 69,
+    "max": 69,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 22,
+    "max": 22
+   },
+   "sources": [
+    "S0249"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.7,
+     "lo": 6.7,
+     "hi": 6.7,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 104.0,
+     "lo": 104.0,
+     "hi": 104.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 126.0,
+     "lo": 126.0,
+     "hi": 126.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 2570.0,
+     "lo": 2570.0,
+     "hi": 2570.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 1291.0,
+     "lo": 1291.0,
+     "hi": 1291.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "benzene": {
+     "n": 1,
+     "med": 38.9,
+     "lo": 38.9,
+     "hi": 38.9,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 1,
+     "med": 1.4,
+     "lo": 1.4,
+     "hi": 1.4,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 12.4,
+     "lo": 12.4,
+     "hi": 12.4,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 1,
+     "med": 25.7,
+     "lo": 25.7,
+     "hi": 25.7,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "DK-83-0005",
+   "name": "Vejen",
+   "country": "DK",
+   "region": "Syddanmark",
+   "type": "unlined landfill",
+   "status": "inactive",
+   "opened": 1962,
+   "closed": 1981,
+   "waste": "municipal, with demolition, industrial and chemical waste",
+   "operation": "no liner and no leachate collection",
+   "lat": 55.48,
+   "lon": 9.14,
+   "coord": "locality",
+   "samples": 1,
+   "values": 19,
+   "flagged": 0,
+   "tier_c": true,
+   "first": "1999-03",
+   "last": "1999-05",
+   "state": "inactive",
+   "first_waste": {
+    "min": 37,
+    "max": 37,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 18,
+    "max": 18
+   },
+   "sources": [
+    "S0249"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.7,
+     "lo": 6.7,
+     "hi": 6.7,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 154.0,
+     "lo": 154.0,
+     "hi": 154.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 472.0,
+     "lo": 472.0,
+     "hi": 472.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 3760.0,
+     "lo": 3760.0,
+     "hi": 3760.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 1276.0,
+     "lo": 1276.0,
+     "hi": 1276.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "benzene": {
+     "n": 1,
+     "med": 5.8,
+     "lo": 5.8,
+     "hi": 5.8,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 1,
+     "med": 4.1,
+     "lo": 4.1,
+     "hi": 4.1,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 10.1,
+     "lo": 10.1,
+     "hi": 10.1,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 1,
+     "med": 34.1,
+     "lo": 34.1,
+     "hi": 34.1,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "DK-XX-0001",
+   "name": "Sorup",
+   "country": "DK",
+   "region": "",
+   "type": "unlined landfill",
+   "status": "inactive",
+   "opened": 1957,
+   "closed": 1972,
+   "waste": "municipal, with sewage sludge, industrial, demolition and bulky waste",
+   "operation": "no liner and no leachate collection",
+   "lat": 56.0,
+   "lon": 9.5,
+   "coord": "area",
+   "samples": 1,
+   "values": 19,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1999-03",
+   "last": "1999-05",
+   "state": "inactive",
+   "first_waste": {
+    "min": 42,
+    "max": 42,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 27,
+    "max": 27
+   },
+   "sources": [
+    "S0249"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.1,
+     "lo": 7.1,
+     "hi": 7.1,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 205.0,
+     "lo": 205.0,
+     "hi": 205.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 606.0,
+     "lo": 606.0,
+     "hi": 606.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 4670.0,
+     "lo": 4670.0,
+     "hi": 4670.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 1436.0,
+     "lo": 1436.0,
+     "hi": 1436.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "benzene": {
+     "n": 1,
+     "med": 14.4,
+     "lo": 14.4,
+     "hi": 14.4,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 1,
+     "med": 4.1,
+     "lo": 4.1,
+     "hi": 4.1,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 2.5,
+     "lo": 2.5,
+     "hi": 2.5,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 1,
+     "med": 5.4,
+     "lo": 5.4,
+     "hi": 5.4,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "DK-83-0006",
+   "name": "Arnitlund",
+   "country": "DK",
+   "region": "Syddanmark",
+   "type": "unlined landfill",
+   "status": "inactive",
+   "opened": 1971,
+   "closed": 1980,
+   "waste": "municipal, with sewage sludge, industrial and chemical waste",
+   "operation": "no liner and no leachate collection",
+   "lat": 55.21,
+   "lon": 9.27,
+   "coord": "locality",
+   "samples": 1,
+   "values": 19,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1999-03",
+   "last": "1999-05",
+   "state": "inactive",
+   "first_waste": {
+    "min": 28,
+    "max": 28,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 19,
+    "max": 19
+   },
+   "sources": [
+    "S0249"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.9,
+     "lo": 6.9,
+     "hi": 6.9,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 110.0,
+     "lo": 110.0,
+     "hi": 110.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 195.0,
+     "lo": 195.0,
+     "hi": 195.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 2570.0,
+     "lo": 2570.0,
+     "hi": 2570.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 1086.0,
+     "lo": 1086.0,
+     "hi": 1086.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "benzene": {
+     "n": 1,
+     "med": 6.1,
+     "lo": 6.1,
+     "hi": 6.1,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toluene": {
+     "n": 1,
+     "med": 1.9,
+     "lo": 1.9,
+     "hi": 1.9,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ethylbenzene": {
+     "n": 1,
+     "med": 32.1,
+     "lo": 32.1,
+     "hi": 32.1,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "xylmp": {
+     "n": 1,
+     "med": 2220.0,
+     "lo": 2220.0,
+     "hi": 2220.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IN-CH-0001",
+   "name": "Dadumajra, Chandigarh",
+   "country": "IN",
+   "region": "Chandigarh",
+   "type": "dumpsite",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "open dump",
+   "lat": 30.759,
+   "lon": 76.7352,
+   "coord": "paper",
+   "samples": 2,
+   "values": 157,
+   "flagged": 32,
+   "tier_c": false,
+   "first": "2014-06",
+   "last": "2014-10",
+   "state": "active",
+   "first_waste": {
+    "min": 30,
+    "max": 30,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0250"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.7,
+     "lo": 7.7,
+     "hi": 7.8,
+     "u": "pH units",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 11630.0,
+     "lo": 5600.0,
+     "hi": 17920.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 2,
+     "med": 2654.0,
+     "lo": 2150.0,
+     "hi": 3340.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 2436.0,
+     "lo": 1899.0,
+     "hi": 3750.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 4064.0,
+     "lo": 1499.0,
+     "hi": 6997.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 35630.0,
+     "lo": 31120.0,
+     "hi": 38840.0,
+     "u": "uS/cm",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 2,
+     "med": 4093.0,
+     "lo": 1800.0,
+     "hi": 6900.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 1335.0,
+     "lo": 676.0,
+     "hi": 2126.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 2,
+     "med": 1275.0,
+     "lo": 600.0,
+     "hi": 2006.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 2,
+     "med": 731.5,
+     "lo": 500.0,
+     "hi": 917.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 2,
+     "med": 2738.0,
+     "lo": 1198.0,
+     "hi": 4889.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "mg": {
+     "n": 2,
+     "med": 1659.0,
+     "lo": 1081.0,
+     "hi": 2230.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "tds": {
+     "n": 1,
+     "med": 22800.0,
+     "lo": 19920.0,
+     "hi": 24860.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 6855.0,
+     "lo": 3100.0,
+     "hi": 10210.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 2,
+     "med": 1775.0,
+     "lo": 20.0,
+     "hi": 4010.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 2,
+     "med": 95.0,
+     "lo": 30.0,
+     "hi": 290.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 980.0,
+     "lo": 30.0,
+     "hi": 1070.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IN-PB-0002",
+   "name": "SAS Nagar (Mohali)",
+   "country": "IN",
+   "region": "Punjab",
+   "type": "dumpsite",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "open dump",
+   "lat": 30.7212,
+   "lon": 76.6893,
+   "coord": "paper",
+   "samples": 2,
+   "values": 151,
+   "flagged": 26,
+   "tier_c": false,
+   "first": "2014-06",
+   "last": "2014-10",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0250"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 6.8,
+     "lo": 6.4,
+     "hi": 7.0,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 8053.0,
+     "lo": 4800.0,
+     "hi": 12000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 2,
+     "med": 1584.0,
+     "lo": 1030.0,
+     "hi": 2243.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 1860.0,
+     "lo": 1300.0,
+     "hi": 2198.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 2798.0,
+     "lo": 1799.0,
+     "hi": 3498.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 2,
+     "med": 15210.0,
+     "lo": 11520.0,
+     "hi": 19100.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 2,
+     "med": 3473.0,
+     "lo": 2100.0,
+     "hi": 5600.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 1248.0,
+     "lo": 867.0,
+     "hi": 1892.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 1196.0,
+     "lo": 950.0,
+     "hi": 1450.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 2,
+     "med": 590.5,
+     "lo": 250.0,
+     "hi": 930.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 454.0,
+     "lo": 320.0,
+     "hi": 561.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 1,
+     "med": 1240.0,
+     "lo": 1044.0,
+     "hi": 1393.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 1,
+     "med": 11620.0,
+     "lo": 11620.0,
+     "hi": 11620.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 8700.0,
+     "lo": 7890.0,
+     "hi": 10100.0,
+     "u": "ug/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 2,
+     "med": 1995.0,
+     "lo": 160.0,
+     "hi": 5010.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 250.0,
+     "lo": 30.0,
+     "hi": 830.0,
+     "u": "ug/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 390.0,
+     "lo": 70.0,
+     "hi": 1060.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IN-HR-0002",
+   "name": "Panchkula",
+   "country": "IN",
+   "region": "Haryana",
+   "type": "dumpsite",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "open dump",
+   "lat": 30.6817,
+   "lon": 76.8806,
+   "coord": "paper",
+   "samples": 2,
+   "values": 148,
+   "flagged": 22,
+   "tier_c": false,
+   "first": "2014-06",
+   "last": "2014-10",
+   "state": "active",
+   "first_waste": {
+    "min": 10,
+    "max": 10,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0250"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 6.6,
+     "lo": 6.4,
+     "hi": 6.9,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 6080.0,
+     "lo": 2880.0,
+     "hi": 8800.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 2,
+     "med": 906.0,
+     "lo": 580.0,
+     "hi": 1243.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 1662.0,
+     "lo": 1420.0,
+     "hi": 1940.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 992.5,
+     "lo": 599.0,
+     "hi": 1399.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 2,
+     "med": 10770.0,
+     "lo": 9380.0,
+     "hi": 12490.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 2,
+     "med": 1650.0,
+     "lo": 987.0,
+     "hi": 1950.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 670.0,
+     "lo": 364.0,
+     "hi": 778.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 2,
+     "med": 711.0,
+     "lo": 450.0,
+     "hi": 980.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 327.0,
+     "lo": 250.0,
+     "hi": 408.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 2,
+     "med": 753.5,
+     "lo": 564.0,
+     "hi": 945.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "mg": {
+     "n": 2,
+     "med": 284.0,
+     "lo": 104.0,
+     "hi": 567.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "tds": {
+     "n": 2,
+     "med": 6892.0,
+     "lo": 6003.0,
+     "hi": 7993.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 1670.0,
+     "lo": 40.0,
+     "hi": 4940.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 2,
+     "med": 610.0,
+     "lo": 10.0,
+     "hi": 1940.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 2,
+     "med": 50.0,
+     "lo": 20.0,
+     "hi": 120.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0003",
+   "name": "Landfill 1, southern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Six southern provinces",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2005",
+   "last": "2005",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 2428.0,
+     "lo": 2428.0,
+     "hi": 2428.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 367.5,
+     "lo": 367.5,
+     "hi": 367.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 128.0,
+     "lo": 128.0,
+     "hi": 128.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 434.0,
+     "lo": 434.0,
+     "hi": 434.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 9.0,
+     "lo": 9.0,
+     "hi": 9.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0004",
+   "name": "Landfill 2, southern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Six southern provinces",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal and industrial",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 13,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "pfoa": {
+     "n": 1,
+     "med": 468.0,
+     "lo": 468.0,
+     "hi": 468.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 519.0,
+     "lo": 519.0,
+     "hi": 519.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 31.0,
+     "lo": 31.0,
+     "hi": 31.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0005",
+   "name": "Landfill 3, southern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Six southern provinces",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 108.0,
+     "lo": 108.0,
+     "hi": 108.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 134.7,
+     "lo": 134.7,
+     "hi": 134.7,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 1020.0,
+     "lo": 1020.0,
+     "hi": 1020.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 327.0,
+     "lo": 327.0,
+     "hi": 327.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 579.0,
+     "lo": 579.0,
+     "hi": 579.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 98.0,
+     "lo": 98.0,
+     "hi": 98.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0006",
+   "name": "Landfill 4, southern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Six southern provinces",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "residential and commercial",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 1162.0,
+     "lo": 1162.0,
+     "hi": 1162.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 317.4,
+     "lo": 317.4,
+     "hi": 317.4,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 35.0,
+     "lo": 35.0,
+     "hi": 35.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 382.0,
+     "lo": 382.0,
+     "hi": 382.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1120.0,
+     "lo": 1120.0,
+     "hi": 1120.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 42.0,
+     "lo": 42.0,
+     "hi": 42.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0007",
+   "name": "Landfill 5, southern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Six southern provinces",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "waste history not known",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 546.0,
+     "lo": 546.0,
+     "hi": 546.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 220.2,
+     "lo": 220.2,
+     "hi": 220.2,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 31.0,
+     "lo": 31.0,
+     "hi": 31.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 23.0,
+     "lo": 23.0,
+     "hi": 23.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 9.0,
+     "lo": 9.0,
+     "hi": 9.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0008",
+   "name": "Landfill 6, southern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Six southern provinces",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal, construction and demolition",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 270.0,
+     "lo": 270.0,
+     "hi": 270.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 180.6,
+     "lo": 180.6,
+     "hi": 180.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 45.0,
+     "lo": 45.0,
+     "hi": 45.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 491.0,
+     "lo": 491.0,
+     "hi": 491.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1040.0,
+     "lo": 1040.0,
+     "hi": 1040.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 272.0,
+     "lo": 272.0,
+     "hi": 272.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0009",
+   "name": "Landfill 7, southern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Six southern provinces",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal, institutional, commercial and industrial",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 320.0,
+     "lo": 320.0,
+     "hi": 320.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 58.6,
+     "lo": 58.6,
+     "hi": 58.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 12.0,
+     "lo": 12.0,
+     "hi": 12.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 202.0,
+     "lo": 202.0,
+     "hi": 202.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 343.0,
+     "lo": 343.0,
+     "hi": 343.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0010",
+   "name": "Landfill 8, southern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Six southern provinces",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 308.0,
+     "lo": 308.0,
+     "hi": 308.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 456.5,
+     "lo": 456.5,
+     "hi": 456.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 3450.0,
+     "lo": 3450.0,
+     "hi": 3450.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 7090.0,
+     "lo": 7090.0,
+     "hi": 7090.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 338.0,
+     "lo": 338.0,
+     "hi": 338.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0011",
+   "name": "Landfill 9, southern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Six southern provinces",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal, institutional, commercial and industrial",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 291.0,
+     "lo": 291.0,
+     "hi": 291.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 104.1,
+     "lo": 104.1,
+     "hi": 104.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 60.0,
+     "lo": 60.0,
+     "hi": 60.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 418.0,
+     "lo": 418.0,
+     "hi": 418.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 301.0,
+     "lo": 301.0,
+     "hi": 301.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 141.0,
+     "lo": 141.0,
+     "hi": 141.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0012",
+   "name": "Landfill 10, southern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Six southern provinces",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 473.0,
+     "lo": 473.0,
+     "hi": 473.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 187.7,
+     "lo": 187.7,
+     "hi": 187.7,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 322.0,
+     "lo": 322.0,
+     "hi": 322.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 882.0,
+     "lo": 882.0,
+     "hi": 882.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 41.0,
+     "lo": 41.0,
+     "hi": 41.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0013",
+   "name": "Landfill 11, southern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Six southern provinces",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2005",
+   "last": "2005",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 242.0,
+     "lo": 242.0,
+     "hi": 242.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 333.4,
+     "lo": 333.4,
+     "hi": 333.4,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 694.0,
+     "lo": 694.0,
+     "hi": 694.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1190.0,
+     "lo": 1190.0,
+     "hi": 1190.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 1370.0,
+     "lo": 1370.0,
+     "hi": 1370.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0014",
+   "name": "Landfill 12, southern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Six southern provinces",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal, institutional, commercial and industrial",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 153.0,
+     "lo": 153.0,
+     "hi": 153.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 129.1,
+     "lo": 129.1,
+     "hi": 129.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 156.0,
+     "lo": 156.0,
+     "hi": 156.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 684.0,
+     "lo": 684.0,
+     "hi": 684.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 821.0,
+     "lo": 821.0,
+     "hi": 821.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 58.0,
+     "lo": 58.0,
+     "hi": 58.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0015",
+   "name": "Landfill 13, southern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Six southern provinces",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal, institutional, commercial and industrial",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 118.0,
+     "lo": 118.0,
+     "hi": 118.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 389.1,
+     "lo": 389.1,
+     "hi": 389.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 4840.0,
+     "lo": 4840.0,
+     "hi": 4840.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 1450.0,
+     "lo": 1450.0,
+     "hi": 1450.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1430.0,
+     "lo": 1430.0,
+     "hi": 1430.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 310.0,
+     "lo": 310.0,
+     "hi": 310.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0016",
+   "name": "Landfill 14, southern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Six southern provinces",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal, institutional, commercial and industrial",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 1100.0,
+     "lo": 1100.0,
+     "hi": 1100.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 239.0,
+     "lo": 239.0,
+     "hi": 239.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 131.0,
+     "lo": 131.0,
+     "hi": 131.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 305.0,
+     "lo": 305.0,
+     "hi": 305.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 12.0,
+     "lo": 12.0,
+     "hi": 12.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0017",
+   "name": "Landfill 15, southern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Six southern provinces",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 68.0,
+     "lo": 68.0,
+     "hi": 68.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 8.1,
+     "lo": 8.1,
+     "hi": 8.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 8.0,
+     "lo": 8.0,
+     "hi": 8.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 4.0,
+     "lo": 4.0,
+     "hi": 4.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0018",
+   "name": "Landfill 16, southern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Six southern provinces",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 61.0,
+     "lo": 61.0,
+     "hi": 61.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 40.1,
+     "lo": 40.1,
+     "hi": 40.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 63.0,
+     "lo": 63.0,
+     "hi": 63.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 350.0,
+     "lo": 350.0,
+     "hi": 350.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 592.0,
+     "lo": 592.0,
+     "hi": 592.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 62.0,
+     "lo": 62.0,
+     "hi": 62.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0019",
+   "name": "Landfill 17, southern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Six southern provinces",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal and industrial",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 173.0,
+     "lo": 173.0,
+     "hi": 173.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 91.0,
+     "lo": 91.0,
+     "hi": 91.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 36.0,
+     "lo": 36.0,
+     "hi": 36.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 302.0,
+     "lo": 302.0,
+     "hi": 302.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 298.0,
+     "lo": 298.0,
+     "hi": 298.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 49.0,
+     "lo": 49.0,
+     "hi": 49.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0020",
+   "name": "Landfill 18, southern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Six southern provinces",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal and industrial",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 256.0,
+     "lo": 256.0,
+     "hi": 256.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 61.8,
+     "lo": 61.8,
+     "hi": 61.8,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 107.0,
+     "lo": 107.0,
+     "hi": 107.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 437.0,
+     "lo": 437.0,
+     "hi": 437.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 362.0,
+     "lo": 362.0,
+     "hi": 362.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 41.0,
+     "lo": 41.0,
+     "hi": 41.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0021",
+   "name": "Landfill 19, southern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Six southern provinces",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 175.0,
+     "lo": 175.0,
+     "hi": 175.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 131.4,
+     "lo": 131.4,
+     "hi": 131.4,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 275.0,
+     "lo": 275.0,
+     "hi": 275.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 859.0,
+     "lo": 859.0,
+     "hi": 859.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 890.0,
+     "lo": 890.0,
+     "hi": 890.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 76.0,
+     "lo": 76.0,
+     "hi": 76.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0022",
+   "name": "Landfill 20, northern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Northern territories",
+   "type": "landfill or dumpsite",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 413.0,
+     "lo": 413.0,
+     "hi": 413.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 63.1,
+     "lo": 63.1,
+     "hi": 63.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 17.0,
+     "lo": 17.0,
+     "hi": 17.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 68.0,
+     "lo": 68.0,
+     "hi": 68.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 50.0,
+     "lo": 50.0,
+     "hi": 50.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 3.0,
+     "lo": 3.0,
+     "hi": 3.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0023",
+   "name": "Landfill 21, northern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Northern territories",
+   "type": "landfill or dumpsite",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 33.0,
+     "lo": 33.0,
+     "hi": 33.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 22.7,
+     "lo": 22.7,
+     "hi": 22.7,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 360.0,
+     "lo": 360.0,
+     "hi": 360.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 190.0,
+     "lo": 190.0,
+     "hi": 190.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 420.0,
+     "lo": 420.0,
+     "hi": 420.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 88.0,
+     "lo": 88.0,
+     "hi": 88.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0024",
+   "name": "Landfill 22, northern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Northern territories",
+   "type": "landfill or dumpsite",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 1316.0,
+     "lo": 1316.0,
+     "hi": 1316.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 257.9,
+     "lo": 257.9,
+     "hi": 257.9,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 18.0,
+     "lo": 18.0,
+     "hi": 18.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 19.0,
+     "lo": 19.0,
+     "hi": 19.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0025",
+   "name": "Landfill 23, northern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Northern territories",
+   "type": "landfill or dumpsite",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 64.0,
+     "lo": 64.0,
+     "hi": 64.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 77.7,
+     "lo": 77.7,
+     "hi": 77.7,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 4.0,
+     "lo": 4.0,
+     "hi": 4.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 6.0,
+     "lo": 6.0,
+     "hi": 6.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 15.0,
+     "lo": 15.0,
+     "hi": 15.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0026",
+   "name": "Landfill 24, northern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Northern territories",
+   "type": "landfill or dumpsite",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 123.0,
+     "lo": 123.0,
+     "hi": 123.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 20.8,
+     "lo": 20.8,
+     "hi": 20.8,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 10.0,
+     "lo": 10.0,
+     "hi": 10.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 48.0,
+     "lo": 48.0,
+     "hi": 48.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 314.0,
+     "lo": 314.0,
+     "hi": 314.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 7.0,
+     "lo": 7.0,
+     "hi": 7.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0027",
+   "name": "Landfill 25, northern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Northern territories",
+   "type": "landfill or dumpsite",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 52.0,
+     "lo": 52.0,
+     "hi": 52.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 102.5,
+     "lo": 102.5,
+     "hi": 102.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 46.0,
+     "lo": 46.0,
+     "hi": 46.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 42.0,
+     "lo": 42.0,
+     "hi": 42.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 63.0,
+     "lo": 63.0,
+     "hi": 63.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0028",
+   "name": "Landfill 26, northern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Northern territories",
+   "type": "landfill or dumpsite",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 215.0,
+     "lo": 215.0,
+     "hi": 215.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 35.3,
+     "lo": 35.3,
+     "hi": 35.3,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 242.0,
+     "lo": 242.0,
+     "hi": 242.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 27.0,
+     "lo": 27.0,
+     "hi": 27.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 90.0,
+     "lo": 90.0,
+     "hi": 90.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 18.0,
+     "lo": 18.0,
+     "hi": 18.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0029",
+   "name": "Landfill 27, northern Canada (Li, not named)",
+   "country": "CA",
+   "region": "Northern territories",
+   "type": "landfill or dumpsite",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006",
+   "last": "2006",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "tss": {
+     "n": 1,
+     "med": 50.0,
+     "lo": 50.0,
+     "hi": 50.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 9.5,
+     "lo": 9.5,
+     "hi": 9.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 7.0,
+     "lo": 7.0,
+     "hi": 7.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 18.0,
+     "lo": 18.0,
+     "hi": 18.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 14.0,
+     "lo": 14.0,
+     "hi": 14.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 5.0,
+     "lo": 5.0,
+     "hi": 5.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-XX-0030",
+   "name": "Landfill A (Li, not named)",
+   "country": "CA",
+   "region": "",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "part of the leachate is recirculated",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 35,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "2009-08-18",
+   "last": "2009-08-18",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0251"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 4.76,
+     "lo": 4.76,
+     "hi": 4.76,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 880.0,
+     "lo": 880.0,
+     "hi": 880.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 24.8,
+     "lo": 24.8,
+     "hi": 24.8,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 1,
+     "med": 12.6,
+     "lo": 12.6,
+     "hi": 12.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 2.94,
+     "lo": 2.94,
+     "hi": 2.94,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 0.15,
+     "lo": 0.15,
+     "hi": 0.15,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 339.0,
+     "lo": 339.0,
+     "hi": 339.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 1,
+     "med": 90.0,
+     "lo": 90.0,
+     "hi": 90.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 62.0,
+     "lo": 62.0,
+     "hi": 62.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "as": {
+     "n": 1,
+     "med": 18.0,
+     "lo": 18.0,
+     "hi": 18.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "pfos": {
+     "n": 1,
+     "med": 63.1,
+     "lo": 63.1,
+     "hi": 63.1,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 187.0,
+     "lo": 187.0,
+     "hi": 187.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 473.0,
+     "lo": 473.0,
+     "hi": 473.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 12.8,
+     "lo": 12.8,
+     "hi": 12.8,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NG-OY-0001",
+   "name": "Aba Eku, Ibadan",
+   "country": "NG",
+   "region": "Oyo State",
+   "type": "dumpsite",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal, about 10% industrial",
+   "operation": "open dump",
+   "lat": 7.33,
+   "lon": 3.98,
+   "coord": "locality",
+   "samples": 1,
+   "values": 33,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": {
+    "min": 15,
+    "max": 15,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0252"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.78,
+     "lo": 6.78,
+     "hi": 6.78,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 1780.0,
+     "lo": 1780.0,
+     "hi": 1780.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 507.0,
+     "lo": 507.0,
+     "hi": 507.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 52.0,
+     "lo": 52.0,
+     "hi": 52.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 8070.0,
+     "lo": 8070.0,
+     "hi": 8070.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 23.7,
+     "lo": 23.7,
+     "hi": 23.7,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 757.0,
+     "lo": 757.0,
+     "hi": 757.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 1,
+     "med": 6060.0,
+     "lo": 6060.0,
+     "hi": 6060.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 1540.0,
+     "lo": 1540.0,
+     "hi": 1540.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 360.0,
+     "lo": 360.0,
+     "hi": 360.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 300.0,
+     "lo": 300.0,
+     "hi": 300.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NG-OY-0002",
+   "name": "Lapite, Ibadan",
+   "country": "NG",
+   "region": "Oyo State",
+   "type": "dumpsite",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal, about 10% industrial; cattle dung",
+   "operation": "open dump",
+   "lat": 7.5694,
+   "lon": 3.911,
+   "coord": "paper",
+   "samples": 1,
+   "values": 33,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": {
+    "min": 13,
+    "max": 13,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0252"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.86,
+     "lo": 6.86,
+     "hi": 6.86,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 3520.0,
+     "lo": 3520.0,
+     "hi": 3520.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 1910.0,
+     "lo": 1910.0,
+     "hi": 1910.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 3130.0,
+     "lo": 3130.0,
+     "hi": 3130.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 38900.0,
+     "lo": 38900.0,
+     "hi": 38900.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 153.0,
+     "lo": 153.0,
+     "hi": 153.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 1730.0,
+     "lo": 1730.0,
+     "hi": 1730.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 1,
+     "med": 29300.0,
+     "lo": 29300.0,
+     "hi": 29300.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 1610.0,
+     "lo": 1610.0,
+     "hi": 1610.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 190.0,
+     "lo": 190.0,
+     "hi": 190.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 130.0,
+     "lo": 130.0,
+     "hi": 130.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NG-OY-0003",
+   "name": "Awotan, Ibadan",
+   "country": "NG",
+   "region": "Oyo State",
+   "type": "dumpsite",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal, about 10% industrial",
+   "operation": "open dump",
+   "lat": 7.463,
+   "lon": 3.849,
+   "coord": "locality",
+   "samples": 1,
+   "values": 33,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": {
+    "min": 10,
+    "max": 10,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0252"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.05,
+     "lo": 7.05,
+     "hi": 7.05,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 1020.0,
+     "lo": 1020.0,
+     "hi": 1020.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 253.0,
+     "lo": 253.0,
+     "hi": 253.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 310.0,
+     "lo": 310.0,
+     "hi": 310.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 28500.0,
+     "lo": 28500.0,
+     "hi": 28500.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "so4": {
+     "n": 1,
+     "med": 21.4,
+     "lo": 21.4,
+     "hi": 21.4,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 255.0,
+     "lo": 255.0,
+     "hi": 255.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 1,
+     "med": 2200.0,
+     "lo": 2200.0,
+     "hi": 2200.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 830.0,
+     "lo": 830.0,
+     "hi": 830.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 160.0,
+     "lo": 160.0,
+     "hi": 160.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 120.0,
+     "lo": 120.0,
+     "hi": 120.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CD-KN-0001",
+   "name": "Mpasa, Kinshasa",
+   "country": "CD",
+   "region": "Kinshasa",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2010,
+   "closed": null,
+   "waste": "municipal and commercial",
+   "operation": "controlled landfill; leachate drains to three lagoons",
+   "lat": -4.3678,
+   "lon": 15.5356,
+   "coord": "paper",
+   "samples": 2,
+   "values": 87,
+   "flagged": 14,
+   "tier_c": false,
+   "first": "2014-05",
+   "last": "2015-04",
+   "state": "active",
+   "first_waste": {
+    "min": 4,
+    "max": 5,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0253"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 10.05,
+     "lo": 7.8,
+     "hi": 12.3,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 5640.0,
+     "lo": 5640.0,
+     "hi": 5640.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 27400.0,
+     "lo": 27400.0,
+     "hi": 27400.0,
+     "u": "uS/cm",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 680.0,
+     "lo": 680.0,
+     "hi": 680.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 4600.0,
+     "lo": 4600.0,
+     "hi": 4600.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 7140.0,
+     "lo": 7140.0,
+     "hi": 7140.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 10320.0,
+     "lo": 10320.0,
+     "hi": 10320.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "mg": {
+     "n": 1,
+     "med": 820.0,
+     "lo": 820.0,
+     "hi": 820.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "fe": {
+     "n": 2,
+     "med": 2.123,
+     "lo": 0.8663,
+     "hi": 3.38,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 2,
+     "med": 0.08141,
+     "lo": 0.03912,
+     "hi": 0.1237,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 2,
+     "med": 22080.0,
+     "lo": 19480.0,
+     "hi": 24680.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 381.6,
+     "lo": 48.96,
+     "hi": 714.2,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 2,
+     "med": 70.39,
+     "lo": 24.4,
+     "hi": 116.4,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 2,
+     "med": 232.3,
+     "lo": 3.44,
+     "hi": 461.2,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 2,
+     "med": 45.0,
+     "lo": 2.78,
+     "hi": 87.22,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 2,
+     "med": 104.1,
+     "lo": 38.36,
+     "hi": 169.8,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 2,
+     "med": 0.625,
+     "lo": 0.21,
+     "hi": 1.04,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "as": {
+     "n": 2,
+     "med": 5.51,
+     "lo": 3.95,
+     "hi": 7.07,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false

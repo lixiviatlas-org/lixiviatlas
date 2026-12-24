@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.0.32 (2026-12-23)
+
+Data
+
+- New, from five Brazilian papers: 5 landfills, 11 samples and 219 values. The database now holds 268 sources, 698 landfills from papers and reports in 67 countries and territories, 1,665 samples and 43,947 values.
+- Belo Horizonte (Moravia et al. 2011), Rolandia (Kawahigashi et al. 2014), Biguacu (Castilhos Junior et al. 2010), Dourados (Riguetti et al. 2015), and a landfill near Vitoria that the paper does not name (Couto et al. 2013).
+- Dourados was sampled in the first treatment pond, so it is shown but left out of the medians.
+
 ## 0.0.31 (2026-12-23)
 
 Data

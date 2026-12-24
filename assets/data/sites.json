@@ -1,13 +1,13 @@
 {
- "version": "0.0.31",
+ "version": "0.0.32",
  "generated": "2026-12-23",
  "counts": {
-  "sources": 263,
-  "sites": 693,
-  "samples": 1654,
-  "measurements": 43728,
+  "sources": 268,
+  "sites": 698,
+  "samples": 1665,
+  "measurements": 43947,
   "parameters": 147,
-  "screening_log": 387
+  "screening_log": 392
  },
  "countries": [
   {
@@ -55,8 +55,8 @@
    "iso_n3": "076",
    "name": "Brazil",
    "continent": "South America",
-   "sites": 11,
-   "values": 565,
+   "sites": 16,
+   "values": 784,
    "regs": 0,
    "results": 0
   },
@@ -2522,16 +2522,51 @@
    "doi": "10.1016/j.envc.2021.100415",
    "url": "https://doi.org/10.1016/j.envc.2021.100415",
    "year": 2022
+  },
+  "S0265": {
+   "short": "Moravia et al. 2011",
+   "citation": "Moravia, Lange & Amaral 2011, Quimica Nova 34(8):1370-1377",
+   "doi": "10.1590/s0100-40422011000800014",
+   "url": "https://doi.org/10.1590/s0100-40422011000800014",
+   "year": 2011
+  },
+  "S0266": {
+   "short": "Kawahigashi et al. 2014",
+   "citation": "Kawahigashi, Mendes, Assuncao Junior, Gomes, Fernandes, Hirooka & Kuroda 2014, Engenharia Sanitaria e Ambiental 19(3):235-244",
+   "doi": "10.1590/s1413-41522014019000000652",
+   "url": "https://doi.org/10.1590/s1413-41522014019000000652",
+   "year": 2014
+  },
+  "S0267": {
+   "short": "Couto et al. 2013",
+   "citation": "Couto, Braga & Lange 2013, Engenharia Sanitaria e Ambiental 18(3):223-234",
+   "doi": "10.1590/s1413-41522013000300005",
+   "url": "https://doi.org/10.1590/s1413-41522013000300005",
+   "year": 2013
+  },
+  "S0268": {
+   "short": "Castilhos Junior et al. 2010",
+   "citation": "Castilhos Junior, Dalsasso & Rohers 2010, Engenharia Sanitaria e Ambiental 15(4):385-392",
+   "doi": "10.1590/s1413-41522010000400011",
+   "url": "https://doi.org/10.1590/s1413-41522010000400011",
+   "year": 2010
+  },
+  "S0269": {
+   "short": "Riguetti et al. 2015",
+   "citation": "Riguetti, Cardoso, Cavalheiro, Lenzi, Fiorucci & Silva 2015, Ambiente & Agua 10(1):154-163",
+   "doi": "10.4136/ambi-agua.1538",
+   "url": "https://doi.org/10.4136/ambi-agua.1538",
+   "year": 2015
   }
  },
  "typical": {
   "zn": {
    "unit": "ug/L",
    "all": [
-    256,
+    257,
     13,
-    1642.0,
-    252.0,
+    1636.0,
+    250.0,
     false
    ],
    "active": [
@@ -2542,19 +2577,19 @@
     false
    ],
    "inactive": [
-    40,
+    41,
     4,
-    308.1,
-    143.2,
+    303.1,
+    136.5,
     false
    ]
   },
   "cu": {
    "unit": "ug/L",
    "all": [
-    226,
+    227,
     12,
-    429.7,
+    433.0,
     36.0,
     false
    ],
@@ -2576,10 +2611,10 @@
   "ni": {
    "unit": "ug/L",
    "all": [
-    217,
+    218,
     13,
-    327.1,
-    123.0,
+    326.9,
+    124.0,
     false
    ],
    "active": [
@@ -2624,11 +2659,11 @@
   "cd": {
    "unit": "ug/L",
    "all": [
-    193,
+    194,
     50,
-    50.78,
-    1.0,
-    true
+    50.74,
+    1.03,
+    false
    ],
    "active": [
     95,
@@ -2672,16 +2707,16 @@
   "tkn": {
    "unit": "mg/L",
    "all": [
-    67,
+    69,
     0,
-    1180.0,
-    638.0,
+    1196.0,
+    740.0,
     false
    ],
    "active": [
-    40,
+    42,
     0,
-    1473.0,
+    1485.0,
     1080.0,
     false
    ],
@@ -2696,72 +2731,72 @@
   "nh3n": {
    "unit": "mg/L",
    "all": [
-    397,
+    400,
     3,
-    867.0,
-    486.0,
+    869.5,
+    486.1,
     false
    ],
    "active": [
-    189,
+    191,
     0,
-    1071.0,
-    722.0,
+    1073.0,
+    746.8,
     false
    ],
    "inactive": [
-    70,
+    71,
     0,
-    690.1,
-    372.5,
+    695.2,
+    382.0,
     false
    ]
   },
   "bod5": {
    "unit": "mg/L",
    "all": [
-    342,
+    346,
     21,
-    1711.0,
+    1702.0,
     164.3,
     false
    ],
    "active": [
-    181,
+    183,
     4,
-    2648.0,
+    2629.0,
     507.0,
     false
    ],
    "inactive": [
-    45,
+    46,
     3,
-    418.5,
-    84.0,
+    410.8,
+    80.9,
     false
    ]
   },
   "cod": {
    "unit": "mg/L",
    "all": [
-    406,
+    410,
     1,
-    5692.0,
-    2056.0,
+    5676.0,
+    2084.0,
     false
    ],
    "active": [
-    211,
+    213,
     0,
-    8356.0,
+    8312.0,
     3641.0,
     false
    ],
    "inactive": [
-    95,
+    96,
     1,
-    1592.0,
-    682.0,
+    1600.0,
+    685.8,
     false
    ]
   },
@@ -3049,24 +3084,24 @@
   "ph": {
    "unit": "pH units",
    "all": [
-    536,
+    539,
     0,
-    7.63,
+    7.635,
     7.67,
     false
    ],
    "active": [
-    278,
+    280,
     0,
-    7.66,
-    7.705,
+    7.668,
+    7.715,
     false
    ],
    "inactive": [
-    123,
+    124,
     0,
-    7.61,
-    7.695,
+    7.615,
+    7.697,
     false
    ]
   }
@@ -78675,6 +78710,524 @@
      "med": 120.0,
      "lo": 120.0,
      "hi": 120.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BR-MG-0001",
+   "name": "Belo Horizonte (CTRS)",
+   "country": "BR",
+   "region": "Minas Gerais",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "cells of different age; leachate treatment plant with an equalization tank",
+   "lat": -19.91,
+   "lon": -44.01,
+   "coord": "locality",
+   "samples": 1,
+   "values": 81,
+   "flagged": 4,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0265"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.3,
+     "lo": 8.1,
+     "hi": 8.4,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 2354.0,
+     "lo": 2220.0,
+     "hi": 2428.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 68.0,
+     "lo": 50.0,
+     "hi": 85.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 1055.0,
+     "lo": 941.0,
+     "hi": 1144.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 2190.0,
+     "lo": 2033.0,
+     "hi": 2333.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 5263.0,
+     "lo": 4791.0,
+     "hi": 6041.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 5.68,
+     "lo": 2.2,
+     "hi": 10.35,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 22.4,
+     "lo": 17.0,
+     "hi": 26.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 1052.0,
+     "lo": 1008.0,
+     "hi": 1090.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 100.0,
+     "lo": 70.0,
+     "hi": 140.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 230.0,
+     "lo": 230.0,
+     "hi": 490.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 466.0,
+     "lo": 466.0,
+     "hi": 524.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": true
+    }
+   }
+  },
+  {
+   "id": "BR-PR-0003",
+   "name": "Rolandia",
+   "country": "BR",
+   "region": "Parana",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2003,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": -23.31,
+   "lon": -51.37,
+   "coord": "locality",
+   "samples": 1,
+   "values": 9,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0266"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 9.1,
+     "lo": 9.1,
+     "hi": 9.1,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 1819.0,
+     "lo": 1819.0,
+     "hi": 1819.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 55.0,
+     "lo": 55.0,
+     "hi": 55.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 859.0,
+     "lo": 859.0,
+     "hi": 859.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 4238.0,
+     "lo": 4238.0,
+     "hi": 4238.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 813.0,
+     "lo": 813.0,
+     "hi": 813.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BR-ES-0001",
+   "name": "Greater Vitoria landfill, name withheld",
+   "country": "BR",
+   "region": "Espirito Santo",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "one cell sampled, in use since October 2002",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 4,
+   "values": 55,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0267"
+   ],
+   "key": {
+    "ph": {
+     "n": 4,
+     "med": 8.35,
+     "lo": 8.3,
+     "hi": 8.6,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 4,
+     "med": 5441.0,
+     "lo": 3629.0,
+     "hi": 6214.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 1746.0,
+     "lo": 1746.0,
+     "hi": 1746.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 3,
+     "med": 1677.0,
+     "lo": 1639.0,
+     "hi": 1714.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 3,
+     "med": 8379.0,
+     "lo": 8266.0,
+     "hi": 10820.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 4,
+     "med": 222.5,
+     "lo": 177.0,
+     "hi": 368.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BR-SC-0002",
+   "name": "Biguacu",
+   "country": "BR",
+   "region": "Santa Catarina",
+   "type": "sanitary landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "equalization tank",
+   "lat": -27.49,
+   "lon": -48.66,
+   "coord": "locality",
+   "samples": 1,
+   "values": 26,
+   "flagged": 4,
+   "tier_c": false,
+   "first": "2007-02",
+   "last": "2007-05",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0268"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 6521.0,
+     "lo": 6521.0,
+     "hi": 6521.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 1810.0,
+     "lo": 1810.0,
+     "hi": 1810.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 83.01,
+     "lo": 83.01,
+     "hi": 83.01,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 1,
+     "med": 153.8,
+     "lo": 153.8,
+     "hi": 153.8,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 7.77,
+     "lo": 7.77,
+     "hi": 7.77,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 285.8,
+     "lo": 285.8,
+     "hi": 285.8,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 1162.0,
+     "lo": 1162.0,
+     "hi": 1162.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 380.0,
+     "lo": 380.0,
+     "hi": 380.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 331.2,
+     "lo": 331.2,
+     "hi": 331.2,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 42.9,
+     "lo": 42.9,
+     "hi": 42.9,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BR-MS-0001",
+   "name": "Dourados",
+   "country": "BR",
+   "region": "Mato Grosso do Sul",
+   "type": "sanitary landfill",
+   "status": "active",
+   "opened": 2004,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "lined trenches; leachate goes to a mixing tank and four ponds and is put back on the landfill",
+   "lat": -22.22,
+   "lon": -54.81,
+   "coord": "locality",
+   "samples": 4,
+   "values": 48,
+   "flagged": 1,
+   "tier_c": true,
+   "first": "2012-10",
+   "last": "2013-11",
+   "state": "active",
+   "first_waste": {
+    "min": 8,
+    "max": 9,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0269"
+   ],
+   "key": {
+    "ph": {
+     "n": 4,
+     "med": 8.14,
+     "lo": 8.07,
+     "hi": 8.16,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 4,
+     "med": 6850.0,
+     "lo": 6030.0,
+     "hi": 8380.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 4,
+     "med": 1.085,
+     "lo": 0.06,
+     "hi": 1.97,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 4,
+     "med": 113.0,
+     "lo": 2.0,
+     "hi": 270.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 4,
+     "med": 200.5,
+     "lo": 6.0,
+     "hi": 587.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 2,
+     "med": 15.0,
+     "lo": 10.0,
+     "hi": 20.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 10.0,
+     "lo": 10.0,
+     "hi": 10.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false

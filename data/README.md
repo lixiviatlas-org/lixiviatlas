@@ -1,20 +1,20 @@
 # The data
 
 <!-- version -->
-Version 0.0.23 (2026-12-23).
+Version 0.0.24 (2026-12-23).
 <!-- end version -->
 Linked CSV tables, UTF-8, comma separated, one header row. `datapackage.json` at the top of the repository describes every column (Frictionless Data Package standard), so tools such as `frictionless validate datapackage.json` can check the files.
 
 <!-- tables -->
 | File | Rows | What one row is |
 |---|---:|---|
-| `data/sources.csv` | 220 | One paper, thesis, report or dataset that reports leachate values. |
-| `data/sites.csv` | 579 | One landfill or dumpsite. One site keeps one ID across every source that reports it. |
-| `data/samples.csv` | 1,382 | One sampling event, or one summary of n sampling events as a source reports it. |
-| `data/measurements.csv` | 30,211 | One reported value. Long format: one row per value, never overwritten. |
-| `data/search_log.csv` | 30 | Every search run to find papers and reports: where, when, the exact words, and how many results. |
-| `data/screening_log.csv` | 323 | Every candidate source screened, with the decision and the reason, included or not. |
-| `data/countries.csv` | 61 | Countries that have at least one landfill, from papers or regulators. |
+| `data/sources.csv` | 231 | One paper, thesis, report or dataset that reports leachate values. |
+| `data/sites.csv` | 600 | One landfill or dumpsite. One site keeps one ID across every source that reports it. |
+| `data/samples.csv` | 1,419 | One sampling event, or one summary of n sampling events as a source reports it. |
+| `data/measurements.csv` | 31,064 | One reported value. Long format: one row per value, never overwritten. |
+| `data/search_log.csv` | 32 | Every search run to find papers and reports: where, when, the exact words, and how many results. |
+| `data/screening_log.csv` | 346 | Every candidate source screened, with the decision and the reason, included or not. |
+| `data/countries.csv` | 64 | Countries that have at least one landfill, from papers or regulators. |
 | `data/parameters.csv` | 111 | One parameter: its code, name, and the one unit the atlas keeps it in. |
 | `data/regulators/landfills.csv` | 181 | One landfill in a regulator's open records. |
 | `data/regulators/status.csv` | 3 | Opening, closing and waste status looked up by hand for one landfill, with the page that says so. |
@@ -67,54 +67,54 @@ Codes used in every table, with the unit and basis the values are kept in (`para
 <!-- parameters -->
 | Code | Parameter | Standard unit | Basis | Values from papers |
 |---|---|---|---|---:|
-| `ph` | pH | pH units |  | 1062 |
-| `ec` | Electrical conductivity | uS/cm |  | 791 |
-| `alk` | Total alkalinity | mg/L | as CaCO3 | 488 |
-| `do` | Dissolved oxygen | mg/L |  | 49 |
-| `color` | Apparent colour | CU | apparent colour, platinum-cobalt units | 48 |
-| `temp` | Temperature | degC |  | 126 |
-| `cod` | Chemical oxygen demand | mg/L | as O2 | 768 |
-| `bod5` | Five-day biochemical oxygen demand | mg/L | as O2 | 698 |
-| `toc` | Total organic carbon | mg/L | as C | 267 |
-| `doc` | Dissolved organic carbon | mg/L | as C | 191 |
-| `nh3n` | Ammonia nitrogen | mg/L | as N | 831 |
-| `no3n` | Nitrate nitrogen | mg/L | as N | 470 |
-| `noxn` | Nitrate plus nitrite nitrogen | mg/L | as N | 3 |
-| `tkn` | Total Kjeldahl nitrogen | mg/L | as N | 369 |
+| `ph` | pH | pH units |  | 1122 |
+| `ec` | Electrical conductivity | uS/cm |  | 833 |
+| `alk` | Total alkalinity | mg/L | as CaCO3 | 518 |
+| `do` | Dissolved oxygen | mg/L |  | 57 |
+| `color` | Apparent colour | CU | apparent colour, platinum-cobalt units | 65 |
+| `temp` | Temperature | degC |  | 144 |
+| `cod` | Chemical oxygen demand | mg/L | as O2 | 824 |
+| `bod5` | Five-day biochemical oxygen demand | mg/L | as O2 | 744 |
+| `toc` | Total organic carbon | mg/L | as C | 272 |
+| `doc` | Dissolved organic carbon | mg/L | as C | 194 |
+| `nh3n` | Ammonia nitrogen | mg/L | as N | 880 |
+| `no3n` | Nitrate nitrogen | mg/L | as N | 496 |
+| `noxn` | Nitrate plus nitrite nitrogen | mg/L | as N | 9 |
+| `tkn` | Total Kjeldahl nitrogen | mg/L | as N | 398 |
 | `orgn` | Organic nitrogen | mg/L | as N | 27 |
 | `tn` | Total nitrogen (form as printed) | mg/L | as N (form as printed) | 170 |
 | `po4` | Phosphate (basis not stated) | mg/L | as reported (PO4 or P not stated) | 180 |
-| `p` | Phosphorus (form not stated) | mg/L | form not stated | 394 |
-| `tds` | Total dissolved solids | mg/L |  | 333 |
-| `ts` | Total solids | mg/L |  | 130 |
-| `tss` | Total suspended solids | mg/L |  | 461 |
-| `tfs` | Total fixed solids | mg/L |  | 38 |
-| `tvs` | Total volatile solids | mg/L |  | 49 |
+| `p` | Phosphorus (form not stated) | mg/L | form not stated | 420 |
+| `tds` | Total dissolved solids | mg/L |  | 341 |
+| `ts` | Total solids | mg/L |  | 156 |
+| `tss` | Total suspended solids | mg/L |  | 495 |
+| `tfs` | Total fixed solids | mg/L |  | 44 |
+| `tvs` | Total volatile solids | mg/L |  | 66 |
 | `fss` | Fixed suspended solids | mg/L |  | 19 |
-| `vss` | Volatile suspended solids | mg/L |  | 68 |
-| `cl` | Chloride | mg/L |  | 687 |
-| `so4` | Sulfate | mg/L | as SO4 | 470 |
+| `vss` | Volatile suspended solids | mg/L |  | 83 |
+| `cl` | Chloride | mg/L |  | 721 |
+| `so4` | Sulfate | mg/L | as SO4 | 487 |
 | `s_tot` | Sulfur (total) | mg/L | as S | 3 |
-| `s2` | Sulfide | ug/L |  | 44 |
+| `s2` | Sulfide | ug/L |  | 53 |
 | `f` | Fluoride | mg/L |  | 126 |
-| `na` | Sodium | mg/L |  | 484 |
-| `k` | Potassium | mg/L |  | 462 |
-| `ca` | Calcium | mg/L |  | 514 |
-| `mg` | Magnesium | mg/L |  | 518 |
-| `fe` | Iron | mg/L |  | 638 |
-| `fe2` | Iron (II) | mg/L |  | 4 |
-| `mn` | Manganese | mg/L |  | 507 |
-| `zn` | Zinc | ug/L |  | 565 |
-| `ni` | Nickel | ug/L |  | 508 |
-| `cu` | Copper | ug/L |  | 550 |
-| `pb` | Lead | ug/L |  | 545 |
-| `cr` | Chromium | ug/L |  | 573 |
-| `cr6` | Chromium (VI) | ug/L |  | 22 |
-| `cd` | Cadmium | ug/L |  | 530 |
+| `na` | Sodium | mg/L |  | 493 |
+| `k` | Potassium | mg/L |  | 471 |
+| `ca` | Calcium | mg/L |  | 525 |
+| `mg` | Magnesium | mg/L |  | 535 |
+| `fe` | Iron | mg/L |  | 684 |
+| `fe2` | Iron (II) | mg/L |  | 7 |
+| `mn` | Manganese | mg/L |  | 525 |
+| `zn` | Zinc | ug/L |  | 607 |
+| `ni` | Nickel | ug/L |  | 531 |
+| `cu` | Copper | ug/L |  | 575 |
+| `pb` | Lead | ug/L |  | 558 |
+| `cr` | Chromium | ug/L |  | 599 |
+| `cr6` | Chromium (VI) | ug/L |  | 24 |
+| `cd` | Cadmium | ug/L |  | 541 |
 | `as` | Arsenic | ug/L |  | 214 |
-| `hg` | Mercury | ug/L |  | 98 |
+| `hg` | Mercury | ug/L |  | 99 |
 | `se` | Selenium | ug/L |  | 112 |
-| `co` | Cobalt | ug/L |  | 301 |
+| `co` | Cobalt | ug/L |  | 302 |
 | `v` | Vanadium | ug/L |  | 239 |
 | `ba` | Barium | ug/L |  | 291 |
 | `b` | Boron | ug/L |  | 329 |
@@ -173,7 +173,7 @@ Codes used in every table, with the unit and basis the values are kept in (`para
 | `dipap62` | 6:2 Fluorotelomer phosphate diester (6:2 diPAP) | ng/L |  | 138 |
 | `pfas6` | Sum of six PFAS (PFOA, PFOS, PFHpA, PFHxS, PFNA, PFDA) | ng/L |  | 11 |
 | `pfas_sum` | Sum of all PFAS measured (the number of compounds differs by study) | ng/L |  | 187 |
-| `phenols` | Phenols | mg/L |  | 277 |
+| `phenols` | Phenols | mg/L |  | 286 |
 | `oilgrease` | Hexane-extractable material (oil and grease) | mg/L |  | 34 |
 | `mecoprop` | Mecoprop (MCPP) | ug/L |  |  |
 | `ecoli` | E. coli | MPN/100 mL |  | 5 |

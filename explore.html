@@ -606,7 +606,7 @@ function init([meta, ms, cfg]) {
  $('#ver').textContent = ver; $('#nsrc').textContent = nw(nS); $('#built').textContent = meta.generated || ''; $('#tag').textContent = 'Prototype ' + ver;
  if (cfg && cfg.plan_url) { $('#planlink').href = cfg.plan_url; $('#planbox').hidden = false; }
  const nLf = meta.sites.filter(s => /landfill/.test(s.site_type)).length, nDs = meta.sites.filter(s => /dump/.test(s.site_type) && !/landfill/.test(s.site_type)).length;
- $('#sitecount').textContent = `${nw(meta.sites.length).replace(/^./, c => c.toUpperCase())} sites (${nLf} landfill${nLf === 1 ? '' : 's'}, ${nDs} dumpsite${nDs === 1 ? '' : 's'}) in ${nw(codes.length)} countries`;
+ $('#sitecount').textContent = `${nw(meta.sites.length).replace(/^./, c => c.toUpperCase())} sites (${nLf} landfill${nLf === 1 ? '' : 's'}, ${nDs} dumpsite${nDs === 1 ? '' : 's'}) in ${nw(codes.length)} countries and territories`;
  const conts = CONT.filter(c => codes.some(k => (CTY[k] || {}).continent === c));
  $('#legend').insertAdjacentHTML('afterbegin', conts.map(c => { const i = CONT.indexOf(c), cs = codes.filter(k => CTY[k].continent === c).map(cname).sort(); return `<span><i class="sw" style="background:${CCOL[c]}${c === 'North America' ? ';border-radius:2px' : c === 'Oceania' ? ';border-radius:1px;transform:rotate(45deg) scale(.86)' : ''}"></i><span>${esc(c)}<span class="mute">: ${esc(cs.join(', '))}</span> <b id="n-c${i}" class="mute"></b></span></span>`; }).join(''));
  $('#fcty').insertAdjacentHTML('beforeend', codes.map(k => [k, cname(k)]).sort((a, b) => a[1].localeCompare(b[1])).map(([k, n]) => `<option value="${esc(k)}">${esc(n)}</option>`).join(''));

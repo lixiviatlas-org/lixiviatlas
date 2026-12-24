@@ -349,7 +349,7 @@ def documents(t, cfg, files):
     reg = files.get("regulators.json")
     v, day = cfg["version"], cfg["released"]
     status = (f"**Status: {cfg['stage']} {v} ({day}).** Pilot data from {n['sources']} papers and reports: {n['sites']} landfills and dumpsites in "
-              f"{len({s['country'] for s in t['sites']})} countries, {n['samples']} samples and {n['measurements']:,} values, of which {flagged} are flagged by the plausibility checks.")
+              f"{len({s['country'] for s in t['sites']})} countries and territories, {n['samples']} samples and {n['measurements']:,} values, of which {flagged} are flagged by the plausibility checks.")
     if reg:
         who = {"BC": "British Columbia", "EA": "England", "ECCC": "Canada's federal program"}
         parts = [f"{p['landfills']} from {who.get(k, p['region'])} ({p['results']:,} results, {p['first'][:4]} to {p['last'][:4]})" for k, p in reg["programs"].items()]

@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.0.24 (2026-12-23)
+
+Data
+
+- New, from 12 papers and reports: 21 landfills, 37 samples and 853 values. The database now holds 231 sources, 600 landfills from papers and reports in 64 countries and territories, 1,419 samples and 31,064 values.
+- New places: South Korea, Taiwan and Hong Kong. Hong Kong and Taiwan are listed separately because they have their own ISO 3166 codes.
+- Leachate by age of the waste: Etueffont in France, with six years of one landfill beside a pilot cell of fresh waste (Khattabi et al. 2002); three landfills in South Korea sampled in the same week, two active and one closed (Kang et al. 2002); a closed landfill and a young test cell in Hong Kong over ten months (Chu et al. 1994); fresh and old leachate of the landfill of Thessaloniki (Tatsi & Zouboulis 2002).
+- Other landfills: nine young landfills in Taiwan (Chen 1996), three near Goteborg (Paxeus 2000), Thriplow in England (British Geological Survey 2000), Palembang in Indonesia (Yusmartini et al. 2013) and Hidrolandia in Brazil (Barros et al. 2015). Four landfills in Malaysia and Brazil that were already here have new samples (Aziz et al. 2015, Miguel et al. 2012).
+- Reviews: ten large reviews of leachate were used to find original studies. No value is taken from a review. Where a review repeats a value entered here, the two were compared. They agree except for the ammonia nitrogen at Tienwei in Taiwan, which the paper prints as 47 mg/L and the review as 477 mg/L. The printed value is kept and flagged.
+- Flagged: 11 values. Nine are the alkalinity at three Malaysian landfills, which is far too high for the conductivity in the same table.
+- Not entered: the 209 organic compounds in Paxeus 2000 and the 28 in Andrews et al. 2012. The database has no parameters for them yet.
+
+Website
+
+- Changed: counts now read "countries and territories".
+
 ## 0.0.23 (2026-12-23)
 
 Data

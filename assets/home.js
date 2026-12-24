@@ -727,7 +727,7 @@ function panelHome() {
   const L = RG.filter(r => r.program === k);
   h += `<details class="rgl"><summary>${esc(x.region === 'location withheld by the program' ? 'Canada, federal program' : x.region)} <span>${L.length} landfills, ${esc(x.owner.replace(/^Province of British Columbia, /, ''))}</span></summary><div>${L.map(chip).join('')}</div></details>`;
  }
- h += `<details class="rgl"${innerWidth < 900 ? '' : ' open'}><summary>Papers and reports <span>${S.length} landfills in ${new Set(S.map(s => s.country)).size} countries</span></summary>`;
+ h += `<details class="rgl"${innerWidth < 900 ? '' : ' open'}><summary>Papers and reports <span>${S.length} landfills in ${new Set(S.map(s => s.country)).size} countries and territories</span></summary>`;
  for (const cont of CONTINENTS) if (groups[cont]) for (const name of Object.keys(groups[cont]).sort()) h += `<div class="grp"><p>${esc(name)}</p>${groups[cont][name].map(chip).join('')}</div>`;
  $('#panel').innerHTML = h + '</details></div>'; $('#panel').scrollTop = 0;
 }
@@ -873,7 +873,7 @@ function sections() {
  $('#morebars').addEventListener('click', e => { for (const b of document.querySelectorAll('#bars .bar')) b.hidden = false; e.target.hidden = true; });
  const have = new Set(D.countries.map(c => c.continent)), miss = CONTINENTS.filter(c => !have.has(c));
  const list = miss.length < 2 ? miss.join('') : miss.slice(0, -1).join(', ') + ' or ' + miss[miss.length - 1];
- $('#covh').textContent = `Data coverage: ${D.countries.length} countries` + (miss.length ? `, none in ${list}` : ' on all inhabited continents');
+ $('#covh').textContent = `Data coverage: ${D.countries.length} countries and territories` + (miss.length ? `, none in ${list}` : ' on all inhabited continents');
  $('#covp').textContent = `Landfills by country, from ${D.counts.sources} papers and reports${nR ? ` and the open government monitoring records of British Columbia, Canada and England` : ''}. Countries with few or no landfills are priorities for further searches.`;
  // data and citation
  $('#dlrows').innerHTML = TABLES.map(([t, what]) => `<tr><td><code>${t}.csv</code></td><td class="num">${(D.counts[t] ?? 0).toLocaleString('en-US')}</td><td class="hold">${esc(what)}</td><td class="act">${inPreview ? '' : `<a class="btn" href="data/${t}.csv" download>Download</a>`}<button class="btn" type="button" data-copy="data/${t}.csv">Copy</button></td></tr>`).join('');

@@ -9,6 +9,7 @@ cod,Chemical oxygen demand,mg/L,as O2,Organic matter
 bod5,Five-day biochemical oxygen demand,mg/L,as O2,Organic matter
 toc,Total organic carbon,mg/L,as C,Organic matter
 doc,Dissolved organic carbon,mg/L,as C,Organic matter
+vfa,Volatile fatty acids (total),mg/L,as acetic acid,Organic matter
 nh3n,Ammonia nitrogen,mg/L,as N,Nutrients
 no3n,Nitrate nitrogen,mg/L,as N,Nutrients
 noxn,Nitrate plus nitrite nitrogen,mg/L,as N,Nutrients
@@ -33,6 +34,7 @@ na,Sodium,mg/L,,Major ions
 k,Potassium,mg/L,,Major ions
 ca,Calcium,mg/L,,Major ions
 mg,Magnesium,mg/L,,Major ions
+sio2,Silica,mg/L,as SiO2,Major ions
 fe,Iron,mg/L,,Metals and trace elements
 fe2,Iron (II),mg/L,,Metals and trace elements
 mn,Manganese,mg/L,,Metals and trace elements

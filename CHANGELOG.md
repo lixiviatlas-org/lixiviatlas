@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.0.31 (2026-12-23)
+
+Data
+
+- New, from five papers: 6 landfills, 47 samples and 1,011 values. The database now holds 263 sources, 693 landfills from papers and reports in 67 countries and territories, 1,654 samples and 43,728 values.
+- Three landfills in Cheshire, England, 42 samples from October 1993 and May 1994 (Owen & Manning 1997). Alkalinity of the second round is flagged where the conductivity of the sample does not allow it.
+- Hamadan, Iran: a closed and an active landfill side by side, two years of monthly samples (Vahabian et al. 2019). The pond of the closed landfill is concentrated by evaporation, so it is shown but left out of the medians.
+- Mediouna, near Casablanca, Morocco, 13 months (Zaki et al. 2022), a landfill in southern Brazil that the paper does not name (Maia et al. 2015), and a second record for Simpang Renggam, Malaysia (Zaini et al. 2022).
+- Two new parameters: volatile fatty acids (total) and silica.
+- Read but not entered: Assmuth 1992, statistics over 43 landfills together, and Mannarino et al. 2006, leachate that was already treated.
+
 ## 0.0.30 (2026-12-23)
 
 Data

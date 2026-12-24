@@ -1,13 +1,13 @@
 {
- "version": "0.0.34",
+ "version": "0.0.35",
  "generated": "2026-12-23",
  "counts": {
-  "sources": 282,
-  "sites": 711,
-  "samples": 1686,
-  "measurements": 44529,
+  "sources": 286,
+  "sites": 715,
+  "samples": 1690,
+  "measurements": 44614,
   "parameters": 147,
-  "screening_log": 409
+  "screening_log": 413
  },
  "countries": [
   {
@@ -145,8 +145,8 @@
    "iso_n3": "156",
    "name": "China",
    "continent": "Asia",
-   "sites": 73,
-   "values": 1616,
+   "sites": 74,
+   "values": 1619,
    "regs": 0,
    "results": 0
   },
@@ -175,8 +175,8 @@
    "iso_n3": "792",
    "name": "Türkiye",
    "continent": "Asia",
-   "sites": 4,
-   "values": 73,
+   "sites": 5,
+   "values": 92,
    "regs": 0,
    "results": 0
   },
@@ -635,8 +635,8 @@
    "iso_n3": "158",
    "name": "Taiwan",
    "continent": "Asia",
-   "sites": 12,
-   "values": 407,
+   "sites": 13,
+   "values": 414,
    "regs": 0,
    "results": 0
   },
@@ -645,8 +645,8 @@
    "iso_n3": "410",
    "name": "South Korea",
    "continent": "Asia",
-   "sites": 6,
-   "values": 60,
+   "sites": 7,
+   "values": 116,
    "regs": 0,
    "results": 0
   },
@@ -2665,23 +2665,51 @@
    "doi": "10.1016/s0045-6535(01)00150-3",
    "url": "https://doi.org/10.1016/s0045-6535(01)00150-3",
    "year": 2002
+  },
+  "S0284": {
+   "short": "Im et al. 2001",
+   "citation": "Im, Woo, Choi, Han & Kim 2001, Water Research 35(10):2403-2410",
+   "doi": "10.1016/s0043-1354(00)00519-4",
+   "url": "https://doi.org/10.1016/s0043-1354(00)00519-4",
+   "year": 2001
+  },
+  "S0285": {
+   "short": "Timur & Ozturk 1999",
+   "citation": "Timur & Ozturk 1999, Water Research 33(15):3225-3230",
+   "doi": "10.1016/s0043-1354(99)00048-2",
+   "url": "https://doi.org/10.1016/s0043-1354(99)00048-2",
+   "year": 1999
+  },
+  "S0286": {
+   "short": "Wu et al. 2004",
+   "citation": "Wu, Wu, Ma & Chang 2004, Chemosphere 54(7):997-1003",
+   "doi": "10.1016/j.chemosphere.2003.10.006",
+   "url": "https://doi.org/10.1016/j.chemosphere.2003.10.006",
+   "year": 2004
+  },
+  "S0287": {
+   "short": "Wang et al. 2002",
+   "citation": "Wang, Zhang, Lin, Deng, Tao & Zhuo 2002, Journal of Hazardous Materials 95(1-2):153-159",
+   "doi": "10.1016/s0304-3894(02)00116-4",
+   "url": "https://doi.org/10.1016/s0304-3894(02)00116-4",
+   "year": 2002
   }
  },
  "typical": {
   "zn": {
    "unit": "ug/L",
    "all": [
-    265,
+    266,
     13,
-    1824.0,
-    254.0,
+    1827.0,
+    267.0,
     false
    ],
    "active": [
-    134,
+    135,
     7,
     2819.0,
-    448.0,
+    450.0,
     false
    ],
    "inactive": [
@@ -2695,17 +2723,17 @@
   "cu": {
    "unit": "ug/L",
    "all": [
-    235,
+    236,
     12,
-    502.6,
-    36.79,
+    503.8,
+    36.89,
     false
    ],
    "active": [
-    125,
+    126,
     4,
-    593.5,
-    64.5,
+    595.0,
+    66.6,
     false
    ],
    "inactive": [
@@ -2719,16 +2747,16 @@
   "ni": {
    "unit": "ug/L",
    "all": [
-    225,
+    226,
     13,
-    386.8,
-    128.0,
+    385.8,
+    129.0,
     false
    ],
    "active": [
-    119,
+    120,
     5,
-    457.5,
+    455.0,
     180.0,
     false
    ],
@@ -2767,17 +2795,17 @@
   "cd": {
    "unit": "ug/L",
    "all": [
-    197,
+    198,
     50,
-    54.28,
-    1.07,
+    54.1,
+    1.135,
     false
    ],
    "active": [
-    97,
+    98,
     19,
-    79.89,
-    3.6,
+    79.28,
+    3.8,
     false
    ],
    "inactive": [
@@ -2791,17 +2819,17 @@
   "as": {
    "unit": "ug/L",
    "all": [
-    114,
+    115,
     8,
-    80.98,
-    11.39,
+    82.28,
+    11.48,
     false
    ],
    "active": [
-    50,
+    51,
     3,
-    139.7,
-    23.75,
+    141.5,
+    27.5,
     false
    ],
    "inactive": [
@@ -2815,17 +2843,17 @@
   "tkn": {
    "unit": "mg/L",
    "all": [
-    71,
+    72,
     0,
-    1183.0,
-    740.0,
+    1191.0,
+    764.4,
     false
    ],
    "active": [
-    44,
+    45,
     0,
-    1451.0,
-    1062.0,
+    1458.0,
+    1094.0,
     false
    ],
    "inactive": [
@@ -2839,17 +2867,17 @@
   "nh3n": {
    "unit": "mg/L",
    "all": [
-    404,
+    406,
     3,
-    868.2,
-    486.1,
+    881.7,
+    501.1,
     false
    ],
    "active": [
-    193,
+    194,
     0,
-    1074.0,
-    768.7,
+    1077.0,
+    804.9,
     false
    ],
    "inactive": [
@@ -2863,17 +2891,17 @@
   "bod5": {
    "unit": "mg/L",
    "all": [
-    355,
+    358,
     21,
-    1690.0,
-    172.0,
+    1709.0,
+    173.9,
     false
    ],
    "active": [
-    189,
+    190,
     4,
-    2566.0,
-    507.0,
+    2609.0,
+    509.5,
     false
    ],
    "inactive": [
@@ -2887,17 +2915,17 @@
   "cod": {
    "unit": "mg/L",
    "all": [
-    419,
+    422,
     1,
-    5637.0,
-    2100.0,
+    5684.0,
+    2105.0,
     false
    ],
    "active": [
-    219,
+    220,
     0,
-    8175.0,
-    3641.0,
+    8248.0,
+    3681.0,
     false
    ],
    "inactive": [
@@ -3192,17 +3220,17 @@
   "ph": {
    "unit": "pH units",
    "all": [
-    548,
+    551,
     0,
     7.637,
-    7.685,
+    7.68,
     false
    ],
    "active": [
-    286,
+    287,
     0,
-    7.673,
-    7.728,
+    7.672,
+    7.725,
     false
    ],
    "inactive": [
@@ -81038,6 +81066,378 @@
      "lo": 7.6,
      "hi": 7.6,
      "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "KR-47-0001",
+   "name": "Gyeongju",
+   "country": "KR",
+   "region": "North Gyeongsang",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 35.86,
+   "lon": 129.22,
+   "coord": "locality",
+   "samples": 1,
+   "values": 56,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0284"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.3,
+     "lo": 7.2,
+     "hi": 7.6,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 24400.0,
+     "lo": 21300.0,
+     "hi": 26940.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 10800.0,
+     "lo": 9250.0,
+     "hi": 11650.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 1682.0,
+     "lo": 1635.0,
+     "hi": 1810.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 3160.0,
+     "lo": 2600.0,
+     "hi": 4200.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 6700.0,
+     "lo": 5800.0,
+     "hi": 7640.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 162.0,
+     "lo": 105.0,
+     "hi": 182.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 76.0,
+     "lo": 52.8,
+     "hi": 103.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 16.4,
+     "lo": 11.7,
+     "hi": 19.2,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 2400.0,
+     "lo": 1860.0,
+     "hi": 2520.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 2800.0,
+     "lo": 1300.0,
+     "hi": 3800.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 160.0,
+     "lo": 40.0,
+     "hi": 410.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 780.0,
+     "lo": 510.0,
+     "hi": 950.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 720.0,
+     "lo": 720.0,
+     "hi": 720.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 2400.0,
+     "lo": 440.0,
+     "hi": 5300.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 20.0,
+     "lo": 18.0,
+     "hi": 23.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "as": {
+     "n": 1,
+     "med": 230.0,
+     "lo": 230.0,
+     "hi": 410.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "TR-35-0001",
+   "name": "Harmandali, Izmir",
+   "country": "TR",
+   "region": "Izmir",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 38.53,
+   "lon": 27.09,
+   "coord": "locality",
+   "samples": 1,
+   "values": 19,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": {
+    "min": 3.5,
+    "max": 3.5,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0285"
+   ],
+   "key": {
+    "so4": {
+     "n": 1,
+     "med": 350.0,
+     "lo": 350.0,
+     "hi": 350.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "TW-XX-0013",
+   "name": "Chen-Shi-Li, Tainan",
+   "country": "TW",
+   "region": "Tainan",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "leachate treatment plant on site",
+   "lat": 23.04,
+   "lon": 120.08,
+   "coord": "area",
+   "samples": 1,
+   "values": 7,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0286"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.1,
+     "lo": 8.1,
+     "hi": 8.1,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 6500.0,
+     "lo": 6500.0,
+     "hi": 6500.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 500.0,
+     "lo": 500.0,
+     "hi": 500.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 5500.0,
+     "lo": 5500.0,
+     "hi": 5500.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 6000.0,
+     "lo": 6000.0,
+     "hi": 6000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 650.0,
+     "lo": 650.0,
+     "hi": 650.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "toc": {
+     "n": 1,
+     "med": 4000.0,
+     "lo": 4000.0,
+     "hi": 4000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    }
+   }
+  },
+  {
+   "id": "CN-HB-0004",
+   "name": "Qingshan, Wuhan",
+   "country": "CN",
+   "region": "Hubei",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 30.63,
+   "lon": 114.39,
+   "coord": "locality",
+   "samples": 1,
+   "values": 3,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0287"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.6,
+     "lo": 7.6,
+     "hi": 7.6,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 5800.0,
+     "lo": 5800.0,
+     "hi": 5800.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 430.0,
+     "lo": 430.0,
+     "hi": 430.0,
+     "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     }

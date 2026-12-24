@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.0.35 (2026-12-23)
+
+Data
+
+- New, from four treatment studies: 4 landfills, 4 samples and 85 values. The database now holds 286 sources, 715 landfills from papers and reports in 68 countries and territories, 1,690 samples and 44,614 values.
+- Gyeongju, South Korea (Im et al. 2001); Harmandali, Izmir (Timur & Ozturk 1999); Chen-Shi-Li, Tainan (Wu et al. 2004); Qingshan, Wuhan (Wang et al. 2002).
+
 ## 0.0.34 (2026-12-23)
 
 Data

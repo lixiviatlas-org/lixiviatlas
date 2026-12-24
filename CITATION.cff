@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use these data, please cite the version you used, and the original studies for any values you rely on."
 type: dataset
 title: "LixiviATLAS: an open database of landfill leachate quality"
-version: "0.0.34"
+version: "0.0.35"
 date-released: "2026-12-23"
 license: CC-BY-4.0
 authors:

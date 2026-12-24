@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.0.26 (2026-12-23)
+
+Data
+
+- New, from nine papers cited by the large reviews: 21 landfills, 49 samples and 1,130 values. The database now holds 240 sources, 621 landfills from papers and reports in 64 countries and territories, 1,468 samples and 32,194 values.
+- Leachate by age of the waste: Laogang in Shanghai, with eight closed cells holding waste of 2 to 12 years (Lou et al. 2009).
+- Active and inactive landfills side by side: central Taiwan, one closed and two active, monthly for 30 months (Fan et al. 2006); Malaysia, metals at seven landfills (Hussein et al. 2021); six dumps in India, one of them closed (Somani et al. 2019).
+- Closed for years: two landfills in South Korea (Kim & Lee 2009). Ten years of one landfill: Tre Monti in Italy (Frascari et al. 2004). Also Pulau Burung and Kulim in Malaysia (Aziz et al. 2010) and three dumps in Delhi (Ghosh et al. 2015).
+- Hong Kong, ten landfills (Lo 1996): shown, but not counted in the medians. The source does not say whether the figures are means, peaks or single samples.
+- Changed: the means for Pulau Burung from Kamaruddin et al. 2016 repeat Aziz et al. 2010. They stay listed and no longer count.
+- Not entered: averages over 20 German landfills (Ehrig 1983), values quoted from an earlier study (Belevi & Baccini 1989), and four Malaysian samples already in the database.
+- Flagged: 47 values, among them total nitrogen below the ammonia it contains, mineral oil above what the chemical oxygen demand allows, and alkalinity and chloride too high for the conductivity in the same table.
+
 ## 0.0.25 (2026-12-23)
 
 - Changed: the composition section on the home page shows the parameter and its unit only. The survey rank next to each group is gone, and the calculation rules are folded under "How these are calculated".

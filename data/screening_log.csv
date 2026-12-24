@@ -345,3 +345,14 @@ C0140,Slack et al. 2005 (review),10.1016/j.scitotenv.2004.07.002,,review: used a
 C0141,Costa et al. 2019 (review),10.1016/j.jenvman.2018.11.006,,review: used as a map,no value is taken from a review; its tables point to the original studies,2026-12-23
 C0142,Global perspective of municipal solid waste and landfill leachate 2024 (review),10.1007/s11356-024-32669-4,,review: used as a map,no value is taken from a review; its tables point to the original studies,2026-12-23
 C0143,Kurniawan et al. 2006 (review),10.1016/j.jhazmat.2005.08.010,,review: used as a map,no value is taken from a review; its tables point to the original studies,2026-12-23
+C0144,"Lo 1996, Environment International 22(4):433-442",10.1016/0160-4120(96)00031-1,HK,included,"ten landfills; tier C, because the figures are of unknown kind and date",2026-12-23
+C0145,"Lou, Zhao, Yuan, Song, Chen, Zhu & Huan 2009, Science of the Total Environment 407(10):3385-3391",10.1016/j.scitotenv.2009.01.028,CN,included,"one landfill, cells of eight ages",2026-12-23
+C0146,"Kim & Lee 2009, Journal of Material Cycles and Waste Management 11(3):174-182",10.1007/s10163-008-0246-9,KR,included,two landfills closed for years,2026-12-23
+C0147,"Fan, Shu, Yang & Chen 2006, Science of the Total Environment 361(1-3):25-37",10.1016/j.scitotenv.2005.09.033,TW,included,"one closed and two active landfills, monthly for 30 months",2026-12-23
+C0148,"Aziz, Aziz, Yusoff, Bashir & Umar 2010, Journal of Environmental Management 91(12):2608-2614",10.1016/j.jenvman.2010.07.042,MY,included,"two landfills, semi-aerobic and anaerobic",2026-12-23
+C0149,"Frascari, Bronzini, Giordano, Tedioli & Nocentini 2004, Chemosphere 54(3):335-343",10.1016/j.chemosphere.2003.08.013,IT,included,one active landfill over ten years,2026-12-23
+C0150,"Ghosh, Gupta & Thakur 2015, Environmental Science and Pollution Research 22(12):9148-9158",10.1007/s11356-015-4077-7,IN,included,three dumps in Delhi,2026-12-23
+C0151,"Hussein, Yoneda, Mohd-Zaki, Amir & Othman 2021, Chemosphere 267:128874",10.1016/j.chemosphere.2020.128874,MY,included,seven landfills; four of its samples were already here from the 2019 paper of the same group and are not entered twice,2026-12-23
+C0152,"Somani, Datta, Gupta, Sreekrishnan & Ramana 2019, Bioresource Technology Reports 6:198-206",10.1016/j.biteb.2019.03.003,IN,included,six dumps,2026-12-23
+C0153,"Ehrig 1983, Quality and quantity of sanitary landfill leachate, Waste Management & Research 1(1):53-68",10.1177/0734242x8300100105,DE,excluded,averages over 20 German landfills and plots against age; no values by landfill,2026-12-23
+C0154,"Belevi & Baccini 1989, Long-term behavior of municipal solid waste landfills, Waste Management & Research 7(1):43-56",10.1177/0734242x8900700106,CH,excluded,"a model; its leachate values are cited from Baccini et al. 1987, which is the source to enter",2026-12-23

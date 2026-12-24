@@ -1664,3 +1664,16 @@ BR-MS-0001-S0269-2012-10,BR-MS-0001,S0269,first anaerobic pond,mean of three sam
 BR-MS-0001-S0269-2013-02,BR-MS-0001,S0269,first anaerobic pond,mean of three samples,2013-02,3,2013-02,2013-02,9,,since opening (2013 minus 2004),active,0,landfill,C (provisional),"first treatment pond, after the mixing tank; leachate is recirculated"
 BR-MS-0001-S0269-2013-08,BR-MS-0001,S0269,first anaerobic pond,mean of three samples,2013-08,3,2013-08,2013-08,9,,since opening (2013 minus 2004),active,0,landfill,C (provisional),"first treatment pond, after the mixing tank; leachate is recirculated"
 BR-MS-0001-S0269-2013-11,BR-MS-0001,S0269,first anaerobic pond,mean of three samples,2013-11,3,2013-11,2013-11,9,,since opening (2013 minus 2004),active,0,landfill,C (provisional),"first treatment pond, after the mixing tank; leachate is recirculated"
+PS-DEB-0001-S0270,PS-DEB-0001,S0270,collection pond,range of four samples,February to June 2014,4,2014-02,2014-06,,,,active,0,landfill,B (provisional),
+ET-AA-0001-S0271-dry,ET-AA-0001,S0271,leachate of the open dump,mean and SD,"dry season, October to March",,not stated,not stated,40,,the paper says in use for 40 years,active,0,landfill,B (provisional),
+ET-AA-0001-S0271-rainy,ET-AA-0001,S0271,leachate of the open dump,mean and SD,"rainy season, June to September",,not stated,not stated,40,,the paper says in use for 40 years,active,0,landfill,B (provisional),
+TN-11-0001-S0272,TN-11-0001,S0272,main collection drain,range and mean,3 to 8 samples per parameter,8,not stated,not stated,,,,active,0,landfill,B (provisional),"same campaign as Saidi et al. 2011, which holds pH, COD, BOD5 and nitrogen; only the other parameters are entered here"
+DZ-16-0002-S0273,DZ-16-0002,S0273,catchment area of the landfill,one value per parameter,raw leachate,1,not stated,not stated,,,,not stated,,landfill,B (provisional),
+IR-01-0001-S0274-p1,IR-01-0001,S0274,leachate stream,single grab,p1,1,2012-11,2012-11,29,,since opening (2012 minus 1983),active,0,landfill,B (provisional),10 m from the dump
+IR-01-0001-S0274-p2,IR-01-0001,S0274,leachate stream,single grab,p2,1,2012-11,2012-11,29,,since opening (2012 minus 1983),active,0,landfill,B (provisional),365 m from the dump
+IR-01-0001-S0274-p3,IR-01-0001,S0274,leachate stream,single grab,p3,1,2012-11,2012-11,29,,since opening (2012 minus 1983),active,0,landfill,C (provisional),"leachate stream 2 km from the dump, diluted"
+IN-MH-0002-S0275-cell4,IN-MH-0002,S0275,leachate of the active cell,"min, max, mean, median and SD",Cell 4,16,2012-06,2013-03,1,,since the cell opened (2012 minus 2011),active,0,cell,B (provisional),
+IN-MH-0002-S0275-tank,IN-MH-0002,S0275,collection tank of all four cells,"min, max, mean, median and SD",collection tank,16,2012-06,2013-03,7,,since opening (2012 minus 2005),active,0,landfill,B (provisional),
+IN-KA-0003-S0276,IN-KA-0003,S0276,natural leachate pond,average values,average,,not stated,not stated,32,,age of the dump printed in the paper,not stated,,landfill,B (provisional),
+IN-TN-0007-S0277,IN-TN-0007,S0277,raw leachate after settling overnight,one value per parameter,settled leachate,,not stated,not stated,,,,not stated,,landfill,B (provisional),
+MY-08-0004-S0278,MY-08-0004,S0278,raw leachate,range of repeat samples,raw leachate,,not stated,not stated,,,,active,0,landfill,B (provisional),

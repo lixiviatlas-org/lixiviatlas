@@ -697,3 +697,11 @@ BR-PR-0003,Rolandia,BR,BR-PR,Parana,landfill,active,2003,,municipal,,,-23.31,-51
 BR-ES-0001,"Greater Vitoria landfill, name withheld",BR,BR-ES,Espirito Santo,landfill,active,,,municipal,"one cell sampled, in use since October 2002",takes the waste of Vitoria and several other towns; the paper does not name the landfill,,,withheld,not named in the paper
 BR-SC-0002,Biguacu,BR,BR-SC,Santa Catarina,sanitary landfill,not stated,,,municipal,equalization tank,,-27.49,-48.66,locality,Biguacu city
 BR-MS-0001,Dourados,BR,BR-MS,Mato Grosso do Sul,sanitary landfill,active,2004,,municipal,lined trenches; leachate goes to a mixing tank and four ponds and is put back on the landfill,"64,422 tonnes in 2011",-22.22,-54.81,locality,Dourados city
+PS-DEB-0001,Deir al-Balah,PS,PS-DEB,"Deir al-Balah, Gaza Strip",landfill,active,,,municipal,leachate collection pond,"7 ha, about 450 tonnes a day in 2012",31.42,34.35,locality,Deir al-Balah city
+ET-AA-0001,"Reppi, Addis Ababa",ET,ET-AA,Addis Ababa,dumpsite,active,,,municipal,open dump with a leachate pond,in use for about 40 years by the time of the study; the paper spells it Rephi,8.976,38.711,locality,"Reppi, Addis Ababa"
+DZ-16-0002,"Staoueli, Algiers",DZ,DZ-16,Algiers,landfill,not stated,,,municipal,,,36.75,2.89,locality,Staoueli
+IR-01-0001,"Saravan, Rasht",IR,IR-01,Gilan Province,dumpsite,active,1983,,municipal,open dump on a slope; leachate runs off as a stream,12 ha,37.0744,49.63,paper,sampling point 10 m from the dump
+IN-MH-0002,"Turbhe, Navi Mumbai",IN,IN-MH,Maharashtra,lined landfill,active,2005,,municipal,"four cells with a single liner, three of them full; leachate treatment plant",about 550 tonnes a day,19.07,73.03,locality,"Turbhe, Navi Mumbai"
+IN-KA-0003,"Karnataka Compost Development Corporation, Bangalore",IN,IN-KA,Karnataka,dumpsite,not stated,,,municipal,unlined; composting and dumping on one site,32 years old at the time of the study,12.9,77.64,locality,"beside Haralukunte Lake, Bangalore"
+IN-TN-0007,"Chennai dumpsite, not named",IN,IN-TN,Tamil Nadu,dumpsite,not stated,,,municipal,,the paper says one of the dumpsites in Chennai,,,withheld,not named in the paper
+MY-08-0004,Papan,MY,MY-08,Perak,sanitary landfill,active,,,municipal,,"227 ha, up to 800 tonnes a day; the paper calls the leachate intermediate in age",4.51,101.01,locality,"Papan, Perak"

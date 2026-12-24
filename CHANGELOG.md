@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.0.33 (2026-12-23)
+
+Data
+
+- New, from nine papers: 8 landfills, 13 samples and 472 values. The database now holds 277 sources, 706 landfills from papers and reports in 68 countries and territories, 1,678 samples and 44,419 values.
+- New country: Palestine, Deir al-Balah in the Gaza Strip (Hilles et al. 2016).
+- Turbhe, Navi Mumbai, 16 dates at the active cell and at the collection tank (Mishra et al. 2016); Reppi, Addis Ababa, in the dry and the rainy season (Woldeyohans et al. 2014); Papan, Malaysia (Yong et al. 2018); Staoueli, Algiers (Azzouz et al. 2018); one site each in Bangalore and Chennai (Cumar & Nagaraja 2011, Nair et al. 2019).
+- Saravan, near Rasht in Iran (Nakhaei et al. 2015): the major ions are flagged, because the printed values are about a hundred times higher than the conductivity allows.
+- Jebel Chekir, Tunis: metals, calcium, magnesium and conductivity added from Imen et al. 2009. The other parameters of that campaign were already here.
+- Read but not entered: El Ouaer et al. 2017, whose leachate table repeats the Jebel Chekir campaign.
+
 ## 0.0.32 (2026-12-23)
 
 Data

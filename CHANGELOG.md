@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.0.30 (2026-12-23)
+
+Data
+
+- New, from six papers: 13 landfills, 35 samples and 751 values. The database now holds 258 sources, 687 landfills from papers and reports in 67 countries and territories, 1,607 samples and 42,717 values.
+- New country: Switzerland, one landfill near Bern with four compartments of 1 to 14 years, each sampled for a year (Baccini et al. 1987).
+- Early records: six landfills around Oslo and two near Seattle, in dry and wet weather (Johansen & Carlson 1976), and four landfills in southern Ontario (Bolton & Evans 1991).
+- Also new: Askya in Sweden, six dates with solvents, trichloroethene up to 120 µg/L (Kylefors 2003); four landfills in Malaysia, one of them new (Umar et al. 2010); and a second record for Erbil, Iraq (Aziz & Maulood 2015).
+- Kylefors 2003 writes a fourth of the limit for a result below detection. The full limit is entered as below detection.
+- Units corrected against other numbers in the same paper, with a note on each value: chloride and lead in Baccini et al. 1987, solids in Kylefors 2003.
+- Read but not entered: Singh et al. 2009, with one value per landfill and no source for it.
+
 ## 0.0.29 (2026-12-23)
 
 Data

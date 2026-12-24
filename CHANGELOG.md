@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.0.34 (2026-12-23)
+
+Data
+
+- New, from five papers: 5 landfills, 8 samples and 110 values. The database now holds 282 sources, 711 landfills from papers and reports in 68 countries and territories, 1,686 samples and 44,529 values.
+- Two cells of one landfill near Incheon, South Korea, one closed for 14 years and one still filling (Lee & Hur 2016).
+- Ischia Podetti and Rovereto, Italy (Fasani et al. 2019); Mustankorkea and Nurmijarvi, Finland (Marttinen et al. 2002); further records for Matuail, Dhaka (Mahmud et al. 2012) and Pulau Burung, Malaysia (Shadi et al. 2021).
+- Read but not entered: Tatsi et al. 2003, which repeats a campaign already here, and Ozturk et al. 2003, which quotes its raw leachate from a 1999 paper.
+
 ## 0.0.33 (2026-12-23)
 
 Data

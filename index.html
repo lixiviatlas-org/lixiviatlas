@@ -186,10 +186,12 @@ Ctrl or ⌘ and scroll to zoom</p>
 <section id="typical" class="band" style="background:var(--panel)">
  <div class="wrap">
   <h2>Typical landfill leachate composition</h2>
-  <p class="mute" style="max-width:72ch;margin:10px 0 0">Parameters are listed in the order of importance assigned by 32 treatment plant decision-makers when considering whether to accept leachate (<a href="https://engrxiv.org/preprint/view/9033">D'Aoust et al. 2026, preprint</a>). Means are raised by a small number of high-strength leachates, so the median is a better indicator of a typical landfill.</p>
+  <p class="mute" style="max-width:72ch;margin:10px 0 0">The median is the better guide to a typical landfill: a few very strong leachates raise the mean.</p>
   <div class="synh"><div class="seg" id="synseg" role="group" aria-label="Landfills counted"><button type="button" data-s="all" aria-pressed="true">All landfills</button><button type="button" data-s="active" aria-pressed="false">Active</button><button type="button" data-s="inactive" aria-pressed="false">Inactive</button></div><div class="key" aria-hidden="true"><span><i class="md"></i>Median</span><span><i class="mn"></i>Mean</span></div></div>
   <div class="syn" id="syn" aria-live="polite"></div>
-  <p class="small mute" style="max-width:84ch;margin:4px 0 0">Each landfill is counted once, at its own median. Flagged values and hazardous waste landfills are excluded. A result below detection is counted at its limit, or excluded when that limit is above the median of the landfills with measured results; &lt; marks a median at a detection limit. Bars within a group share a scale. 5:3 FTCA forms in landfills through the breakdown of stain and grease repellents. Arsenic was not on the survey's list of metals but was raised in the responses. Three of the nine ranked factors are not shown: leachate's share of the plant's flow (4th) and the fee (7th) are not concentrations, and volatile organic compounds (5th) are not yet included in the atlas.</p>
+  <details class="small mute" style="max-width:84ch;margin:4px 0 0"><summary style="cursor:pointer;padding:6px 0">How these are calculated</summary>
+   <p style="margin:6px 0 0">Each landfill counts once, at its own median. Flagged values and hazardous waste landfills are excluded. A result below detection counts at its limit, or is excluded when that limit is above the median of the landfills with measured results; &lt; marks a median at a detection limit. Bars within a group share a scale. Sulfide stands in for hydrogen sulfide.</p>
+   <p style="margin:6px 0 0">Order of the groups: a survey of 32 treatment plant decision-makers on what matters when accepting leachate (<a href="https://engrxiv.org/preprint/view/9033">D'Aoust et al. 2026, preprint</a>).</p></details>
  </div>
 </section>
 
@@ -310,6 +312,6 @@ Ctrl or ⌘ and scroll to zoom</p>
 <script src="assets/vendor/d3-geo.min.js?v=23e574f1"></script>
 <script src="assets/vendor/topojson-client.min.js?v=25cd02ae"></script>
 <script src="assets/space.js?v=f6c84b3b"></script>
-<script src="assets/home.js?v=95668cf8"></script>
+<script src="assets/home.js?v=39a56bdf"></script>
 </body>
 </html>

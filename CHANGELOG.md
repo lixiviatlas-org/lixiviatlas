@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.25 (2026-12-23)
+
+- Changed: the composition section on the home page shows the parameter and its unit only. The survey rank next to each group is gone, and the calculation rules are folded under "How these are calculated".
+
 ## 0.0.24 (2026-12-23)
 
 Data

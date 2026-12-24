@@ -833,20 +833,20 @@ async function copyText(text, label, note) {
 // accept leachate (D'Aoust et al. 2026, https://engrxiv.org/preprint/view/9033, Table 2). The numbers come worked out
 // from scripts/build_site_data.py: [landfills, how many below detection, mean, median, is the median below detection].
 const RANKED = [
- ['Metals', '1st', 'µg/L', [['zn', 'Zinc'], ['cu', 'Copper'], ['ni', 'Nickel'], ['hg', 'Mercury'], ['cd', 'Cadmium'], ['as', 'Arsenic']]],
- ['Nitrogen', '2nd', 'mg/L as N', [['tkn', 'Total Kjeldahl nitrogen'], ['nh3n', 'Ammonia nitrogen']]],
- ['Organic strength', '3rd', 'mg/L as O₂', [['bod5', 'BOD5'], ['cod', 'COD']]],
- ['PFAS', '6th', 'ng/L', [['pfos', 'PFOS'], ['pfoa', 'PFOA'], ['pfhxa', 'PFHxA'], ['pfbs', 'PFBS'], ['ftca53', '5:3 FTCA']]],
- ['Hydrogen sulfide', '8th', 'mg/L, measured as sulfide', [['s2', 'Sulfide']], .001],
- ['pH', '9th', 'as pH control by the hauler; scale from 0 to 14', [['ph', 'pH']], 1, 14]
+ ['Metals', 'µg/L', [['zn', 'Zinc'], ['cu', 'Copper'], ['ni', 'Nickel'], ['hg', 'Mercury'], ['cd', 'Cadmium'], ['as', 'Arsenic']]],
+ ['Nitrogen', 'mg/L as N', [['tkn', 'Total Kjeldahl nitrogen'], ['nh3n', 'Ammonia nitrogen']]],
+ ['Organic strength', 'mg/L as O₂', [['bod5', 'BOD5'], ['cod', 'COD']]],
+ ['PFAS', 'ng/L', [['pfos', 'PFOS'], ['pfoa', 'PFOA'], ['pfhxa', 'PFHxA'], ['pfbs', 'PFBS'], ['ftca53', '5:3 FTCA']]],
+ ['Hydrogen sulfide', 'mg/L', [['s2', 'Sulfide']], .001],
+ ['pH', 'scale of 0 to 14', [['ph', 'pH']], 1, 14]
 ];
 function synopsis(side) {
  const T = D.typical || {}, FEW = 3;
- $('#syn').innerHTML = RANKED.map(([name, rank, unit, ps, k = 1, top]) => {
+ $('#syn').innerHTML = RANKED.map(([name, unit, ps, k = 1, top]) => {
   // one scale for the group, the same for every choice of landfills, so that switching shows a real change
   const max = top || Math.max(...ps.flatMap(([p]) => ['all', 'active', 'inactive'].flatMap(s => T[p] && T[p][s] && T[p][s][0] >= FEW ? T[p][s].slice(2, 4) : [0]))) * k;
   const bar = (cls, word, v, below) => `<span><i class="${cls}" style="width:max(3px,calc((100% - 5em)*${(v * k / max).toFixed(4)}))"></i><span class="vh">${word} </span>${below ? '&lt;' : ''}${esc(fmt(v * k))}</span>`;
-  return `<section><h3>${esc(name)} <span>ranked ${rank} of 9 · ${esc(unit)}</span></h3>${ps.map(([p, label]) => {
+  return `<section><h3>${esc(name)} <span>${esc(unit)}</span></h3>${ps.map(([p, label]) => {
    const t = T[p] && T[p][side], n = t ? t[0] : 0;
    return `<div class="r"><span>${esc(label)}<small>${n ? `${n} landfill${n === 1 ? '' : 's'}` : 'no data'}</small></span><div class="p">${n >= FEW ? bar('md', 'median', t[3], t[4]) + bar('mn', 'mean', t[2]) : `<span class="o">${n ? 'Insufficient data for a mean' : 'Not reported in this group'}</span>`}</div></div>`;
   }).join('')}</section>`;

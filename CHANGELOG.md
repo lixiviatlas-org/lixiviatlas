@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.0.23 (2026-12-23)
+
+Data
+
+- New, from three supplements: 13 landfills, 22 samples and 381 more values. The database now holds 220 sources, 579 landfills from papers and reports in 61 countries, 1,382 samples and 30,211 values.
+- PFAS in Australia: 13 landfills sampled in early 2014, of which five were active, seven were inactive and one had an active and an inactive cell (Gallen et al. 2016). Five of them are also in the 2017 paper of the same group. Their results are entered as earlier samples of the same landfills, so no landfill is counted twice.
+- PFAS in Germany: the sum of PFAS in untreated leachate at four landfills, and single compounds at one landfill for filter cake that does not treat its leachate (Busch et al. 2010).
+- PFAS in Canada: 20 single compounds for each of the three samples of Chen et al. 2025. Only the sum and one compound were entered before.
+- Note: Busch et al. 2010 report single compounds at 19 other landfills, but only after treatment. These results are not raw leachate and are not entered yet.
+- Note: the supplement of Li et al. 2012 (28 landfills across Canada) contains detection limits and correlations, but no results for individual landfills.
+- Search log: two searches added (Q029 and Q030).
+
 ## 0.0.22 (2026-12-23)
 
 Website

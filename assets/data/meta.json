@@ -1,5 +1,5 @@
 {
- "version": "0.0.26",
+ "version": "0.0.27",
  "generated": "2026-12-23",
  "countries": [
   {
@@ -384,6 +384,12 @@
    "code": "KR",
    "iso_n3": "410",
    "name": "South Korea",
+   "continent": "Asia"
+  },
+  {
+   "code": "SG",
+   "iso_n3": "702",
+   "name": "Singapore",
    "continent": "Asia"
   }
  ],
@@ -2787,6 +2793,56 @@
    "type": "journal article",
    "access": "subscription (PDF supplied by the project lead; not hosted)",
    "url": "https://doi.org/10.1016/j.biteb.2019.03.003"
+  },
+  {
+   "source_id": "S0242",
+   "doi": "10.1016/s0043-1354(98)00414-x",
+   "citation": "Jensen & Christensen 1999, Water Research 33(9):2139-2147",
+   "short": "Jensen & Christensen 1999",
+   "year": 1999,
+   "type": "journal article",
+   "access": "subscription (PDF supplied by the project lead; not hosted)",
+   "url": "https://doi.org/10.1016/s0043-1354(98)00414-x"
+  },
+  {
+   "source_id": "S0243",
+   "doi": "10.1016/j.wasman.2013.07.021",
+   "citation": "Zhang, Tian, Zhang, Ghulam, Fang & He 2013, Waste Management 33(11):2277-2286",
+   "short": "Zhang et al. 2013",
+   "year": 2013,
+   "type": "journal article",
+   "access": "subscription (PDF supplied by the project lead; not hosted)",
+   "url": "https://doi.org/10.1016/j.wasman.2013.07.021"
+  },
+  {
+   "source_id": "S0244",
+   "doi": "10.1016/j.watres.2017.08.071",
+   "citation": "Yin, Chen, Reinhard, Yi, He & Gin 2017, Water Research 125:418-426",
+   "short": "Yin et al. 2017",
+   "year": 2017,
+   "type": "journal article",
+   "access": "subscription (PDF supplied by the project lead; not hosted)",
+   "url": "https://doi.org/10.1016/j.watres.2017.08.071"
+  },
+  {
+   "source_id": "S0245",
+   "doi": "10.1007/s11356-013-1518-z",
+   "citation": "Perkola & Sainio 2013, Environmental Science and Pollution Research 20(11):7979-7987",
+   "short": "Perkola & Sainio 2013",
+   "year": 2013,
+   "type": "journal article",
+   "access": "subscription (PDF supplied by the project lead; not hosted)",
+   "url": "https://doi.org/10.1007/s11356-013-1518-z"
+  },
+  {
+   "source_id": "S0246",
+   "doi": "10.1016/j.chemosphere.2023.138924",
+   "citation": "Capozzi, Leang, Rodenburg, Chandramouli, Delistraty & Carter 2023, Chemosphere 334:138924",
+   "short": "Capozzi et al. 2023",
+   "year": 2023,
+   "type": "journal article",
+   "access": "subscription (PDF supplied by the project lead; not hosted)",
+   "url": "https://doi.org/10.1016/j.chemosphere.2023.138924"
   }
  ],
  "sites": [
@@ -13967,6 +14023,150 @@
    "lon": 77.1718,
    "coord_precision": "paper",
    "coord_basis": "coordinates printed in the source"
+  },
+  {
+   "site_id": "DK-84-0001",
+   "name": "Amager Faelled",
+   "country": "DK",
+   "subdivision": "DK-84",
+   "region": "Hovedstaden",
+   "site_type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": 1974,
+   "waste": "municipal, with organic waste at least in the early years",
+   "operation": "no leachate collection",
+   "notes": "the source spells the name with Danish letters",
+   "lat": 55.65,
+   "lon": 12.58,
+   "coord_precision": "locality",
+   "coord_basis": "Copenhagen"
+  },
+  {
+   "site_id": "DK-83-0001",
+   "name": "Sandholt-Lyndelse",
+   "country": "DK",
+   "subdivision": "DK-83",
+   "region": "Syddanmark",
+   "site_type": "lined landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal, with organic waste at least in the early years",
+   "operation": "bottom liner and drains",
+   "notes": "",
+   "lat": 55.2,
+   "lon": 10.35,
+   "coord_precision": "locality",
+   "coord_basis": "Funen"
+  },
+  {
+   "site_id": "DK-81-0001",
+   "name": "Logstor",
+   "country": "DK",
+   "subdivision": "DK-81",
+   "region": "Nordjylland",
+   "site_type": "lined landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal, with organic waste at least in the early years",
+   "operation": "bottom liner and drains",
+   "notes": "the source spells the name with Danish letters",
+   "lat": 56.97,
+   "lon": 9.25,
+   "coord_precision": "locality",
+   "coord_basis": "Logstor"
+  },
+  {
+   "site_id": "DK-83-0002",
+   "name": "Hojer",
+   "country": "DK",
+   "subdivision": "DK-83",
+   "region": "Syddanmark",
+   "site_type": "lined landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal, with organic waste at least in the early years",
+   "operation": "bottom liner and drains",
+   "notes": "the source spells the name with Danish letters",
+   "lat": 54.96,
+   "lon": 8.69,
+   "coord_precision": "locality",
+   "coord_basis": "Hojer"
+  },
+  {
+   "site_id": "CN-ZJ-0003",
+   "name": "Landfill X (Zhang et al., not named)",
+   "country": "CN",
+   "subdivision": "CN-ZJ",
+   "region": "Zhejiang",
+   "site_type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "notes": "about 13 ha; the paper gives a letter, no name",
+   "lat": 29.2,
+   "lon": 120.1,
+   "coord_precision": "area",
+   "coord_basis": "Zhejiang province"
+  },
+  {
+   "site_id": "CN-ZJ-0004",
+   "name": "Landfill S (Zhang et al., not named)",
+   "country": "CN",
+   "subdivision": "CN-ZJ",
+   "region": "Zhejiang",
+   "site_type": "landfill",
+   "status": "active",
+   "opened": 1992,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "notes": "about 17 ha; the paper gives a letter, no name; 2.3 million t in 21 years, little waste in the first ten",
+   "lat": 29.2,
+   "lon": 120.1,
+   "coord_precision": "area",
+   "coord_basis": "Zhejiang province"
+  },
+  {
+   "site_id": "CN-ZJ-0005",
+   "name": "Landfill N (Zhang et al., not named)",
+   "country": "CN",
+   "subdivision": "CN-ZJ",
+   "region": "Zhejiang",
+   "site_type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "notes": "about 37 ha; the paper gives a letter, no name",
+   "lat": 29.2,
+   "lon": 120.1,
+   "coord_precision": "area",
+   "coord_basis": "Zhejiang province"
+  },
+  {
+   "site_id": "SG-XX-0001",
+   "name": "Lorong Halus",
+   "country": "SG",
+   "subdivision": "",
+   "region": "",
+   "site_type": "landfill",
+   "status": "inactive",
+   "opened": 1970,
+   "closed": 1999,
+   "waste": "municipal until 1979; then incineration ash and construction and demolition waste",
+   "operation": "treated in a constructed wetland",
+   "notes": "230 ha, up to 40 m high, more than 15 million t",
+   "lat": 1.39,
+   "lon": 103.93,
+   "coord_precision": "locality",
+   "coord_basis": "Lorong Halus"
   }
  ],
  "samples": [
@@ -30878,7 +31078,7 @@
    "last_waste_y": 0,
    "waste_scope": "landfill",
    "tier": "B (provisional)",
-   "note": "values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+   "note": "the report leaves out values near the reporting limit; the others come from S0246, which lists the same samples without names; matched by the values and the sum"
   },
   {
    "sample_id": "US-WA-0002-S0171-LF01",
@@ -30897,7 +31097,7 @@
    "last_waste_y": 28,
    "waste_scope": "landfill",
    "tier": "B (provisional)",
-   "note": "only the sum is printed for this sample"
+   "note": "the report prints only the sum; the compounds come from S0246, which lists the same samples without names; matched by the sum"
   },
   {
    "sample_id": "US-WA-0003-S0171-LF01",
@@ -30916,7 +31116,7 @@
    "last_waste_y": 0,
    "waste_scope": "landfill",
    "tier": "B (provisional)",
-   "note": "only the sum is printed for this sample"
+   "note": "the report prints only the sum; the compounds come from S0246, which lists the same samples without names; matched by the sum"
   },
   {
    "sample_id": "US-WA-0003-S0171-LF02",
@@ -30935,7 +31135,7 @@
    "last_waste_y": 0,
    "waste_scope": "landfill",
    "tier": "B (provisional)",
-   "note": "values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+   "note": "the report leaves out values near the reporting limit; the others come from S0246, which lists the same samples without names; matched by the values and the sum"
   },
   {
    "sample_id": "US-WA-0004-S0171-LF01",
@@ -30954,7 +31154,7 @@
    "last_waste_y": 0,
    "waste_scope": "landfill",
    "tier": "B (provisional)",
-   "note": "values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+   "note": "the report leaves out values near the reporting limit; the others come from S0246, which lists the same samples without names; matched by the values and the sum"
   },
   {
    "sample_id": "US-WA-0004-S0171-LF02",
@@ -30973,7 +31173,7 @@
    "last_waste_y": 0,
    "waste_scope": "landfill",
    "tier": "B (provisional)",
-   "note": "only the sum is printed for this sample"
+   "note": "the report prints only the sum; the compounds come from S0246, which lists the same samples without names; matched by the sum"
   },
   {
    "sample_id": "US-WA-0005-S0171-LF01",
@@ -30992,7 +31192,7 @@
    "last_waste_y": 22,
    "waste_scope": "landfill",
    "tier": "B (provisional)",
-   "note": "only the sum is printed for this sample"
+   "note": "the report prints only the sum; the compounds come from S0246, which lists the same samples without names; matched by the sum"
   },
   {
    "sample_id": "US-WA-0006-S0171-LF01",
@@ -31011,7 +31211,7 @@
    "last_waste_y": 26,
    "waste_scope": "landfill",
    "tier": "B (provisional)",
-   "note": "only the sum is printed for this sample"
+   "note": "the report prints only the sum; the compounds come from S0246, which lists the same samples without names; matched by the sum"
   },
   {
    "sample_id": "US-WA-0007-S0171-LF01",
@@ -31030,7 +31230,7 @@
    "last_waste_y": 16,
    "waste_scope": "landfill",
    "tier": "B (provisional)",
-   "note": "values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+   "note": "the report leaves out values near the reporting limit; the others come from S0246, which lists the same samples without names; matched by the values and the sum"
   },
   {
    "sample_id": "US-WA-0008-S0171-LF01",
@@ -31049,7 +31249,7 @@
    "last_waste_y": 0,
    "waste_scope": "landfill",
    "tier": "B (provisional)",
-   "note": "values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+   "note": "the report leaves out values near the reporting limit; the others come from S0246, which lists the same samples without names; matched by the values and the sum"
   },
   {
    "sample_id": "US-WA-0009-S0171-LF01",
@@ -31068,7 +31268,7 @@
    "last_waste_y": null,
    "waste_scope": "landfill",
    "tier": "B (provisional)",
-   "note": "values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+   "note": "the report leaves out values near the reporting limit; the others come from S0246, which lists the same samples without names; matched by the values and the sum"
   },
   {
    "sample_id": "US-WA-0010-S0171-LF01",
@@ -31087,7 +31287,7 @@
    "last_waste_y": 14,
    "waste_scope": "landfill",
    "tier": "B (provisional)",
-   "note": "values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+   "note": "the report leaves out values near the reporting limit; the others come from S0246, which lists the same samples without names; matched by the values and the sum"
   },
   {
    "sample_id": "US-WA-0011-S0171-LF01",
@@ -31106,7 +31306,7 @@
    "last_waste_y": 0,
    "waste_scope": "landfill",
    "tier": "B (provisional)",
-   "note": "values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+   "note": "the report leaves out values near the reporting limit; the others come from S0246, which lists the same samples without names; matched by the values and the sum"
   },
   {
    "sample_id": "US-WA-0011-S0171-LF02",
@@ -31125,7 +31325,7 @@
    "last_waste_y": 0,
    "waste_scope": "landfill",
    "tier": "B (provisional)",
-   "note": "only the sum is printed for this sample"
+   "note": "the report prints only the sum; the compounds come from S0246, which lists the same samples without names; matched by the sum"
   },
   {
    "sample_id": "US-WA-0012-S0171-LF01",
@@ -31144,7 +31344,7 @@
    "last_waste_y": 0,
    "waste_scope": "landfill",
    "tier": "B (provisional)",
-   "note": "only the sum is printed for this sample"
+   "note": "the report prints only the sum; the compounds come from S0246, which lists the same samples without names; matched by the sum"
   },
   {
    "sample_id": "US-WA-0013-S0171-LF01",
@@ -31163,7 +31363,7 @@
    "last_waste_y": 8,
    "waste_scope": "landfill",
    "tier": "B (provisional)",
-   "note": "values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+   "note": "the report leaves out values near the reporting limit; the others come from S0246, which lists the same samples without names; matched by the values and the sum"
   },
   {
    "sample_id": "US-WA-0014-S0171-LF01",
@@ -31182,7 +31382,7 @@
    "last_waste_y": 6,
    "waste_scope": "landfill",
    "tier": "B (provisional)",
-   "note": "only the sum is printed for this sample"
+   "note": "the report prints only the sum; the compounds come from S0246, which lists the same samples without names; matched by the sum"
   },
   {
    "sample_id": "US-WA-0015-S0171-LF01",
@@ -31201,7 +31401,7 @@
    "last_waste_y": 21,
    "waste_scope": "landfill",
    "tier": "B (provisional)",
-   "note": "values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+   "note": "the report leaves out values near the reporting limit; the others come from S0246, which lists the same samples without names; matched by the values and the sum"
   },
   {
    "sample_id": "US-WA-0016-S0171-LF01",
@@ -31220,7 +31420,7 @@
    "last_waste_y": 20,
    "waste_scope": "landfill",
    "tier": "B (provisional)",
-   "note": "values near the reporting limit are left out, because the report prints half the limit for compounds that were not found"
+   "note": "the report leaves out values near the reporting limit; the others come from S0246, which lists the same samples without names; matched by the values and the sum"
   },
   {
    "sample_id": "US-WA-0017-S0171",
@@ -41861,6 +42061,405 @@
    "waste_scope": "cell",
    "tier": "B (provisional)",
    "note": "leachate of fresh waste; only the number printed in the text is entered, the others are drawn in a figure"
+  },
+  {
+   "sample_id": "DK-84-0001-S0242",
+   "site_id": "DK-84-0001",
+   "source_id": "S0242",
+   "sample_point": "monitoring well just below the waste, top of the groundwater",
+   "kind": "single sample",
+   "label": "L1",
+   "n": 1,
+   "date_start": "not stated",
+   "date_end": "not stated",
+   "age_y": null,
+   "age_qual": "",
+   "age_basis": "",
+   "waste_status": "inactive",
+   "last_waste_y": null,
+   "waste_scope": "landfill",
+   "tier": "C (provisional)",
+   "note": "sampled slowly and without air to keep the colloids as they are; groundwater just below the waste, not raw leachate; the landfill closed in 1974"
+  },
+  {
+   "sample_id": "DK-83-0001-S0242",
+   "site_id": "DK-83-0001",
+   "source_id": "S0242",
+   "sample_point": "leachate well",
+   "kind": "single sample",
+   "label": "L2",
+   "n": 1,
+   "date_start": "not stated",
+   "date_end": "not stated",
+   "age_y": null,
+   "age_qual": "",
+   "age_basis": "",
+   "waste_status": "active",
+   "last_waste_y": 0,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "sampled slowly and without air to keep the colloids as they are"
+  },
+  {
+   "sample_id": "DK-81-0001-S0242",
+   "site_id": "DK-81-0001",
+   "source_id": "S0242",
+   "sample_point": "leachate well",
+   "kind": "single sample",
+   "label": "L3",
+   "n": 1,
+   "date_start": "not stated",
+   "date_end": "not stated",
+   "age_y": null,
+   "age_qual": "",
+   "age_basis": "",
+   "waste_status": "active",
+   "last_waste_y": 0,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "sampled slowly and without air to keep the colloids as they are"
+  },
+  {
+   "sample_id": "DK-83-0002-S0242",
+   "site_id": "DK-83-0002",
+   "source_id": "S0242",
+   "sample_point": "leachate well",
+   "kind": "single sample",
+   "label": "L4",
+   "n": 1,
+   "date_start": "not stated",
+   "date_end": "not stated",
+   "age_y": null,
+   "age_qual": "",
+   "age_basis": "",
+   "waste_status": "active",
+   "last_waste_y": 0,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "sampled slowly and without air to keep the colloids as they are"
+  },
+  {
+   "sample_id": "CN-ZJ-0003-S0243",
+   "site_id": "CN-ZJ-0003",
+   "source_id": "S0243",
+   "sample_point": "collection pool at the landfill",
+   "kind": "mean of 3",
+   "label": "landfill X",
+   "n": 3,
+   "date_start": "not stated",
+   "date_end": "not stated",
+   "age_y": 4,
+   "age_qual": "",
+   "age_basis": "as reported",
+   "waste_status": "active",
+   "last_waste_y": 0,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "the paper gives means of n = 3, without saying whether samples or analyses"
+  },
+  {
+   "sample_id": "CN-ZJ-0004-S0243",
+   "site_id": "CN-ZJ-0004",
+   "source_id": "S0243",
+   "sample_point": "regulation pool before treatment",
+   "kind": "mean of 3",
+   "label": "landfill S",
+   "n": 3,
+   "date_start": "not stated",
+   "date_end": "not stated",
+   "age_y": 21,
+   "age_qual": "",
+   "age_basis": "as reported",
+   "waste_status": "active",
+   "last_waste_y": 0,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "the paper gives means of n = 3, without saying whether samples or analyses"
+  },
+  {
+   "sample_id": "CN-ZJ-0005-S0243",
+   "site_id": "CN-ZJ-0005",
+   "source_id": "S0243",
+   "sample_point": "regulation pool before treatment",
+   "kind": "mean of 3",
+   "label": "landfill N",
+   "n": 3,
+   "date_start": "not stated",
+   "date_end": "not stated",
+   "age_y": 5,
+   "age_qual": "",
+   "age_basis": "as reported",
+   "waste_status": "active",
+   "last_waste_y": 0,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "the paper gives means of n = 3, without saying whether samples or analyses"
+  },
+  {
+   "sample_id": "SG-XX-0001-S0244",
+   "site_id": "SG-XX-0001",
+   "source_id": "S0244",
+   "sample_point": "raw leachate",
+   "kind": "monthly series",
+   "label": "raw leachate, 12 months",
+   "n": 12,
+   "date_start": "2015-06",
+   "date_end": "2016-05",
+   "age_y": 45,
+   "age_qual": "",
+   "age_basis": "since opening (2015 minus 1970)",
+   "waste_status": "inactive",
+   "last_waste_y": 16,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "range and median of 12 monthly samples"
+  },
+  {
+   "sample_id": "SG-XX-0001-S0244-2015-06-10",
+   "site_id": "SG-XX-0001",
+   "source_id": "S0244",
+   "sample_point": "raw leachate",
+   "kind": "single sample",
+   "label": "raw leachate, 2015-06-10",
+   "n": 1,
+   "date_start": "2015-06-10",
+   "date_end": "2015-06-10",
+   "age_y": 45,
+   "age_qual": "",
+   "age_basis": "since opening (2015 minus 1970)",
+   "waste_status": "inactive",
+   "last_waste_y": 16,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "one of the 12 monthly samples; the PFAS are given only as range and median of the year"
+  },
+  {
+   "sample_id": "SG-XX-0001-S0244-2015-07-10",
+   "site_id": "SG-XX-0001",
+   "source_id": "S0244",
+   "sample_point": "raw leachate",
+   "kind": "single sample",
+   "label": "raw leachate, 2015-07-10",
+   "n": 1,
+   "date_start": "2015-07-10",
+   "date_end": "2015-07-10",
+   "age_y": 45,
+   "age_qual": "",
+   "age_basis": "since opening (2015 minus 1970)",
+   "waste_status": "inactive",
+   "last_waste_y": 16,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "one of the 12 monthly samples; the PFAS are given only as range and median of the year"
+  },
+  {
+   "sample_id": "SG-XX-0001-S0244-2015-08-13",
+   "site_id": "SG-XX-0001",
+   "source_id": "S0244",
+   "sample_point": "raw leachate",
+   "kind": "single sample",
+   "label": "raw leachate, 2015-08-13",
+   "n": 1,
+   "date_start": "2015-08-13",
+   "date_end": "2015-08-13",
+   "age_y": 45,
+   "age_qual": "",
+   "age_basis": "since opening (2015 minus 1970)",
+   "waste_status": "inactive",
+   "last_waste_y": 16,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "one of the 12 monthly samples; the PFAS are given only as range and median of the year"
+  },
+  {
+   "sample_id": "SG-XX-0001-S0244-2015-09-10",
+   "site_id": "SG-XX-0001",
+   "source_id": "S0244",
+   "sample_point": "raw leachate",
+   "kind": "single sample",
+   "label": "raw leachate, 2015-09-10",
+   "n": 1,
+   "date_start": "2015-09-10",
+   "date_end": "2015-09-10",
+   "age_y": 45,
+   "age_qual": "",
+   "age_basis": "since opening (2015 minus 1970)",
+   "waste_status": "inactive",
+   "last_waste_y": 16,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "one of the 12 monthly samples; the PFAS are given only as range and median of the year"
+  },
+  {
+   "sample_id": "SG-XX-0001-S0244-2015-10-09",
+   "site_id": "SG-XX-0001",
+   "source_id": "S0244",
+   "sample_point": "raw leachate",
+   "kind": "single sample",
+   "label": "raw leachate, 2015-10-09",
+   "n": 1,
+   "date_start": "2015-10-09",
+   "date_end": "2015-10-09",
+   "age_y": 45,
+   "age_qual": "",
+   "age_basis": "since opening (2015 minus 1970)",
+   "waste_status": "inactive",
+   "last_waste_y": 16,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "one of the 12 monthly samples; the PFAS are given only as range and median of the year"
+  },
+  {
+   "sample_id": "SG-XX-0001-S0244-2015-11-09",
+   "site_id": "SG-XX-0001",
+   "source_id": "S0244",
+   "sample_point": "raw leachate",
+   "kind": "single sample",
+   "label": "raw leachate, 2015-11-09",
+   "n": 1,
+   "date_start": "2015-11-09",
+   "date_end": "2015-11-09",
+   "age_y": 45,
+   "age_qual": "",
+   "age_basis": "since opening (2015 minus 1970)",
+   "waste_status": "inactive",
+   "last_waste_y": 16,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "one of the 12 monthly samples; the PFAS are given only as range and median of the year"
+  },
+  {
+   "sample_id": "SG-XX-0001-S0244-2015-12-09",
+   "site_id": "SG-XX-0001",
+   "source_id": "S0244",
+   "sample_point": "raw leachate",
+   "kind": "single sample",
+   "label": "raw leachate, 2015-12-09",
+   "n": 1,
+   "date_start": "2015-12-09",
+   "date_end": "2015-12-09",
+   "age_y": 45,
+   "age_qual": "",
+   "age_basis": "since opening (2015 minus 1970)",
+   "waste_status": "inactive",
+   "last_waste_y": 16,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "one of the 12 monthly samples; the PFAS are given only as range and median of the year"
+  },
+  {
+   "sample_id": "SG-XX-0001-S0244-2016-01-11",
+   "site_id": "SG-XX-0001",
+   "source_id": "S0244",
+   "sample_point": "raw leachate",
+   "kind": "single sample",
+   "label": "raw leachate, 2016-01-11",
+   "n": 1,
+   "date_start": "2016-01-11",
+   "date_end": "2016-01-11",
+   "age_y": 46,
+   "age_qual": "",
+   "age_basis": "since opening (2016 minus 1970)",
+   "waste_status": "inactive",
+   "last_waste_y": 17,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "one of the 12 monthly samples; the PFAS are given only as range and median of the year"
+  },
+  {
+   "sample_id": "SG-XX-0001-S0244-2016-02-11",
+   "site_id": "SG-XX-0001",
+   "source_id": "S0244",
+   "sample_point": "raw leachate",
+   "kind": "single sample",
+   "label": "raw leachate, 2016-02-11",
+   "n": 1,
+   "date_start": "2016-02-11",
+   "date_end": "2016-02-11",
+   "age_y": 46,
+   "age_qual": "",
+   "age_basis": "since opening (2016 minus 1970)",
+   "waste_status": "inactive",
+   "last_waste_y": 17,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "one of the 12 monthly samples; the PFAS are given only as range and median of the year"
+  },
+  {
+   "sample_id": "SG-XX-0001-S0244-2016-03-10",
+   "site_id": "SG-XX-0001",
+   "source_id": "S0244",
+   "sample_point": "raw leachate",
+   "kind": "single sample",
+   "label": "raw leachate, 2016-03-10",
+   "n": 1,
+   "date_start": "2016-03-10",
+   "date_end": "2016-03-10",
+   "age_y": 46,
+   "age_qual": "",
+   "age_basis": "since opening (2016 minus 1970)",
+   "waste_status": "inactive",
+   "last_waste_y": 17,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "one of the 12 monthly samples; the PFAS are given only as range and median of the year"
+  },
+  {
+   "sample_id": "SG-XX-0001-S0244-2016-04-12",
+   "site_id": "SG-XX-0001",
+   "source_id": "S0244",
+   "sample_point": "raw leachate",
+   "kind": "single sample",
+   "label": "raw leachate, 2016-04-12",
+   "n": 1,
+   "date_start": "2016-04-12",
+   "date_end": "2016-04-12",
+   "age_y": 46,
+   "age_qual": "",
+   "age_basis": "since opening (2016 minus 1970)",
+   "waste_status": "inactive",
+   "last_waste_y": 17,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "one of the 12 monthly samples; the PFAS are given only as range and median of the year"
+  },
+  {
+   "sample_id": "SG-XX-0001-S0244-2016-05-11",
+   "site_id": "SG-XX-0001",
+   "source_id": "S0244",
+   "sample_point": "raw leachate",
+   "kind": "single sample",
+   "label": "raw leachate, 2016-05-11",
+   "n": 1,
+   "date_start": "2016-05-11",
+   "date_end": "2016-05-11",
+   "age_y": 46,
+   "age_qual": "",
+   "age_basis": "since opening (2016 minus 1970)",
+   "waste_status": "inactive",
+   "last_waste_y": 17,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "one of the 12 monthly samples; the PFAS are given only as range and median of the year"
+  },
+  {
+   "sample_id": "FI-18-0001-S0245",
+   "site_id": "FI-18-0001",
+   "source_id": "S0245",
+   "sample_point": "equalizing tank, untreated",
+   "kind": "min, max and mean of 2 samples",
+   "label": "landfill leachate",
+   "n": 2,
+   "date_start": "2009-10",
+   "date_end": "2010-06",
+   "age_y": 22,
+   "age_qual": "",
+   "age_basis": "since opening (2009 minus 1987)",
+   "waste_status": "active",
+   "last_waste_y": 0,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "24 h composites, October 2009 and June 2010; about 1,300 m3 per day"
   }
  ]
 }

@@ -215,7 +215,7 @@ def site_summaries(t):
             "first": starts[0] if starts else "", "last": ends[-1] if ends else "",
             "state": waste_state(ss),   # and two clocks, in years before sampling: the first waste and, once inactive, the last
             "first_waste": {"min": min(ages), "max": max(ages), "gt": any(s["age_qual"] == ">" for s in ss)} if ages else None,
-            "last_waste": {"min": min(since), "max": max(since)} if since else None, "sources": list(dict.fromkeys(s["source_id"] for s in ss)), "key": key,
+            "last_waste": {"min": min(since), "max": max(since)} if since else None, "sources": list(dict.fromkeys([s["source_id"] for s in ss] + [m["source_id"] for m in ms])), "key": key,
         })
     return out
 

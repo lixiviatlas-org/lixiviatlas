@@ -620,3 +620,11 @@ IN-DL-0004,Narela-Bawana,IN,IN-DL,Delhi,landfill,active,2008,,"municipal; reject
 IN-TS-0001,Hyderabad,IN,IN-TS,Telangana,landfill,active,1999,,municipal,engineered landfill,350 acres,17.5252,78.5921,paper,coordinates printed in the source
 IN-AP-0001,Kadapa,IN,IN-AP,Andhra Pradesh,dumpsite,inactive,1965,,municipal,"open dump, being mined and capped","10 acres, 10 to 12 m high, 0.2 million t; the closing year is not given",14.4802,78.8468,paper,coordinates printed in the source
 IN-HR-0001,Gurgaon,IN,IN-HR,Haryana,dumpsite,active,2008,,municipal,open dumping,"10 acres, 30 to 40 m high",28.4036,77.1718,paper,coordinates printed in the source
+DK-84-0001,Amager Faelled,DK,DK-84,Hovedstaden,landfill,inactive,,1974,"municipal, with organic waste at least in the early years",no leachate collection,the source spells the name with Danish letters,55.65,12.58,locality,Copenhagen
+DK-83-0001,Sandholt-Lyndelse,DK,DK-83,Syddanmark,lined landfill,active,,,"municipal, with organic waste at least in the early years",bottom liner and drains,,55.2,10.35,locality,Funen
+DK-81-0001,Logstor,DK,DK-81,Nordjylland,lined landfill,active,,,"municipal, with organic waste at least in the early years",bottom liner and drains,the source spells the name with Danish letters,56.97,9.25,locality,Logstor
+DK-83-0002,Hojer,DK,DK-83,Syddanmark,lined landfill,active,,,"municipal, with organic waste at least in the early years",bottom liner and drains,the source spells the name with Danish letters,54.96,8.69,locality,Hojer
+CN-ZJ-0003,"Landfill X (Zhang et al., not named)",CN,CN-ZJ,Zhejiang,landfill,active,,,municipal,,"about 13 ha; the paper gives a letter, no name",29.2,120.1,area,Zhejiang province
+CN-ZJ-0004,"Landfill S (Zhang et al., not named)",CN,CN-ZJ,Zhejiang,landfill,active,1992,,municipal,,"about 17 ha; the paper gives a letter, no name; 2.3 million t in 21 years, little waste in the first ten",29.2,120.1,area,Zhejiang province
+CN-ZJ-0005,"Landfill N (Zhang et al., not named)",CN,CN-ZJ,Zhejiang,landfill,active,,,municipal,,"about 37 ha; the paper gives a letter, no name",29.2,120.1,area,Zhejiang province
+SG-XX-0001,Lorong Halus,SG,,,landfill,inactive,1970,1999,municipal until 1979; then incineration ash and construction and demolition waste,treated in a constructed wetland,"230 ha, up to 40 m high, more than 15 million t",1.39,103.93,locality,Lorong Halus

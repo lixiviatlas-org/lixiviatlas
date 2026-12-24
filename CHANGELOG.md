@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.0.27 (2026-12-23)
+
+Data
+
+- New, from five papers: 8 landfills, 21 samples and 674 values. The database now holds 245 sources, 629 landfills from papers and reports in 65 countries and territories, 1,489 samples and 32,868 values. PFAS: 12,608 values from 372 landfills.
+- Washington State: the state report prints only a total for seven of its samples. The supplement of Capozzi et al. 2023 lists every compound for the same samples, without names. Each row was matched to its sample by the printed total, and for 12 samples also by the printed values, which all agree. Nineteen samples now carry their full PFAS list.
+- New place: Singapore, a landfill closed in 1999, with PFAS and general chemistry over 12 months (Yin et al. 2017).
+- Also new: four landfills in Denmark (Jensen & Christensen 1999), three in Zhejiang, China (Zhang et al. 2013), and PFAS at Ammassuo in Finland (Perkola & Sainio 2013).
+- Flagged: 20 metal values at two landfills in Zhejiang. Every metal at one is 2.5 times the metal at the other, and zinc reaches 1,331 mg/L.
+- Read but not entered, because they print groups or graphs instead of landfills: Gibbons et al. 1999, El-Fadel et al. 2002, Oman & Junestedt 2008, and Moody & Townsend 2017. Kumar & Alappat 2005 reuses four landfills of Lo 1996.
+
+Website
+
+- Changed: a landfill's card lists every source its values come from.
+
 ## 0.0.26 (2026-12-23)
 
 Data

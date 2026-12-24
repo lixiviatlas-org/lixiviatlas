@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.0.36 (2026-12-23)
+
+Data
+
+- New, from fifteen papers: 16 landfills, 35 samples and 496 values. The database now holds 301 sources, 731 landfills from papers and reports in 70 countries and territories, 1,725 samples and 45,110 values.
+- New countries: Russia, Dmitrovsky and Maryinsky (Trifonova et al. 2015), and Argentina, Gualeguaychu (Sanci et al. 2016).
+- Four landfills in Nepal over four seasons, one of them closed since 2000 (Adhikari et al. 2020).
+- Saint-Nazaire, France, in three parts filled in different periods (Trebouet et al. 1999); Keele Valley and Brock North, Ontario (Henry et al. 1987); Pietramelina, Italy (Chianese et al. 1999); Konya, Turkey (Aygun et al. 2012); Dong Thang, Vietnam (Nhien & Giao 2019); Mehmood Booti, Pakistan (Daud et al. 2018); Sarbah, Ghana (Sackey & Meizah 2015).
+- Further records for Harmandali, Izmir (Uygur & Kargi 2004), Pulau Burung, Malaysia (Aziz et al. 2004) and the landfill southwest of Babol, Iran (Yousefi et al. 2024).
+- Kept out of the medians: Entressen, France, because the sample was pumped from the aquifer (Tabet et al. 2002), and an unnamed industrial landfill in Italy (Di Palma et al. 2002).
+- Read but not entered: Cho et al. 2002, treated leachate; Naveen & Malik 2019, values from earlier studies; Ojoawo et al. 2012, averages over several dumpsites. Held out: Lau et al. 2001, until the publisher's terms are confirmed.
+
 ## 0.0.35 (2026-12-23)
 
 Data

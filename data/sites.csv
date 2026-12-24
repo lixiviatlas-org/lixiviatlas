@@ -714,3 +714,19 @@ KR-47-0001,Gyeongju,KR,KR-47,North Gyeongsang,landfill,active,,,municipal,,the s
 TR-35-0001,"Harmandali, Izmir",TR,TR-35,Izmir,landfill,active,,,municipal,,,38.53,27.09,locality,"Harmandali, Izmir"
 TW-XX-0013,"Chen-Shi-Li, Tainan",TW,,Tainan,landfill,not stated,,,municipal,leachate treatment plant on site,,23.04,120.08,area,close to Tainan city
 CN-HB-0004,"Qingshan, Wuhan",CN,CN-HB,Hubei,landfill,not stated,,,municipal,,,30.63,114.39,locality,"Qingshan district, Wuhan"
+IT-55-0001,"Pietramelina, Perugia",IT,IT-55,Umbria,landfill,active,1994,,municipal,part of the organic waste is composted first,"40,000 m2; status as described in 1999",43.23,12.45,locality,"Pietramelina, north of Perugia"
+IT-XX-0003,"Industrial landfill (Di Palma et al., not named)",IT,,,industrial landfill,not stated,,,industrial,,the source gives no name or place; country taken from the address of the authors,,,withheld,
+CA-ON-0036,"Keele Valley, Maple",CA,CA-ON,Ontario,landfill,active,,,municipal,leachate collection system,"99 ha, 16 ha used at the time; status as described in 1987",43.87,-79.5,locality,"Maple, City of Vaughan"
+CA-ON-0037,"Brock North, Pickering",CA,CA-ON,Ontario,landfill,inactive,,,municipal,leachate collection system,"40 ha, 8 ha used; waste was placed for 6 to 8 months only",43.95,-79.08,area,north Pickering
+FR-PDL-0001,Saint-Nazaire,FR,FR-PDL,Pays de la Loire,class II landfill,active,1966,,municipal and industrial,"three parts: 1966 to 1986, 1986 to 1990, and from 1990",status as described in 1999,47.28,-2.22,locality,Saint-Nazaire
+FR-PAC-0001,"Entressen, Saint-Martin-de-Crau",FR,FR-PAC,Provence-Alpes-Cote d'Azur,landfill,active,,,municipal,no bottom liner,"takes the waste of Marseille since the beginning of the 20th century; 60 ha, 25 m high; status as described in 2002",43.58,4.92,locality,"Plain of Crau, near Entressen"
+RU-MOS-0001,Dmitrovsky,RU,RU-MOS,Moscow Region,landfill,not stated,,,municipal,,the source gives the name and the region only,56.34,37.52,area,"Dmitrov, Moscow Region"
+RU-VLA-0001,Maryinsky,RU,RU-VLA,Vladimir Region,landfill,not stated,,,municipal,,the source gives the name and the region only,56.13,40.41,area,Vladimir Region
+NP-P3-0002,"Gokarna, Kathmandu",NP,NP-P3,Bagmati Province,landfill,inactive,1986,2000,municipal,,,27.74,85.39,locality,"Gokarna, Kathmandu"
+NP-P4-0001,Pokhara,NP,NP-P4,Gandaki Province,landfill,active,2004,,municipal,,about 80 t/d,28.2,83.99,locality,Pokhara
+NP-P5-0001,"Karaute Dada, Dang",NP,NP-P5,Lumbini Province,landfill,active,2005,,municipal,,about 7 t/d,28.04,82.49,locality,"Ghorahi, Dang"
+PK-PB-0002,"Mehmood Booti, Lahore",PK,PK-PB,Punjab,landfill,not stated,,,municipal,,about 1 km from the Ravi river,31.61,74.382,paper,printed coordinates
+TR-42-0001,Konya,TR,TR-42,Konya,landfill,active,,,municipal,detention pond,24 ha in use,37.87,32.49,area,city of Konya
+VN-CT-0001,"Dong Thang, Can Tho",VN,VN-CT,Can Tho,landfill,active,,,municipal and agricultural,,about 180 t/d of unsorted waste,10.1,105.53,area,"Dong Thang commune, Co Do district"
+GH-AA-0001,"Sarbah, Weija",GH,GH-AA,Greater Accra,landfill,not stated,,,municipal,reservoirs being built to hold the leachate,,5.56,-0.33,locality,"Weija, Accra"
+AR-E-0001,Gualeguaychu,AR,AR-E,Entre Rios,landfill,inactive,,1998,municipal,no leachate collection,34 ha; closing year worked out from 14 years without operation in 2012,-33.04,-58.52,locality,south of the city of Gualeguaychu

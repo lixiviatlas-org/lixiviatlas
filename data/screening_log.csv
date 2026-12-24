@@ -412,3 +412,22 @@ C0207,"Im, Woo, Choi, Han & Kim 2001, Water Research 35(10):2403-2410",10.1016/s
 C0208,"Timur & Ozturk 1999, Water Research 33(15):3225-3230",10.1016/s0043-1354(99)00048-2,TR,included,one young landfill,2026-12-23
 C0209,"Wu, Wu, Ma & Chang 2004, Chemosphere 54(7):997-1003",10.1016/j.chemosphere.2003.10.006,TW,included,one landfill; organic carbon and alkalinity flagged,2026-12-23
 C0210,"Wang, Zhang, Lin, Deng, Tao & Zhuo 2002, Journal of Hazardous Materials 95(1-2):153-159",10.1016/s0304-3894(02)00116-4,CN,included,"one landfill, three parameters",2026-12-23
+C0211,"Lau, Wang & Fang 2001, Journal of Environmental Engineering 127(7):666-669",10.1061/(asce)0733-9372(2001)127:7(666),HK,held out,"one landfill, three parameters; the publisher reserves text and data mining, so it waits until the terms are confirmed",2026-12-23
+C0212,"Cho, Hong & Hong 2002, Applied Catalysis B: Environmental 39(2):125-133",10.1016/s0926-3373(02)00079-6,KR,excluded,the leachate had already been treated biologically,2026-12-23
+C0213,"Naveen & Malik 2019, Pollution 5(2):313-322",10.22059/poll.2018.266991.527,IN,excluded: same data,"five landfills, all values taken from earlier studies",2026-12-23
+C0214,"Ojoawo, Agbede & Sangodoyin 2012, Open Journal of Civil Engineering 2(1)",10.4236/ojce.2012.21006,NG,excluded,averages over five dumpsites for each local government area; no values by site,2026-12-23
+C0215,"Uygur & Kargi 2004, Journal of Environmental Management 71(1):9-14",10.1016/j.jenvman.2004.01.002,TR,included,"raw leachate of Harmandali, Izmir; the centrifuged sample is not entered",2026-12-23
+C0216,"Aziz, Yusoff, Adlan, Adnan & Alias 2004, Waste Management 24(4):353-358",10.1016/j.wasman.2003.10.006,MY,included,"Pulau Burung, old detention pond, 30 days of readings",2026-12-23
+C0217,"Chianese, Ranauro & Verdone 1999, Water Research 33(3):647-652",10.1016/s0043-1354(98)00240-1,IT,included,one landfill,2026-12-23
+C0218,"Di Palma, Ferrantelli, Merli & Petrucci 2002, Waste Management 22(8):951-955",10.1016/s0956-053x(02)00079-x,IT,included,"one unnamed industrial landfill, shown but kept out of the medians",2026-12-23
+C0219,"Henry, Prasad & Young 1987, Water Research 21(11):1395-1399",10.1016/0043-1354(87)90015-7,CA,included,Keele Valley and Brock North near Toronto; the Beare Road column comes from Henry et al. 1982 and is not entered from here,2026-12-23
+C0220,"Trebouet, Schlumpf, Jaouen, Maleriat & Quemeneur 1999, Environmental Technology 20(6):587-596",10.1080/09593332008616853,FR,included,one landfill in three parts filled in different periods,2026-12-23
+C0221,"Tabet, Moulin, Vilomet, Amberto & Charbit 2002, Separation Science and Technology 37(5):1041-1063",10.1081/ss-120002240,FR,included,"leachate source in the aquifer below the landfill, tier C; the other two piezometers are groundwater and are not entered",2026-12-23
+C0222,"Yousefi, Babanezhad, Hashempour, Mohammadpour & Mortezazadeh 2024, Environmental Science and Pollution Research 31:28062-28076",10.1007/s11356-024-32954-2,IR,included,"the landfill southwest of Babol already in the atlas; conductivity, organic carbon and Kjeldahl nitrogen flagged",2026-12-23
+C0223,"Trifonova, Roschina, Shirkin, Selivanov & Ilina 2015, Biosciences Biotechnology Research Asia 12(3):2481-2488",10.13005/bbra/1927,RU,included,two landfills,2026-12-23
+C0224,"Adhikari, Parajuli, Manandhar & Khanal 2020, IOP Conference Series: Earth and Environmental Science 578:012022",10.1088/1755-1315/578/1/012022,NP,included,four landfills over four seasons; Aletar has pH only and is not entered,2026-12-23
+C0225,"Daud, Ali, Abbas, Zaheer, Riaz, Malik, Hussain, Rizwan, Zia-ur-Rehman & Zhu 2018, Journal of Chemistry 2018:3951540",10.1155/2018/3951540,PK,included,one landfill,2026-12-23
+C0226,"Aygun, Yilmaz, Nas & Berktay 2012, Global NEST Journal 14(4):487-495",10.30955/gnj.000835,TR,included,one landfill,2026-12-23
+C0227,"Nhien & Giao 2019, Applied Environmental Research 41(2):73-83",10.35762/aer.2019.41.2.7,VN,included,"one landfill, leachate pond; the canal and field water is not entered",2026-12-23
+C0228,"Sackey & Meizah 2015, Journal of Environmental Chemistry and Ecotoxicology 7(6):56-61",10.5897/jece2015.0355,GH,included,"site I only; the storm drain and river samples are not entered; conductivity, dissolved solids and chloride flagged",2026-12-23
+C0229,"Sanci, Panarello & Cravero 2016, Journal of Solid Waste Technology and Management 42(2):71-86",10.5276/jswtm.2016.71,AR,included,one leachate sample (LX1); the wells are groundwater and are not entered,2026-12-23

@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.0.41 (2026-12-25)
+
+Data
+
+- New: 6 landfills, 19 samples and 375 values. The database now holds 319 sources, 748 landfills from papers and reports in 73 countries and territories, 1,786 samples and 46,210 values.
+- Côte d'Ivoire is new: Akouedo, Abidjan (N'Goran et al. 2019). The samples come from the open canal below the landfill and are tier C.
+- Estonia is new: one unnamed landfill (Goi et al. 2009).
+- Jeram, Malaysia, from three papers (Abunama et al. 2021, Emenike et al. 2011, Kamaludin et al. 2021).
+- Three unnamed French landfills (Renou et al. 2009).
+- Further records for Bhalswa, Okhla and Ghazipur, Delhi (Rani et al. 2020), Deir al-Balah (Abunama et al. 2021) and Matang (Mohd Zin et al. 2012).
+- Fifteen values are flagged, among them the dissolved solids of the three Delhi samples, which are too low for the chloride printed beside them.
+
 ## 0.0.40 (2026-12-25)
 
 Data

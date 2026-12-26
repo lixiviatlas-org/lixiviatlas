@@ -45834,3 +45834,378 @@ M45834,US-FL-0023-S0312-F,S0312,nh3n,single,1730,mg/L,1730.0,mg/L,as N,,,Table 2
 M45835,US-FL-0023-S0312-F,S0312,ts,single,12540,mg/L,12540.0,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
 M45836,US-FL-0023-S0312-F,S0312,tss,single,140,mg/L,140.0,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
 M45837,US-FL-0023-S0312-F,S0312,tds,single,12400,mg/L,12400.0,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45838,IN-DL-0002-S0313,S0313,ph,not stated,8.2,-,8.2,pH units,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45839,IN-DL-0002-S0313,S0313,tds,not stated,9235.3,mg/L,9235.3,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",flagged,below the chloride it should contain
+M45840,IN-DL-0002-S0313,S0313,bod5,not stated,2948.7,mg/L,2948.7,mg/L,as O2,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45841,IN-DL-0002-S0313,S0313,cod,not stated,5216.5,mg/L,5216.5,mg/L,as O2,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45842,IN-DL-0002-S0313,S0313,tkn,not stated,1990.2,mg/L,1990.2,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45843,IN-DL-0002-S0313,S0313,nh3n,not stated,1997.3,mg/L,1997.3,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",flagged,above Kjeldahl nitrogen
+M45844,IN-DL-0002-S0313,S0313,fe,not stated,10.78,mg/L,10.78,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45845,IN-DL-0002-S0313,S0313,cu,not stated,0.54,mg/L,540.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45846,IN-DL-0002-S0313,S0313,ni,not stated,0.5,mg/L,500.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45847,IN-DL-0002-S0313,S0313,zn,not stated,5.3,mg/L,5300.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45848,IN-DL-0002-S0313,S0313,pb,not stated,0.2,mg/L,200.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45849,IN-DL-0002-S0313,S0313,cr,not stated,0.78,mg/L,780.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45850,IN-DL-0002-S0313,S0313,hg,not stated,0.02,mg/L,20.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45851,IN-DL-0002-S0313,S0313,as,not stated,1.53,mg/L,1530.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45852,IN-DL-0002-S0313,S0313,phenols,not stated,1.6,mg/L,1.6,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45853,IN-DL-0002-S0313,S0313,cl,not stated,9853.0,mg/L,9853.0,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45854,IN-DL-0002-S0313,S0313,tcoli,not stated,20000,CFU/100 mL,20000.0,MPN/100 mL,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45855,IN-DL-0003-S0313,S0313,ph,not stated,7.9,-,7.9,pH units,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45856,IN-DL-0003-S0313,S0313,tds,not stated,5629.5,mg/L,5629.5,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",flagged,below the chloride it should contain
+M45857,IN-DL-0003-S0313,S0313,bod5,not stated,3994.9,mg/L,3994.9,mg/L,as O2,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45858,IN-DL-0003-S0313,S0313,cod,not stated,5927.4,mg/L,5927.4,mg/L,as O2,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45859,IN-DL-0003-S0313,S0313,tkn,not stated,1913.7,mg/L,1913.7,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45860,IN-DL-0003-S0313,S0313,nh3n,not stated,721.2,mg/L,721.2,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45861,IN-DL-0003-S0313,S0313,fe,not stated,9.51,mg/L,9.51,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45862,IN-DL-0003-S0313,S0313,cu,not stated,0.23,mg/L,230.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45863,IN-DL-0003-S0313,S0313,ni,not stated,0.45,mg/L,450.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45864,IN-DL-0003-S0313,S0313,zn,not stated,10.32,mg/L,10320.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45865,IN-DL-0003-S0313,S0313,pb,not stated,0.35,mg/L,350.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45866,IN-DL-0003-S0313,S0313,cr,not stated,1.1,mg/L,1100.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45867,IN-DL-0003-S0313,S0313,hg,not stated,0.045,mg/L,45.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45868,IN-DL-0003-S0313,S0313,as,not stated,2.23,mg/L,2230.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45869,IN-DL-0003-S0313,S0313,phenols,not stated,2.1,mg/L,2.1,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45870,IN-DL-0003-S0313,S0313,cl,not stated,8573.6,mg/L,8573.6,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"the text prints 8,753.6"
+M45871,IN-DL-0003-S0313,S0313,tcoli,not stated,6000,CFU/100 mL,6000.0,MPN/100 mL,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45872,IN-DL-0001-S0313,S0313,ph,not stated,9.2,-,9.2,pH units,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45873,IN-DL-0001-S0313,S0313,tds,not stated,10000.6,mg/L,10000.6,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",flagged,too low for the chloride printed beside it
+M45874,IN-DL-0001-S0313,S0313,bod5,not stated,7455.2,mg/L,7455.2,mg/L,as O2,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45875,IN-DL-0001-S0313,S0313,cod,not stated,7692.7,mg/L,7692.7,mg/L,as O2,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45876,IN-DL-0001-S0313,S0313,tkn,not stated,1673.8,mg/L,1673.8,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45877,IN-DL-0001-S0313,S0313,nh3n,not stated,829.4,mg/L,829.4,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45878,IN-DL-0001-S0313,S0313,fe,not stated,7.19,mg/L,7.19,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45879,IN-DL-0001-S0313,S0313,cu,not stated,0.46,mg/L,460.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45880,IN-DL-0001-S0313,S0313,ni,not stated,0.6,mg/L,600.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45881,IN-DL-0001-S0313,S0313,zn,not stated,8.13,mg/L,8130.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45882,IN-DL-0001-S0313,S0313,pb,not stated,0.84,mg/L,840.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45883,IN-DL-0001-S0313,S0313,cr,not stated,1.2,mg/L,1200.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45884,IN-DL-0001-S0313,S0313,hg,not stated,0.013,mg/L,13.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45885,IN-DL-0001-S0313,S0313,as,not stated,1.79,mg/L,1790.0,ug/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45886,IN-DL-0001-S0313,S0313,phenols,not stated,1.91,mg/L,1.91,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45887,IN-DL-0001-S0313,S0313,cl,not stated,9269.3,mg/L,9269.3,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45888,IN-DL-0001-S0313,S0313,tcoli,not stated,1000,CFU/100 mL,1000.0,MPN/100 mL,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45889,FR-XX-0002-S0314,S0314,ph,mean,8.55,-,8.55,pH units,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45890,FR-XX-0002-S0314,S0314,ec,mean,18500,uS/cm,18500.0,uS/cm,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45891,FR-XX-0002-S0314,S0314,cod,mean,1339,mg/L,1339.0,mg/L,as O2,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45892,FR-XX-0002-S0314,S0314,bod5,mean,80,mg/L,80.0,mg/L,as O2,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45893,FR-XX-0002-S0314,S0314,toc,mean,480,mg/L,480.0,mg/L,as C,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45894,FR-XX-0002-S0314,S0314,nh3n,mean,468,mg/L,468.0,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"printed as NH4+; read as nitrogen, because it equals Kjeldahl nitrogen to within 3 mg/L"
+M45895,FR-XX-0002-S0314,S0314,tkn,mean,470,mg/L,470.0,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45896,FR-XX-0002-S0314,S0314,alk,mean,5700,mg/L,5700.0,mg/L,as CaCO3,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45897,FR-XX-0002-S0314,S0314,so4,mean,398,mg/L,398.0,mg/L,as SO4,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45898,FR-XX-0002-S0314,S0314,cl,mean,2400,mg/L,2400.0,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45899,FR-XX-0002-S0314,S0314,ca,mean,117,mg/L,117.0,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45900,FR-XX-0002-S0314,S0314,mg,mean,99,mg/L,99.0,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45901,FR-XX-0002-S0314,S0314,na,mean,1934,mg/L,1934.0,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45902,FR-XX-0002-S0314,S0314,fe,mean,2.49,mg/L,2.49,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45903,FR-XX-0003-S0314,S0314,ph,mean,8.35,-,8.35,pH units,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45904,FR-XX-0003-S0314,S0314,ec,mean,7780,uS/cm,7780.0,uS/cm,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45905,FR-XX-0003-S0314,S0314,cod,mean,1342,mg/L,1342.0,mg/L,as O2,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45906,FR-XX-0003-S0314,S0314,bod5,mean,88,mg/L,88.0,mg/L,as O2,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45907,FR-XX-0003-S0314,S0314,toc,mean,509,mg/L,509.0,mg/L,as C,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45908,FR-XX-0003-S0314,S0314,nh3n,mean,370,mg/L,370.0,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"printed as NH4+; read as nitrogen, because it equals Kjeldahl nitrogen to within 3 mg/L"
+M45909,FR-XX-0003-S0314,S0314,tkn,mean,373,mg/L,373.0,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45910,FR-XX-0003-S0314,S0314,alk,mean,3500,mg/L,3500.0,mg/L,as CaCO3,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45911,FR-XX-0003-S0314,S0314,so4,mean,104,mg/L,104.0,mg/L,as SO4,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45912,FR-XX-0003-S0314,S0314,cl,mean,1420,mg/L,1420.0,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45913,FR-XX-0003-S0314,S0314,ca,mean,104,mg/L,104.0,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45914,FR-XX-0003-S0314,S0314,mg,mean,45,mg/L,45.0,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45915,FR-XX-0003-S0314,S0314,na,mean,942,mg/L,942.0,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45916,FR-XX-0003-S0314,S0314,fe,mean,23,mg/L,23.0,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45917,FR-XX-0004-S0314,S0314,ph,mean,8.60,-,8.6,pH units,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45918,FR-XX-0004-S0314,S0314,ec,mean,32200,uS/cm,32200.0,uS/cm,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45919,FR-XX-0004-S0314,S0314,cod,mean,1634,mg/L,1634.0,mg/L,as O2,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45920,FR-XX-0004-S0314,S0314,bod5,mean,81,mg/L,81.0,mg/L,as O2,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45921,FR-XX-0004-S0314,S0314,toc,mean,652,mg/L,652.0,mg/L,as C,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45922,FR-XX-0004-S0314,S0314,nh3n,mean,727,mg/L,727.0,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"printed as NH4+; read as nitrogen, because it equals Kjeldahl nitrogen to within 3 mg/L"
+M45923,FR-XX-0004-S0314,S0314,tkn,mean,730,mg/L,730.0,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45924,FR-XX-0004-S0314,S0314,alk,mean,9900,mg/L,9900.0,mg/L,as CaCO3,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45925,FR-XX-0004-S0314,S0314,so4,mean,564,mg/L,564.0,mg/L,as SO4,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45926,FR-XX-0004-S0314,S0314,cl,mean,6740,mg/L,6740.0,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45927,FR-XX-0004-S0314,S0314,ca,mean,43,mg/L,43.0,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45928,FR-XX-0004-S0314,S0314,mg,mean,65,mg/L,65.0,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45929,FR-XX-0004-S0314,S0314,na,mean,5840,mg/L,5840.0,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45930,FR-XX-0004-S0314,S0314,fe,mean,2.67,mg/L,2.67,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45931,MY-10-0004-S0315,S0315,temp,min,30.6,degC,30.6,degC,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45932,MY-10-0004-S0315,S0315,temp,max,39.5,degC,39.5,degC,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45933,MY-10-0004-S0315,S0315,temp,mean,35.2,degC,35.2,degC,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45934,MY-10-0004-S0315,S0315,ph,min,8.08,-,8.08,pH units,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45935,MY-10-0004-S0315,S0315,ph,max,8.5,-,8.5,pH units,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45936,MY-10-0004-S0315,S0315,ph,mean,8.3,-,8.3,pH units,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45937,MY-10-0004-S0315,S0315,do,min,0.3,mg/L,0.3,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45938,MY-10-0004-S0315,S0315,do,max,0.9,mg/L,0.9,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45939,MY-10-0004-S0315,S0315,do,mean,0.5,mg/L,0.5,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45940,MY-10-0004-S0315,S0315,tss,min,350,mg/L,350.0,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45941,MY-10-0004-S0315,S0315,tss,max,2180,mg/L,2180.0,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45942,MY-10-0004-S0315,S0315,tss,mean,1205,mg/L,1205.0,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45943,MY-10-0004-S0315,S0315,bod5,min,2013,mg/L,2013.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45944,MY-10-0004-S0315,S0315,bod5,max,2908,mg/L,2908.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45945,MY-10-0004-S0315,S0315,bod5,mean,2381,mg/L,2381.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45946,MY-10-0004-S0315,S0315,cod,min,30720,mg/L,30720.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45947,MY-10-0004-S0315,S0315,cod,max,51840,mg/L,51840.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45948,MY-10-0004-S0315,S0315,cod,mean,40165,mg/L,40165.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45949,MY-10-0004-S0315,S0315,nh3n,min,123,mg/L,123.0,mg/L,as N,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45950,MY-10-0004-S0315,S0315,nh3n,max,1354,mg/L,1354.0,mg/L,as N,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45951,MY-10-0004-S0315,S0315,nh3n,mean,712,mg/L,712.0,mg/L,as N,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45952,MY-10-0004-S0315,S0315,po4,min,184,mg/L,184.0,mg/L,as reported (PO4 or P not stated),,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45953,MY-10-0004-S0315,S0315,po4,max,342,mg/L,342.0,mg/L,as reported (PO4 or P not stated),,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45954,MY-10-0004-S0315,S0315,po4,mean,277,mg/L,277.0,mg/L,as reported (PO4 or P not stated),,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45955,MY-10-0004-S0315,S0315,no3n,min,140,mg/L,31.626,mg/L,as N (converted from NO3- x 0.2259),,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45956,MY-10-0004-S0315,S0315,no3n,max,1040,mg/L,234.936,mg/L,as N (converted from NO3- x 0.2259),,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45957,MY-10-0004-S0315,S0315,no3n,mean,618,mg/L,139.606,mg/L,as N (converted from NO3- x 0.2259),,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45958,MY-10-0004-S0315,S0315,tcoli,min,10200,CFU/100 mL,10200.0,MPN/100 mL,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45959,MY-10-0004-S0315,S0315,tcoli,max,12600,CFU/100 mL,12600.0,MPN/100 mL,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45960,MY-10-0004-S0315,S0315,tcoli,mean,11567,CFU/100 mL,11567.0,MPN/100 mL,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45961,MY-10-0004-S0315,S0315,fe,min,7.06,mg/L,7.06,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,Table 4 uses 12.0
+M45962,MY-10-0004-S0315,S0315,fe,max,14.45,mg/L,14.45,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,Table 4 uses 12.0
+M45963,MY-10-0004-S0315,S0315,fe,mean,10.6,mg/L,10.6,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,Table 4 uses 12.0
+M45964,MY-10-0004-S0315,S0315,cu,min,0.027,mg/L,27.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45965,MY-10-0004-S0315,S0315,cu,max,0.062,mg/L,62.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45966,MY-10-0004-S0315,S0315,cu,mean,0.042,mg/L,42.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45967,MY-10-0004-S0315,S0315,ag,max,0.005,mg/L,5.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,the printed minimum is 0
+M45968,MY-10-0004-S0315,S0315,ag,mean,0.002,mg/L,2.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,the printed minimum is 0
+M45969,MY-10-0004-S0315,S0315,k,min,101,mg/L,101.0,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45970,MY-10-0004-S0315,S0315,k,max,2112,mg/L,2112.0,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45971,MY-10-0004-S0315,S0315,k,mean,1254,mg/L,1254.0,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45972,MY-10-0004-S0315,S0315,ca,min,60.4,mg/L,60.4,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45973,MY-10-0004-S0315,S0315,ca,max,117.6,mg/L,117.6,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45974,MY-10-0004-S0315,S0315,ca,mean,94.8,mg/L,94.8,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45975,MY-10-0004-S0315,S0315,cd,max,0.018,mg/L,18.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,the printed minimum is 0
+M45976,MY-10-0004-S0315,S0315,cd,mean,0.01,mg/L,10.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,the printed minimum is 0
+M45977,MY-10-0004-S0315,S0315,cr,min,0.38,mg/L,380.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,Table 4 uses 0.73
+M45978,MY-10-0004-S0315,S0315,cr,max,0.787,mg/L,787.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,Table 4 uses 0.73
+M45979,MY-10-0004-S0315,S0315,cr,mean,0.584,mg/L,584.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,Table 4 uses 0.73
+M45980,MY-10-0004-S0315,S0315,ni,min,0.162,mg/L,162.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45981,MY-10-0004-S0315,S0315,ni,max,0.294,mg/L,294.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45982,MY-10-0004-S0315,S0315,ni,mean,0.221,mg/L,221.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45983,MY-10-0004-S0315,S0315,zn,min,0.445,mg/L,445.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45984,MY-10-0004-S0315,S0315,zn,max,0.835,mg/L,835.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45985,MY-10-0004-S0315,S0315,zn,mean,0.648,mg/L,648.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45986,MY-10-0004-S0315,S0315,pb,min,0.012,mg/L,12.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45987,MY-10-0004-S0315,S0315,pb,max,0.022,mg/L,22.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45988,MY-10-0004-S0315,S0315,pb,mean,0.016,mg/L,16.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45989,MY-10-0004-S0315,S0315,mg,min,38.2,mg/L,38.2,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45990,MY-10-0004-S0315,S0315,mg,max,95.3,mg/L,95.3,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45991,MY-10-0004-S0315,S0315,mg,mean,69.9,mg/L,69.9,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45992,MY-10-0004-S0315,S0315,mn,min,0.268,mg/L,0.268,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45993,MY-10-0004-S0315,S0315,mn,max,0.448,mg/L,0.448,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45994,MY-10-0004-S0315,S0315,mn,mean,0.355,mg/L,0.355,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45995,MY-10-0004-S0315,S0315,as,max,0.556,mg/L,556.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,the printed minimum is 0
+M45996,MY-10-0004-S0315,S0315,as,mean,0.33,mg/L,330.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,the printed minimum is 0
+M45997,PS-DEB-0001-S0315,S0315,ph,single,8.1,-,8.1,pH units,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45998,PS-DEB-0001-S0315,S0315,ec,single,57.2,mS/cm,57200.0,uS/cm,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45999,PS-DEB-0001-S0315,S0315,bod5,single,5110,mg/L,5110.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"the text prints 25,110; the printed BOD5/COD ratio of 0.108 fits 5,110"
+M46000,PS-DEB-0001-S0315,S0315,cod,single,47250,mg/L,47250.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46001,PS-DEB-0001-S0315,S0315,cl,single,11560,mg/L,11560.0,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46002,PS-DEB-0001-S0315,S0315,fe,single,1.3,mg/L,1.3,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46003,PS-DEB-0001-S0315,S0315,cu,single,0.84,mg/L,840.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46004,PS-DEB-0001-S0315,S0315,cd,single,0.08,mg/L,80.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46005,PS-DEB-0001-S0315,S0315,cr,single,0.04,mg/L,40.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46006,PS-DEB-0001-S0315,S0315,ni,single,0.44,mg/L,440.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46007,PS-DEB-0001-S0315,S0315,zn,single,13,mg/L,13000.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46008,PS-DEB-0001-S0315,S0315,pb,single,0.52,mg/L,520.0,ug/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46009,PS-DEB-0001-S0315,S0315,mn,single,0.16,mg/L,0.16,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46010,CI-AB-0001-S0316-all,S0316,temp,min,29.08,degC,29.08,degC,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46011,CI-AB-0001-S0316-all,S0316,temp,max,33.2,degC,33.2,degC,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46012,CI-AB-0001-S0316-all,S0316,temp,mean,30.9,degC,30.9,degC,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46013,CI-AB-0001-S0316-all,S0316,temp,SD,1.62,degC,1.62,degC,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46014,CI-AB-0001-S0316-all,S0316,ec,min,9.03,mS/cm,9030.0,uS/cm,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46015,CI-AB-0001-S0316-all,S0316,ec,max,23.2,mS/cm,23200.0,uS/cm,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46016,CI-AB-0001-S0316-all,S0316,ec,mean,15.6,mS/cm,15600.0,uS/cm,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46017,CI-AB-0001-S0316-all,S0316,ec,SD,6.10,mS/cm,6100.0,uS/cm,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46018,CI-AB-0001-S0316-all,S0316,tds,min,4.64,g/L,4640.0,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46019,CI-AB-0001-S0316-all,S0316,tds,max,13.2,g/L,13200.0,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46020,CI-AB-0001-S0316-all,S0316,tds,mean,8.70,g/L,8700.0,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46021,CI-AB-0001-S0316-all,S0316,tds,SD,3.27,g/L,3270.0,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46022,CI-AB-0001-S0316-all,S0316,ph,min,8.26,-,8.26,pH units,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46023,CI-AB-0001-S0316-all,S0316,ph,max,8.61,-,8.61,pH units,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46024,CI-AB-0001-S0316-all,S0316,ph,mean,8.45,-,8.45,pH units,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46025,CI-AB-0001-S0316-all,S0316,ph,SD,0.14,-,0.14,pH units,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46026,CI-AB-0001-S0316-all,S0316,tss,min,737.3,mg/L,737.3,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46027,CI-AB-0001-S0316-all,S0316,tss,max,1066,mg/L,1066.0,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46028,CI-AB-0001-S0316-all,S0316,tss,mean,919,mg/L,919.0,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46029,CI-AB-0001-S0316-all,S0316,tss,SD,128,mg/L,128.0,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46030,CI-AB-0001-S0316-all,S0316,cod,min,1560,mg/L,1560.0,mg/L,as O2,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46031,CI-AB-0001-S0316-all,S0316,cod,max,7485,mg/L,7485.0,mg/L,as O2,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46032,CI-AB-0001-S0316-all,S0316,cod,mean,4272,mg/L,4272.0,mg/L,as O2,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46033,CI-AB-0001-S0316-all,S0316,cod,SD,113.3,mg/L,113.3,mg/L,as O2,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46034,CI-AB-0001-S0316-all,S0316,bod5,min,800,mg/L,800.0,mg/L,as O2,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46035,CI-AB-0001-S0316-all,S0316,bod5,max,2994,mg/L,2994.0,mg/L,as O2,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46036,CI-AB-0001-S0316-all,S0316,bod5,mean,1563,mg/L,1563.0,mg/L,as O2,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46037,CI-AB-0001-S0316-all,S0316,bod5,SD,129.8,mg/L,129.8,mg/L,as O2,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46038,CI-AB-0001-S0316-all,S0316,cl,mean,1678,mg/L,1678.0,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46039,CI-AB-0001-S0316-L1,S0316,po4,mean,567,mg/L,567.0,mg/L,as reported (PO4 or P not stated),,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"as P, by the abstract"
+M46040,CI-AB-0001-S0316-L1,S0316,po4,SD,43.6,mg/L,43.6,mg/L,as reported (PO4 or P not stated),,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"as P, by the abstract"
+M46041,CI-AB-0001-S0316-L1,S0316,no3n,mean,264,mg/L,264.0,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,printed as NO3-; the paper adds it up as nitrogen
+M46042,CI-AB-0001-S0316-L1,S0316,no3n,SD,19.0,mg/L,19.0,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,printed as NO3-; the paper adds it up as nitrogen
+M46043,CI-AB-0001-S0316-L1,S0316,nh3n,mean,47.2,mg/L,47.2,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"printed as NH4+; as N, by the abstract"
+M46044,CI-AB-0001-S0316-L1,S0316,nh3n,SD,3.20,mg/L,3.2,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"printed as NH4+; as N, by the abstract"
+M46045,CI-AB-0001-S0316-L1,S0316,so4,mean,616,mg/L,616.0,mg/L,as SO4,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46046,CI-AB-0001-S0316-L1,S0316,so4,SD,458,mg/L,458.0,mg/L,as SO4,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46047,CI-AB-0001-S0316-L1,S0316,p,mean,901,mg/L,901.0,mg/L,form not stated,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,total phosphorus
+M46048,CI-AB-0001-S0316-L1,S0316,p,SD,107,mg/L,107.0,mg/L,form not stated,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,total phosphorus
+M46049,CI-AB-0001-S0316-L1,S0316,tn,mean,375,mg/L,375.0,mg/L,as N (form as printed),,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46050,CI-AB-0001-S0316-L1,S0316,tn,SD,22.2,mg/L,22.2,mg/L,as N (form as printed),,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46051,CI-AB-0001-S0316-L2,S0316,po4,mean,487,mg/L,487.0,mg/L,as reported (PO4 or P not stated),,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"as P, by the abstract"
+M46052,CI-AB-0001-S0316-L2,S0316,po4,SD,42.7,mg/L,42.7,mg/L,as reported (PO4 or P not stated),,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"as P, by the abstract"
+M46053,CI-AB-0001-S0316-L2,S0316,no3n,mean,152,mg/L,152.0,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,printed as NO3-; the paper adds it up as nitrogen
+M46054,CI-AB-0001-S0316-L2,S0316,no3n,SD,16.9,mg/L,16.9,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,printed as NO3-; the paper adds it up as nitrogen
+M46055,CI-AB-0001-S0316-L2,S0316,nh3n,mean,43.4,mg/L,43.4,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"printed as NH4+; as N, by the abstract"
+M46056,CI-AB-0001-S0316-L2,S0316,nh3n,SD,5.86,mg/L,5.86,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"printed as NH4+; as N, by the abstract"
+M46057,CI-AB-0001-S0316-L2,S0316,so4,mean,427,mg/L,427.0,mg/L,as SO4,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46058,CI-AB-0001-S0316-L2,S0316,so4,SD,343,mg/L,343.0,mg/L,as SO4,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46059,CI-AB-0001-S0316-L2,S0316,p,mean,705,mg/L,705.0,mg/L,form not stated,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,total phosphorus
+M46060,CI-AB-0001-S0316-L2,S0316,p,SD,59.8,mg/L,59.8,mg/L,form not stated,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,total phosphorus
+M46061,CI-AB-0001-S0316-L2,S0316,tn,mean,250,mg/L,250.0,mg/L,as N (form as printed),,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46062,CI-AB-0001-S0316-L2,S0316,tn,SD,22.8,mg/L,22.8,mg/L,as N (form as printed),,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46063,CI-AB-0001-S0316-L3,S0316,po4,mean,89.1,mg/L,89.1,mg/L,as reported (PO4 or P not stated),,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"as P, by the abstract"
+M46064,CI-AB-0001-S0316-L3,S0316,po4,SD,7.19,mg/L,7.19,mg/L,as reported (PO4 or P not stated),,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"as P, by the abstract"
+M46065,CI-AB-0001-S0316-L3,S0316,no3n,mean,182,mg/L,182.0,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,printed as NO3-; the paper adds it up as nitrogen
+M46066,CI-AB-0001-S0316-L3,S0316,no3n,SD,21.5,mg/L,21.5,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,printed as NO3-; the paper adds it up as nitrogen
+M46067,CI-AB-0001-S0316-L3,S0316,nh3n,mean,55.3,mg/L,55.3,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"printed as NH4+; as N, by the abstract"
+M46068,CI-AB-0001-S0316-L3,S0316,nh3n,SD,3.96,mg/L,3.96,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"printed as NH4+; as N, by the abstract"
+M46069,CI-AB-0001-S0316-L3,S0316,so4,mean,580,mg/L,580.0,mg/L,as SO4,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46070,CI-AB-0001-S0316-L3,S0316,so4,SD,222,mg/L,222.0,mg/L,as SO4,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46071,CI-AB-0001-S0316-L3,S0316,p,mean,231,mg/L,231.0,mg/L,form not stated,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,total phosphorus
+M46072,CI-AB-0001-S0316-L3,S0316,p,SD,36.0,mg/L,36.0,mg/L,form not stated,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,total phosphorus
+M46073,CI-AB-0001-S0316-L3,S0316,tn,mean,286,mg/L,286.0,mg/L,as N (form as printed),,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46074,CI-AB-0001-S0316-L3,S0316,tn,SD,25.5,mg/L,25.5,mg/L,as N (form as printed),,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46075,CI-AB-0001-S0316-L4,S0316,po4,mean,85.5,mg/L,85.5,mg/L,as reported (PO4 or P not stated),,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"as P, by the abstract"
+M46076,CI-AB-0001-S0316-L4,S0316,po4,SD,10.6,mg/L,10.6,mg/L,as reported (PO4 or P not stated),,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"as P, by the abstract"
+M46077,CI-AB-0001-S0316-L4,S0316,no3n,mean,141,mg/L,141.0,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,printed as NO3-; the paper adds it up as nitrogen
+M46078,CI-AB-0001-S0316-L4,S0316,no3n,SD,13.3,mg/L,13.3,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,printed as NO3-; the paper adds it up as nitrogen
+M46079,CI-AB-0001-S0316-L4,S0316,nh3n,mean,50.4,mg/L,50.4,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"printed as NH4+; as N, by the abstract"
+M46080,CI-AB-0001-S0316-L4,S0316,nh3n,SD,1.72,mg/L,1.72,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"printed as NH4+; as N, by the abstract"
+M46081,CI-AB-0001-S0316-L4,S0316,so4,mean,432,mg/L,432.0,mg/L,as SO4,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46082,CI-AB-0001-S0316-L4,S0316,so4,SD,168,mg/L,168.0,mg/L,as SO4,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46083,CI-AB-0001-S0316-L4,S0316,p,mean,187,mg/L,187.0,mg/L,form not stated,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,total phosphorus
+M46084,CI-AB-0001-S0316-L4,S0316,p,SD,22.7,mg/L,22.7,mg/L,form not stated,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,total phosphorus
+M46085,CI-AB-0001-S0316-L4,S0316,tn,mean,236,mg/L,236.0,mg/L,as N (form as printed),,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46086,CI-AB-0001-S0316-L4,S0316,tn,SD,14.9,mg/L,14.9,mg/L,as N (form as printed),,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46087,CI-AB-0001-S0316-L5,S0316,po4,mean,45.9,mg/L,45.9,mg/L,as reported (PO4 or P not stated),,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"as P, by the abstract"
+M46088,CI-AB-0001-S0316-L5,S0316,po4,SD,7.40,mg/L,7.4,mg/L,as reported (PO4 or P not stated),,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"as P, by the abstract"
+M46089,CI-AB-0001-S0316-L5,S0316,no3n,mean,109,mg/L,109.0,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,printed as NO3-; the paper adds it up as nitrogen
+M46090,CI-AB-0001-S0316-L5,S0316,no3n,SD,6.43,mg/L,6.43,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,printed as NO3-; the paper adds it up as nitrogen
+M46091,CI-AB-0001-S0316-L5,S0316,nh3n,mean,48.9,mg/L,48.9,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"printed as NH4+; as N, by the abstract"
+M46092,CI-AB-0001-S0316-L5,S0316,nh3n,SD,6.23,mg/L,6.23,mg/L,as N,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,"printed as NH4+; as N, by the abstract"
+M46093,CI-AB-0001-S0316-L5,S0316,so4,mean,450,mg/L,450.0,mg/L,as SO4,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46094,CI-AB-0001-S0316-L5,S0316,so4,SD,146,mg/L,146.0,mg/L,as SO4,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46095,CI-AB-0001-S0316-L5,S0316,p,mean,83.9,mg/L,83.9,mg/L,form not stated,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,total phosphorus
+M46096,CI-AB-0001-S0316-L5,S0316,p,SD,11.1,mg/L,11.1,mg/L,form not stated,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,total phosphorus
+M46097,CI-AB-0001-S0316-L5,S0316,tn,mean,197,mg/L,197.0,mg/L,as N (form as printed),,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46098,CI-AB-0001-S0316-L5,S0316,tn,SD,12.7,mg/L,12.7,mg/L,as N (form as printed),,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46099,EE-XX-0001-S0317,S0317,cod,mean,14000,mg/L,14000.0,mg/L,as O2,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46100,EE-XX-0001-S0317,S0317,cod,SD,400,mg/L,400.0,mg/L,as O2,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46101,EE-XX-0001-S0317,S0317,doc,mean,4200,mg/L,4200.0,mg/L,as C,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46102,EE-XX-0001-S0317,S0317,doc,SD,50,mg/L,50.0,mg/L,as C,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46103,EE-XX-0001-S0317,S0317,alk,mean,12650,mg/L,12650.0,mg/L,as CaCO3,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46104,EE-XX-0001-S0317,S0317,alk,SD,50,mg/L,50.0,mg/L,as CaCO3,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46105,EE-XX-0001-S0317,S0317,ec,single,27.8,mS/cm,27800.0,uS/cm,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46106,EE-XX-0001-S0317,S0317,ph,single,8.1,-,8.1,pH units,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46107,EE-XX-0001-S0317,S0317,ts,mean,17620,mg/L,17620.0,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46108,EE-XX-0001-S0317,S0317,ts,SD,20,mg/L,20.0,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46109,EE-XX-0001-S0317,S0317,tss,mean,950,mg/L,950.0,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46110,EE-XX-0001-S0317,S0317,tss,SD,20,mg/L,20.0,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46111,EE-XX-0001-S0317,S0317,tfs,mean,8610,mg/L,8610.0,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46112,EE-XX-0001-S0317,S0317,tfs,SD,40,mg/L,40.0,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46113,EE-XX-0001-S0317,S0317,tkn,mean,4110,mg/L,4110.0,mg/L,as N,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46114,EE-XX-0001-S0317,S0317,tkn,SD,90,mg/L,90.0,mg/L,as N,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46115,EE-XX-0001-S0317,S0317,cl,single,3770,mg/L,3770.0,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46116,EE-XX-0001-S0317,S0317,f,single,9.2,mg/L,9.2,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46117,EE-XX-0001-S0317,S0317,so4,single,340,mg/L,340.0,mg/L,as SO4,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46118,EE-XX-0001-S0317,S0317,zn,single,0.852,mg/L,852.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46119,EE-XX-0001-S0317,S0317,cu,single,0.011,mg/L,11.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46120,EE-XX-0001-S0317,S0317,ni,single,0.271,mg/L,271.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46121,EE-XX-0001-S0317,S0317,cr,single,0.509,mg/L,509.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46122,EE-XX-0001-S0317,S0317,pb,single,0.112,mg/L,112.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46123,EE-XX-0001-S0317,S0317,cd,single,0.0011,mg/L,1.1,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46124,EE-XX-0001-S0317,S0317,fe,single,112,mg/L,112.0,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M46125,MY-10-0004-S0318,S0318,ph,not stated,7.35,-,7.35,pH units,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46126,MY-10-0004-S0318,S0318,do,not stated,5.8,mg/L,5.8,mg/L,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46127,MY-10-0004-S0318,S0318,bod5,not stated,27000,mg/L,27000.0,mg/L,as O2,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as BOD
+M46128,MY-10-0004-S0318,S0318,cod,not stated,51200,mg/L,51200.0,mg/L,as O2,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46129,MY-10-0004-S0318,S0318,tds,not stated,1730,mg/L,1730.0,mg/L,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",flagged,below the chloride it should contain
+M46130,MY-10-0004-S0318,S0318,cl,not stated,4150,mg/L,4150.0,mg/L,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46131,MY-10-0004-S0318,S0318,nh3n,not stated,0.085,mg/L,0.085,mg/L,as N,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",flagged,"probably a unit slip: next to nothing beside 51,200 mg/L of COD"
+M46132,MY-10-0004-S0318,S0318,no3n,not stated,38.6,mg/L,38.6,mg/L,as N,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46133,MY-10-0004-S0318,S0318,hg,not stated,0.05,mg/L,50.0,ug/L,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46134,MY-10-0004-S0318,S0318,cr,not stated,25.27,mg/L,25270.0,ug/L,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46135,MY-10-0004-S0318,S0318,zn,not stated,827.7,mg/L,827700.0,ug/L,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",flagged,more than a thousand times the usual level
+M46136,MY-10-0004-S0318,S0318,fe,not stated,97.76,mg/L,97.76,mg/L,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46137,MY-10-0004-S0318,S0318,ni,not stated,19.50,mg/L,19500.0,ug/L,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46138,MY-10-0004-S0318,S0318,ca,not stated,20.17,mg/L,20.17,mg/L,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46139,MY-10-0004-S0318,S0318,benzene,not stated,0.01,ug/L,0.01,ug/L,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46140,MY-10-0004-S0318,S0318,oilgrease,not stated,48,mg/L,48.0,mg/L,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46141,MY-10-0004-S0319-sunny,S0319,temp,min,28.20,degC,28.2,degC,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46142,MY-10-0004-S0319-sunny,S0319,temp,max,29.10,degC,29.1,degC,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46143,MY-10-0004-S0319-sunny,S0319,temp,mean,28.73,degC,28.73,degC,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46144,MY-10-0004-S0319-sunny,S0319,temp,SD,0.48,degC,0.48,degC,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46145,MY-10-0004-S0319-sunny,S0319,ph,min,6.69,-,6.69,pH units,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46146,MY-10-0004-S0319-sunny,S0319,ph,max,7.88,-,7.88,pH units,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46147,MY-10-0004-S0319-sunny,S0319,ph,mean,7.35,-,7.35,pH units,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46148,MY-10-0004-S0319-sunny,S0319,ph,SD,0.39,-,0.39,pH units,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46149,MY-10-0004-S0319-sunny,S0319,cod,min,925.89,mg/L,925.89,mg/L,as O2,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",flagged,the average lies above the printed maximum
+M46150,MY-10-0004-S0319-sunny,S0319,cod,max,1116.53,mg/L,1116.53,mg/L,as O2,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",flagged,the average lies above the printed maximum
+M46151,MY-10-0004-S0319-sunny,S0319,cod,mean,1168.96,mg/L,1168.96,mg/L,as O2,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",flagged,the average lies above the printed maximum
+M46152,MY-10-0004-S0319-sunny,S0319,cod,SD,217.92,mg/L,217.92,mg/L,as O2,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",flagged,the average lies above the printed maximum
+M46153,MY-10-0004-S0319-sunny,S0319,bod5,min,490.72,mg/L,490.72,mg/L,as O2,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",flagged,the average lies above the printed maximum
+M46154,MY-10-0004-S0319-sunny,S0319,bod5,max,625.25,mg/L,625.25,mg/L,as O2,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",flagged,the average lies above the printed maximum
+M46155,MY-10-0004-S0319-sunny,S0319,bod5,mean,657.55,mg/L,657.55,mg/L,as O2,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",flagged,the average lies above the printed maximum
+M46156,MY-10-0004-S0319-sunny,S0319,bod5,SD,132.43,mg/L,132.43,mg/L,as O2,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",flagged,the average lies above the printed maximum
+M46157,MY-10-0004-S0319-sunny,S0319,tss,min,38.66,mg/L,38.66,mg/L,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46158,MY-10-0004-S0319-sunny,S0319,tss,max,59.00,mg/L,59.0,mg/L,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46159,MY-10-0004-S0319-sunny,S0319,tss,mean,44.38,mg/L,44.38,mg/L,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46160,MY-10-0004-S0319-sunny,S0319,tss,SD,6.82,mg/L,6.82,mg/L,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46161,MY-10-0004-S0319-sunny,S0319,tds,min,808.00,mg/L,808.0,mg/L,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46162,MY-10-0004-S0319-sunny,S0319,tds,max,1025.89,mg/L,1025.89,mg/L,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46163,MY-10-0004-S0319-sunny,S0319,tds,mean,938.17,mg/L,938.17,mg/L,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46164,MY-10-0004-S0319-sunny,S0319,tds,SD,233.16,mg/L,233.16,mg/L,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46165,MY-10-0004-S0319-rainy,S0319,temp,min,27.30,degC,27.3,degC,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46166,MY-10-0004-S0319-rainy,S0319,temp,max,28.20,degC,28.2,degC,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46167,MY-10-0004-S0319-rainy,S0319,temp,mean,27.80,degC,27.8,degC,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46168,MY-10-0004-S0319-rainy,S0319,temp,SD,0.30,degC,0.3,degC,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46169,MY-10-0004-S0319-rainy,S0319,ph,min,6.75,-,6.75,pH units,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46170,MY-10-0004-S0319-rainy,S0319,ph,max,7.72,-,7.72,pH units,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46171,MY-10-0004-S0319-rainy,S0319,ph,mean,7.35,-,7.35,pH units,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46172,MY-10-0004-S0319-rainy,S0319,ph,SD,0.36,-,0.36,pH units,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46173,MY-10-0004-S0319-rainy,S0319,cod,min,509.73,mg/L,509.73,mg/L,as O2,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46174,MY-10-0004-S0319-rainy,S0319,cod,max,825.76,mg/L,825.76,mg/L,as O2,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46175,MY-10-0004-S0319-rainy,S0319,cod,mean,598.54,mg/L,598.54,mg/L,as O2,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46176,MY-10-0004-S0319-rainy,S0319,cod,SD,103.80,mg/L,103.8,mg/L,as O2,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46177,MY-10-0004-S0319-rainy,S0319,bod5,min,283.25,mg/L,283.25,mg/L,as O2,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as BOD
+M46178,MY-10-0004-S0319-rainy,S0319,bod5,max,391.78,mg/L,391.78,mg/L,as O2,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as BOD
+M46179,MY-10-0004-S0319-rainy,S0319,bod5,mean,318.15,mg/L,318.15,mg/L,as O2,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as BOD
+M46180,MY-10-0004-S0319-rainy,S0319,bod5,SD,37.18,mg/L,37.18,mg/L,as O2,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as BOD
+M46181,MY-10-0004-S0319-rainy,S0319,tss,min,32.26,mg/L,32.26,mg/L,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46182,MY-10-0004-S0319-rainy,S0319,tss,max,40.07,mg/L,40.07,mg/L,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46183,MY-10-0004-S0319-rainy,S0319,tss,mean,37.08,mg/L,37.08,mg/L,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46184,MY-10-0004-S0319-rainy,S0319,tss,SD,3.09,mg/L,3.09,mg/L,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46185,MY-10-0004-S0319-rainy,S0319,tds,min,450.80,mg/L,450.8,mg/L,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46186,MY-10-0004-S0319-rainy,S0319,tds,max,855.00,mg/L,855.0,mg/L,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46187,MY-10-0004-S0319-rainy,S0319,tds,mean,614.20,mg/L,614.2,mg/L,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46188,MY-10-0004-S0319-rainy,S0319,tds,SD,159.94,mg/L,159.94,mg/L,,,,results tables,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46189,MY-08-0002-S0320,S0320,temp,min,28,degC,28.0,degC,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46190,MY-08-0002-S0320,S0320,temp,max,31,degC,31.0,degC,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46191,MY-08-0002-S0320,S0320,temp,mean,29,degC,29.0,degC,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46192,MY-08-0002-S0320,S0320,ph,min,7.96,-,7.96,pH units,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46193,MY-08-0002-S0320,S0320,ph,max,8.17,-,8.17,pH units,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46194,MY-08-0002-S0320,S0320,ph,mean,8.1,-,8.1,pH units,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46195,MY-08-0002-S0320,S0320,bod5,min,60,mg/L,60.0,mg/L,as O2,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46196,MY-08-0002-S0320,S0320,bod5,max,184,mg/L,184.0,mg/L,as O2,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46197,MY-08-0002-S0320,S0320,bod5,mean,109,mg/L,109.0,mg/L,as O2,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46198,MY-08-0002-S0320,S0320,cod,min,470,mg/L,470.0,mg/L,as O2,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46199,MY-08-0002-S0320,S0320,cod,max,1261,mg/L,1261.0,mg/L,as O2,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46200,MY-08-0002-S0320,S0320,cod,mean,770,mg/L,770.0,mg/L,as O2,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46201,MY-08-0002-S0320,S0320,tss,min,222,mg/L,222.0,mg/L,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46202,MY-08-0002-S0320,S0320,tss,max,303,mg/L,303.0,mg/L,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46203,MY-08-0002-S0320,S0320,tss,mean,271,mg/L,271.0,mg/L,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46204,MY-08-0002-S0320,S0320,nh3n,min,311,mg/L,311.0,mg/L,as N,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46205,MY-08-0002-S0320,S0320,nh3n,max,693,mg/L,693.0,mg/L,as N,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46206,MY-08-0002-S0320,S0320,nh3n,mean,500,mg/L,500.0,mg/L,as N,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46207,MY-08-0002-S0320,S0320,p,min,22,mg/L,22.0,mg/L,form not stated,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,"total phosphorus, expressed as phosphate"
+M46208,MY-08-0002-S0320,S0320,p,max,54,mg/L,54.0,mg/L,form not stated,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,"total phosphorus, expressed as phosphate"
+M46209,MY-08-0002-S0320,S0320,p,mean,42,mg/L,42.0,mg/L,form not stated,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,"total phosphorus, expressed as phosphate"
+M46210,MY-08-0002-S0320,S0320,fe,min,2.3,mg/L,2.3,mg/L,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46211,MY-08-0002-S0320,S0320,fe,max,3.1,mg/L,3.1,mg/L,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M46212,MY-08-0002-S0320,S0320,fe,mean,2.7,mg/L,2.7,mg/L,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,

@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.0.40 (2026-12-25)
+
+Data
+
+- New: 4 landfills, 28 samples and 406 values. The database now holds 311 sources, 742 landfills from papers and reports in 71 countries and territories, 1,767 samples and 45,835 values.
+- Zapote, Tampico, Mexico, closed in 2004: 14 leachate pond samples and 6 monitoring well samples from 2014 (Salas-Enríquez et al. 2019). The well samples are tier C. Dissolved solids in five samples and conductivity in one are flagged.
+- Sremska Mitrovica, Serbia: untreated leachate, 16 samples over 2014 to 2017 (Tenodi et al. 2020).
+- Two unnamed landfills in Central Florida: five leachates (Bolyard et al. 2013). COD is flagged in three of them, because it is more than the total solids can account for.
+- Mavallipura, Bengaluru: two further samples from April 2012 (Naveen et al. 2017).
+
 ## 0.0.39 (2026-12-25)
 
 Data

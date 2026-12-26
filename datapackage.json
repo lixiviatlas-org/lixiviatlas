@@ -2,7 +2,7 @@
  "profile": "tabular-data-package",
  "name": "lixiviatlas",
  "title": "LixiviATLAS: an open database of landfill leachate quality",
- "version": "0.0.37",
+ "version": "0.0.38",
  "created": "2026-12-25T00:00:00Z",
  "description": "Landfill leachate quality from published studies and from regulators' open records, in long format. Each value is kept as reported beside a standardized value, with its source and its quality-check status.",
  "licenses": [

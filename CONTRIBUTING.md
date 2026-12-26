@@ -4,7 +4,7 @@ Thank you for helping fill the map. There are three ways in.
 
 ## Send a study
 
-Open an issue with the "Send a study" form and give the DOI or a link. Every candidate is screened and the decision goes into `data/screening_log.csv` with a reason, whether it is included or not. Primary measurements of leachate from municipal solid waste landfills and dumpsites qualify when they give units and at least one of landfill age, sampling date or location. Reviews are mined for the studies they cite, never entered as data.
+Email the DOI or a link to papers@lixiviatlas.org, or open an issue with the "Send a study" form. Please send a link rather than a publisher's PDF. Every candidate is screened and the decision goes into `data/screening_log.csv` with a reason, whether it is included or not. Primary measurements of leachate from municipal solid waste landfills and dumpsites qualify when they give units and at least one of landfill age, sampling date or location. Reviews are mined for the studies they cite, never entered as data.
 
 Five facts turn a leachate result into something others can compare, and papers often leave them out. If you know them, say so in the form, and please report them in your own papers:
 
@@ -20,7 +20,7 @@ Every value starts as `unverified`. A verifier compares it with the table in the
 
 ## Report an error
 
-Use the "Report an error" form. Give the record (a measurement, sample or site ID, or the site and parameter) and the page or table that shows the right value. Fixes go into the next version and are listed in `CHANGELOG.md`.
+Use the "Report an error" form, or write to contact@lixiviatlas.org. Give the record (a measurement, sample or site ID, or the site and parameter) and the page or table that shows the right value. Fixes go into the next version and are listed in `CHANGELOG.md`.
 
 ## Adding rows yourself
 

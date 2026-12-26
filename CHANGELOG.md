@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.0.38 (2026-12-25)
+
+Website
+
+- Two addresses: papers@lixiviatlas.org for studies, contact@lixiviatlas.org for corrections and questions. They are listed under Contribute, in the footer of each page and in the contributing guide.
+
 ## 0.0.37 (2026-12-25)
 
 Data

@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.0.44 (2026-12-25)
+
+Data
+
+- New: 4 landfills, 23 samples and 235 values. The database now holds 336 sources, 764 landfills from papers and reports in 77 countries and territories, 1,868 samples and 47,435 values.
+- Colmenar Viejo, Madrid: leachate of the closed area and of the working area of the same landfill, and six mixtures of both, 2004 to 2006 (Hermosilla et al. 2009). One ammonia value is flagged as a probable misprint.
+- Turnkey, Rochester, New Hampshire: a closed cell, the cell next to it and the whole site, 2008 and 2009 (Damiano 2009). Arsenic is above 1 mg/L in both metal samples.
+- Go Cat, Ho Chi Minh City, closed in 2007 (Nhat et al. 2014).
+- One unnamed French landfill, with metals and major ions (Guyonnet et al. 2009).
+
 ## 0.0.43 (2026-12-25)
 
 Data

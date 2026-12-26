@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.0.45 (2026-12-25)
+
+Data
+
+- New: 1 landfill, 6 samples and 96 values. The database now holds 340 sources, 765 landfills from papers and reports in 77 countries and territories, 1,874 samples and 47,531 values.
+- Huainan, Anhui: leachate from two boreholes in the waste, July 2007, after 17 years of filling (Zhan et al. 2014).
+- Bhalswa, Delhi: before and after the monsoon of 2013 (Ahamad et al. 2019). Calcium is flagged, because the hardness in the same table contradicts it.
+- Jebel Chekir, Tunis: two more characterizations (Trabelsi et al. 2009, Mnif et al. 2012). One conductivity, one copper, one sodium and one potassium value are flagged. The opening year, 1999, is now on the record.
+
 ## 0.0.44 (2026-12-25)
 
 Data

@@ -1,5 +1,5 @@
 {
- "version": "0.0.38",
+ "version": "0.0.39",
  "generated": "2026-12-25",
  "countries": [
   {
@@ -3479,6 +3479,26 @@
    "type": "journal article",
    "access": "open access",
    "url": "https://doi.org/10.35219/mms.2018.3.07"
+  },
+  {
+   "source_id": "S0307",
+   "doi": "10.1016/j.jcis.2016.02.025",
+   "citation": "Kaur, Mor & Ravindra 2016, Journal of Colloid and Interface Science 469:338-343",
+   "short": "Kaur et al. 2016",
+   "year": 2016,
+   "type": "journal article",
+   "access": "subscription (PDF supplied by the project lead; not hosted)",
+   "url": "https://doi.org/10.1016/j.jcis.2016.02.025"
+  },
+  {
+   "source_id": "S0308",
+   "doi": "",
+   "citation": "Annorbah 2014, Environmental impacts of active and decommissioned landfill sites in the Accra metropolis: a case study of the Pantang and Mallam landfill sites, MPhil thesis, University of Ghana",
+   "short": "Annorbah 2014",
+   "year": 2014,
+   "type": "thesis",
+   "access": "open access",
+   "url": "https://ugspace.ug.edu.gh/bitstreams/e224ccba-c8f4-4e02-bace-3507b16a0fa7/download"
   }
  ],
  "sites": [
@@ -16729,6 +16749,42 @@
    "lon": null,
    "coord_precision": "withheld",
    "coord_basis": ""
+  },
+  {
+   "site_id": "GH-AA-0002",
+   "name": "Pantang, Accra",
+   "country": "GH",
+   "subdivision": "GH-AA",
+   "region": "Greater Accra",
+   "site_type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "notes": "marshy ground at Abloradjei; status as described in 2014",
+   "lat": 5.705,
+   "lon": -0.191,
+   "coord_precision": "paper",
+   "coord_basis": "printed coordinates of the sampling points"
+  },
+  {
+   "site_id": "GH-AA-0003",
+   "name": "Mallam, Accra",
+   "country": "GH",
+   "subdivision": "GH-AA",
+   "region": "Greater Accra",
+   "site_type": "landfill",
+   "status": "inactive",
+   "opened": 1991,
+   "closed": 2001,
+   "waste": "municipal",
+   "operation": "",
+   "notes": "former quarry pit, about 2.7 million tonnes, 16 acres, 20 m deep",
+   "lat": 5.569,
+   "lon": -0.287,
+   "coord_precision": "paper",
+   "coord_basis": "printed coordinates of the sampling points"
   }
  ],
  "samples": [
@@ -49715,6 +49771,63 @@
    "waste_scope": "landfill",
    "tier": "B (provisional)",
    "note": ""
+  },
+  {
+   "sample_id": "IN-CH-0001-S0307",
+   "site_id": "IN-CH-0001",
+   "source_id": "S0307",
+   "sample_point": "dumping site",
+   "kind": "one characterization",
+   "label": "raw leachate",
+   "n": null,
+   "date_start": "not stated",
+   "date_end": "not stated",
+   "age_y": null,
+   "age_qual": "",
+   "age_basis": "",
+   "waste_status": "active",
+   "last_waste_y": 0,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": ""
+  },
+  {
+   "sample_id": "GH-AA-0002-S0308",
+   "site_id": "GH-AA-0002",
+   "source_id": "S0308",
+   "sample_point": "five points, up and down slope",
+   "kind": "five points, February to April, minimum, maximum, mean and SD",
+   "label": "raw leachate",
+   "n": 15,
+   "date_start": "not stated",
+   "date_end": "not stated",
+   "age_y": null,
+   "age_qual": "",
+   "age_basis": "",
+   "waste_status": "active",
+   "last_waste_y": 0,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "sampled in February, March and April; the year is not stated"
+  },
+  {
+   "sample_id": "GH-AA-0003-S0308",
+   "site_id": "GH-AA-0003",
+   "source_id": "S0308",
+   "sample_point": "five points, up and down slope",
+   "kind": "five points, February to April, minimum, maximum, mean and SD",
+   "label": "raw leachate",
+   "n": 15,
+   "date_start": "not stated",
+   "date_end": "not stated",
+   "age_y": 22,
+   "age_qual": "",
+   "age_basis": "July 1991 to about 2013 or 2014; the thesis is dated June 2014",
+   "waste_status": "inactive",
+   "last_waste_y": 12,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "sampled in February, March and April; the year is not stated; the last waste came in May 2001, 12 to 13 years earlier"
   }
  ]
 }

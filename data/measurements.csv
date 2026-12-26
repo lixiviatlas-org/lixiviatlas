@@ -45270,3 +45270,161 @@ M45270,RO-XX-0001-S0306,S0306,cd,not stated,0.65,mg/L,650.0,ug/L,,,,Table 1,"LLM
 M45271,RO-XX-0001-S0306,S0306,cr,not stated,1.79,mg/L,1790.0,ug/L,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
 M45272,RO-XX-0001-S0306,S0306,cu,not stated,2.19,mg/L,2190.0,ug/L,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,the text gives 2319 with the unit mg/L
 M45273,RO-XX-0001-S0306,S0306,zn,not stated,1.73,mg/L,1730.0,ug/L,,,,Table 1,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45274,IN-CH-0001-S0307,S0307,ph,not stated,7.83,-,7.83,pH units,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45275,IN-CH-0001-S0307,S0307,ec,not stated,3.698,mS/cm,3698.0,uS/cm,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,printed in dS/m
+M45276,IN-CH-0001-S0307,S0307,tds,not stated,2360,mg/L,2360.0,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45277,IN-CH-0001-S0307,S0307,nh3n,not stated,339,mg/L,339.0,mg/L,as N,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45278,IN-CH-0001-S0307,S0307,no3n,not stated,95,mg/L,21.4605,mg/L,as N (converted from NO3- x 0.2259),,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45279,IN-CH-0001-S0307,S0307,cod,min,2300,mg/L,2300.0,mg/L,as O2,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45280,IN-CH-0001-S0307,S0307,cod,max,2600,mg/L,2600.0,mg/L,as O2,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M45281,GH-AA-0002-S0308,S0308,ph,min,8.00,-,8.0,pH units,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45282,GH-AA-0002-S0308,S0308,ph,max,8.9,-,8.9,pH units,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45283,GH-AA-0002-S0308,S0308,ph,mean,8.345,-,8.345,pH units,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45284,GH-AA-0002-S0308,S0308,ph,SD,0.263,-,0.263,pH units,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45285,GH-AA-0002-S0308,S0308,do,min,1,mg/L,1.0,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45286,GH-AA-0002-S0308,S0308,do,max,3.7,mg/L,3.7,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45287,GH-AA-0002-S0308,S0308,do,mean,2.226,mg/L,2.226,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45288,GH-AA-0002-S0308,S0308,do,SD,0.894,mg/L,0.894,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45289,GH-AA-0002-S0308,S0308,tss,min,1320,mg/L,1320.0,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45290,GH-AA-0002-S0308,S0308,tss,max,1723,mg/L,1723.0,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45291,GH-AA-0002-S0308,S0308,tss,mean,1582,mg/L,1582.0,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45292,GH-AA-0002-S0308,S0308,tss,SD,91.418,mg/L,91.418,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45293,GH-AA-0002-S0308,S0308,ec,min,50163,uS/cm,50163.0,uS/cm,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45294,GH-AA-0002-S0308,S0308,ec,max,74830,uS/cm,74830.0,uS/cm,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45295,GH-AA-0002-S0308,S0308,ec,mean,63463,uS/cm,63463.0,uS/cm,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45296,GH-AA-0002-S0308,S0308,ec,SD,8543.705,uS/cm,8543.7,uS/cm,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45297,GH-AA-0002-S0308,S0308,tds,min,20134,mg/L,20134.0,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45298,GH-AA-0002-S0308,S0308,tds,max,48141,mg/L,48141.0,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45299,GH-AA-0002-S0308,S0308,tds,mean,32923.933,mg/L,32923.9,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45300,GH-AA-0002-S0308,S0308,tds,SD,7274.217,mg/L,7274.22,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45301,GH-AA-0002-S0308,S0308,bod5,min,124,mg/L,124.0,mg/L,as O2,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as BOD
+M45302,GH-AA-0002-S0308,S0308,bod5,max,293,mg/L,293.0,mg/L,as O2,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as BOD
+M45303,GH-AA-0002-S0308,S0308,bod5,mean,192.133,mg/L,192.133,mg/L,as O2,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as BOD
+M45304,GH-AA-0002-S0308,S0308,bod5,SD,51.017,mg/L,51.017,mg/L,as O2,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as BOD
+M45305,GH-AA-0002-S0308,S0308,cod,min,583,mg/L,583.0,mg/L,as O2,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45306,GH-AA-0002-S0308,S0308,cod,max,829,mg/L,829.0,mg/L,as O2,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45307,GH-AA-0002-S0308,S0308,cod,mean,719.133,mg/L,719.133,mg/L,as O2,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45308,GH-AA-0002-S0308,S0308,cod,SD,91.818,mg/L,91.818,mg/L,as O2,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45309,GH-AA-0002-S0308,S0308,no3n,min,24.3,mg/L,5.48937,mg/L,as N (converted from NO3- x 0.2259),,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45310,GH-AA-0002-S0308,S0308,no3n,max,57.3,mg/L,12.9441,mg/L,as N (converted from NO3- x 0.2259),,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45311,GH-AA-0002-S0308,S0308,no3n,mean,37.038,mg/L,8.36688,mg/L,as N (converted from NO3- x 0.2259),,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45312,GH-AA-0002-S0308,S0308,no3n,SD,10.907,mg/L,2.46389,mg/L,as N (converted from NO3- x 0.2259),,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45313,GH-AA-0002-S0308,S0308,nh3n,min,2.5,mg/L,2.5,mg/L,as N,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as ammonia
+M45314,GH-AA-0002-S0308,S0308,nh3n,max,5.10,mg/L,5.1,mg/L,as N,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as ammonia
+M45315,GH-AA-0002-S0308,S0308,nh3n,mean,3.831,mg/L,3.831,mg/L,as N,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as ammonia
+M45316,GH-AA-0002-S0308,S0308,nh3n,SD,0.797,mg/L,0.797,mg/L,as N,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as ammonia
+M45317,GH-AA-0002-S0308,S0308,p,min,5.13,mg/L,5.13,mg/L,form not stated,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as total phosphorus
+M45318,GH-AA-0002-S0308,S0308,p,max,8.94,mg/L,8.94,mg/L,form not stated,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as total phosphorus
+M45319,GH-AA-0002-S0308,S0308,p,mean,7.01,mg/L,7.01,mg/L,form not stated,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as total phosphorus
+M45320,GH-AA-0002-S0308,S0308,p,SD,1.166,mg/L,1.166,mg/L,form not stated,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as total phosphorus
+M45321,GH-AA-0002-S0308,S0308,so4,min,989,mg/L,989.0,mg/L,as SO4,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45322,GH-AA-0002-S0308,S0308,so4,max,1982,mg/L,1982.0,mg/L,as SO4,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45323,GH-AA-0002-S0308,S0308,so4,mean,1451.933,mg/L,1451.93,mg/L,as SO4,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45324,GH-AA-0002-S0308,S0308,so4,SD,376.906,mg/L,376.906,mg/L,as SO4,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45325,GH-AA-0002-S0308,S0308,zn,min,10.43,mg/L,10430.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45326,GH-AA-0002-S0308,S0308,zn,max,23.01,mg/L,23010.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45327,GH-AA-0002-S0308,S0308,zn,mean,15.692,mg/L,15692.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45328,GH-AA-0002-S0308,S0308,zn,SD,3.988,mg/L,3988.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45329,GH-AA-0002-S0308,S0308,cu,min,1.317,mg/L,1317.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45330,GH-AA-0002-S0308,S0308,cu,max,2.61,mg/L,2610.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45331,GH-AA-0002-S0308,S0308,cu,mean,1.978,mg/L,1978.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45332,GH-AA-0002-S0308,S0308,cu,SD,0.461,mg/L,461.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45333,GH-AA-0002-S0308,S0308,cr,min,2.73,mg/L,2730.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45334,GH-AA-0002-S0308,S0308,cr,max,5.99,mg/L,5990.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45335,GH-AA-0002-S0308,S0308,cr,mean,4.386,mg/L,4386.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45336,GH-AA-0002-S0308,S0308,cr,SD,1.143,mg/L,1143.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45337,GH-AA-0002-S0308,S0308,pb,min,0.267,mg/L,267.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45338,GH-AA-0002-S0308,S0308,pb,max,0.952,mg/L,952.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45339,GH-AA-0002-S0308,S0308,pb,mean,0.609,mg/L,609.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45340,GH-AA-0002-S0308,S0308,pb,SD,0.200,mg/L,200.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45341,GH-AA-0002-S0308,S0308,mn,min,1.359,mg/L,1.359,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45342,GH-AA-0002-S0308,S0308,mn,max,4.51,mg/L,4.51,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45343,GH-AA-0002-S0308,S0308,mn,mean,2.267,mg/L,2.267,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45344,GH-AA-0002-S0308,S0308,mn,SD,1.066,mg/L,1.066,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45345,GH-AA-0002-S0308,S0308,fe,min,29.5,mg/L,29.5,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45346,GH-AA-0002-S0308,S0308,fe,max,58.3,mg/L,58.3,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45347,GH-AA-0002-S0308,S0308,fe,mean,43.19,mg/L,43.19,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45348,GH-AA-0002-S0308,S0308,fe,SD,9.070,mg/L,9.07,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45349,GH-AA-0002-S0308,S0308,cd,min,0.019,mg/L,19.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45350,GH-AA-0002-S0308,S0308,cd,max,0.099,mg/L,99.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45351,GH-AA-0002-S0308,S0308,cd,mean,0.077,mg/L,77.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45352,GH-AA-0002-S0308,S0308,cd,SD,0.020,mg/L,20.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45353,GH-AA-0002-S0308,S0308,ni,min,0.169,mg/L,169.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45354,GH-AA-0002-S0308,S0308,ni,max,0.844,mg/L,844.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45355,GH-AA-0002-S0308,S0308,ni,mean,0.550,mg/L,550.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45356,GH-AA-0002-S0308,S0308,ni,SD,0.207,mg/L,207.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45357,GH-AA-0003-S0308,S0308,ph,min,8.15,-,8.15,pH units,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45358,GH-AA-0003-S0308,S0308,ph,max,8.90,-,8.9,pH units,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45359,GH-AA-0003-S0308,S0308,ph,mean,8.388,-,8.388,pH units,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45360,GH-AA-0003-S0308,S0308,ph,SD,0.224,-,0.224,pH units,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45361,GH-AA-0003-S0308,S0308,do,min,0.941,mg/L,0.941,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45362,GH-AA-0003-S0308,S0308,do,max,3.6,mg/L,3.6,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45363,GH-AA-0003-S0308,S0308,do,mean,2.184,mg/L,2.184,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45364,GH-AA-0003-S0308,S0308,do,SD,0.822,mg/L,0.822,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45365,GH-AA-0003-S0308,S0308,tss,min,209,mg/L,209.0,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45366,GH-AA-0003-S0308,S0308,tss,max,391,mg/L,391.0,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45367,GH-AA-0003-S0308,S0308,tss,mean,266.467,mg/L,266.467,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45368,GH-AA-0003-S0308,S0308,tss,SD,49.492,mg/L,49.492,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45369,GH-AA-0003-S0308,S0308,ec,min,10150,uS/cm,10150.0,uS/cm,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",flagged,six times the dissolved solids printed beside it
+M45370,GH-AA-0003-S0308,S0308,ec,max,36490,uS/cm,36490.0,uS/cm,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",flagged,six times the dissolved solids printed beside it
+M45371,GH-AA-0003-S0308,S0308,ec,mean,19232.267,uS/cm,19232.3,uS/cm,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",flagged,six times the dissolved solids printed beside it
+M45372,GH-AA-0003-S0308,S0308,ec,SD,9066.951,uS/cm,9066.95,uS/cm,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",flagged,six times the dissolved solids printed beside it
+M45373,GH-AA-0003-S0308,S0308,tds,min,1649,mg/L,1649.0,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",flagged,far too low for the conductivity printed beside it
+M45374,GH-AA-0003-S0308,S0308,tds,max,4325,mg/L,4325.0,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",flagged,far too low for the conductivity printed beside it
+M45375,GH-AA-0003-S0308,S0308,tds,mean,3135.667,mg/L,3135.67,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",flagged,far too low for the conductivity printed beside it
+M45376,GH-AA-0003-S0308,S0308,tds,SD,990.548,mg/L,990.548,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",flagged,far too low for the conductivity printed beside it
+M45377,GH-AA-0003-S0308,S0308,bod5,min,123,mg/L,123.0,mg/L,as O2,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as BOD
+M45378,GH-AA-0003-S0308,S0308,bod5,max,207,mg/L,207.0,mg/L,as O2,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as BOD
+M45379,GH-AA-0003-S0308,S0308,bod5,mean,160.6,mg/L,160.6,mg/L,as O2,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as BOD
+M45380,GH-AA-0003-S0308,S0308,bod5,SD,28.623,mg/L,28.623,mg/L,as O2,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as BOD
+M45381,GH-AA-0003-S0308,S0308,cod,min,760,mg/L,760.0,mg/L,as O2,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45382,GH-AA-0003-S0308,S0308,cod,max,1520,mg/L,1520.0,mg/L,as O2,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45383,GH-AA-0003-S0308,S0308,cod,mean,1122.533,mg/L,1122.53,mg/L,as O2,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45384,GH-AA-0003-S0308,S0308,cod,SD,229.880,mg/L,229.88,mg/L,as O2,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45385,GH-AA-0003-S0308,S0308,no3n,min,34.2,mg/L,7.72578,mg/L,as N (converted from NO3- x 0.2259),,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45386,GH-AA-0003-S0308,S0308,no3n,max,79,mg/L,17.8461,mg/L,as N (converted from NO3- x 0.2259),,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45387,GH-AA-0003-S0308,S0308,no3n,mean,59.613,mg/L,13.4666,mg/L,as N (converted from NO3- x 0.2259),,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45388,GH-AA-0003-S0308,S0308,no3n,SD,10.972,mg/L,2.47857,mg/L,as N (converted from NO3- x 0.2259),,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45389,GH-AA-0003-S0308,S0308,nh3n,min,0.58,mg/L,0.58,mg/L,as N,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as ammonia
+M45390,GH-AA-0003-S0308,S0308,nh3n,max,1.93,mg/L,1.93,mg/L,as N,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as ammonia
+M45391,GH-AA-0003-S0308,S0308,nh3n,mean,1.169,mg/L,1.169,mg/L,as N,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as ammonia
+M45392,GH-AA-0003-S0308,S0308,nh3n,SD,0.406,mg/L,0.406,mg/L,as N,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as ammonia
+M45393,GH-AA-0003-S0308,S0308,p,min,15.4,mg/L,15.4,mg/L,form not stated,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as total phosphorus
+M45394,GH-AA-0003-S0308,S0308,p,max,31,mg/L,31.0,mg/L,form not stated,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as total phosphorus
+M45395,GH-AA-0003-S0308,S0308,p,mean,22.373,mg/L,22.373,mg/L,form not stated,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as total phosphorus
+M45396,GH-AA-0003-S0308,S0308,p,SD,4.813,mg/L,4.813,mg/L,form not stated,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,printed as total phosphorus
+M45397,GH-AA-0003-S0308,S0308,so4,min,108,mg/L,108.0,mg/L,as SO4,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45398,GH-AA-0003-S0308,S0308,so4,max,290,mg/L,290.0,mg/L,as SO4,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45399,GH-AA-0003-S0308,S0308,so4,mean,210.533,mg/L,210.533,mg/L,as SO4,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45400,GH-AA-0003-S0308,S0308,so4,SD,53.235,mg/L,53.235,mg/L,as SO4,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45401,GH-AA-0003-S0308,S0308,zn,min,0.145,mg/L,145.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45402,GH-AA-0003-S0308,S0308,zn,max,0.984,mg/L,984.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45403,GH-AA-0003-S0308,S0308,zn,mean,0.549,mg/L,549.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45404,GH-AA-0003-S0308,S0308,zn,SD,0.237,mg/L,237.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45405,GH-AA-0003-S0308,S0308,cu,min,0.120,mg/L,120.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45406,GH-AA-0003-S0308,S0308,cu,max,0.345,mg/L,345.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45407,GH-AA-0003-S0308,S0308,cu,mean,0.224,mg/L,224.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45408,GH-AA-0003-S0308,S0308,cu,SD,0.064,mg/L,64.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45409,GH-AA-0003-S0308,S0308,cr,min,0.073,mg/L,73.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,"the printed SD, 1.165, is larger than the range and is not entered"
+M45410,GH-AA-0003-S0308,S0308,cr,max,0.474,mg/L,474.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,"the printed SD, 1.165, is larger than the range and is not entered"
+M45411,GH-AA-0003-S0308,S0308,cr,mean,0.241,mg/L,241.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,"the printed SD, 1.165, is larger than the range and is not entered"
+M45412,GH-AA-0003-S0308,S0308,pb,min,0.094,mg/L,94.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45413,GH-AA-0003-S0308,S0308,pb,max,0.343,mg/L,343.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45414,GH-AA-0003-S0308,S0308,pb,mean,0.186,mg/L,186.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45415,GH-AA-0003-S0308,S0308,pb,SD,0.075,mg/L,75.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45416,GH-AA-0003-S0308,S0308,mn,min,0.110,mg/L,0.11,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45417,GH-AA-0003-S0308,S0308,mn,max,0.793,mg/L,0.793,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45418,GH-AA-0003-S0308,S0308,mn,mean,0.353,mg/L,0.353,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45419,GH-AA-0003-S0308,S0308,mn,SD,0.231,mg/L,0.231,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45420,GH-AA-0003-S0308,S0308,fe,min,11.62,mg/L,11.62,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45421,GH-AA-0003-S0308,S0308,fe,max,18.97,mg/L,18.97,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45422,GH-AA-0003-S0308,S0308,fe,mean,15.734,mg/L,15.734,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45423,GH-AA-0003-S0308,S0308,fe,SD,2.588,mg/L,2.588,mg/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45424,GH-AA-0003-S0308,S0308,cd,min,0.014,mg/L,14.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45425,GH-AA-0003-S0308,S0308,cd,max,0.097,mg/L,97.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45426,GH-AA-0003-S0308,S0308,cd,mean,0.054,mg/L,54.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45427,GH-AA-0003-S0308,S0308,cd,SD,0.027,mg/L,27.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45428,GH-AA-0003-S0308,S0308,ni,min,0.062,mg/L,62.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45429,GH-AA-0003-S0308,S0308,ni,max,0.436,mg/L,436.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45430,GH-AA-0003-S0308,S0308,ni,mean,0.208,mg/L,208.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,
+M45431,GH-AA-0003-S0308,S0308,ni,SD,0.118,mg/L,118.0,ug/L,,,,Appendix 2 and text of chapter 4,"LLM-assisted (open access PDF text layer), single extraction",unverified,

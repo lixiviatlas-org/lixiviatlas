@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.0.39 (2026-12-25)
+
+Data
+
+- New: 2 landfills, 3 samples and 158 values. The database now holds 307 sources, 738 landfills from papers and reports in 71 countries and territories, 1,739 samples and 45,429 values.
+- Pantang and Mallam, Accra: an active landfill and one closed since 2001, sampled alike at five points over three months (Annorbah 2014, thesis). Conductivity and dissolved solids at Mallam are flagged, because they do not fit each other.
+- A further record for Dadumajra, Chandigarh (Kaur et al. 2016).
+
 ## 0.0.38 (2026-12-25)
 
 Website

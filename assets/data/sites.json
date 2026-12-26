@@ -1,13 +1,13 @@
 {
- "version": "0.0.38",
+ "version": "0.0.39",
  "generated": "2026-12-25",
  "counts": {
-  "sources": 305,
-  "sites": 736,
-  "samples": 1736,
-  "measurements": 45271,
+  "sources": 307,
+  "sites": 738,
+  "samples": 1739,
+  "measurements": 45429,
   "parameters": 147,
-  "screening_log": 438
+  "screening_log": 440
  },
  "countries": [
   {
@@ -75,8 +75,8 @@
    "iso_n3": "288",
    "name": "Ghana",
    "continent": "Africa",
-   "sites": 2,
-   "values": 38,
+   "sites": 4,
+   "values": 189,
    "regs": 0,
    "results": 0
   },
@@ -156,7 +156,7 @@
    "name": "India",
    "continent": "Asia",
    "sites": 25,
-   "values": 1367,
+   "values": 1374,
    "regs": 0,
    "results": 0
   },
@@ -2856,78 +2856,92 @@
    "doi": "10.35219/mms.2018.3.07",
    "url": "https://doi.org/10.35219/mms.2018.3.07",
    "year": 2018
+  },
+  "S0307": {
+   "short": "Kaur et al. 2016",
+   "citation": "Kaur, Mor & Ravindra 2016, Journal of Colloid and Interface Science 469:338-343",
+   "doi": "10.1016/j.jcis.2016.02.025",
+   "url": "https://doi.org/10.1016/j.jcis.2016.02.025",
+   "year": 2016
+  },
+  "S0308": {
+   "short": "Annorbah 2014",
+   "citation": "Annorbah 2014, Environmental impacts of active and decommissioned landfill sites in the Accra metropolis: a case study of the Pantang and Mallam landfill sites, MPhil thesis, University of Ghana",
+   "doi": "",
+   "url": "https://ugspace.ug.edu.gh/bitstreams/e224ccba-c8f4-4e02-bace-3507b16a0fa7/download",
+   "year": 2014
   }
  },
  "typical": {
   "zn": {
    "unit": "ug/L",
    "all": [
-    281,
+    283,
     13,
-    1938.0,
+    1982.0,
     290.0,
     false
    ],
    "active": [
-    141,
+    142,
     7,
-    2749.0,
-    446.0,
+    2840.0,
+    448.0,
     false
    ],
    "inactive": [
-    44,
+    45,
     4,
-    294.2,
-    143.2,
+    299.8,
+    150.0,
     false
    ]
   },
   "cu": {
    "unit": "ug/L",
    "all": [
-    252,
-    13,
-    507.0,
-    44.25,
+    259,
+    18,
+    502.8,
+    45.8,
     false
    ],
    "active": [
-    132,
-    5,
-    587.8,
-    70.85,
+    136,
+    8,
+    586.1,
+    66.6,
     false
    ],
    "inactive": [
-    31,
-    3,
-    247.5,
-    20.0,
+    33,
+    4,
+    240.8,
+    37.0,
     false
    ]
   },
   "ni": {
    "unit": "ug/L",
    "all": [
-    238,
+    240,
     13,
-    385.6,
-    130.0,
+    385.5,
+    131.2,
     false
    ],
    "active": [
-    127,
+    128,
     5,
-    447.3,
-    180.0,
+    448.2,
+    185.0,
     false
    ],
    "inactive": [
-    30,
+    31,
     2,
-    294.8,
-    36.5,
+    292.0,
+    41.0,
     false
    ]
   },
@@ -2958,24 +2972,24 @@
   "cd": {
    "unit": "ug/L",
    "all": [
-    206,
+    208,
     51,
-    56.44,
-    1.9,
+    56.53,
+    2.0,
     false
    ],
    "active": [
-    103,
+    104,
     19,
     77.78,
-    5.5,
+    5.6,
     false
    ],
    "inactive": [
-    28,
+    29,
     5,
-    38.58,
-    1.75,
+    39.11,
+    2.5,
     false
    ]
   },
@@ -3030,72 +3044,72 @@
   "nh3n": {
    "unit": "mg/L",
    "all": [
-    418,
+    420,
     3,
-    896.2,
-    501.1,
+    891.0,
+    486.1,
     false
    ],
    "active": [
-    198,
+    199,
     0,
-    1081.0,
-    804.9,
+    1074.0,
+    768.7,
     false
    ],
    "inactive": [
-    72,
+    73,
     0,
-    686.1,
-    372.5,
+    676.7,
+    363.0,
     false
    ]
   },
   "bod5": {
    "unit": "mg/L",
    "all": [
-    370,
+    372,
     21,
-    1769.0,
-    193.0,
+    1761.0,
+    192.1,
     false
    ],
    "active": [
-    195,
+    196,
     4,
-    2714.0,
-    561.5,
+    2701.0,
+    542.2,
     false
    ],
    "inactive": [
-    48,
+    49,
     3,
-    420.4,
-    87.0,
+    415.1,
+    90.0,
     false
    ]
   },
   "cod": {
    "unit": "mg/L",
    "all": [
-    437,
+    439,
     1,
-    6268.0,
-    2190.0,
+    6244.0,
+    2174.0,
     false
    ],
    "active": [
-    226,
+    227,
     0,
-    8466.0,
-    3799.0,
+    8432.0,
+    3793.0,
     false
    ],
    "inactive": [
-    98,
+    99,
     1,
-    1621.0,
-    692.3,
+    1616.0,
+    695.0,
     false
    ]
   },
@@ -3383,24 +3397,24 @@
   "ph": {
    "unit": "pH units",
    "all": [
-    569,
+    571,
     0,
-    7.639,
-    7.69,
+    7.641,
+    7.695,
     false
    ],
    "active": [
-    294,
+    295,
     0,
-    7.663,
-    7.715,
+    7.665,
+    7.725,
     false
    ],
    "inactive": [
-    127,
+    128,
     0,
-    7.618,
-    7.7,
+    7.624,
+    7.72,
     false
    ]
   }
@@ -72546,12 +72560,12 @@
    "lat": 30.759,
    "lon": 76.7352,
    "coord": "paper",
-   "samples": 2,
-   "values": 157,
+   "samples": 3,
+   "values": 164,
    "flagged": 32,
    "tier_c": false,
    "first": "2014-06",
-   "last": "2014-10",
+   "last": "not stated",
    "state": "active",
    "first_waste": {
     "min": 30,
@@ -72560,14 +72574,15 @@
    },
    "last_waste": null,
    "sources": [
-    "S0250"
+    "S0250",
+    "S0307"
    ],
    "key": {
     "ph": {
-     "n": 1,
-     "med": 7.7,
+     "n": 2,
+     "med": 7.765,
      "lo": 7.7,
-     "hi": 7.8,
+     "hi": 7.83,
      "u": "pH units",
      "left_out": 1,
      "flagged_only": false
@@ -72591,9 +72606,9 @@
      "flagged_only": false
     },
     "nh3n": {
-     "n": 2,
-     "med": 2436.0,
-     "lo": 1899.0,
+     "n": 3,
+     "med": 2046.0,
+     "lo": 339.0,
      "hi": 3750.0,
      "u": "mg/L",
      "left_out": 0,
@@ -72609,9 +72624,9 @@
      "flagged_only": false
     },
     "ec": {
-     "n": 1,
-     "med": 35630.0,
-     "lo": 31120.0,
+     "n": 2,
+     "med": 19670.0,
+     "lo": 3698.0,
      "hi": 38840.0,
      "u": "uS/cm",
      "left_out": 1,
@@ -72672,9 +72687,9 @@
      "flagged_only": true
     },
     "tds": {
-     "n": 1,
-     "med": 22800.0,
-     "lo": 19920.0,
+     "n": 2,
+     "med": 12580.0,
+     "lo": 2360.0,
      "hi": 24860.0,
      "u": "mg/L",
      "left_out": 1,
@@ -84604,6 +84619,359 @@
      "med": 650.0,
      "lo": 650.0,
      "hi": 650.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "GH-AA-0002",
+   "name": "Pantang, Accra",
+   "country": "GH",
+   "region": "Greater Accra",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 5.705,
+   "lon": -0.191,
+   "coord": "paper",
+   "samples": 1,
+   "values": 76,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0308"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.345,
+     "lo": 8.0,
+     "hi": 8.9,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 719.1,
+     "lo": 583.0,
+     "hi": 829.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 192.1,
+     "lo": 124.0,
+     "hi": 293.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 3.831,
+     "lo": 2.5,
+     "hi": 5.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 63460.0,
+     "lo": 50160.0,
+     "hi": 74830.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 1452.0,
+     "lo": 989.0,
+     "hi": 1982.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 43.19,
+     "lo": 29.5,
+     "hi": 58.3,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 2.267,
+     "lo": 1.359,
+     "hi": 4.51,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 1582.0,
+     "lo": 1320.0,
+     "hi": 1723.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 1,
+     "med": 32920.0,
+     "lo": 20130.0,
+     "hi": 48140.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 15690.0,
+     "lo": 10430.0,
+     "hi": 23010.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 550.0,
+     "lo": 169.0,
+     "hi": 844.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 1978.0,
+     "lo": 1317.0,
+     "hi": 2610.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 609.0,
+     "lo": 267.0,
+     "hi": 952.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 4386.0,
+     "lo": 2730.0,
+     "hi": 5990.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 77.0,
+     "lo": 19.0,
+     "hi": 99.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "GH-AA-0003",
+   "name": "Mallam, Accra",
+   "country": "GH",
+   "region": "Greater Accra",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1991,
+   "closed": 2001,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 5.569,
+   "lon": -0.287,
+   "coord": "paper",
+   "samples": 1,
+   "values": 75,
+   "flagged": 8,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "inactive",
+   "first_waste": {
+    "min": 22,
+    "max": 22,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 12,
+    "max": 12
+   },
+   "sources": [
+    "S0308"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.388,
+     "lo": 8.15,
+     "hi": 8.9,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 1123.0,
+     "lo": 760.0,
+     "hi": 1520.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 160.6,
+     "lo": 123.0,
+     "hi": 207.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 1.169,
+     "lo": 0.58,
+     "hi": 1.93,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 19230.0,
+     "lo": 10150.0,
+     "hi": 36490.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "so4": {
+     "n": 1,
+     "med": 210.5,
+     "lo": 108.0,
+     "hi": 290.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 15.73,
+     "lo": 11.62,
+     "hi": 18.97,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 0.353,
+     "lo": 0.11,
+     "hi": 0.793,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 266.5,
+     "lo": 209.0,
+     "hi": 391.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 1,
+     "med": 3136.0,
+     "lo": 1649.0,
+     "hi": 4325.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "zn": {
+     "n": 1,
+     "med": 549.0,
+     "lo": 145.0,
+     "hi": 984.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 208.0,
+     "lo": 62.0,
+     "hi": 436.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 224.0,
+     "lo": 120.0,
+     "hi": 345.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 186.0,
+     "lo": 94.0,
+     "hi": 343.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 241.0,
+     "lo": 73.0,
+     "hi": 474.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 54.0,
+     "lo": 14.0,
+     "hi": 97.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false

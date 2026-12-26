@@ -1,19 +1,19 @@
 # The data
 
 <!-- version -->
-Version 0.0.38 (2026-12-25).
+Version 0.0.39 (2026-12-25).
 <!-- end version -->
 Linked CSV tables, UTF-8, comma separated, one header row. `datapackage.json` at the top of the repository describes every column (Frictionless Data Package standard), so tools such as `frictionless validate datapackage.json` can check the files.
 
 <!-- tables -->
 | File | Rows | What one row is |
 |---|---:|---|
-| `data/sources.csv` | 305 | One paper, thesis, report or dataset that reports leachate values. |
-| `data/sites.csv` | 736 | One landfill or dumpsite. One site keeps one ID across every source that reports it. |
-| `data/samples.csv` | 1,736 | One sampling event, or one summary of n sampling events as a source reports it. |
-| `data/measurements.csv` | 45,271 | One reported value. Long format: one row per value, never overwritten. |
+| `data/sources.csv` | 307 | One paper, thesis, report or dataset that reports leachate values. |
+| `data/sites.csv` | 738 | One landfill or dumpsite. One site keeps one ID across every source that reports it. |
+| `data/samples.csv` | 1,739 | One sampling event, or one summary of n sampling events as a source reports it. |
+| `data/measurements.csv` | 45,429 | One reported value. Long format: one row per value, never overwritten. |
 | `data/search_log.csv` | 32 | Every search run to find papers and reports: where, when, the exact words, and how many results. |
-| `data/screening_log.csv` | 438 | Every candidate source screened, with the decision and the reason, included or not. |
+| `data/screening_log.csv` | 440 | Every candidate source screened, with the decision and the reason, included or not. |
 | `data/countries.csv` | 71 | Countries that have at least one landfill, from papers or regulators. |
 | `data/parameters.csv` | 147 | One parameter: its code, name, and the one unit the atlas keeps it in. |
 | `data/regulators/landfills.csv` | 181 | One landfill in a regulator's open records. |
@@ -67,34 +67,34 @@ Codes used in every table, with the unit and basis the values are kept in (`para
 <!-- parameters -->
 | Code | Parameter | Standard unit | Basis | Values from papers |
 |---|---|---|---|---:|
-| `ph` | pH | pH units |  | 1480 |
-| `ec` | Electrical conductivity | uS/cm |  | 1101 |
+| `ph` | pH | pH units |  | 1489 |
+| `ec` | Electrical conductivity | uS/cm |  | 1110 |
 | `alk` | Total alkalinity | mg/L | as CaCO3 | 692 |
-| `do` | Dissolved oxygen | mg/L |  | 101 |
+| `do` | Dissolved oxygen | mg/L |  | 109 |
 | `color` | Apparent colour | CU | apparent colour, platinum-cobalt units | 108 |
 | `temp` | Temperature | degC |  | 228 |
-| `cod` | Chemical oxygen demand | mg/L | as O2 | 1100 |
-| `bod5` | Five-day biochemical oxygen demand | mg/L | as O2 | 948 |
+| `cod` | Chemical oxygen demand | mg/L | as O2 | 1110 |
+| `bod5` | Five-day biochemical oxygen demand | mg/L | as O2 | 956 |
 | `toc` | Total organic carbon | mg/L | as C | 369 |
 | `doc` | Dissolved organic carbon | mg/L | as C | 250 |
 | `vfa` | Volatile fatty acids (total) | mg/L | as acetic acid | 46 |
-| `nh3n` | Ammonia nitrogen | mg/L | as N | 1097 |
-| `no3n` | Nitrate nitrogen | mg/L | as N | 620 |
+| `nh3n` | Ammonia nitrogen | mg/L | as N | 1106 |
+| `no3n` | Nitrate nitrogen | mg/L | as N | 629 |
 | `noxn` | Nitrate plus nitrite nitrogen | mg/L | as N | 20 |
 | `tkn` | Total Kjeldahl nitrogen | mg/L | as N | 470 |
 | `orgn` | Organic nitrogen | mg/L | as N | 39 |
 | `tn` | Total nitrogen (form as printed) | mg/L | as N (form as printed) | 237 |
 | `po4` | Phosphate (basis not stated) | mg/L | as reported (PO4 or P not stated) | 263 |
-| `p` | Phosphorus (form not stated) | mg/L | form not stated | 533 |
-| `tds` | Total dissolved solids | mg/L |  | 504 |
+| `p` | Phosphorus (form not stated) | mg/L | form not stated | 541 |
+| `tds` | Total dissolved solids | mg/L |  | 513 |
 | `ts` | Total solids | mg/L |  | 222 |
-| `tss` | Total suspended solids | mg/L |  | 638 |
+| `tss` | Total suspended solids | mg/L |  | 646 |
 | `tfs` | Total fixed solids | mg/L |  | 48 |
 | `tvs` | Total volatile solids | mg/L |  | 92 |
 | `fss` | Fixed suspended solids | mg/L |  | 23 |
 | `vss` | Volatile suspended solids | mg/L |  | 102 |
 | `cl` | Chloride | mg/L |  | 962 |
-| `so4` | Sulfate | mg/L | as SO4 | 665 |
+| `so4` | Sulfate | mg/L | as SO4 | 673 |
 | `s_tot` | Sulfur (total) | mg/L | as S | 21 |
 | `s2` | Sulfide | ug/L |  | 65 |
 | `f` | Fluoride | mg/L |  | 166 |
@@ -103,16 +103,16 @@ Codes used in every table, with the unit and basis the values are kept in (`para
 | `ca` | Calcium | mg/L |  | 711 |
 | `mg` | Magnesium | mg/L |  | 699 |
 | `sio2` | Silica | mg/L | as SiO2 | 46 |
-| `fe` | Iron | mg/L |  | 939 |
+| `fe` | Iron | mg/L |  | 947 |
 | `fe2` | Iron (II) | mg/L |  | 7 |
-| `mn` | Manganese | mg/L |  | 701 |
-| `zn` | Zinc | ug/L |  | 845 |
-| `ni` | Nickel | ug/L |  | 691 |
-| `cu` | Copper | ug/L |  | 792 |
-| `pb` | Lead | ug/L |  | 768 |
-| `cr` | Chromium | ug/L |  | 767 |
+| `mn` | Manganese | mg/L |  | 709 |
+| `zn` | Zinc | ug/L |  | 853 |
+| `ni` | Nickel | ug/L |  | 699 |
+| `cu` | Copper | ug/L |  | 800 |
+| `pb` | Lead | ug/L |  | 776 |
+| `cr` | Chromium | ug/L |  | 774 |
 | `cr6` | Chromium (VI) | ug/L |  | 27 |
-| `cd` | Cadmium | ug/L |  | 705 |
+| `cd` | Cadmium | ug/L |  | 713 |
 | `as` | Arsenic | ug/L |  | 277 |
 | `hg` | Mercury | ug/L |  | 170 |
 | `se` | Selenium | ug/L |  | 131 |

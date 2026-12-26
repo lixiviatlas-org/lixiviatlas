@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.0.43 (2026-12-25)
+
+Data
+
+- New: 7 landfills, 39 samples and 516 values. The database now holds 332 sources, 760 landfills from papers and reports in 77 countries and territories, 1,845 samples and 47,200 values.
+- Oued Smar, Algiers, open from 1978 to 2010: three raw leachates of 2010 and 2011 (Chemlal et al. 2014). Kjeldahl nitrogen is flagged, because it lies far below the ammonia.
+- Jatibarang, Semarang, Indonesia: wet and dry season over two years (Mangimbulude et al. 2009).
+- Presidente, Valle del Cauca, Colombia: 29 weekly samples of 2015 (Madera-Parra 2020).
+- Taman Beringin, Kuala Lumpur, closed in 2005, and Bukit Beruntung, Selangor, active, sampled alike (Jayanthi et al. 2016).
+- Two unnamed Irish landfills, closed for five to ten years (EPA Research Report 214).
+
 ## 0.0.42 (2026-12-25)
 
 Data

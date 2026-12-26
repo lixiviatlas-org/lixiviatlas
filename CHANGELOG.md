@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.0.46 (2026-12-25)
+
+Data
+
+- New: 4 landfills, 7 samples and 182 values. The database now holds 345 sources, 769 landfills from papers and reports in 77 countries and territories, 1,881 samples and 47,713 values.
+- Kolenfeld, Hanover region, Germany: September 2003 to April 2004 (Li et al. 2009).
+- Two unnamed landfills in Pennsylvania and New Hampshire (Zhao et al. 2012), and one in Spain with ammonia above 5,000 mg/L as nitrogen (Puig et al. 2011).
+- Norman, Oklahoma, closed in 1985: the well below the waste, 1997 to 2009, with volatile organic compounds (Cozzarelli et al. 2011). The wells in the plume are left out.
+- Sao Carlos, Brazil: a sample taken after the landfill closed (Martins et al. 2017).
+
 ## 0.0.45 (2026-12-25)
 
 Data

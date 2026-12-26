@@ -70,7 +70,7 @@ IN-TN-0001,"Vendipalayam, Erode",IN,IN-TN,Tamil Nadu,dumpsite,active,1963,,munic
 IN-TN-0002,"Semur, Erode",IN,IN-TN,Tamil Nadu,dumpsite,active,2001,,municipal,non-engineered dumping,,11.34,77.72,locality,Erode city
 IN-TN-0003,"Vairapalayam, Erode",IN,IN-TN,Tamil Nadu,dumpsite,active,2001,,municipal,non-engineered dumping,,11.34,77.72,locality,Erode city
 IN-TN-0004,"Perungudi, Chennai",IN,IN-TN,Tamil Nadu,dumpsite,not stated,,,municipal,dump yard,,12.9538,80.2349,paper,coordinates printed in the source
-IN-DL-0002,"Bhalswa, New Delhi",IN,IN-DL,Delhi,landfill,active,,,municipal,,,28.74,77.16,locality,"Bhalswa, north Delhi"
+IN-DL-0002,"Bhalswa, New Delhi",IN,IN-DL,Delhi,landfill,active,1993,,municipal,,,28.74,77.16,locality,"Bhalswa, north Delhi"
 IN-DL-0003,"Okhla, New Delhi",IN,IN-DL,Delhi,landfill,active,1994,,municipal,,,28.51,77.28,locality,"Okhla, south Delhi"
 IN-TN-0005,"Avaniyapuram, Madurai",IN,IN-TN,Tamil Nadu,landfill,not stated,,,municipal,compost and landfill yard,,9.87,78.12,locality,"Avaniyapuram, Madurai"
 IN-TN-0006,"Ariyamangalam, Tiruchirappalli",IN,IN-TN,Tamil Nadu,dumpsite,active,1967,,municipal,open dumping,47.5 acres; about 400 t/d,10.8,78.7167,paper,coordinates printed in the source
@@ -747,3 +747,8 @@ FR-XX-0004,"French landfill VP (Renou, not named)",FR,,,landfill,not stated,,,mu
 MY-10-0004,Jeram,MY,MY-10,Selangor,sanitary landfill,active,2007,,municipal,"high density polyethylene liner, drainage layer, clay cover","60 ha, six phases, about 805,000 t/y on average over 2007 to 2016",3.19,101.37,locality,"Jeram, Kuala Selangor"
 CI-AB-0001,"Akouedo, Abidjan",CI,CI-AB,Abidjan,landfill,active,,,municipal,unlined; leachate runs through a ravine to the Ebrie Lagoon,"153 ha, about 25 m deep; status as described in 2019",5.3523,-3.945,paper,printed coordinates of the landfill
 EE-XX-0001,"Estonian landfill (Goi, not named)",EE,,,lined landfill,active,2003,,"municipal, non-hazardous","containment landfill with a drainage network, and recycling",the authors do not name it,,,withheld,the country is that of the authors and their funder; the paper does not state it
+EG-ALX-0001,"Nasreya, Borg El-Arab",EG,EG-ALX,Alexandria,hazardous waste landfill,active,,,hazardous industrial waste,,industrial waste of the Alexandria governorate; status as described in 2016 and 2020,30.87,29.58,area,Borg El-Arab
+EG-ALX-0002,Borg El-Arab,EG,EG-ALX,Alexandria,sanitary landfill,active,,,municipal,leachate collected by pumps,called the largest and first controlled landfill in Egypt; status as described in 2016,30.87,29.58,area,Borg El-Arab
+PH-00-0001,"Payatas, Quezon City",PH,PH-00,Metro Manila,dumpsite,active,1973,,municipal,no bottom liner; leachate runs to a creek,"30 ha, about 1,400 t/d; status as described in 2018",14.715,121.105,locality,"Payatas, Quezon City"
+CU-03-0001,"Calle 100, Marianao",CU,CU-03,Havana,landfill,not stated,1976,,municipal,"no liner, no leachate or gas collection","104 ha, 1,510 t/d; closure was expected in 2012",23.07,-82.42,area,"Marianao, Havana"
+CL-CO-0001,"El Panul, Coquimbo",CL,CL-CO,Coquimbo,landfill,active,,,municipal,,takes the domestic waste of Coquimbo; named in Poblete & Pérez 2020; status as described in 2020,-29.97,-71.34,area,"city of Coquimbo, not the landfill"

@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.0.42 (2026-12-25)
+
+Data
+
+- New: 5 landfills, 20 samples and 474 values. The database now holds 327 sources, 753 landfills from papers and reports in 77 countries and territories, 1,806 samples and 46,684 values.
+- Four new countries: Egypt, the Philippines, Cuba and Chile.
+- Egypt: Borg El-Arab municipal landfill (El-Gohary & Kamel 2016) and the Nasreya hazardous waste landfill (Ismail & Tawfik 2016, Ismail et al. 2020). Hazardous waste landfills are left out of the medians.
+- Philippines: Payatas, Quezon City, ten months of 2013 and 2014 (Chounlamany et al. 2019).
+- Cuba: Calle 100, Havana, minimum and maximum of 12 samples (Fernández García et al. 2014).
+- Chile: El Panul, Coquimbo (Poblete & Painemal 2019, Poblete & Pérez 2020). Copper in the second paper is flagged.
+- Okhla, Bhalswa and Ghazipur, Delhi, January 2010 (Gupta & Rajamani 2016). Magnesium is flagged at all three, and sodium at Bhalswa, because the cations carry far more charge than the conductivity allows.
+
 ## 0.0.41 (2026-12-25)
 
 Data

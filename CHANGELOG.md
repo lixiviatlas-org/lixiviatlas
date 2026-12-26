@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.0.47 (2026-12-25)
+
+Data
+
+- New: 3 landfills, 6 samples and 168 values. The database now holds 349 sources, 772 landfills from papers and reports in 77 countries and territories, 1,887 samples and 47,881 values.
+- Corral Serra, Mallorca: refuse of construction and demolition waste, June 2007 to 2011 (López & Lobo 2014).
+- Tabriz, Iran: a dumpsite open since 1997 (Baghanam et al. 2020). Cadmium is flagged.
+- Ikhueniro, Benin City, Nigeria: two places in the dump (Ibezute & Erhunmwunse 2018).
+- Saravan, Rasht, Iran: a second characterization (Shariatmadari et al. 2018). Conductivity and total nitrogen are flagged.
+
 ## 0.0.46 (2026-12-25)
 
 Data

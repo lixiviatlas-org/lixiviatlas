@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.0.37 (2026-12-25)
+
+Data
+
+- New, from four open papers: 5 landfills, 11 samples and 161 values. The database now holds 305 sources, 736 landfills from papers and reports in 71 countries and territories, 1,736 samples and 45,271 values.
+- New country: Romania, one municipal landfill that the source does not name (Alexandru et al. 2018).
+- Moulay Abdallah, Morocco, sampled from 2013 to 2017 with four dated nitrogen campaigns (Rhoualem et al. 2022).
+- Casablanca, Marrakech, Ulea and Orihuela, sampled in March 2018 (El Bied et al. 2019).
+- Astana, Kazakhstan: an earlier campaign for a landfill already here (Inglezakis et al. 2018).
+- Read but not entered: Ofomola et al. 2017, borehole water; Nutu & Bulgariu 2025, values in graphs only.
+
 ## 0.0.36 (2026-12-23)
 
 Data

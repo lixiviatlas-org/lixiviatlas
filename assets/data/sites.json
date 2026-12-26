@@ -1,13 +1,13 @@
 {
- "version": "0.0.36",
- "generated": "2026-12-23",
+ "version": "0.0.37",
+ "generated": "2026-12-25",
  "counts": {
-  "sources": 301,
-  "sites": 731,
-  "samples": 1725,
-  "measurements": 45110,
+  "sources": 305,
+  "sites": 736,
+  "samples": 1736,
+  "measurements": 45271,
   "parameters": 147,
-  "screening_log": 432
+  "screening_log": 438
  },
  "countries": [
   {
@@ -235,8 +235,8 @@
    "iso_n3": "724",
    "name": "Spain",
    "continent": "Europe",
-   "sites": 21,
-   "values": 1154,
+   "sites": 23,
+   "values": 1189,
    "regs": 0,
    "results": 0
   },
@@ -295,8 +295,8 @@
    "iso_n3": "504",
    "name": "Morocco",
    "continent": "Africa",
-   "sites": 13,
-   "values": 357,
+   "sites": 15,
+   "values": 435,
    "regs": 0,
    "results": 0
   },
@@ -356,7 +356,7 @@
    "name": "Kazakhstan",
    "continent": "Asia",
    "sites": 1,
-   "values": 42,
+   "values": 79,
    "regs": 0,
    "results": 0
   },
@@ -707,6 +707,16 @@
    "continent": "Europe",
    "sites": 2,
    "values": 26,
+   "regs": 0,
+   "results": 0
+  },
+  {
+   "code": "RO",
+   "iso_n3": "642",
+   "name": "Romania",
+   "continent": "Europe",
+   "sites": 1,
+   "values": 11,
    "regs": 0,
    "results": 0
   }
@@ -2818,23 +2828,51 @@
    "doi": "10.5276/jswtm.2016.71",
    "url": "https://doi.org/10.5276/jswtm.2016.71",
    "year": 2016
+  },
+  "S0303": {
+   "short": "Rhoualem et al. 2022",
+   "citation": "Rhoualem, El Hadiri, Oukour, Taouil, Arouyaa & Ibn Ahmed 2022, Journal of Ecological Engineering 23(8):241-248",
+   "doi": "10.12911/22998993/150723",
+   "url": "https://doi.org/10.12911/22998993/150723",
+   "year": 2022
+  },
+  "S0304": {
+   "short": "El Bied et al. 2019",
+   "citation": "El Bied, Faz Cano, Acosta Aviles & Fechtali 2019, European Scientific Journal 15(18):183",
+   "doi": "10.19044/esj.2019.v15n18p183",
+   "url": "https://doi.org/10.19044/esj.2019.v15n18p183",
+   "year": 2019
+  },
+  "S0305": {
+   "short": "Inglezakis et al. 2018",
+   "citation": "Inglezakis, Amzebek, Kuspangaliyeva, Sarbassov, Balbayeva, Yerkinova & Poulopoulos 2018, Desalination and Water Treatment 112:218-231",
+   "doi": "10.5004/dwt.2018.22252",
+   "url": "https://doi.org/10.5004/dwt.2018.22252",
+   "year": 2018
+  },
+  "S0306": {
+   "short": "Alexandru et al. 2018",
+   "citation": "Alexandru, Pirvu & Bodor 2018, Annals of the Dunarea de Jos University of Galati, Fascicle IX (3):45-50",
+   "doi": "10.35219/mms.2018.3.07",
+   "url": "https://doi.org/10.35219/mms.2018.3.07",
+   "year": 2018
   }
  },
  "typical": {
   "zn": {
    "unit": "ug/L",
    "all": [
-    277,
+    281,
     13,
-    1789.0,
-    280.0,
+    1938.0,
+    290.0,
     false
    ],
    "active": [
     141,
     7,
-    2746.0,
-    444.0,
+    2749.0,
+    446.0,
     false
    ],
    "inactive": [
@@ -2848,16 +2886,16 @@
   "cu": {
    "unit": "ug/L",
    "all": [
-    248,
+    252,
     13,
-    495.7,
-    42.0,
+    507.0,
+    44.25,
     false
    ],
    "active": [
     132,
     5,
-    589.0,
+    587.8,
     70.85,
     false
    ],
@@ -2920,10 +2958,10 @@
   "cd": {
    "unit": "ug/L",
    "all": [
-    205,
+    206,
     51,
-    53.54,
-    1.8,
+    56.44,
+    1.9,
     false
    ],
    "active": [
@@ -2968,17 +3006,17 @@
   "tkn": {
    "unit": "mg/L",
    "all": [
-    72,
+    75,
     0,
-    1191.0,
-    764.4,
+    1328.0,
+    822.0,
     false
    ],
    "active": [
-    45,
+    46,
     0,
-    1458.0,
-    1094.0,
+    1524.0,
+    1113.0,
     false
    ],
    "inactive": [
@@ -2992,17 +3030,17 @@
   "nh3n": {
    "unit": "mg/L",
    "all": [
-    413,
+    418,
     3,
-    875.9,
-    486.0,
+    896.2,
+    501.1,
     false
    ],
    "active": [
-    197,
+    198,
     0,
-    1070.0,
-    768.7,
+    1081.0,
+    804.9,
     false
    ],
    "inactive": [
@@ -3016,17 +3054,17 @@
   "bod5": {
    "unit": "mg/L",
    "all": [
-    365,
+    370,
     21,
-    1775.0,
-    191.0,
+    1769.0,
+    193.0,
     false
    ],
    "active": [
-    194,
+    195,
     4,
-    2729.0,
-    542.2,
+    2714.0,
+    561.5,
     false
    ],
    "inactive": [
@@ -3040,17 +3078,17 @@
   "cod": {
    "unit": "mg/L",
    "all": [
-    432,
+    437,
     1,
-    5770.0,
-    2157.0,
+    6268.0,
+    2190.0,
     false
    ],
    "active": [
-    225,
+    226,
     0,
-    8374.0,
-    3793.0,
+    8466.0,
+    3799.0,
     false
    ],
    "inactive": [
@@ -3345,17 +3383,17 @@
   "ph": {
    "unit": "pH units",
    "all": [
-    564,
+    569,
     0,
-    7.637,
-    7.692,
+    7.639,
+    7.69,
     false
    ],
    "active": [
-    293,
+    294,
     0,
-    7.662,
-    7.72,
+    7.663,
+    7.715,
     false
    ],
    "inactive": [
@@ -14913,21 +14951,22 @@
    "lat": 51.1,
    "lon": 71.4,
    "coord": "locality",
-   "samples": 1,
-   "values": 42,
+   "samples": 2,
+   "values": 79,
    "flagged": 0,
    "tier_c": false,
-   "first": "2018-02",
+   "first": "2017-09",
    "last": "2018-03",
-   "state": "not stated",
+   "state": "active",
    "first_waste": {
     "min": 10,
-    "max": 10,
+    "max": 11,
     "gt": true
    },
    "last_waste": null,
    "sources": [
-    "S0079"
+    "S0079",
+    "S0305"
    ],
    "key": {
     "ph": {
@@ -14958,9 +14997,9 @@
      "flagged_only": false
     },
     "ec": {
-     "n": 1,
-     "med": 32100.0,
-     "lo": 32100.0,
+     "n": 2,
+     "med": 28350.0,
+     "lo": 24600.0,
      "hi": 32100.0,
      "u": "uS/cm",
      "left_out": 0,
@@ -78863,12 +78902,12 @@
    "lat": 33.47,
    "lon": -7.54,
    "coord": "locality",
-   "samples": 1,
-   "values": 113,
+   "samples": 2,
+   "values": 132,
    "flagged": 1,
    "tier_c": false,
    "first": "2016-06",
-   "last": "2017-08",
+   "last": "2018-03",
    "state": "active",
    "first_waste": {
     "min": 31,
@@ -78877,12 +78916,13 @@
    },
    "last_waste": null,
    "sources": [
-    "S0262"
+    "S0262",
+    "S0304"
    ],
    "key": {
     "ph": {
-     "n": 1,
-     "med": 7.76,
+     "n": 2,
+     "med": 7.68,
      "lo": 7.27,
      "hi": 8.38,
      "u": "pH units",
@@ -78890,44 +78930,44 @@
      "flagged_only": false
     },
     "cod": {
-     "n": 1,
-     "med": 18100.0,
+     "n": 2,
+     "med": 33550.0,
      "lo": 3925.0,
-     "hi": 46800.0,
+     "hi": 49000.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "bod5": {
-     "n": 1,
-     "med": 10500.0,
-     "lo": 1000.0,
+     "n": 2,
+     "med": 5550.0,
+     "lo": 600.0,
      "hi": 21250.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "nh3n": {
-     "n": 1,
-     "med": 3350.0,
-     "lo": 2175.0,
+     "n": 2,
+     "med": 2648.0,
+     "lo": 1945.0,
      "hi": 4926.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "cl": {
-     "n": 1,
-     "med": 5743.0,
-     "lo": 4609.0,
+     "n": 2,
+     "med": 4428.0,
+     "lo": 3112.0,
      "hi": 6382.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ec": {
-     "n": 1,
-     "med": 32250.0,
+     "n": 2,
+     "med": 27880.0,
      "lo": 20200.0,
      "hi": 38540.0,
      "u": "uS/cm",
@@ -78935,17 +78975,35 @@
      "flagged_only": false
     },
     "so4": {
-     "n": 1,
-     "med": 165.0,
+     "n": 2,
+     "med": 453.1,
      "lo": 62.0,
-     "hi": 486.0,
+     "hi": 741.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 2369.0,
+     "lo": 2369.0,
+     "hi": 2369.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 2052.0,
+     "lo": 2052.0,
+     "hi": 2052.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ca": {
-     "n": 1,
-     "med": 596.3,
+     "n": 2,
+     "med": 912.1,
      "lo": 0.1,
      "hi": 1414.0,
      "u": "mg/L",
@@ -78953,37 +79011,55 @@
      "flagged_only": false
     },
     "mg": {
-     "n": 1,
-     "med": 7.774,
+     "n": 2,
+     "med": 124.8,
      "lo": 5.594,
-     "hi": 8.436,
+     "hi": 241.9,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "fe": {
-     "n": 1,
-     "med": 54.26,
+     "n": 2,
+     "med": 1127.0,
      "lo": 43.16,
-     "hi": 86.4,
+     "hi": 2200.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "mn": {
-     "n": 1,
-     "med": 2.682,
+     "n": 2,
+     "med": 16.18,
      "lo": 1.513,
-     "hi": 8.523,
+     "hi": 29.68,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 9400.0,
+     "lo": 9400.0,
+     "hi": 9400.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 18140.0,
+     "lo": 18140.0,
+     "hi": 18140.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "zn": {
-     "n": 1,
-     "med": 152.5,
+     "n": 2,
+     "med": 549.5,
      "lo": 24.0,
-     "hi": 897.0,
+     "hi": 946.6,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
@@ -78998,8 +79074,8 @@
      "flagged_only": false
     },
     "cu": {
-     "n": 1,
-     "med": 495.0,
+     "n": 2,
+     "med": 328.2,
      "lo": 39.0,
      "hi": 665.0,
      "u": "ug/L",
@@ -83785,6 +83861,749 @@
      "med": 22.0,
      "lo": 22.0,
      "hi": 22.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "MA-06-0004",
+   "name": "Moulay Abdallah, El Jadida",
+   "country": "MA",
+   "region": "Casablanca-Settat",
+   "type": "controlled landfill",
+   "status": "active",
+   "opened": 2006,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "leachate goes to a storage manhole",
+   "lat": 33.19,
+   "lon": -8.58,
+   "coord": "locality",
+   "samples": 5,
+   "values": 40,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2013",
+   "last": "2017",
+   "state": "active",
+   "first_waste": {
+    "min": 9,
+    "max": 9.9,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0303"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.8,
+     "lo": 7.35,
+     "hi": 8.6,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 13740.0,
+     "lo": 7450.0,
+     "hi": 21310.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 4708.0,
+     "lo": 797.0,
+     "hi": 11250.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 4,
+     "med": 3850.0,
+     "lo": 3080.0,
+     "hi": 5152.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 37800.0,
+     "lo": 30000.0,
+     "hi": 43600.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 1264.0,
+     "lo": 103.0,
+     "hi": 5931.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "MA-07-0004",
+   "name": "Marrakech (El Bied et al., landfill not specified)",
+   "country": "MA",
+   "region": "Marrakech-Safi",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal and industrial",
+   "operation": "",
+   "lat": 31.63,
+   "lon": -8.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 19,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2018-03",
+   "last": "2018-03",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0304"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.5,
+     "lo": 7.5,
+     "hi": 7.5,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 89000.0,
+     "lo": 89000.0,
+     "hi": 89000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 3250.0,
+     "lo": 3250.0,
+     "hi": 3250.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 3374.0,
+     "lo": 3374.0,
+     "hi": 3374.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 3467.0,
+     "lo": 3467.0,
+     "hi": 3467.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 43100.0,
+     "lo": 43100.0,
+     "hi": 43100.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 1263.0,
+     "lo": 1263.0,
+     "hi": 1263.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 3168.0,
+     "lo": 3168.0,
+     "hi": 3168.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 2939.0,
+     "lo": 2939.0,
+     "hi": 2939.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 1883.0,
+     "lo": 1883.0,
+     "hi": 1883.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 1,
+     "med": 349.1,
+     "lo": 349.1,
+     "hi": 349.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 474.6,
+     "lo": 474.6,
+     "hi": 474.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 15.51,
+     "lo": 15.51,
+     "hi": 15.51,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 40600.0,
+     "lo": 40600.0,
+     "hi": 40600.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 24260.0,
+     "lo": 24260.0,
+     "hi": 24260.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 45970.0,
+     "lo": 45970.0,
+     "hi": 45970.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 1461.0,
+     "lo": 1461.0,
+     "hi": 1461.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "ES-MC-0001",
+   "name": "Ulea",
+   "country": "ES",
+   "region": "Region of Murcia",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 38.14,
+   "lon": -1.33,
+   "coord": "locality",
+   "samples": 1,
+   "values": 18,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2018-03",
+   "last": "2018-03",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0304"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.6,
+     "lo": 7.6,
+     "hi": 7.6,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 19530.0,
+     "lo": 19530.0,
+     "hi": 19530.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 31.1,
+     "lo": 31.1,
+     "hi": 31.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 3106.0,
+     "lo": 3106.0,
+     "hi": 3106.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 5410.0,
+     "lo": 5410.0,
+     "hi": 5410.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 55520.0,
+     "lo": 55520.0,
+     "hi": 55520.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 860.0,
+     "lo": 860.0,
+     "hi": 860.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 5180.0,
+     "lo": 5180.0,
+     "hi": 5180.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 2301.0,
+     "lo": 2301.0,
+     "hi": 2301.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 2100.0,
+     "lo": 2100.0,
+     "hi": 2100.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 1,
+     "med": 366.0,
+     "lo": 366.0,
+     "hi": 366.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 520.4,
+     "lo": 520.4,
+     "hi": 520.4,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 14.38,
+     "lo": 14.38,
+     "hi": 14.38,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 3640.0,
+     "lo": 3640.0,
+     "hi": 3640.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 22500.0,
+     "lo": 22500.0,
+     "hi": 22500.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "zn": {
+     "n": 1,
+     "med": 600.0,
+     "lo": 600.0,
+     "hi": 600.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 1130.0,
+     "lo": 1130.0,
+     "hi": 1130.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "ES-VC-0001",
+   "name": "Orihuela",
+   "country": "ES",
+   "region": "Valencian Community",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 38.08,
+   "lon": -0.94,
+   "coord": "locality",
+   "samples": 1,
+   "values": 17,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2018-03",
+   "last": "2018-03",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0304"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.16,
+     "lo": 8.16,
+     "hi": 8.16,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 107000.0,
+     "lo": 107000.0,
+     "hi": 107000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 3500.0,
+     "lo": 3500.0,
+     "hi": 3500.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 3184.0,
+     "lo": 3184.0,
+     "hi": 3184.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 4000.0,
+     "lo": 4000.0,
+     "hi": 4000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 60000.0,
+     "lo": 60000.0,
+     "hi": 60000.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 1109.0,
+     "lo": 1109.0,
+     "hi": 1109.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 1211.0,
+     "lo": 1211.0,
+     "hi": 1211.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 2888.0,
+     "lo": 2888.0,
+     "hi": 2888.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 5000.0,
+     "lo": 5000.0,
+     "hi": 5000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 1,
+     "med": 284.2,
+     "lo": 284.2,
+     "hi": 284.2,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 686.6,
+     "lo": 686.6,
+     "hi": 686.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 10.29,
+     "lo": 10.29,
+     "hi": 10.29,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 52900.0,
+     "lo": 52900.0,
+     "hi": 52900.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 320.0,
+     "lo": 320.0,
+     "hi": 320.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 230.0,
+     "lo": 230.0,
+     "hi": 230.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "RO-XX-0001",
+   "name": "Municipal landfill (Alexandru et al., not named)",
+   "country": "RO",
+   "region": "",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 11,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0306"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.28,
+     "lo": 8.28,
+     "hi": 8.28,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 2102.0,
+     "lo": 2102.0,
+     "hi": 2102.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 327.0,
+     "lo": 327.0,
+     "hi": 327.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 58.0,
+     "lo": 58.0,
+     "hi": 58.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 215.0,
+     "lo": 215.0,
+     "hi": 215.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 1730.0,
+     "lo": 1730.0,
+     "hi": 1730.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 2190.0,
+     "lo": 2190.0,
+     "hi": 2190.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 440.0,
+     "lo": 440.0,
+     "hi": 440.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 1790.0,
+     "lo": 1790.0,
+     "hi": 1790.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 650.0,
+     "lo": 650.0,
+     "hi": 650.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false

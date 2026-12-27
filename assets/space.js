@@ -46,13 +46,28 @@ const BODIES = [
  {id: 'jupiter', name: 'Jupiter', a: 86, th: -.55, r: 4.2, kind: 3, spin: .3, tilt: [.05, 0]},
  {id: 'saturn', name: 'Saturn', a: 118, th: .95, r: 3.4, reach: 2.35, kind: 4, spin: .28, tilt: [.42, .25]},
  {id: 'uranus', name: 'Uranus', a: 144, th: 2.75, r: 2.1, kind: 5, spin: .15, tilt: [1.6, .3]},
- {id: 'neptune', name: 'Neptune', a: 168, th: -2.3, r: 2, kind: 6, spin: .16, tilt: [.5, -.2]}
+ {id: 'neptune', name: 'Neptune', a: 168, th: -2.3, r: 2, kind: 6, spin: .16, tilt: [.5, -.2]},
+ // Three small things to find, never named on screen: a moon of Saturn, a tanker of our own design and a lost garbage truck.
+ {id: 'hyperion', egg: true, round: 'saturn', from: 11, th: 2.2, pace: .05, r: .5, kind: 0, spin: .9, tilt: [.8, .5]},
+ {id: 'tanker', egg: true, round: 'mars', from: 1.9, th: 2.5, pace: .16, r: .42, craft: 0, reach: 1.45},
+ {id: 'truck', egg: true, r: .34, craft: 1}
 ];
+// The truck drifts round the Sun on a long ellipse, from about the distance of the Earth to a little beyond Mars.
+const LOST = {a: 51.2, e: .23, turn: 2.4, start: 3.42};
+LOST.p = add(U0.map(v => v * Math.cos(LOST.turn)), V0, Math.sin(LOST.turn)); LOST.q = add(U0.map(v => -v * Math.sin(LOST.turn)), V0, Math.cos(LOST.turn));
+function lostAt() {   // how far round the ellipse, and where that is
+ const m = LOST.start + clock * .02 * (AU / LOST.a) ** 1.5; let x = m;
+ for (let i = 0; i < 6; i++) x -= (x - LOST.e * Math.sin(x) - m) / (1 - LOST.e * Math.cos(x));
+ return [x, add(add(SUN, LOST.p, LOST.a * (Math.cos(x) - LOST.e)), LOST.q, LOST.a * Math.sqrt(1 - LOST.e ** 2) * Math.sin(x))];
+}
+const LEAN = unit(add(V0, N0, .35));   // the small orbits are tipped a little
 let clock = 0;   // moves only while something on screen is meant to move
 const angle = b => b.th + clock * .02 * (AU / b.a) ** 1.5;
 function at(b) {   // the Earth itself stands still at [0, 0, 0]
  if (b.id === 'sun') return SUN;
  if (b.id === 'moon') { const t = clock * .05; return add(M0.map(v => v * 4.84 * Math.cos(t)), M1, 4.84 * Math.sin(t)); }
+ if (b.id === 'truck') return lostAt()[1];
+ if (b.round) { const s = b.th + clock * b.pace, o = at(BODIES.find(x => x.id === b.round)); return add(add(o, U0, b.from * grow * Math.cos(s)), LEAN, b.from * grow * Math.sin(s)); }
  const t = angle(b);
  return add(add(SUN, U0, b.a * Math.cos(t)), V0, b.a * Math.sin(t));
 }
@@ -68,7 +83,7 @@ function camera(q, d, f) {   // q turns the sky into the view, d is the distance
  const e = place([0, 0, 0], 1);
  seen = BODIES.map(b => {
   const p = at(b), s = place(p, b.r);
-  s.r = Math.max(s.r, b.id === 'sun' ? 5 : 1.6);
+  s.r = Math.max(s.r, b.id === 'sun' ? 5 : b.egg ? 1.2 : 1.6);
   return Object.assign(s, {b, p, front: s.z < e.z && Math.hypot(s.x - e.x, s.y - e.y) < e.r * 1.2 + s.r * Math.min(2.4, b.reach || 1.2)});
  }).filter(s => s.z > .4).sort((x, y) => y.z - x.z);
 }
@@ -190,6 +205,41 @@ void main() {
   o = vec4(gold(c, tint), a) * inside(gl_FragCoord.xy);
 }`;
 
+// The tanker and the truck are flat drawings of our own, turned to the way they move and lit by the Sun
+const CRAFT = HEAD + `in vec2 q; out vec4 o; uniform vec2 way; uniform vec3 L; uniform float rad, tint, time, which;` + WIN + GOLD + `
+float box(vec2 p, vec2 b, float r) { vec2 d = abs(p) - b + r; return length(max(d, 0.0)) + min(max(d.x, d.y), 0.0) - r; }
+vec3 c = vec3(0.0); float a = 0.0;
+void put(float d, vec3 ink) { float k = 1.0 - smoothstep(-1.0 / rad, 1.0 / rad, d); c = mix(c, ink, k); a = max(a, k); }
+void main() {
+  vec2 up = vec2(-way.y, way.x), p = vec2(dot(q, way), dot(q, up)); vec3 l = vec3(dot(L.xy, way), dot(L.xy, up), L.z);
+  float lit = .42 + .5 * clamp(l.z * .7 + l.y * p.y * 1.4 + .3, 0.0, 1.0);
+  if (which < .5) {   // three round tanks on a beam, a small cabin in front, a drive behind
+    float f = exp(-22.0 * p.y * p.y) * smoothstep(-1.42, -.86, p.x) * step(p.x, -.84) * (.75 + .25 * sin(time * 23.0));
+    c = vec3(.35, .95, .85) * f; a = f * .6;
+    put(box(p - vec2(-.76, 0.0), vec2(.13, .17), .04), vec3(.42, .46, .5) * lit);
+    put(box(p, vec2(.8, .045), .02), vec3(.62, .66, .7) * lit);
+    for (int i = 0; i < 3; i++) {
+      vec2 m = p - vec2(-.4 + .42 * float(i), 0.0); float d = length(m) / .235;
+      vec3 n = vec3(m / .235, sqrt(max(0.0, 1.0 - d * d)));
+      vec3 skin = mix(vec3(.95, .66, .22), vec3(.96, .95, .9), smoothstep(.16, .2, abs(n.y)));
+      put(length(m) - .235, skin * (.3 + .85 * max(0.0, dot(n, l))));
+    }
+    put(box(p - vec2(.83, .01), vec2(.15, .14), .1), vec3(.93, .94, .92) * lit);
+    put(box(p - vec2(.88, .045), vec2(.075, .05), .04), vec3(.3, .85, .95) * (.5 + .5 * lit));
+  } else {   // a small garbage truck: a green body with a hopper, a white cab, a blinking light
+    vec3 green = vec3(.2, .62, .36) * (lit + .12);
+    put(box(p - vec2(0.0, -.2), vec2(.86, .05), .02), vec3(.3, .32, .35) * lit);
+    put(box(p - vec2(-.2, .1), vec2(.52, .3), .07), green);
+    vec2 h = p - vec2(-.78, .02); h.y -= h.x * .55; put(box(h, vec2(.14, .24), .05), green * .72);
+    for (int i = 0; i < 3; i++) put(box(p - vec2(-.5 + .3 * float(i), .1), vec2(.018, .24), .01), green * .7);
+    put(box(p - vec2(.6, .03), vec2(.23, .23), .07), vec3(.93, .94, .92) * lit);
+    put(box(p - vec2(.68, .1), vec2(.11, .09), .03), vec3(.42, .72, .85) * (.4 + .6 * lit));
+    for (int i = 0; i < 3; i++) { vec2 m = p - vec2(i == 2 ? .56 : -.56 + .36 * float(i), -.28); put(length(m) - .14, vec3(.09, .09, .1) * (.6 + lit)); put(length(m) - .06, vec3(.72, .74, .76) * lit); }
+    put(box(p - vec2(.52, .3), vec2(.05, .035), .02), mix(vec3(.5, .3, .08), vec3(1.0, .72, .2), step(0.0, sin(time * 4.0))));
+  }
+  o = vec4(gold(c, tint), a) * inside(gl_FragCoord.xy);
+}`;
+
 // ---------- WebGL ----------
 function program(gl, vs, fs) {
  const p = gl.createProgram();
@@ -216,14 +266,18 @@ function balls(gl, list, o) {   // returns false while a shader is still being b
  for (const s of list) {
   const b = s.b, sun = b.id === 'sun', reach = b.reach || 1.2, x = o.cx + s.x, y = o.cy + s.y, h = s.r * reach + 2;
   if (x + h < 0 || x - h > o.w || y + h < 0 || y - h > o.h) continue;
-  const q = kit[b.kind ?? 'sun'] ||= program(gl, QUAD, sun ? FLAME : BALL(b.kind));
+  const ship = b.craft != null, q = kit[ship ? 'craft' : b.kind ?? 'sun'] ||= program(gl, QUAD, ship ? CRAFT : sun ? FLAME : BALL(b.kind));
   if (!ready(gl, q)) { done = done && q.bad; continue; }
   const u = q.u;
   gl.useProgram(q.p);
   gl.uniform2f(u.span2, o.w, o.h); gl.uniform2f(u.span, o.w, o.h); gl.uniform1f(u.px, o.px); gl.uniform4fv(u.win, o.win);
   gl.uniform2f(u.at, x, y); gl.uniform1f(u.half2, h); gl.uniform1f(u.rad, s.r); gl.uniform1f(u.tint, o.tint);
   if (sun) { gl.uniform1f(u.time, clock); gl.uniform1f(u.reach, reach); }
-  else {
+  else if (ship) {   // the tanker points where it is going; the truck tumbles slowly
+   const s1 = b.th + clock * b.pace, go = b.craft ? null : app(Q, add(U0.map(v => -v * Math.sin(s1)), LEAN, Math.cos(s1))), l = go && Math.hypot(go[0], go[1]), t = .5 + clock * .12;
+   gl.uniform2f(u.way, ...(!go ? [Math.cos(t), Math.sin(t)] : l > .05 ? [go[0] / l, go[1] / l] : [1, 0]));
+   gl.uniform3fv(u.L, app(Q, unit(add(SUN, s.p, -1)))); gl.uniform1f(u.time, clock); gl.uniform1f(u.which, b.craft);
+  } else {
    const ax = unit(add(add(N0, U0, b.tilt[0]), V0, b.tilt[1])), x0 = square(U0, ax), t = clock * b.spin * 2, X = add(x0.map(v => v * Math.cos(t)), cross(x0, ax), Math.sin(t));
    gl.uniformMatrix3fv(u.M, false, flat(mul([X, ax, cross(X, ax)], tq)));
    gl.uniform3fv(u.L, app(Q, unit(add(SUN, s.p, -1)))); gl.uniform3fv(u.ring, app(Q, ax));
@@ -285,6 +339,8 @@ function sky(canvas, o) {
   u = G.orbit.u; gl.useProgram(G.orbit.p); cam(u); frame(u); gl.bindVertexArray(G.none);
   gl.uniform3fv(u.sun, SUN); gl.uniform3fv(u.u, U0); gl.uniform3fv(u.v, V0); gl.uniform3fv(u.eye, T); gl.uniform1f(u.D, D); gl.uniform1f(u.power, far * .8); gl.uniform3fv(u.ink, o.tint ? [1, .72, .32] : [.62, .78, 1]);
   for (const [a, th] of [[AU, 0], ...BODIES.filter(b => b.a).map(b => [b.a, angle(b)])]) { gl.uniform1f(u.R, a); gl.uniform1f(u.th, th); gl.drawArrays(gl.LINE_STRIP, 0, 361); }
+  gl.uniform3fv(u.sun, add(SUN, LOST.p, -LOST.a * LOST.e)); gl.uniform3fv(u.u, LOST.p); gl.uniform3fv(u.v, LOST.q.map(v => v * Math.sqrt(1 - LOST.e ** 2)));   // the path of the truck, fainter
+  gl.uniform1f(u.R, LOST.a); gl.uniform1f(u.th, lostAt()[0]); gl.uniform1f(u.power, far * .35); gl.drawArrays(gl.LINE_STRIP, 0, 361);
  }
  return balls(gl, seen.filter(s => !s.front), o) ? 'done' : 'wait';
 }

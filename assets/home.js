@@ -483,7 +483,7 @@ function base(L, img, quick) {   // everything under the dots, redrawn only when
 function names() {   // names beside the planets once the camera is far out
  const show = Space.smooth(14, 45, far), put = [];
  if (!show) return;
- const list = Space.bodies().map(s => ({t: s.b.name, x: W / 2 + s.x, y: H / 2 + s.y, r: s.r, w: s.r * (s.b.id === 'saturn' ? 2.2 : 1), z: s.z})).concat({t: 'Earth', x: earth.x, y: earth.y, r: earth.r, w: earth.r, z: far});
+ const list = Space.bodies().filter(s => !s.b.egg).map(s => ({t: s.b.name, x: W / 2 + s.x, y: H / 2 + s.y, r: s.r, w: s.r * (s.b.id === 'saturn' ? 2.2 : 1), z: s.z})).concat({t: 'Earth', x: earth.x, y: earth.y, r: earth.r, w: earth.r, z: far});
  ctx.save(); ctx.font = `13px ${getComputedStyle(cv).fontFamily}`; ctx.textBaseline = 'middle'; ctx.shadowColor = 'rgba(0,0,0,.9)'; ctx.shadowBlur = 5; ctx.fillStyle = `rgba(222,232,248,${.9 * show})`;
  for (const s of list.sort((a, b) => b.r - a.r)) {
   if (s.x < 0 || s.x > W || s.y < 0 || s.y > H || list.some(o => o.z < s.z && Math.hypot(o.x - s.x, o.y - s.y) < o.r)) continue;   // off the stage, or hidden behind something

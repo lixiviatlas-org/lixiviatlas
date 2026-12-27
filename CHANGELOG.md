@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.0.54 (2026-12-26)
+
+Data
+
+- Seven more papers: 43 months of leachate at Piyungan, Yogyakarta, Indonesia; raw leachate by season at Karsara, Varanasi, India; the closed Chilla dump of Juliaca, Peru; Mufrihat, Madinah, Saudi Arabia; Mostaganem, Algeria; Thohoyandou, South Africa; three dumps in Ikwerre, Nigeria.
+- The pond at Thohoyandou and the three dumps in Ikwerre are shown but kept out of the medians.
+- Two papers are held out because they reserve the rights for text and data mining. Two others were read and hold no leachate values to enter.
+
+Website
+
+- The list of landfills beside the globe is taller, and the globe stays in view while the page scrolls.
+- The counter of papers, theses and reports is now called Papers.
+- Three more objects in the sky around the globe.
+
 ## 0.0.53 (2026-12-26)
 
 Data

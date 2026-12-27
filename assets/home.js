@@ -811,10 +811,11 @@ function setHash(h) {
 }
 function pick(s, {from = ''} = {}) {
  sel = s || null; hov = null; $('#gtip').hidden = true; dirty = true;
- if (!sel) { $('#agrid').classList.remove('picked'); panelHome(); setHash(''); if (zoom > 1.01) flyTo(-rot[0], -rot[1], 1); return; }
+ if (!sel) { const was = $('#agrid').classList.contains('picked'); $('#agrid').classList.remove('picked'); panelHome(); setHash(''); if (was && innerWidth >= 900) $('#panel').scrollIntoView({block: 'nearest'}); if (zoom > 1.01) flyTo(-rot[0], -rot[1], 1); return; }
  $('#agrid').classList.add('picked');
  if (sel.lat != null) flyTo(sel.lon, sel.lat, Math.max(zoom, sel.reg ? (sel.country === 'GB' ? 6 : 3) : 1.5), true);
  (sel.reg ? panelReg : panelSite)(sel); setHash(sel.id.toLowerCase());
+ if (innerWidth >= 900 && $('.atlas').getBoundingClientRect().top < 0) $('.atlas').scrollIntoView({block: 'start'});   // the panel is now at the top of the band
  if (from === 'globe' && innerWidth < 900) $('#panel').scrollIntoView({block: 'nearest', behavior: reduce ? 'auto' : 'smooth'});
  else if (from !== 'globe' && from !== 'hash') { const h2 = $('#panel h2'); if (h2) h2.focus({preventScroll: true}); }
 }

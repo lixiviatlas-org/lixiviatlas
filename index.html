@@ -34,7 +34,8 @@
 #stars,#sky{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
 #sky{bottom:auto;opacity:0;transition:opacity .9s}#sky.on{opacity:1}
 .atlas a{color:var(--nlink)}
-.agrid{position:relative;z-index:1;max-width:1440px;margin:0 auto;display:grid;grid-template-columns:minmax(300px,410px) minmax(0,1fr);grid-template-areas:"intro stage" "panel stage";grid-template-rows:auto minmax(0,1fr);column-gap:clamp(16px,3vw,40px);height:min(86vh,780px);min-height:620px}
+.agrid{position:relative;z-index:1;max-width:1440px;margin:0 auto;display:grid;grid-template-columns:minmax(300px,410px) minmax(0,1fr);grid-template-areas:"intro stage" "panel stage";grid-template-rows:auto auto;align-items:start;column-gap:clamp(16px,3vw,40px);--gh:clamp(620px,calc(100vh - 64px),780px)}
+.gcol{grid-area:stage;position:sticky;top:0;height:var(--gh)}
 .intro{grid-area:intro;padding-top:clamp(22px,3vw,40px)}
 .atlas .proto{color:var(--amber);margin:8px 0 0}
 .q{position:relative;width:18px;height:18px;padding:0;border-radius:50%;border:1px solid currentColor;background:none;color:inherit;font-size:12px;line-height:1;cursor:pointer}.q::after{content:"";position:absolute;inset:-13px}
@@ -43,8 +44,8 @@
 .str th,.str td{padding:6px 10px 6px 0;border-top:1px solid var(--nrule);text-align:left;vertical-align:baseline;font-weight:400}
 .str th{font-weight:600}.str td:last-child{padding-right:0;color:var(--nmute)}.str .no{color:var(--amber)!important}
 .atlas .kf{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.atlas .kf div{border-top-color:var(--nrule)}
-.panel{grid-area:panel;overflow-y:auto;margin-top:18px;padding:16px 4px 22px 0;border-top:1px solid var(--nrule);scrollbar-color:var(--nrule) transparent}
-.stage{grid-area:stage;position:relative;min-height:0;-webkit-user-select:none;user-select:none}
+.panel{grid-area:panel;overflow-y:auto;height:clamp(440px,64vh,600px);margin:18px 0 26px;padding:16px 4px 22px 0;border-top:1px solid var(--nrule);scrollbar-color:var(--nrule) transparent}
+.stage{position:absolute;inset:0;-webkit-user-select:none;user-select:none}
 #globe,#globegl{position:absolute;inset:0;display:block;width:100%;height:100%}
 #globe{touch-action:none;cursor:grab}
 #globegl{pointer-events:none}
@@ -57,7 +58,7 @@
 .gctl{position:absolute;right:10px;bottom:14px;display:flex;flex-direction:column;gap:6px;z-index:2}
 .gctl button{width:44px;height:44px;border-radius:8px;border:1px solid var(--nrule);background:var(--glass,rgba(8,26,46,.86));color:var(--nink);cursor:pointer;display:grid;place-items:center;padding:0}
 .gctl button:hover{border-color:var(--amber)}
-.gbar{grid-area:stage;align-self:end;justify-self:start;z-index:2;margin:0 0 14px 6px;max-width:min(400px,calc(100% - 90px));background:var(--glass,rgba(8,26,46,.86));border:1px solid var(--nrule);border-radius:10px;padding:10px 12px}
+.gbar{position:absolute;left:6px;bottom:14px;z-index:2;max-width:min(400px,calc(100% - 90px));background:var(--glass,rgba(8,26,46,.86));border:1px solid var(--nrule);border-radius:10px;padding:10px 12px}
 .brand{touch-action:manipulation}.brand img:hover{filter:drop-shadow(0 0 5px var(--amber))}
 .augx{position:absolute;top:14px;left:14px;z-index:2;min-height:44px;padding:4px 16px;border-radius:999px;border:1px solid var(--nrule);background:var(--glass);color:var(--nink);cursor:pointer;font-size:15px}
 .augx:hover{border-color:var(--amber)}
@@ -80,15 +81,16 @@
 .sw.none{background:transparent;border:1.5px solid rgba(172,188,208,.75)}
 .glegend .note{width:100%;color:var(--nmute);font-size:13px}
 @media(max-width:899px){
- .agrid{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "stage" "bar" "panel";grid-template-rows:auto auto auto auto;height:auto;min-height:0}
- .stage{height:min(100vw,68vh);min-height:300px}
- .gbar{grid-area:bar;justify-self:stretch;max-width:none;margin:4px 0 0}
- .panel{overflow:visible;margin-top:14px}
+ .agrid{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "stage" "bar" "panel";grid-template-rows:auto auto auto auto;align-items:stretch}
+ .gcol{display:contents}
+ .stage{grid-area:stage;position:relative;inset:auto;height:min(100vw,68vh);min-height:300px}
+ .gbar{grid-area:bar;position:static;justify-self:stretch;max-width:none;margin:4px 0 0}
+ .panel{overflow:visible;height:auto;margin:14px 0 0}
  .ghint{display:none}.ghint.out{display:block}
  #sky{-webkit-mask-image:linear-gradient(#000 calc(100% - 90px),transparent);mask-image:linear-gradient(#000 calc(100% - 90px),transparent)}
  .gctl{flex-direction:row;bottom:8px;right:8px}
 }
-@media(min-width:900px){.agrid.picked .intro{display:none}.agrid.picked .panel{border-top:0;margin-top:0;padding-top:24px}}
+@media(min-width:900px){.agrid.picked .intro{display:none}.agrid.picked .panel{border-top:0;margin:0;padding-top:24px;height:var(--gh)}}
 </style>
 <section class="atlas" aria-label="Atlas">
  <canvas id="sky" aria-hidden="true" hidden></canvas>
@@ -96,7 +98,7 @@
  <div class="agrid" id="agrid">
   <div class="intro">
    <h1>A global atlas of landfill leachate quality</h1>
-   <p class="lede">An open, versioned database of leachate results from published studies and government monitoring records. Select a landfill on the globe to view its results, see <a href="#typical">typical landfill leachate</a>, or <a href="compare.html">compare your own results</a>.</p>
+   <p class="lede">An open, versioned database of results from published studies and government monitoring. Select a landfill, see <a href="#typical">typical landfill leachate</a>, or <a href="compare.html">compare your own results</a>.</p>
    <dl class="kf">
     <div><dt>Landfills</dt><dd id="k-site">·</dd></div>
     <div><dt>Countries</dt><dd id="k-cty">·</dd></div>
@@ -107,6 +109,7 @@
    <table class="str" id="streams"><caption class="vh">Origin of the data and whether it has been verified</caption></table>
    <p class="proto" id="proto">Prototype, not for citation</p>
   </div>
+  <div class="gcol">
   <div class="stage" id="stage">
    <canvas id="globegl" aria-hidden="true" hidden></canvas>
    <canvas id="globe" tabindex="0" role="img" aria-label="Globe of sites with leachate data. Drag to turn it, hold Shift and drag to swing the camera around it, or pick a site from the list. When it is focused, the arrow keys turn it, Shift and the arrow keys swing the camera around it, and plus and minus zoom."></canvas>
@@ -128,6 +131,7 @@ Ctrl or ⌘ and scroll to zoom</p>
    <label class="cb" for="colorby">Colour by <select id="colorby"></select></label>
    <div class="lay" role="group" aria-label="Landfills shown"><label><input type="checkbox" id="layS" checked><i class="big" aria-hidden="true"></i>Papers <span id="nS"></span></label><label><input type="checkbox" id="layR" checked><i class="small" aria-hidden="true"></i>Government monitoring <span id="nR"></span></label></div>
    <div class="glegend" id="glegend"></div>
+  </div>
   </div>
   <div class="panel" id="panel" aria-live="polite"></div>
  </div>
@@ -328,6 +332,6 @@ Ctrl or ⌘ and scroll to zoom</p>
 <script src="assets/vendor/d3-geo.min.js?v=23e574f1"></script>
 <script src="assets/vendor/topojson-client.min.js?v=25cd02ae"></script>
 <script src="assets/space.js?v=f6c84b3b"></script>
-<script src="assets/home.js?v=20054b14"></script>
+<script src="assets/home.js?v=f6820228"></script>
 </body>
 </html>

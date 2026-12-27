@@ -1,10 +1,11 @@
-Earth images for the globe, made by scripts/make_tiles.py from the basemap-data 2.0.0 package
-(MIT licence, see LICENSE-basemap-data-MIT.txt):
+Earth images for the globe, made by scripts/get_tiles.py:
 
-earth-marble-2k.jpg, earth-marble-4k.jpg   NASA Blue Marble Next Generation, Reto Stöckli, NASA Earth
-                                           Observatory, from NASA Visible Earth (public domain), 5,400 px source
+earth-marble-2k.jpg, earth-marble-4k.jpg   NASA Blue Marble Next Generation with shaded relief and bathymetry,
+                                           Reto Stöckli, NASA Earth Observatory (public domain), from NASA's
+                                           Global Imagery Browse Services (GIBS), part of NASA's Earth Science
+                                           Data and Information System (ESDIS)
 
-The zoom tiles cut from the same source are in assets/tiles/<look>/<width>/, listed with their credit
+The zoom tiles of the same picture are in assets/tiles/<look>/<width>/, listed with their credit
 in assets/tiles/<look>/tiles.json.
 
 icon.svg, icon-32.png, icon-180.png   the LixiviATLAS icon (an amber drop drawn as a globe), made for this

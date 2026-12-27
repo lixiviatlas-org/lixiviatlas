@@ -22,7 +22,9 @@ h1{font-size:clamp(30px,2.9vw,40px)}h2{font-size:clamp(24px,2.4vw,30px)}h3{font-
 .proto{font-size:14px;color:var(--warn);margin:0;text-wrap:balance}
 a{color:var(--link)}
 .band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
+/* Two widths that follow the screen: --wide for the globe section and the top bar, and .wrap for the sections with text and tables. */
+:root{--wide:max(1440px,min(94vw,215vh))}
+.wrap{max-width:clamp(1240px,72vw,1760px);margin:0 auto}
 .mute{color:var(--mute)}.small{font-size:14px}
 .scroll{overflow-x:auto}.scroll a{flex:none}
 button,select,input{font:inherit;font-size:16px;color:inherit}
@@ -46,6 +48,8 @@ button,select,input{font:inherit;font-size:16px;color:inherit}
 .tnav a:hover,.tnav a[aria-current=page]{border-bottom-color:var(--link)}
 .tag{margin-left:auto;font-size:13px;color:var(--warn)}
 @media(max-width:700px){.tag{margin-left:0;width:100%;padding-bottom:8px}.tnav{gap:0 12px;font-size:14px}}
+
+@media(min-width:1700px){.top{padding-inline:3vw}.topin{max-width:var(--wide)}}
 
 /* footer, shared */
 .foot{border-top:1px solid var(--rule);font-size:14px;color:var(--mute)}

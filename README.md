@@ -25,7 +25,7 @@ Each value from a paper was extracted once, with AI assistance, and has not yet 
 | `scripts/import_regulators.py` | Downloads and sorts the government monitoring records |
 | `scripts/compare_active_inactive.py` | Prints how active landfills differ from inactive ones |
 | `scripts/fetch_papers.py` | Gets the free, legal copies of the papers in a Publish or Perish search |
-| `scripts/make_tiles.py` | Rebuilds the Earth images and zoom tiles from one whole-world picture |
+| `scripts/get_tiles.py` | Fetches the Earth images and zoom tiles from NASA |
 | `scripts/make_lights.py` | Rebuilds the city lights on the night side of the globe from Natural Earth's list of places |
 | `atlas.json` | Release details shown on the website: name, version, links, licences |
 | `CITATION.cff`, `.zenodo.json` | Citation details for GitHub and for Zenodo releases |
@@ -56,16 +56,16 @@ It keeps the papers that mention leachate, skips what the atlas already holds or
 
 ## Earth images and zoom tiles
 
-The globe starts with a whole-globe image (`assets/img/`, 2,048 px, then 4,096 px when the globe is big enough to use it). Once someone zooms past what that image holds, it loads sharper 675 px tiles for the patch in view only (`assets/tiles/<look>/<width>/`), plus finer 1:50m country outlines. Nothing extra loads for people who never zoom.
+The globe starts with a whole-globe image (`assets/img/`, 2,048 px, then 4,096 px when the globe is big enough to use it). Once someone zooms past what that image holds, it loads sharper 512 px tiles for the patch in view only (`assets/tiles/<look>/<width>/`), plus finer 1:50m country outlines. Nothing extra loads for people who never zoom.
 
-Today's source is NASA Blue Marble Next Generation at 5,400 px (public domain). To go sharper, download a bigger whole-world image and re-cut, for example NASA's 21,600 px Blue Marble from NASA Visible Earth:
+The picture is NASA Blue Marble Next Generation with shaded relief and bathymetry (public domain), 500 m per pixel. Two levels are kept here, 10,240 and 20,480 px around the Earth (about 25 MB). The two sharpest, 40,960 and 81,920 px, are loaded from NASA's Global Imagery Browse Services when someone zooms in that far. If NASA does not answer, the globe uses the levels kept here. To fetch everything again:
 
 ```
 pip install pillow
-python3 scripts/make_tiles.py world.topo.bathy.200409.3x21600x10800.jpg marble --credit "NASA Blue Marble Next Generation, Reto Stöckli, NASA Earth Observatory (public domain)"
+python3 scripts/get_tiles.py
 ```
 
-The script rewrites that look's globe images and tiles, adds lighter half-size levels for big sources, and the site picks up the new zoom limit by itself. Commit `assets/img/` and `assets/tiles/` together. A 21,600 px source makes about 640 tiles; keep the repository lean by re-cutting only when the source changes.
+We acknowledge the use of imagery provided by services from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS).
 
 ## Put it online
 

@@ -1,12 +1,32 @@
 {
- "tile": 675,
- "source": "NASA Blue Marble Next Generation, Reto St\u00f6ckli, NASA Earth Observatory (public domain); 5,400 px copy from the basemap-data 2.0.0 package",
+ "tile": 512,
+ "source": "NASA Blue Marble Next Generation with shaded relief and bathymetry, Reto Stöckli, NASA Earth Observatory (public domain), from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science Data and Information System (ESDIS)",
  "levels": [
   {
-   "w": 5400,
-   "h": 2700,
-   "cols": 8,
-   "rows": 4
+   "w": 10240,
+   "h": 5120,
+   "cols": 20,
+   "rows": 10
+  },
+  {
+   "w": 20480,
+   "h": 10240,
+   "cols": 40,
+   "rows": 20
+  },
+  {
+   "w": 40960,
+   "h": 20480,
+   "cols": 80,
+   "rows": 40,
+   "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/BlueMarble_ShadedRelief_Bathymetry/default/500m/6/{y}/{x}.jpeg"
+  },
+  {
+   "w": 81920,
+   "h": 40960,
+   "cols": 160,
+   "rows": 80,
+   "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/BlueMarble_ShadedRelief_Bathymetry/default/500m/7/{y}/{x}.jpeg"
   }
  ]
 }

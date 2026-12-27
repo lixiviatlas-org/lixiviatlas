@@ -3,7 +3,7 @@
    by scripts/build_site_data.py)
    and assets/vendor/countries-110m.json (Natural Earth country outlines). Once people zoom in it also
    loads assets/vendor/countries-50m.json (finer outlines) and assets/tiles/ (sharper Earth images,
-   cut by scripts/make_tiles.py), and once they swing round to the night side, assets/vendor/places-10m.json
+   fetched by scripts/get_tiles.py, the closest ones from NASA), and once they swing round to the night side, assets/vendor/places-10m.json
    (city lights). The sky, the Sun and the planets are drawn by space.js, which has to load first. */
 {
 const $ = s => document.querySelector(s);
@@ -276,27 +276,32 @@ function sharpen() {   // the larger image only when the globe is big enough on 
  if (L.img && gl && texKey === L.img + '-2k' && R0 * zoom * Math.min(2, dpr) * 2 * Math.PI > 2048 * 1.6 && (innerWidth >= 900 || zoom > 2)) loadTex(L.img, '4k');
 }
 // Sharper tiles for the part of the globe in view, once the globe image runs out of pixels.
-// scripts/make_tiles.py cuts them: assets/tiles/<look>/<width>/<x>-<y>.jpg, one folder per level,
-// listed coarsest first in tiles.json. A bigger source image means more levels, same code.
+// scripts/get_tiles.py fetches them: assets/tiles/<look>/<width>/<x>-<y>.jpg, one folder per level, listed coarsest
+// first in tiles.json. The sharpest levels have a url there: they come from NASA when someone zooms in that far, and
+// the page goes back to its own levels for a minute when NASA does not answer.
 function tileset(img) {
  if (!(img in TS)) TS[img] = fetch(`assets/tiles/${img}/tiles.json`).then(r => r.ok ? r.json() : null).then(t => t && t.levels && t.levels.length ? t : null).catch(() => null);
  return TS[img];
 }
-function tile(img, w, x, y) {   // the compressed tile, kept for reuse (most recent last); decoded only while a patch is built
- const k = `${img}/${w}/${x}-${y}`;
+let awayTill = 0;   // no requests to NASA before this time
+const levels = ts => performance.now() < awayTill ? ts.levels.filter(l => !l.url) : ts.levels;
+function tile(img, lv, x, y) {   // the compressed tile, kept for reuse (most recent last); decoded only while a patch is built
+ const k = `${img}/${lv.w}/${x}-${y}`;
  let p = tiles.get(k);
  if (p) tiles.delete(k);
  else {
-  if (tiles.size >= 160) tiles.delete(tiles.keys().next().value);
-  p = fetch(`assets/tiles/${k}.jpg`).then(r => r.ok ? r.blob() : null).catch(() => null);
+  if (tiles.size >= 500) tiles.delete(tiles.keys().next().value);
+  const stop = new AbortController(), t = setTimeout(() => stop.abort(), 12000);
+  p = fetch(lv.url ? lv.url.replace('{x}', x).replace('{y}', y) : `assets/tiles/${k}.jpg`, {signal: stop.signal, ...(lv.url && {credentials: 'omit', referrerPolicy: 'no-referrer'})})
+   .then(r => r.ok ? r.blob() : null).catch(() => null).then(b => { clearTimeout(t); if (!b) tiles.delete(k); return b; });
  }
  tiles.set(k, p);
  return p;
 }
 const finest = ts => ts.levels[ts.levels.length - 1];
 const texW = () => texKey.endsWith('4k') ? 4096 : 2048;
-function zoomLimit(ts) {   // let people zoom until the sharpest tiles run out of detail
- maxZ = ts ? Math.max(8, Math.min(40, 2.5 * finest(ts).w / (2 * Math.PI * R0 * Math.min(2, dpr)))) : 8;
+function zoomLimit(ts) {   // let people zoom until just before the sharpest tiles run out of detail
+ maxZ = ts ? Math.max(8, Math.min(40, 1.2 * finest(ts).w / (2 * Math.PI * R0 * Math.min(2, dpr)))) : 8;
 }
 function viewBox() {
  const c = -rot[0], pts = [];
@@ -321,37 +326,44 @@ async function buildDetail() {
  if (!needDetail()) { if (det) { det = null; dirty = true; } return; }
  if (fly || drag || vel || detBusy) { laterDetail(); return; }
  detBusy = true;
+ let more = false;
  try {
   const img = LOOKS[look].img, ts = await tileset(img);
   if (!ts || img !== LOOKS[look].img || finest(ts).w < texW() * 1.05) return;
   const b = viewBox();
   if (!b) { if (det) { det = null; dirty = true; } return; }
   const need = 2 * Math.PI * R0 * zoom * Math.min(2, dpr) / 360;   // screen pixels per degree
-  const lv = ts.levels.find(l => l.w / 360 >= need * .9) || finest(ts);   // the lightest level that is sharp enough
+  const usable = levels(ts), own = ts.levels.filter(l => !l.url), over = det && det.img === img && b.lon0 < det.lon1 && b.lon1 > det.lon0 && b.lat0 < det.lat1 && b.lat1 > det.lat0;
+  const count = l => (Math.ceil((b.lon1 - b.lon0) * l.cols / 360) + 1) * (Math.ceil((b.lat1 - b.lat0) * l.cols / 360) + 1);
+  let i = usable.findIndex(l => l.w / 360 >= need * .9);   // the lightest level that is sharp enough
+  if (i < 0) i = usable.length - 1;
+  while (i > 0 && count(usable[i]) > 150) i--;
+  let lv = usable[i];
+  if (lv.url && !over && own.length) { lv = own[own.length - 1]; more = true; }   // our own tiles at once, the finer ones right after
   const cap = Math.min(maxTex, innerWidth < 900 ? 2048 : 4096);
   const ppd = Math.min(lv.w / 360, cap / (b.lon1 - b.lon0), cap / (b.lat1 - b.lat0));   // pixels per degree in the patch
   if (det && det.img === img && b.lon0 >= det.lon0 && b.lon1 <= det.lon1 && b.lat0 >= det.lat0 && b.lat1 <= det.lat1 && det.ppd >= ppd * .9) return;
   const deg = 360 / lv.cols, jobs = [];
   for (let x = Math.floor((b.lon0 + 180) / deg); x <= Math.floor((b.lon1 + 180) / deg); x++)
    for (let y = Math.max(0, Math.floor((90 - b.lat1) / deg)); y <= Math.min(lv.rows - 1, Math.floor((90 - b.lat0) / deg)); y++) jobs.push([x, y]);
-  if (jobs.length > 80) return;
   const pad = document.createElement('canvas'), g = pad.getContext('2d');
   pad.width = Math.max(2, Math.round((b.lon1 - b.lon0) * ppd)); pad.height = Math.max(2, Math.round((b.lat1 - b.lat0) * ppd));
   const got = await Promise.all(jobs.map(async ([x, y]) => {
-   const blob = await tile(img, lv.w, ((x % lv.cols) + lv.cols) % lv.cols, y);
+   const blob = await tile(img, lv, ((x % lv.cols) + lv.cols) % lv.cols, y);
    if (!blob) return false;
    const bmp = await createImageBitmap(blob);
    g.drawImage(bmp, (x * deg - 180 - b.lon0) * ppd, (b.lat1 - (90 - y * deg)) * ppd, deg * ppd + 1, deg * ppd + 1);
    if (bmp.close) bmp.close();
    return true;
   }));
+  if (got.includes(false) && lv.url) { awayTill = performance.now() + 60000; more = true; }
   if (got.includes(false) || !gl || img !== LOOKS[look].img) return;   // a hole would show as black, so keep the globe image
   gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, detTex);
   gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, pad);
   gl.generateMipmap(gl.TEXTURE_2D); gl.activeTexture(gl.TEXTURE0);
   det = Object.assign({img, ppd, lw: lv.w}, b); dirty = true;
  } catch (e) { /* the globe image stands in */ }
- finally { detBusy = false; }
+ finally { detBusy = false; if (more) laterDetail(20); }
 }
 function loadLights() {   // fetched the first time the night side comes into view
  lights = {n: 0};
@@ -420,7 +432,7 @@ function loadFine() {   // Natural Earth 1:50m outlines, fetched the first time 
 }
 function size() {
  const r = $('#stage').getBoundingClientRect();
- W = Math.max(1, r.width); H = Math.max(1, r.height); dpr = Math.min(2, window.devicePixelRatio || 1);
+ W = Math.max(1, r.width); H = Math.max(1, r.height); dpr = Math.min(2, window.devicePixelRatio || 1, Math.sqrt(5e6 / (W * H)));   // at most 5 million pixels, so a very large screen stays quick
  cv.width = gcv.width = bcv.width = Math.round(W * dpr); cv.height = gcv.height = bcv.height = Math.round(H * dpr);
  R0 = Math.max(80, Math.min(W, H) / 2 - 20);
  dirty = true;

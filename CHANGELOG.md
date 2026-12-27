@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.0.48 (2026-12-26)
+
+Data
+
+- New: 23 papers, 23 landfills, 47 samples and 562 values, nearly all found through PubMed Central. The database now holds 372 sources, 795 landfills from papers and reports in 79 countries and territories, 1,934 samples and 48,443 values.
+- First data from Uganda (Kiteezi, Kampala) and Cameroon (Banefo, Bafoussam).
+- United States: Winona County, Minnesota, closed in 1998, and a landfill in Ohio where one part runs at elevated temperature. The two Ohio leachates are kept apart, and the hot one is left out of the medians.
+- Russia: Timokhovo, Aleksandrov and Voskresensk, around Moscow.
+- Poland: landfill G in Mazowieckie (2008 to 2014), a landfill in the Poprad valley (2008 to 2016), and the closed cell of Eko Dolina.
+- Nigeria: Udo Street and Anua (Uyo), Goni-Gora (Kaduna), Ajakanga (Ibadan), Otofure and two more papers on Ikhueniro (Benin City).
+- Also Cascavel and Feira de Santana (Brazil), Roundhill (South Africa), two landfills in Sichuan (China), Tanjung Langsat and Bukit Beruntung (Malaysia), Guadalajara (Mexico), and industrial or hazardous waste landfills in Japan and South Africa.
+- 20 samples are marked as not raw leachate or not credible as a set, and stay out of the medians. 31 values are flagged with the reason.
+- Held out, to ask the authors: a survey of ten Iranian landfills (Alavi et al. 2018) and six dumpsites in Enugu (Agboeze et al. 2025).
+
 ## 0.0.47 (2026-12-25)
 
 Data

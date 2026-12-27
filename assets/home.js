@@ -191,7 +191,7 @@ function drawSky() {
  if (kv.style.height !== h + 'px') kv.style.height = h + 'px';
  const keep = ['.intro', '.panel', '.gbar'].map(s => $(s).getBoundingClientRect()).filter(q => q.width).map(q => [q.left - a.left - 10, q.top - a.top - 10, q.right - a.left + 10, q.bottom - a.top + 10]);
  const r = Space.sky(kv, {w, h, px, keep, glow, tint: L.tint || 0, band: L.rgb.split(',').map(v => v / 255), cx: x + W / 2, cy: y + H / 2, win: wide ? [x, -99, w + 99, h + 99] : [-99, y, w + 99, y + H]});
- skyAgain = r === 'wait';
+ skyAgain = r === 'wait' || Space.late();
  if (r === null) { skyOn = false; kv.hidden = true; Q = ONE; zoom = Math.max(1, zoom); stars(); dirty = true; }
  else if (r !== 'wait') kv.classList.add('on');
 }

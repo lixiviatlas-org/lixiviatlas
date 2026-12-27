@@ -819,3 +819,10 @@ CA-ON-0038,"Active municipal landfill (Kochany & Lipczynska-Kochany, not named)"
 DZ-03-0001,Laghouat,DZ,DZ-03,Laghouat,landfill,active,,,municipal,,"the source speaks of 177,870 t of waste in 8 years at the centre of Bennasser Benchohra",33.8,2.87,locality,Laghouat city
 BR-RS-0001,"Vale dos Sinos landfill (Klauck et al., not named)",BR,BR-RS,Rio Grande do Sul,landfill,inactive,,2005,municipal,sorting and composting units; leachate treatment on site,"10 ha, about 50 years old; disposal stopped in 2005",-29.7,-51.1,area,the Vale dos Sinos region
 BR-GO-0002,Catalão,BR,BR-GO,Goias,landfill,active,2004,,municipal,,the source calls the leachate intermediate in age,-18.17,-47.94,locality,Catalão
+CA-QC-0016,"Quebec landfill (Dia et al., not named)",CA,CA-QC,Quebec,landfill,active,2000,,household waste and biosolids,unaerated storage tank ahead of the treatment,"about 25,000 t a year",46.8,-71.7,area,the source gives only the province
+IR-10-0001,Isfahan,IR,IR-10,Isfahan Province,landfill,not stated,,,municipal,,the source says only that the leachate comes from Isfahan,32.65,51.67,locality,Isfahan city
+ES-CT-0002,Orís,ES,ES-CT,Catalonia (Barcelona),landfill,active,,,municipal,leachate pond,the source calls the leachate mature,42.06,2.21,locality,Orís
+BR-PR-0006,Maringá,BR,BR-PR,Parana,landfill,active,2010,,"domestic, street cleaning, sewage sludge and other non-hazardous",one storage tank for the active and the inactive cells,29 ha; about 400 t a day,-23.42,-51.94,locality,Maringá
+CA-ON-0039,"Merrick, North Bay",CA,CA-ON,Ontario,landfill,active,1994,,municipal,"natural attenuation at first, later cells lined and drained",pilot treatment run with Queens University,46.31,-79.46,locality,City of North Bay
+IN-UP-0002,"Karsara, Varanasi",IN,IN-UP,Uttar Pradesh,dumpsite,inactive,,,municipal,"no liner, no leachate collection; covered by fields and houses",about 18 acres,25.2141,82.9185,paper,coordinates printed in the source
+IN-UP-0003,"Ramna, Varanasi",IN,IN-UP,Uttar Pradesh,dumpsite,active,2012,,municipal,"no liner, no leachate collection",about 53 acres,25.244,83.0042,paper,coordinates printed in the source

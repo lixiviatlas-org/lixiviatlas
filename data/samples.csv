@@ -2086,3 +2086,10 @@ DZ-03-0001-S0395,DZ-03-0001,S0395,landfill leachate,one value per parameter,leac
 NG-LA-0001-S0396,NG-LA-0001,S0396,three places at the foot of the dump,one mixed sample,April 2009,1,2009-04,2009-04,3,,2006 to 2009,active,0,landfill,C (provisional),"not credible as a set: a conductivity more than twice that of sea water beside almost no COD, ammonia or sulfate"
 BR-RS-0001-S0397,BR-RS-0001,S0397,raw leachate,single sample,raw leachate,1,not stated,not stated,50,about,printed in the source,inactive,,landfill,B (provisional),
 BR-GO-0002-S0398,BR-GO-0002,S0398,landfill leachate,one value per parameter,June and July 2017,,2017-06,2017-07,13,,2004 to 2017,active,0,landfill,B (provisional),
+CA-QC-0016-S0399,CA-QC-0016,S0399,"unaerated storage tank, before any treatment",mean and standard deviation of one to four analyses,October 2015,1,2015-10,2015-10,15,,2000 to 2015,active,0,landfill,B (provisional),
+IR-10-0001-S0400,IR-10-0001,S0400,landfill leachate,average values,raw leachate,,not stated,not stated,,,,not stated,,landfill,B (provisional),
+ES-CT-0002-S0401,ES-CT-0002,S0401,leachate pond,"mean and standard deviation, 2 to 10 samples",feed of a pilot plant,10,not stated,not stated,,,,active,0,landfill,B (provisional),treated leachate was sent back to the pond during the run
+BR-PR-0006-S0402,BR-PR-0006,S0402,"storage tank, four points mixed",one mixed sample,"RL1, as collected",1,not stated,not stated,,,,active,0,landfill,B (provisional),
+CA-ON-0039-S0403,CA-ON-0039,S0403,leachate collection system,"mean and standard deviation, sampled every two weeks for a year",raw leachate,,2010,2010,16,,1994 to 2010,active,0,landfill,B (provisional),"metals dissolved, filtered"
+IN-UP-0002-S0404,IN-UP-0002,S0404,leachate at the dump,single sample,"Karsara, October 2014",1,2014-10,2014-10,,,,inactive,,landfill,B (provisional),the alkalinity of 907 is low beside the cations
+IN-UP-0003-S0404,IN-UP-0003,S0404,leachate at the dump,single sample,"Ramna, October 2014",1,2014-10,2014-10,2,,2012 to 2014,active,0,landfill,B (provisional),

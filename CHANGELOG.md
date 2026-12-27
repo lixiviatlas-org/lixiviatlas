@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.0.52 (2026-12-26)
+
+Data
+
+- New: 6 papers, 7 landfills, 7 samples and 156 values. The database now holds 403 sources, 827 landfills from papers and reports in 81 countries and territories, 2,094 samples and 52,730 values.
+- Merrick Landfill, North Bay, Ontario: averages of a year of sampling (Speer et al. 2012). A landfill in Quebec, not named (Dia et al. 2018).
+- Karsara, closed, and Ramna, active, the two dumps of Varanasi, India, sampled alike in October 2014 (Mishra et al. 2018).
+- Isfahan, Iran (Mojiri et al. 2016), Orís, Spain (Ribera-Pi et al. 2021) and Maringá, Brazil (Scandelai et al. 2018).
+- Two papers in Springer journals wait for a library copy, one repeats samples already here and one is about test lysimeters.
+
 ## 0.0.51 (2026-12-26)
 
 Data

@@ -54,6 +54,12 @@ ba,Barium,ug/L,,Metals and trace elements
 b,Boron,ug/L,,Metals and trace elements
 sn,Tin,ug/L,,Metals and trace elements
 ag,Silver,ug/L,,Metals and trace elements
+al,Aluminium,ug/L,,Metals and trace elements
+li,Lithium,ug/L,,Metals and trace elements
+sr,Strontium,ug/L,,Metals and trace elements
+ti,Titanium,ug/L,,Metals and trace elements
+mo,Molybdenum,ug/L,,Metals and trace elements
+sb,Antimony,ug/L,,Metals and trace elements
 tfa,Trifluoroacetic acid (TFA),ng/L,,PFAS
 pfpra,Perfluoropropanoic acid (PFPrA),ng/L,,PFAS
 pfba,Perfluorobutanoic acid (PFBA),ng/L,,PFAS

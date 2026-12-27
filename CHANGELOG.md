@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.0.50 (2026-12-26)
+
+Data
+
+- New: 6 papers and data files, 12 landfill entries, 129 samples and 3,379 values. The database now holds 385 sources, 811 landfills from papers and reports in 81 countries and territories, 2,075 samples and 52,227 values.
+- Six new parameters: aluminium, lithium, strontium, titanium, molybdenum and antimony. So far only three sources have them; older papers will be read again.
+- Metals, solids and general chemistry of 36 leachates from six landfills in Indiana, Nebraska, Pennsylvania, New Jersey and New Hampshire, most of them from single cells with the first year of waste, 1975 to 2018 (Zyaykina et al. 2026). Totals that do not follow from the liquid and the solids in the same supplement are flagged.
+- PFAS in 88 leachates of Florida landfills, from the US EPA data file of Chen et al. 2023. The file does not say which landfill a sample comes from, so the samples stand under three entries, by kind of waste, and stay out of the medians. The 32 samples already in from Chen et al. 2022 are not repeated.
+- First data from Varanasi, India (Singh et al. 2016), Vila Real, Portugal (Amor et al. 2015) and Hamici, the landfill of Algiers (Rouidi et al. 2020). A second characterization of Papan, Malaysia (Bashir et al. 2017).
+- Aluminium and strontium added to two US EPA data files entered earlier.
+
 ## 0.0.49 (2026-12-26)
 
 Data

@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.0.51 (2026-12-26)
+
+Data
+
+- New: 12 papers, 9 landfills, 12 samples and 347 values. The database now holds 397 sources, 820 landfills from papers and reports in 81 countries and territories, 2,087 samples and 52,574 values.
+- Kömürcüoda, Istanbul: general chemistry, metals and volatile compounds of the raw leachate over four seasons (Argun et al. 2020).
+- Zhoukou and Jiangmen, China (Han et al. 2014, Wu et al. 2011), Sungai Petani, Malaysia (Mojiri et al. 2014), Laghouat, Algeria (Demdoum et al. 2020), Catalão and a closed landfill in Vale dos Sinos, Brazil (de Oliveira et al. 2019, Klauck et al. 2013), and an active landfill in Ontario (Kochany & Lipczynska-Kochany 2009).
+- More on Jeram, Malaysia (Cheng et al. 2021), and Olusosun and Soluos 2, Lagos (Farombi et al. 2012, Aderemi et al. 2011). The Soluos 2 sample is not credible as a set and stays out of the medians.
+- Two test cells with shredded waste in Australia (Xie et al. 2015), also kept out of the medians.
+
 ## 0.0.50 (2026-12-26)
 
 Data

@@ -2074,3 +2074,15 @@ PT-17-0001-S0384,PT-17-0001,S0384,collection box at the outlet of the cell,one v
 MY-08-0004-S0385,MY-08-0004,S0385,leachate collection pond beside the covered cell,one value per parameter,raw leachate,,not stated,not stated,,,,active,0,landfill,B (provisional),
 DZ-16-0004-S0386-campaigns,DZ-16-0004,S0386,"main collector, before the pond",average of several campaigns,campaigns over the seasons,,not stated,not stated,,,,active,0,landfill,B (provisional),
 DZ-16-0004-S0386-batch,DZ-16-0004,S0386,"main collector, before the pond",one value per parameter,batch used in the treatment tests,,not stated,not stated,,,,active,0,landfill,B (provisional),
+TR-34-0002-S0387,TR-34-0002,S0387,inlet of the treatment plant,"four samplings over a year, one in each season","raw leachate, four seasons",4,not stated,not stated,,,,active,0,landfill,B (provisional),
+CN-HA-0002-S0388,CN-HA-0002,S0388,leachate at the landfill (ZE),single sample,December 2008,1,2008-12,2008-12,10,,1998 to 2008,active,0,landfill,B (provisional),
+MY-02-0002-S0389,MY-02-0002,S0389,leachate collection pond,average of ten samples,June 2012 to March 2013,10,2012-06,2013-03,22,,1990 to 2012,active,0,landfill,B (provisional),
+CN-GD-0009-S0390,CN-GD-0009,S0390,leachate ponds ahead of the treatment plant,mean and standard deviation,raw leachate,,not stated,not stated,,,,active,0,landfill,B (provisional),
+AU-XX-0036-S0391,AU-XX-0036,S0391,leachate reservoir,mean and standard deviation of the analyses,"after 186 days, before the second cell was flooded",1,not stated,not stated,,,,not stated,,cell,C (provisional),filtered at 0.45 um; leachate that was sent through the same waste again and again
+CA-ON-0038-S0392,CA-ON-0038,S0392,"mix of an old and a new cell, as at the inlet of the treatment plant",mean and standard deviation,raw leachate,,not stated,not stated,,,,active,0,landfill,B (provisional),
+MY-10-0004-S0393,MY-10-0004,S0393,detention pond,one value per parameter,raw leachate,,not stated,not stated,,,,active,0,landfill,B (provisional),
+NG-LA-0004-S0394,NG-LA-0004,S0394,leachate wells in the dump,one mixed sample,raw leachate,1,not stated,not stated,,,,active,0,landfill,B (provisional),filtered to remove debris; the source gives 1977 as the first year
+DZ-03-0001-S0395,DZ-03-0001,S0395,landfill leachate,one value per parameter,leachate used in the tests,,not stated,not stated,,,,active,0,landfill,B (provisional),
+NG-LA-0001-S0396,NG-LA-0001,S0396,three places at the foot of the dump,one mixed sample,April 2009,1,2009-04,2009-04,3,,2006 to 2009,active,0,landfill,C (provisional),"not credible as a set: a conductivity more than twice that of sea water beside almost no COD, ammonia or sulfate"
+BR-RS-0001-S0397,BR-RS-0001,S0397,raw leachate,single sample,raw leachate,1,not stated,not stated,50,about,printed in the source,inactive,,landfill,B (provisional),
+BR-GO-0002-S0398,BR-GO-0002,S0398,landfill leachate,one value per parameter,June and July 2017,,2017-06,2017-07,13,,2004 to 2017,active,0,landfill,B (provisional),

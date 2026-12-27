@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.0.49 (2026-12-26)
+
+Data
+
+- New: 7 papers, 4 landfills, 12 samples and 405 values. The database now holds 379 sources, 799 landfills from papers and reports in 81 countries and territories, 1,946 samples and 48,848 values.
+- First data from Slovenia (a tannery landfill, four samplings in 2005 and 2006) and Ecuador (Curgua, Guaranda).
+- Sungai Udang, Malaysia: the closed cell and the active cell of the same landfill, sampled apart (Alkarkhi et al. 2026).
+- Londrina, Brazil: the landfill in use since 2010, 18 samplings from 2016 to 2024 (Castro & Rodrigues 2026).
+- Second characterizations of Fez (El Mrabet et al. 2020) and Borg El-Arab (Raghab et al. 2013). Sulfate is flagged at Borg El-Arab.
+- West Boragaon, Guwahati, India: 15 places around a dump, from a preprint (Borah & Goswami 2026). Kept out of the medians.
+- Ikhueniro, Benin City: metals and salts of Omorogieva & Igberase 2021 added after a second reading.
+
 ## 0.0.48 (2026-12-26)
 
 Data

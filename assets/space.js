@@ -47,9 +47,9 @@ const BODIES = [
  {id: 'saturn', name: 'Saturn', a: 118, th: .95, r: 3.4, reach: 2.35, kind: 4, spin: .28, tilt: [.42, .25]},
  {id: 'uranus', name: 'Uranus', a: 144, th: 2.75, r: 2.1, kind: 5, spin: .15, tilt: [1.6, .3]},
  {id: 'neptune', name: 'Neptune', a: 168, th: -2.3, r: 2, kind: 6, spin: .16, tilt: [.5, -.2]},
- // Three small things to find, never named on screen: a moon of Saturn, a tanker of our own design and a lost garbage truck.
+ // Three small things to find, never named on screen: a moon of Saturn, a cruiser of our own design and a lost garbage truck.
  {id: 'hyperion', egg: true, round: 'saturn', from: 11, th: 2.2, pace: .05, r: .5, kind: 0, spin: .9, tilt: [.8, .5]},
- {id: 'tanker', egg: true, round: 'mars', from: 1.9, th: 2.5, pace: .16, r: .42, craft: 0, reach: 1.45},
+ {id: 'cruiser', egg: true, round: 'mars', from: 2, th: 2.5, pace: .12, r: .56, craft: 0, reach: 1.5},
  {id: 'truck', egg: true, r: .34, craft: 1}
 ];
 // The truck drifts round the Sun on a long ellipse, from about the distance of the Earth to a little beyond Mars.
@@ -205,27 +205,44 @@ void main() {
   o = vec4(gold(c, tint), a) * inside(gl_FragCoord.xy);
 }`;
 
-// The tanker and the truck are flat drawings of our own, turned to the way they move and lit by the Sun
-const CRAFT = HEAD + `in vec2 q; out vec4 o; uniform vec2 way; uniform vec3 L; uniform float rad, tint, time, which;` + WIN + GOLD + `
+// The cruiser and the truck are flat drawings of our own, turned to the way they move and lit by the Sun
+const CRAFT = HEAD + `in vec2 q; out vec4 o; uniform vec2 way; uniform vec3 L; uniform float rad, tint, time, which;` + WIN + GOLD + NOISE + `
 float box(vec2 p, vec2 b, float r) { vec2 d = abs(p) - b + r; return length(max(d, 0.0)) + min(max(d.x, d.y), 0.0) - r; }
+float slab(vec2 p, float x0, float x1, vec2 top, vec2 low) {   // a plate with straight, sloping edges: height at the back, height at the front
+  float t = clamp((p.x - x0) / (x1 - x0), 0.0, 1.0); return max(max(x0 - p.x, p.x - x1), max(p.y - mix(top.x, top.y, t), mix(low.x, low.y, t) - p.y));
+}
 vec3 c = vec3(0.0); float a = 0.0;
 void put(float d, vec3 ink) { float k = 1.0 - smoothstep(-1.0 / rad, 1.0 / rad, d); c = mix(c, ink, k); a = max(a, k); }
 void main() {
-  vec2 up = vec2(-way.y, way.x), p = vec2(dot(q, way), dot(q, up)); vec3 l = vec3(dot(L.xy, way), dot(L.xy, up), L.z);
+  vec2 up = vec2(-way.y, way.x) * (which < .5 && way.x < 0.0 ? -1.0 : 1.0), p = vec2(dot(q, way), dot(q, up)); vec3 l = vec3(dot(L.xy, way), dot(L.xy, up), L.z);
   float lit = .42 + .5 * clamp(l.z * .7 + l.y * p.y * 1.4 + .3, 0.0, 1.0);
-  if (which < .5) {   // three round tanks on a beam, a small cabin in front, a drive behind
-    float f = exp(-22.0 * p.y * p.y) * smoothstep(-1.42, -.86, p.x) * step(p.x, -.84) * (.75 + .25 * sin(time * 23.0));
-    c = vec3(.35, .95, .85) * f; a = f * .6;
-    put(box(p - vec2(-.76, 0.0), vec2(.13, .17), .04), vec3(.42, .46, .5) * lit);
-    put(box(p, vec2(.8, .045), .02), vec3(.62, .66, .7) * lit);
+  if (which < .5) {   // a long warship: raked bow, stepped decks, a tower, turrets, three drives and a drop on its side
+    vec3 hull = vec3(.24, .43, .45) * (lit + .12), dark = hull * .58, brass = vec3(.8, .56, .27) * (lit + .1), pale = vec3(.88, .87, .8) * lit;
     for (int i = 0; i < 3; i++) {
-      vec2 m = p - vec2(-.4 + .42 * float(i), 0.0); float d = length(m) / .235;
-      vec3 n = vec3(m / .235, sqrt(max(0.0, 1.0 - d * d)));
-      vec3 skin = mix(vec3(.95, .66, .22), vec3(.96, .95, .9), smoothstep(.16, .2, abs(n.y)));
-      put(length(m) - .235, skin * (.3 + .85 * max(0.0, dot(n, l))));
+      float y = .12 - .115 * float(i), f = exp(-420.0 * (p.y - y) * (p.y - y)) * smoothstep(-1.46, -.95, p.x) * step(p.x, -.92) * (.78 + .22 * sin(time * 21.0 + float(i) * 2.0));
+      c += mix(vec3(1.0, .5, .14), vec3(1.0, .92, .7), smoothstep(-1.2, -.95, p.x)) * f; a = max(a, f * .6);
     }
-    put(box(p - vec2(.83, .01), vec2(.15, .14), .1), vec3(.93, .94, .92) * lit);
-    put(box(p - vec2(.88, .045), vec2(.075, .05), .04), vec3(.3, .85, .95) * (.5 + .5 * lit));
+    for (int i = 0; i < 3; i++) put(slab(p - vec2(0.0, .12 - .115 * float(i)), -.97, -.84, vec2(.05, .032), vec2(-.05, -.032)), vec3(.36, .38, .4) * lit);
+    put(slab(p, -.5, .42, vec2(-.1, -.1), vec2(-.3, -.17)), dark);
+    put(slab(p, -.62, -.2, vec2(-.28, -.24), vec2(-.4, -.27)), dark * .8);
+    put(slab(p, -.66, .2, vec2(.31, .24), vec2(.1, .1)), hull * .86);
+    put(slab(p, -.46, -.08, vec2(.41, .37), vec2(.28, .25)), hull);
+    put(slab(p, -.34, -.2, vec2(.54, .51), vec2(.38, .37)), hull * 1.12);
+    put(box(p - vec2(-.29, .58), vec2(.008, .07), .004), pale * .8); put(box(p - vec2(-.25, .6), vec2(.05, .007), .003), pale * .8);
+    for (int i = 0; i < 2; i++) { vec2 g = p - vec2(-.2 + .3 * float(i), -.13); put(box(g - vec2(.11, -.05), vec2(.09, .009), .004), pale * .7); put(max(length(g * vec2(1.0, 1.2)) - .062, g.y + .015), brass * .8); }   // two more below
+    put(box(p - vec2(-.255, .475), vec2(.055, .014), .006), vec3(.45, .92, .95));
+    for (int i = 0; i < 3; i++) {   // turrets, two on the bow and one on the upper deck
+      vec2 g = p - (i == 2 ? vec2(.08, .275) : vec2(.34 + .27 * float(i), .165 - .02 * float(i)));
+      put(box(g - vec2(.12, .022), vec2(.1, .011), .005), pale * .75); put(max(length(g * vec2(1.0, 1.35)) - .068, -g.y - .012), brass);
+    }
+    put(slab(p, -.88, .5, vec2(.18, .16), vec2(-.15, -.13)), hull);
+    put(slab(p, .48, 1.22, vec2(.16, .015), vec2(-.13, -.035)), hull);
+    put(slab(p, 1.0, 1.24, vec2(.058, .012), vec2(-.065, -.032)), brass);
+    for (int i = 0; i < 6; i++) put(box(p - vec2(-.7 + .27 * float(i), .015), vec2(.004, .125), .002), dark);
+    put(slab(p, -.88, 1.0, vec2(-.045, -.03), vec2(-.072, -.044)), brass);
+    float row = floor((p.x + .8) / .052), on = step(.35, hash(vec3(row, 3.0, 7.0)));   // lit windows along the side
+    if (p.x > -.8 && p.x < .82 && on > .5) put(box(vec2(p.x + .8 - (row + .5) * .052, p.y - .095 + max(0.0, p.x - .5) * .16), vec2(.012, .009), .004), vec3(1.0, .86, .55));
+    vec2 w = p - vec2(-.565, .012); put(min(length(w) - .04, max(abs(w.x) * .866 + w.y * .5 - .04, .012 - w.y)), vec3(1.0, .74, .28));   // the drop
   } else {   // a small garbage truck: a green body with a hopper, a white cab, a blinking light
     vec3 green = vec3(.2, .62, .36) * (lit + .12);
     put(box(p - vec2(0.0, -.2), vec2(.86, .05), .02), vec3(.3, .32, .35) * lit);
@@ -273,7 +290,7 @@ function balls(gl, list, o) {   // returns false while a shader is still being b
   gl.uniform2f(u.span2, o.w, o.h); gl.uniform2f(u.span, o.w, o.h); gl.uniform1f(u.px, o.px); gl.uniform4fv(u.win, o.win);
   gl.uniform2f(u.at, x, y); gl.uniform1f(u.half2, h); gl.uniform1f(u.rad, s.r); gl.uniform1f(u.tint, o.tint);
   if (sun) { gl.uniform1f(u.time, clock); gl.uniform1f(u.reach, reach); }
-  else if (ship) {   // the tanker points where it is going; the truck tumbles slowly
+  else if (ship) {   // the cruiser points where it is going; the truck tumbles slowly
    const s1 = b.th + clock * b.pace, go = b.craft ? null : app(Q, add(U0.map(v => -v * Math.sin(s1)), LEAN, Math.cos(s1))), l = go && Math.hypot(go[0], go[1]), t = .5 + clock * .12;
    gl.uniform2f(u.way, ...(!go ? [Math.cos(t), Math.sin(t)] : l > .05 ? [go[0] / l, go[1] / l] : [1, 0]));
    gl.uniform3fv(u.L, app(Q, unit(add(SUN, s.p, -1)))); gl.uniform1f(u.time, clock); gl.uniform1f(u.which, b.craft);

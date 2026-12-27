@@ -755,7 +755,7 @@ function panelReg(s) {
    <dt>Data</dt><dd>${s.values.toLocaleString('en-US')} results, ${s.samples} day${s.samples === 1 ? '' : 's'}, ${s.points} raw leachate point${s.points === 1 ? '' : 's'}</dd>
   </dl>
   ${rows ? `<table class="vt"><caption>Raw leachate, all recorded results</caption><thead><tr><th>Parameter</th><th class="num">Median</th><th class="num">25th to 75th</th><th class="num">n</th><th>Unit</th></tr></thead><tbody>${rows}</tbody></table>` : '<p class="pp">This landfill was sampled for trace organics only; see the explorer.</p>'}
-  <a class="go" href="explore.html#reg-${esc(s.id.toLowerCase())}">View all parameters</a>
+  <a class="go" href="explore.html#reg-${esc(s.id.toLowerCase())}">View all parameters</a> <a class="go" href="compare.html#site=${esc(s.id)}">Compare</a>
   <p class="srcl">Source: <a href="${esc(x.url)}">${esc(x.name)}</a>, ${esc(x.owner)}. ${esc(x.licence)}.</p>
   <p class="fine">Laboratory results as reported to the regulator. LixiviATLAS applies unit and range checks only. A median below the detection limit is shown as less than that limit.${s.lat == null ? ' The program withholds the location.' : ''}</p>
  </div>`;
@@ -786,7 +786,7 @@ ${s.operation ? `   <dt>Leachate handling</dt><dd>${esc(s.operation)}</dd>\n` : 
   </dl>
   ${rows ? `<table class="vt"><caption>Typical values${s.samples > 1 ? ' across ' + s.samples + ' samples' : ''}</caption><thead><tr><th>Parameter</th><th class="num">Typical</th><th class="num">Reported range</th><th>Unit</th></tr></thead><tbody>${rows}</tbody></table>` : '<p class="pp">None of the headline parameters is reported for this site.</p>'}
   <p class="srcl">Source: ${srcs}</p>
-  <a class="go" href="explore.html#${esc(s.id.toLowerCase())}">See all ${s.values.toLocaleString('en-US')} values and source tables</a>
+  <a class="go" href="explore.html#${esc(s.id.toLowerCase())}">See all ${s.values.toLocaleString('en-US')} values and source tables</a>${s.tier_c || !Object.values(s.key).some(k => !k.flagged_only) ? '' : ` <a class="go" href="compare.html#site=${esc(s.id)}">Compare</a>`}
   <p class="fine">The typical value is the median of the central values reported for the samples (median, mean or single value). Flagged values are excluded unless all values are flagged. The range covers the lowest to the highest value used. Map position ${esc(s.coord === 'area' && !s.region ? 'not known: the source gives only the country' : PREC[s.coord] || 'approximate')}.</p>
  </div>`;
  $('#panel').scrollTop = 0;
@@ -859,7 +859,11 @@ function sections() {
  $('#k-site').textContent = D.counts.sites + nR; $('#k-cty').textContent = D.countries.length;
  $('#nS').textContent = D.counts.sites; $('#nR').textContent = nR;
  $('#k-src').textContent = D.counts.sources; $('#k-val').textContent = th(D.counts.measurements + res);
- $('#proto').textContent = proto ? `Prototype ${v} · ${D.counts.sites} landfills from papers${nR ? `, ${nR} from government monitoring` : ''} · values from papers not yet verified, not for citation` : `${v} · released ${CFG.released}`;
+ const num = n => n.toLocaleString('en-US'), ofP = D.counts.measurements, chk = D.counts.checked || 0;
+ $('#streams').insertAdjacentHTML('beforeend', `<tbody><tr><th scope="row">Papers</th><td>${D.counts.sites} landfills, ${th(ofP)} results</td><td class="no">${chk ? num(chk) + ' verified' : 'Not yet verified'}</td></tr>${nR ? `<tr><th scope="row">Government</th><td>${nR} landfills, ${th(res)} results</td><td>As issued by agencies</td></tr>` : ''}</tbody>`);
+ $('#proto').textContent = proto ? `Prototype ${v}, not for citation` : `${v}, released ${CFG.released}`;
+ $('#qres').addEventListener('click', e => { const d = $('#resdef'); d.hidden = !d.hidden; e.currentTarget.setAttribute('aria-expanded', !d.hidden); });
+ $('#rel').innerHTML = [['Version', v], ['Released', CFG.released], ['Results from papers', num(ofP)], ['Verified by a second person', num(chk)], ['Government results', num(res)], ['DOI', CFG.zenodo_doi || 'With the first verified release']].map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('');
  $('#tag').textContent = (proto ? 'Prototype ' : '') + v;
  $('#fver').textContent = `${v} · ${CFG.released}`;
  $('#fstage').textContent = proto ? 'prototype: values not yet verified, please do not cite' : 'cite the version you use';
@@ -870,19 +874,23 @@ function sections() {
  const cnt = r => r.sites + (r.regs || 0), rows = D.countries.slice().sort((a, b) => cnt(b) - cnt(a) || a.name.localeCompare(b.name)), max = Math.max(...rows.map(cnt));
  const TOP = 10;
  $('#bars').innerHTML = rows.map((r, i) => `<div class="bar"${i >= TOP ? ' hidden' : ''}><span>${esc(r.name)}<span class="c">${esc(r.continent)}</span></span><span class="t" aria-hidden="true"><i style="width:${(100 * cnt(r) / max).toFixed(1)}%"></i></span><span class="n">${cnt(r)} landfill${cnt(r) === 1 ? '' : 's'} · ${(r.values + (r.results || 0)).toLocaleString('en-US')} results</span></div>`).join('');
+ const cont = {};
+ for (const r of D.countries) { const c = cont[r.continent] ||= [0, 0, 0]; c[0] += r.sites; c[1] += r.regs || 0; c[2]++; }
+ const crows = CONTINENTS.map(c => [c, ...(cont[c] || [0, 0, 0])]).sort((a, b) => b[1] + b[2] - a[1] - a[2]), cmax = Math.max(...crows.map(r => r[1] + r[2]));
+ $('#conts').innerHTML = crows.map(([c, a, b, k]) => `<div class="bar"><span>${esc(c)}<span class="c">${k} ${k === 1 ? 'country' : 'countries or territories'}</span></span><span class="t2" aria-hidden="true">${a ? `<i class="md" style="width:${(98 * a / cmax).toFixed(1)}%"></i>` : ''}${b ? `<i class="mn" style="width:${(98 * b / cmax).toFixed(1)}%"></i>` : ''}</span><span class="n">${a + b} landfills${b ? `, ${b} from government` : ''}</span></div>`).join('');
  $('#morebars').hidden = rows.length <= TOP; $('#morebars').textContent = `Show all ${rows.length} countries`;
  $('#morebars').addEventListener('click', e => { for (const b of document.querySelectorAll('#bars .bar')) b.hidden = false; e.target.hidden = true; });
  const have = new Set(D.countries.map(c => c.continent)), miss = CONTINENTS.filter(c => !have.has(c));
  const list = miss.length < 2 ? miss.join('') : miss.slice(0, -1).join(', ') + ' or ' + miss[miss.length - 1];
  $('#covh').textContent = `Data coverage: ${D.countries.length} countries and territories` + (miss.length ? `, none in ${list}` : ' on all inhabited continents');
- $('#covp').textContent = `Landfills by country, from ${D.counts.sources} papers and reports${nR ? ` and the open government monitoring records of British Columbia, Canada and England` : ''}. Countries with few or no landfills are priorities for further searches.`;
+ $('#covp').textContent = `Landfills from ${D.counts.sources} papers and reports${nR ? ` and the open government monitoring records of British Columbia, Canada and England` : ''}. Countries with few or no landfills are priorities for further searches.`;
  // data and citation
  $('#dlrows').innerHTML = TABLES.map(([t, what]) => `<tr><td><code>${t}.csv</code></td><td class="num">${(D.counts[t] ?? 0).toLocaleString('en-US')}</td><td class="hold">${esc(what)}</td><td class="act">${inPreview ? '' : `<a class="btn" href="data/${t}.csv" download>Download</a>`}<button class="btn" type="button" data-copy="data/${t}.csv">Copy</button></td></tr>`).join('');
  if (REG) $('#dlrows').insertAdjacentHTML('beforeend', RTABLES.map(([f, what, n]) => `<tr><td><code>${esc(f.replace('regulators/', '')).replace(/_/g, '_<wbr>')}</code></td><td class="num">${n ? esc(n()) : ''}</td><td class="hold">${esc(what)}</td><td class="act">${inPreview ? (f.endsWith('.gz') ? '<span class="small mute">in the repository</span>' : '') : `<a class="btn" href="data/${f}" download>Download</a>`}${f.endsWith('.gz') ? '' : `<button class="btn" type="button" data-copy="data/${f}">Copy</button>`}</td></tr>`).join(''));
  if (inPreview) $('#dlnote').textContent = 'Downloads are off in this preview, so copy a table instead. On the published site each table downloads directly.';
  $('#lic').innerHTML = `Data under <a href="https://creativecommons.org/licenses/by/4.0/">${esc(CFG.license_data)}</a>${proto ? ' (proposed for the first release)' : ''}, code under ${esc(CFG.license_code)}. Papers are linked by DOI and are not hosted here.`;
  const year = String(CFG.released || D.generated).slice(0, 4), where = CFG.zenodo_doi ? 'https://doi.org/' + CFG.zenodo_doi : CFG.site_url || CFG.repo_url || '';
- const cite = `${CFG.lead} and contributors (${year}). ${CFG.name}: an open database of landfill leachate quality, version ${CFG.version} [Data set].${where ? ' ' + where : ''}`;
+ const cite = `${CFG.lead} and contributors (${year}). ${CFG.name}: an open atlas of landfill leachate quality, version ${CFG.version} [Data set].${where ? ' ' + where : ''}`;
  $('#cite').textContent = cite;
  $('#citenote').textContent = proto ? 'Prototype values are from a single, unverified extraction. Please cite the first verified release, which will have a DOI, once it is available.' : 'Cite the version you used; each release has its own DOI.';
  $('#copycite').addEventListener('click', () => copyText(cite, 'Citation', $('#citenote')));

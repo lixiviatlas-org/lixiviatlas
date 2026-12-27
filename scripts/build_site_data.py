@@ -327,7 +327,7 @@ def build(t, cfg):
     if lost:
         sys.exit("countries.csv has no row for " + ", ".join(sorted(lost)))
     globe = dict(stamp,
-                 counts={k: len(t[k]) for k in ("sources", "sites", "samples", "measurements", "parameters", "screening_log")},
+                 counts={"checked": sum(m["qa"] not in ("unverified", "flagged") for m in t["measurements"]), **{k: len(t[k]) for k in ("sources", "sites", "samples", "measurements", "parameters", "screening_log")}},
                  countries=[dict(c, sites=sum(s["country"] == c["code"] for s in sites),
                                  values=sum(s["values"] for s in sites if s["country"] == c["code"]),
                                  regs=sum(f["country"] == c["code"] for f in fills),

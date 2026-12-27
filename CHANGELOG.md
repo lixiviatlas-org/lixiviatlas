@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.0.53 (2026-12-26)
+
+Data
+
+- Six more papers: three landfills in Selangor, Malaysia, one closed and two active, sampled every month for a year; Tema, Mallam SCC and Oblogo in Ghana; three dumps of Benin City, Nigeria; Jebel Chekir, Tunisia; Yılanlıdere, Türkiye; Pallikkaranai and Periyaeri in Chennai, India.
+- The three Benin City samples and the treatment pond at Tema are shown but kept out of the medians.
+- Three papers read and left out: one repeats samples already here, one reports reverse osmosis concentrate, one has no leachate analysis.
+
+Website
+
+- The home page separates the results of papers, not yet verified, from the government monitoring records, and says what counts as one result.
+- Data coverage starts with the landfills by continent.
+- The data section lists the version, its date, and how many results a second person has verified.
+- Compare: start from a landfill in the atlas, add a second one, and compare with a continent or a country.
+
 ## 0.0.52 (2026-12-26)
 
 Data

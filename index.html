@@ -36,7 +36,12 @@
 .atlas a{color:var(--nlink)}
 .agrid{position:relative;z-index:1;max-width:1440px;margin:0 auto;display:grid;grid-template-columns:minmax(300px,410px) minmax(0,1fr);grid-template-areas:"intro stage" "panel stage";grid-template-rows:auto minmax(0,1fr);column-gap:clamp(16px,3vw,40px);height:min(86vh,780px);min-height:620px}
 .intro{grid-area:intro;padding-top:clamp(22px,3vw,40px)}
-.atlas .proto{color:var(--amber);margin:0 0 18px}
+.atlas .proto{color:var(--amber);margin:8px 0 0}
+.q{position:relative;width:18px;height:18px;padding:0;border-radius:50%;border:1px solid currentColor;background:none;color:inherit;font-size:12px;line-height:1;cursor:pointer}.q::after{content:"";position:absolute;inset:-13px}
+.resdef{font-size:14px;color:var(--nmute);margin:10px 0 0}
+.str{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px;line-height:1.35}
+.str th,.str td{padding:6px 10px 6px 0;border-top:1px solid var(--nrule);text-align:left;vertical-align:baseline;font-weight:400}
+.str th{font-weight:600}.str td:last-child{padding-right:0;color:var(--nmute)}.str .no{color:var(--amber)!important}
 .atlas .kf{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.atlas .kf div{border-top-color:var(--nrule)}
 .panel{grid-area:panel;overflow-y:auto;margin-top:18px;padding:16px 4px 22px 0;border-top:1px solid var(--nrule);scrollbar-color:var(--nrule) transparent}
 .stage{grid-area:stage;position:relative;min-height:0;-webkit-user-select:none;user-select:none}
@@ -90,15 +95,17 @@
  <canvas id="stars" aria-hidden="true"></canvas>
  <div class="agrid" id="agrid">
   <div class="intro">
-   <h1>An open database of landfill leachate quality</h1>
-   <p class="lede">LixiviATLAS compiles landfill leachate quality data from published studies and open government monitoring records in one versioned database. Select a landfill on the globe to view its results, see <a href="#typical">typical landfill leachate</a>, or <a href="compare.html">compare your own results</a>.</p>
-   <p class="proto" id="proto">Prototype · pilot data, single extraction, not yet verified · not for citation</p>
+   <h1>A global atlas of landfill leachate quality</h1>
+   <p class="lede">An open, versioned database of leachate results from published studies and government monitoring records. Select a landfill on the globe to view its results, see <a href="#typical">typical landfill leachate</a>, or <a href="compare.html">compare your own results</a>.</p>
    <dl class="kf">
     <div><dt>Landfills</dt><dd id="k-site">·</dd></div>
     <div><dt>Countries</dt><dd id="k-cty">·</dd></div>
     <div><dt>Sources</dt><dd id="k-src">·</dd></div>
-    <div><dt>Results</dt><dd id="k-val">·</dd></div>
+    <div><dt>Results <button type="button" class="q" id="qres" aria-expanded="false" aria-controls="resdef" aria-label="What counts as a result">?</button></dt><dd id="k-val">·</dd></div>
    </dl>
+   <p class="resdef" id="resdef" hidden>One result is one reported number for one parameter. When a paper gives only a mean, a range or a standard deviation, each of these numbers counts as one result.</p>
+   <table class="str" id="streams"><caption class="vh">Origin of the data and whether it has been verified</caption></table>
+   <p class="proto" id="proto">Prototype, not for citation</p>
   </div>
   <div class="stage" id="stage">
    <canvas id="globegl" aria-hidden="true" hidden></canvas>
@@ -203,12 +210,18 @@ Ctrl or ⌘ and scroll to zoom</p>
 .bar .t i{display:block;height:100%;background:var(--link);border-radius:3px}
 .bar .n{font-variant-numeric:tabular-nums;color:var(--mute);font-size:14px;white-space:nowrap}
 .bar .c{color:var(--mute);font-size:13px;display:block}
+.bar .t2{display:flex;gap:2px;height:14px}.bar .t2 i{border-radius:0 3px 3px 0}
+#conts .bar{grid-template-columns:minmax(8em,12em) minmax(0,1fr) 15em}
+@media(max-width:600px){#conts .bar{grid-template-columns:minmax(0,1fr)}.bar .t2{grid-column:1/-1}}
 @media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr) auto;gap:4px 10px}.bar .t{grid-column:1/-1;grid-row:2}}
 </style>
 <section id="coverage" class="band">
  <div class="wrap">
   <h2 id="covh">Data coverage</h2>
   <p class="mute" style="max-width:68ch;margin:10px 0 0" id="covp">Values in the pilot data, by country.</p>
+  <div class="key" style="margin-top:18px" aria-hidden="true"><span><i class="md"></i>Papers</span><span><i class="mn"></i>Government monitoring</span></div>
+  <div class="bars" id="conts"></div>
+  <h3 style="margin-top:30px">By country</h3>
   <div class="bars" id="bars"></div>
   <button class="btn" id="morebars" type="button" style="margin-top:16px" hidden>Show every country</button>
  </div>
@@ -246,6 +259,7 @@ Ctrl or ⌘ and scroll to zoom</p>
 .dl code{font-size:13px}
 .dl .act{text-align:right}
 .dl .btn{min-height:40px;padding:6px 11px;margin-left:6px;font-size:14px}
+.rel{display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 16px;font-size:15px;margin:10px 0 0}.rel dt{color:var(--mute)}.rel dd{margin:0;font-variant-numeric:tabular-nums}
 .cite{background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:12px 14px;font-size:15px;margin:8px 0 10px}
 .copybox{width:100%;min-height:120px;margin-top:10px;font:13px/1.4 ui-monospace,Menlo,Consolas,monospace;background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-radius:6px;padding:8px}
 @media(min-width:601px){.dl .act{white-space:nowrap}}
@@ -264,7 +278,9 @@ Ctrl or ⌘ and scroll to zoom</p>
    <textarea id="copybox" class="copybox" hidden aria-label="Text to copy"></textarea>
   </div>
   <div>
-   <h3>Licence</h3>
+   <h3>This release</h3>
+   <dl class="rel" id="rel"></dl>
+   <h3 style="margin-top:22px">Licence</h3>
    <p id="lic" class="small">Data under CC BY 4.0, code under MIT.</p>
    <p class="small">The government monitoring tables contain information licensed under the Open Government Licence - British Columbia and the Open Government Licence - Canada, and public sector information licensed under the Open Government Licence v3.0 (Environment Agency). Please include this statement when reusing those tables.</p>
    <h3 style="margin-top:22px">How to cite</h3>
@@ -312,6 +328,6 @@ Ctrl or ⌘ and scroll to zoom</p>
 <script src="assets/vendor/d3-geo.min.js?v=23e574f1"></script>
 <script src="assets/vendor/topojson-client.min.js?v=25cd02ae"></script>
 <script src="assets/space.js?v=f6c84b3b"></script>
-<script src="assets/home.js?v=a6df0611"></script>
+<script src="assets/home.js?v=20054b14"></script>
 </body>
 </html>

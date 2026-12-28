@@ -1,5 +1,6 @@
 /* LixiviATLAS, the space around the globe on the home page.
-   Stars, a faint nebula, the Sun, the Moon and the planets, all computed in WebGL2 with no image files. It is
+   Stars, a faint nebula, the Sun, the Moon and the planets, computed in WebGL2, with two small pictures for the
+   hidden ship and truck. lang.js has to load first (for ROOT). It is
    scenery, not data: sizes and distances are squeezed so the whole family fits on one screen. home.js owns
    the camera and the controls and calls in here; nothing in this file reads or changes the landfill data. */
 const Space = (() => {
@@ -50,7 +51,7 @@ const BODIES = [
  // Three small things to find, never named on screen: a moon of Saturn, the ship of the atlas and a lost garbage truck.
  {id: 'hyperion', egg: true, round: 'saturn', from: 11, th: 2.2, pace: .05, r: .5, kind: 0, spin: .9, tilt: [.8, .5]},
  {id: 'cruiser', egg: true, round: 'mars', from: 2.1, th: 2.5, pace: .08, r: .85, craft: 0, reach: 2.4},
- {id: 'truck', egg: true, r: .5, craft: 1}
+ {id: 'truck', egg: true, r: .5, craft: 1, reach: 1.35}
 ];
 // The truck drifts round the Sun on a long ellipse, from about the distance of the Earth to a little beyond Mars.
 const LOST = {a: 51.2, e: .23, turn: 2.4, start: 3.42};
@@ -205,167 +206,47 @@ void main() {
   o = vec4(gold(c, tint), a) * inside(gl_FragCoord.xy);
 }`;
 
-// The ship and the truck are small solid models: simple shapes joined by distance functions and traced ray by ray, lit by
-// the Sun, with their own shadows. Lengths are in units of half the model; x points forward and y up.
-const SHAPES = `
-float ball(vec3 p, float r) { return length(p) - r; }
-float brick(vec3 p, vec3 b, float r) { vec3 d = abs(p) - b + r; return length(max(d, 0.0)) + min(max(d.x, max(d.y, d.z)), 0.0) - r; }
-float tubeX(vec3 p, float h, float r) { vec2 d = abs(vec2(length(p.yz), p.x)) - vec2(r, h); return min(max(d.x, d.y), 0.0) + length(max(d, 0.0)); }
-float tubeY(vec3 p, float h, float r) { return tubeX(p.yxz, h, r); }
-float tubeZ(vec3 p, float h, float r) { return tubeX(p.zyx, h, r); }
-float plate(vec3 p, vec3 b, float e) { vec3 d = abs(p) - b; return max(max(d.x, max(d.y, d.z)), max(max(d.x + d.y, d.y + d.z), d.x + d.z) * .7071 + e); }   // a block with cut edges
-void add(inout vec2 a, float d, float id) { if (d < a.x) a = vec2(d, id); }`;
-const SHIP = `
-const vec3 BOX = vec3(1.03, .5, .34);
-float hullw(float x) { return .155 + .05 * smoothstep(-.1, .25, x) - .075 * smoothstep(.55, 1.0, x) - .03 * smoothstep(-.5, -.8, x); }
-vec2 map(vec3 p) {
-  vec3 m = vec3(p.xy, abs(p.z)); float w = hullw(p.x); vec2 a = vec2(9.0, 0.0);
-  float rise = .02 * smoothstep(0.0, 1.0, p.x);
-  float main = max(max(abs(p.x - .02) - .9, abs(p.y + .015) - .115 + rise), max(m.z - w, (m.z + abs(p.y + .015)) * .7071 - (w + .06) * .7071)) * .85;
-  main = max(main, -brick(m - vec3(.42, -.02, w + .01), vec3(.27, .026, .05), .004));    // the long bay with lights
-  main = max(main, -brick(m - vec3(-.62, .02, w + .01), vec3(.05, .06, .035), .004));
-  add(a, main, 1.0);
-  float roof = max(max(p.x - .82, -.34 - p.x), max(p.y - .2 + .14 * smoothstep(.0, .95, p.x), max(.05 - p.y, (m.z * .62 + p.y * .78) - .163 - .012 * smoothstep(.0, .25, p.x) + .05 * smoothstep(.3, 1.0, p.x)))) * .85;
-  add(a, roof, 2.0);
-  add(a, plate(m - vec3(.93, -.02, 0.0), vec3(.085, .066, .1), .02), 2.0);                                  // the blunt bow
-  add(a, plate(m - vec3(.72, -.075, .1), vec3(.2, .045, .055), .02), 1.0);
-  float cell = floor(p.x / .115), k = hash(vec3(cell, 2.0, 5.0));                                          // blocks under the keel
-  add(a, max(plate(vec3(p.x - (cell + .5) * .115, p.y + .13, m.z - .055), vec3(.05, .035 + .035 * k, .05 + .04 * k), .012), abs(p.x - .05) - .74) * .8, 3.0);
-  add(a, plate(m - vec3(-.62, .135, .07), vec3(.2, .05, .075), .02), 2.0);                                   // decks at the back
-  add(a, plate(m - vec3(-.8, .165, .09), vec3(.13, .04, .055), .015), 1.0);
-  add(a, plate(m - vec3(-.56, .2, .0), vec3(.09, .035, .1), .02), 1.0);
-  add(a, plate(p - vec3(-.27, .215, 0.0), vec3(.11, .05, .06), .02), 3.0);                                   // the tower
-  add(a, plate(p - vec3(-.27, .285, 0.0), vec3(.175, .045, .125), .035), 2.0);
-  add(a, plate(p - vec3(-.3, .345, 0.0), vec3(.11, .025, .075), .015), 1.0);
-  add(a, tubeY(p - vec3(-.33, .43, .02), .07, .006), 3.0); add(a, tubeY(p - vec3(-.36, .4, -.02), .04, .006), 3.0);
-  vec3 g = p - vec3(-.235, .405, 0.0); g.xy = mat2(.82, .57, -.57, .82) * g.xy;                             // and its dish
-  add(a, max(abs(length(g - vec3(0.0, .06, 0.0)) - .075) - .005, g.y - .012), 2.0); add(a, tubeY(p - vec3(-.235, .375, 0.0), .02, .012), 3.0);
-  for (int i = 0; i < 4; i++) {                                                                             // turrets on the back
-    float x = -.02 + .2 * float(i); vec3 s = p - vec3(x, .208 - .14 * smoothstep(.0, .95, x), 0.0);
-    add(a, plate(s, vec3(.045, .018, .038), .01), 1.0); add(a, tubeX(vec3(s.x - .07, s.y - .003, abs(s.z) - .016), .045, .006), 3.0);
-  }
-  vec3 e = vec3(m.x, m.y, m.z - .15);                                                                        // four engines
-  add(a, max(min(tubeX(e - vec3(-.86, .055, .0), .135, .064), tubeX(e - vec3(-.84, -.065, .0), .125, .058)), -min(tubeX(e - vec3(-1.0, .055, .0), .06, .05), tubeX(e - vec3(-.98, -.065, .0), .06, .045))), 3.0);
-  add(a, plate(m - vec3(-.72, -.005, .13), vec3(.075, .125, .075), .02), 1.0);
-  return a;
-}
-void paint(vec3 p, vec3 n, float id, out vec3 c, out vec3 glow, out float gloss) {
-  float side = abs(n.y) > .6 ? p.z : p.y, row = floor(side / .05), worn = fbm(p * 13.0), z = abs(p.z), w = hullw(p.x), seam = 1.0, tone = 0.0;
-  for (int i = 0; i < 2; i++) {   // plates of two sizes, cut at odd places
-    vec2 u = i == 0 ? vec2(.31, .1) : vec2(.105, .05); float band = floor(side / u.y + .5 * float(i)), x = p.x / u.x + hash(vec3(band, id, 4.0 + float(i))) * 5.0; vec3 key = vec3(floor(x), band, id + sign(p.z) + float(i) * 9.0);
-    vec2 f = vec2(fract(x), fract(side / u.y + .5 * float(i))) * u; float cutit = i == 0 ? 1.0 : step(.52, hash(key + 2.0));
-    seam = min(seam, mix(1.0, smoothstep(0.0, .005, min(min(f.x, u.x - f.x), min(f.y, u.y - f.y))), cutit * (i == 0 ? .75 : .5))); tone += (hash(key) - .5) * (i == 0 ? .3 : .34 * cutit);
-  }
-  c = (id > 2.5 ? vec3(.085, .09, .1) : id > 1.5 ? vec3(.38, .375, .37) : vec3(.235, .24, .25)) * (1.0 + tone) * mix(.42, 1.0, seam) * (.62 + .7 * worn);
-  c *= 1.0 - .35 * smoothstep(.45, .7, fbm(vec3(p.x * 6.0, p.y * 30.0, p.z * 30.0)));                          // soot, drawn along the hull
-  c = mix(c, vec3(.46, .43, .39), .55 * smoothstep(.6, .78, worn) * step(id, 2.5)); gloss = id > 2.5 ? .25 : .5; glow = vec3(0.0);
-  if (id > 1.5 && id < 2.5 && (abs(p.x - .33) < .013 || abs(p.x - .365) < .006) && n.y > -.2 || id < 1.5 && abs(p.y - .058) < .005 && p.x < .15 && p.x > -.4 && abs(n.z) > .3) c = mix(c, vec3(.72, .4, .07) * (.6 + .6 * worn), .85);   // amber bands, a little worn
-  vec3 blue = vec3(.16, .48, 1.0); float lamp = step(.3, hash(vec3(floor(p.x / .03), row, 3.0)));
-  if (abs(n.z) > .5 && p.x > -.36 && p.x < .13 && p.y > -.075 && p.y < .05 && id < 1.5) {   // the name plate, and light where the letters are
-    c = vec3(.025, .03, .04); vec2 u = vec2((sign(p.z) > 0.0 ? p.x + .33 : .1 - p.x) / .43, (p.y + .055) / .085);
-    vec4 k = textureLod(tag, vec2(u.x, 1.0 - u.y), max(0.0, log2(330.0 / (.43 * rad * px)))); if (u.x > 0.0 && u.x < 1.0 && u.y > 0.0 && u.y < 1.0) c = mix(c, k.rgb * .95, k.a);
-  }
-  if (z < w - .008 && p.x > .16 && p.x < .69 && abs(p.y + .02) < .024 && id < 1.5) { c *= .4; glow = blue * 1.9 * step(abs(p.y + .02), .008) * lamp; }
-  if (id < 1.5 && abs(p.x + .62) < .045 && abs(p.y - .02) < .055 && z < w - .008) glow = blue * 2.2 * step(abs(abs(p.y - .02) - .026), .011);
-  if (abs(p.y - .287) < .013 && p.x > -.5 && p.x < -.05 && id > 1.5 && id < 2.5 && abs(n.y) < .5) glow = blue * 2.0 * lamp;
-  if (p.x > .97 && n.x > .5 && abs(p.y + .02) < .026 && abs(z - .043) < .026) glow = blue * 1.5;
-  if (p.x > .86 && abs(n.z) > .5 && abs(p.y + .02) < .016 && p.x < .97) glow = blue * 1.6;
-  if (id < 2.5 && abs(n.z) > .4 && abs(p.y + .092) < .006 && p.x > -.5 && p.x < .5) glow = blue * .9 * lamp;
-  if (id > 2.5 && p.x < -.9 && p.x > -.965 && n.x < -.5) glow = vec3(.45, .75, 1.0) * 4.0;
-}`;
-const TRUCK = `
-const vec3 BOX = vec3(1.05, .62, .4);
-vec2 map(vec3 p) {
-  vec3 m = vec3(p.xy, abs(p.z)); vec2 a = vec2(9.0, 0.0); float dent = .012 * (noise(p * 5.0) - .5);
-  add(a, brick(p - vec3(-.03, -.3, 0.0), vec3(.9, .035, .15), .01), 3.0);                                    // frame
-  float body = brick(p - vec3(-.14, .11, 0.0), vec3(.52, .33, .3), .07) + dent;                               // the box, with ribs
-  float rib = brick(vec3(mod(p.x + .06, .17) - .085, p.y - .1, m.z - .305), vec3(.014, .3, .016), .006);
-  add(a, min(body, max(rib, abs(p.x + .14) - .48)), 1.0);
-  vec3 h = p - vec3(-.8, .06, 0.0); h.x += h.y * .28;                                                          // the hopper, open at the back
-  add(a, max(brick(h, vec3(.17, .33, .31), .03) + dent, -brick(h - vec3(-.13, -.09, 0.0), vec3(.16, .17, .25), .02)), 1.0);
-  add(a, tubeY(vec3(h.x - .02, h.y - .04, m.z - .325), .2, .018), 3.0);
-  add(a, brick(h - vec3(-.05, -.3, 0.0), vec3(.2, .03, .3), .01), 3.0);
-  add(a, ball((h - vec3(-.13, -.15, .08)) * vec3(1.0, 1.15, .9), .1) + .02 * (noise(p * 16.0) - .5), 6.0); add(a, ball(h - vec3(-.15, -.18, -.1), .085) + .02 * (noise(p * 18.0) - .5), 6.0);
-  float cab = brick(p - vec3(.66, .02, 0.0), vec3(.215, .29, .27), .045) + dent * .6;                         // cab, sloping in front
-  add(a, max(cab, dot(p - vec3(.86, .06, 0.0), vec3(.94, .34, 0.0))), 2.0);
-  add(a, brick(p - vec3(.87, -.26, 0.0), vec3(.045, .05, .285), .015), 3.0);
-  add(a, tubeY(p - vec3(.41, .2, .24), .25, .022), 5.0); add(a, brick(p - vec3(.41, .02, .0), vec3(.02, .24, .22), .01), 3.0);
-  add(a, brick(vec3(p.x - .84, p.y - .12, m.z - .325), vec3(.012, .075, .028), .008), 3.0);
-  add(a, tubeY(p - vec3(.62, .335, .1), .022, .035), 7.0);
-  for (int i = 0; i < 3; i++) {
-    vec3 s = m - vec3(i == 0 ? .64 : i == 1 ? -.3 : -.6, -.36, .235);
-    float tyre = max(tubeZ(s, .06, .155) - .008, -tubeZ(s - vec3(0.0, 0.0, .06), .025, .085)); add(a, tyre, 4.0); add(a, tubeZ(s - vec3(0.0, 0.0, .02), .025, .04), 5.0);
-  }
-  add(a, brick(m - vec3(.18, -.26, .22), vec3(.12, .07, .05), .02), 5.0);                                      // fuel tank
-  return a;
-}
-void paint(vec3 p, vec3 n, float id, out vec3 c, out vec3 glow, out float gloss) {
-  float g = fbm(p * 4.0 + 3.0), f = fbm(p * 15.0), run = fbm(vec3(p.x * 22.0, p.y * 2.2, p.z * 22.0)), z = abs(p.z); glow = vec3(0.0); gloss = .18;
-  c = id < 1.5 ? vec3(.08, .165, .1) : id < 2.5 ? vec3(.55, .52, .44) : id < 3.5 ? vec3(.06, .06, .062) : id < 4.5 ? vec3(.028, .028, .03) : id < 5.5 ? vec3(.33, .32, .3) : id < 6.5 ? vec3(.03, .032, .04) : vec3(.75, .36, .05);
-  if (id < 2.5) {
-    c = mix(c, c * 1.35 + .045, .6 * smoothstep(.4, .7, g));                                                 // paint bleached by the Sun
-    c = mix(c, vec3(.15, .062, .028) * (.6 + f), smoothstep(.51, .63, f * .55 + run * .5 - .055 * smoothstep(.4, .9, n.y)) * (id < 1.5 ? .92 : .7));   // rust, running down
-    c = mix(c, vec3(.045, .042, .038), .8 * smoothstep(.42, .66, run) * smoothstep(.45, -.15, p.y));            // grease
-  }
-  if (id > 1.5 && id < 2.5) {
-    bool pane = (n.x > .5 && p.y > .05 && p.y < .25 && z < .225) || (abs(n.z) > .7 && p.y > .05 && p.y < .23 && p.x > .55 && p.x < .79);
-    if (pane) { c = vec3(.02, .028, .032); gloss = 1.0; } else if (abs(n.z) > .7 && (abs(abs(p.x - .67) - .15) < .006 || abs(p.y - .035) < .005) && p.x < .83) c *= .3;
-    if (n.x > .5 && abs(p.y + .1) < .05 && z < .15) c = vec3(.05) + .05 * step(.5, fract(p.y * 45.0));
-    if (n.x > .5 && length(vec2(p.y + .12, z - .205)) < .04) { c = vec3(.5, .48, .42); if (p.z > 0.0) glow = vec3(1.0, .82, .5) * (.9 + .5 * step(.2, noise(vec3(time * 7.0)))); }   // one headlight is out
-  }
-  if (id < 1.5 && abs(n.z) > .7 && p.y > -.02 && p.y < .035 && p.x > -.62) c = mix(c, vec3(.55, .5, .36), .7 * smoothstep(.3, .5, f));   // what is left of a stripe
-  if (id > 6.5) glow = vec3(1.0, .5, .08) * 3.0 * pow(max(0.0, sin(time * 3.2)), 6.0);
-  float dust = clamp(.8 * smoothstep(.2, -.45, p.y) + .62 * max(0.0, n.y) + .5 * (g - .4) + .5 * (run - .45), 0.0, 1.0) * (.55 + .6 * fbm(p * 28.0));
-  c = mix(c, vec3(.36, .29, .2) * (.75 + .5 * f), min(dust * (id > 5.5 ? .3 : id > 2.5 && id < 4.5 ? .45 : id > 1.5 && gloss > .9 ? .5 : 1.0), .9)); gloss *= 1.0 - .85 * dust;
-}`;
-const MODEL = k => HEAD + `in vec2 q; out vec4 o; uniform mat3 M; uniform vec3 L, K; uniform float rad, tint, time; uniform sampler2D tag;` + WIN + GOLD + NOISE + SHAPES + (k ? TRUCK : SHIP) + `
-float shade(vec3 p, vec3 l) { float s = 1.0, t = .03; for (int i = 0; i < 14; i++) { float d = map(p + l * t).x; s = min(s, 9.0 * d / t); t += clamp(d, .02, .12); if (s < .02 || t > .9) break; } return clamp(s, 0.0, 1.0); }
-vec4 look(vec2 v, vec3 l, vec3 k) {   // colour, and how far towards the reader the surface is (-9 where there is none)
-  vec3 r = M * vec3(0.0, 0.0, -1.0), a = M * vec3(v, 2.5); r += vec3(1e-5); vec3 A = (-BOX - a) / r, B = (BOX - a) / r, lo = min(A, B), hi = max(A, B);
-  float t = max(lo.x, max(lo.y, lo.z)), end = min(hi.x, min(hi.y, hi.z)); vec2 h = vec2(1.0); if (t > end) return vec4(0.0, 0.0, 0.0, -9.0);
-  for (int i = 0; i < 60; i++) { h = map(a + r * t); if (h.x < .0025 || t > end) break; t += h.x * .92; }
-  if (t > end || h.x > .02) return vec4(0.0, 0.0, 0.0, -9.0);
-  vec3 p = a + r * t; float e = clamp(.35 / rad, .0012, .008);
-  vec3 n = vec3(0.0), c, glow; float gloss, dark = 1.0; int none = min(0, int(time));   // none is 0, but the driver cannot know, so it keeps the loops short
-  for (int i = none; i < 4; i++) { vec3 g = 2.0 * vec3(((i + 3) >> 1) & 1, (i >> 1) & 1, i & 1) - 1.0; n += g * map(p + g * e).x; }
-  n = normalize(n);
-  paint(p, n, h.y, c, glow, gloss);
-  for (int i = none; i < 2; i++) { float far = i == 0 ? .05 : .13; dark -= (i == 0 ? 15.0 : 10.5) * max(0.0, far - map(p + n * far).x); }
-  dark = clamp(dark, .15, 1.0); float sun = max(0.0, dot(n, l)); sun *= sun > 0.0 ? shade(p + n * .006, l) : 0.0;
-  float spark = pow(max(0.0, dot(n, normalize(l - r))), mix(10.0, 70.0, gloss)) * gloss * sun;
-  vec3 light = vec3(1.0, .95, .87) * 2.9 * sun + (vec3(.1, .13, .2) + vec3(.09, .1, .13) * max(0.0, -dot(n, r)) + vec3(.42, .2, .1) * max(0.0, dot(n, k))) * dark;
-  return vec4(c * light + vec3(1.0, .95, .88) * spark * 1.1 + glow, 2.5 - t);
-}
-float beam(vec2 a, vec2 b, float w) { vec2 d = b - a, g = q - a; float s = clamp(dot(g, d) / max(dot(d, d), 1e-5), 0.0, 1.0); return exp(-dot(g - d * s, g - d * s) / (w * w)); }
+// The ship and the truck are flat pictures (assets/img/sky-ship.webp and sky-truck.webp, taken of the solid models this
+// file held in version 0.0.54), turned to the way they move. Only what glows is drawn live: engine fire, shots, the lamp.
+// Lengths are in units of half the model; box is half the size of the picture.
+const PICTURE = HEAD + `in vec2 q; out vec4 o; uniform vec2 way, box; uniform float tint, time, sun, which; uniform sampler2D pic;` + WIN + GOLD + `
+float beam(vec2 g, vec2 a, vec2 b, float w) { vec2 d = b - a; g -= a; float s = clamp(dot(g, d) / max(dot(d, d), 1e-5), 0.0, 1.0); return exp(-dot(g - d * s, g - d * s) / (w * w)); }
 void main() {
-  vec3 l = M * L, k = M * K, c = vec3(0.0); float a = 0.0, z = -9.0; mat3 V = transpose(M);
-  if (max(abs(q.x), abs(q.y)) < 1.25) for (int i = min(0, int(time)); i < 4; i++) {
-    vec4 s = look(q + (vec2(float(i & 1), float(i >> 1)) * .5 - .25) / (rad * px), l, k);
-    if (s.w > -5.0) { c += (1.0 - exp(-s.rgb * 1.15)) * .25; a += .25; z = max(z, s.w); }
-  }
-  c = pow(c, vec3(.88));
-  ${k ? '' : `for (int i = 0; i < 4; i++) {   // engine fire
-    vec3 e = vec3(-1.0, i < 2 ? .055 : -.065, (i & 1) == 0 ? .15 : -.15), h = V * e, b = V * (e - vec3(.34 + .03 * sin(time * 17.0 + float(i) * 2.0), 0.0, 0.0));
-    if (max(h.z, b.z) + .02 > z) { float f = beam(h.xy, b.xy, .032), y = clamp(dot(q - h.xy, b.xy - h.xy) / max(dot(b.xy - h.xy, b.xy - h.xy), 1e-4), 0.0, 1.0); c += mix(vec3(.75, .9, 1.0), vec3(.12, .4, 1.0), smoothstep(0.0, .6, y)) * f * pow(1.0 - y, 1.6) * .9; a = max(a, f * (1.0 - y) * .5); }
-  }
-  for (int i = 0; i < 5; i++) {   // now and then a turret fires: three shots from the front one, and a little later two from the back
-    bool aft = i > 2; float t = mod(time + (aft ? 5.2 : 9.4), 11.0) - .3 * float(aft ? i - 3 : i);
-    if (t > 0.0 && t < .8) {
-      vec3 g = aft ? vec3(.1, .21, 0.0) : vec3(.7, .13, 0.0), h = V * (g + vec3(t * 2.4, .0, .0)), b = V * (g + vec3(max(0.0, t * 2.4 - .2), 0.0, 0.0)), m = V * g; float gone = 1.0 - smoothstep(.45, .8, t);
-      if (h.z + .05 > z) c += vec3(.35, .7, 1.0) * beam(b.xy, h.xy, .014) * gone * 1.6;
-      if (m.z + .08 > z) c += vec3(.7, .9, 1.0) * exp(-160.0 * dot(q - m.xy, q - m.xy)) * smoothstep(.14, 0.0, t);
+  bool ship = which < .5, back = ship && way.x < 0.0;   // flying to the left the ship is mirrored, so that its deck stays up
+  vec2 up = vec2(-way.y, way.x) * (back ? -1.0 : 1.0), p = vec2(dot(q, way), dot(q, up)), s = p;
+  if (back && abs(p.x + .1475) < .225 && abs(p.y + .0545 + .057 * (p.x + .1475)) < .044) { s.x = -.295 - p.x; s.y += -.057 * (s.x - p.x); }   // but the name on its side still reads from left to right
+  vec2 uv = s / box * .5 + .5; vec4 k = textureGrad(pic, vec2(uv.x, 1.0 - uv.y), dFdx(p) / box * .5, dFdy(p) / box * .5) * step(abs(p.x), box.x) * step(abs(p.y), box.y);
+  vec3 c = k.rgb * mix(sun, 1.0, smoothstep(.12, .3, k.b - k.r)); float a = k.a;   // its blue lights stay bright in the shade
+  if (ship) {
+    for (int i = 0; i < 2; i++) {   // engine fire
+      vec2 e = vec2(-1.0, i == 0 ? .066 : -.051); float y = (e.x - p.x) / (.34 + .03 * sin(time * 17.0 + float(i) * 2.0)), f = exp(-pow((p.y - e.y) / .034, 2.0)) * smoothstep(-.06, .02, y) * pow(clamp(1.0 - y, 0.0, 1.0), 1.6);
+      c += mix(vec3(.75, .9, 1.0), vec3(.12, .4, 1.0), smoothstep(0.0, .6, y)) * f * 1.1; a = max(a, f * .5);
     }
-  }`}
+    for (int i = 0; i < 5; i++) {   // now and then a turret fires: three shots from the front one, and a little later two from the back
+      bool aft = i > 2; float t = mod(time + (aft ? 5.2 : 9.4), 11.0) - .3 * float(aft ? i - 3 : i);
+      if (t > 0.0 && t < .8) {
+        vec2 m = aft ? vec2(.17, .196) : vec2(.76, .092), h = m + vec2(t * 2.4, 0.0), b = m + vec2(max(0.0, t * 2.4 - .2), 0.0);
+        c += vec3(.35, .7, 1.0) * beam(p, b, h, .014) * (1.0 - smoothstep(.45, .8, t)) * 1.6 + vec3(.7, .9, 1.0) * exp(-160.0 * dot(p - m, p - m)) * smoothstep(.14, 0.0, t);
+      }
+    }
+  } else {   // the lamp on the roof of the truck flashes, and lights the cab a little
+    vec2 g = p - vec2(.539, .281); float d = dot(g, g), beat = pow(max(0.0, sin(time * 5.2)), 6.0), core = exp(-d * 700.0), halo = exp(-d * 26.0);
+    c += (vec3(1.0, .8, .4) * core * 1.5 + vec3(1.0, .5, .08) * halo * .5) * beat; a = max(a, beat * max(core, halo * .3));
+  }
   o = vec4(gold(c, tint), a) * inside(gl_FragCoord.xy);
 }`;
-function nameplate(gl) {   // the name on the hull, written once into a small texture
- const cv = document.createElement('canvas'), x = cv.getContext('2d'), t = gl.createTexture(), font = '600 46px "IBM Plex Sans", Arial, sans-serif';
- cv.width = 330; cv.height = 64; x.font = font; x.textBaseline = 'middle'; x.fillStyle = '#eef2f7'; x.fillText('Lixivi', 6, 34); x.fillStyle = '#4d9be8'; x.fillText('ATLAS', 6 + x.measureText('Lixivi').width, 34);
- x.beginPath(); x.moveTo(300, 6); x.bezierCurveTo(312, 24, 322, 32, 322, 40); x.arc(300, 40, 22, 0, Math.PI); x.bezierCurveTo(278, 32, 288, 24, 300, 6); x.fillStyle = '#f7b34b'; x.fill();
- gl.activeTexture(gl.TEXTURE7); gl.bindTexture(gl.TEXTURE_2D, t); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, cv);
- for (const k of [gl.TEXTURE_WRAP_S, gl.TEXTURE_WRAP_T]) gl.texParameteri(gl.TEXTURE_2D, k, gl.CLAMP_TO_EDGE);
- gl.generateMipmap(gl.TEXTURE_2D); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); gl.activeTexture(gl.TEXTURE0);
- return t;
+function picture(gl, name) {   // the texture of a picture; it is ready once `size` is known
+ const pic = {t: gl.createTexture(), size: null, bad: false}, im = new Image();
+ im.onload = () => {
+  gl.activeTexture(gl.TEXTURE7); gl.bindTexture(gl.TEXTURE_2D, pic.t); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
+  gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, im); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
+  for (const k of [gl.TEXTURE_WRAP_S, gl.TEXTURE_WRAP_T]) gl.texParameteri(gl.TEXTURE_2D, k, gl.CLAMP_TO_EDGE);
+  gl.generateMipmap(gl.TEXTURE_2D); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); gl.activeTexture(gl.TEXTURE0);
+  pic.size = [im.naturalWidth, im.naturalHeight];
+ };
+ im.onerror = () => { pic.bad = true; };
+ im.src = `${ROOT}assets/img/sky-${name}.webp`;
+ return pic;
 }
 
 // ---------- WebGL ----------
@@ -385,7 +266,7 @@ function ready(gl, q) {   // building a shader can take a while, so ask first an
  for (let i = gl.getProgramParameter(q.p, gl.ACTIVE_UNIFORMS) - 1; i >= 0; i--) { const n = gl.getActiveUniform(q.p, i).name; q.u[n.replace('[0]', '')] = gl.getUniformLocation(q.p, n); }
  return true;
 }
-let late = false;   // the small models may come a moment after the rest
+let late = false;   // the ship and the truck may come a moment after the rest
 const kits = new WeakMap();   // planets can be drawn on two canvases: behind the Earth and, now and then, in front of it
 function balls(gl, list, o) {   // returns false while a shader is still being built
  if (!kits.has(gl)) kits.set(gl, {vao: gl.createVertexArray()});
@@ -398,21 +279,21 @@ function balls(gl, list, o) {   // returns false while a shader is still being b
   if (x + h < 0 || x - h > o.w || y + h < 0 || y - h > o.h) continue;
   const ship = b.craft != null;
   if (ship && !s.front && Math.hypot(s.x - home.x, s.y - home.y) < home.r - s.r) continue;   // behind the Earth
-  const q = kit[ship ? b.id : b.kind ?? 'sun'] ||= program(gl, QUAD, ship ? MODEL(b.craft) : sun ? FLAME : BALL(b.kind));
+  const q = kit[ship ? b.id : b.kind ?? 'sun'] ||= program(gl, QUAD, ship ? PICTURE : sun ? FLAME : BALL(b.kind));
   if (!ready(gl, q)) { if (ship) late = late || !q.bad; else done = done && q.bad; continue; }
   const u = q.u;
   gl.useProgram(q.p);
   gl.uniform2f(u.span2, o.w, o.h); gl.uniform2f(u.span, o.w, o.h); gl.uniform1f(u.px, o.px); gl.uniform4fv(u.win, o.win);
   gl.uniform2f(u.at, x, y); gl.uniform1f(u.half2, h); gl.uniform1f(u.rad, s.r); gl.uniform1f(u.tint, o.tint);
   if (sun) { gl.uniform1f(u.time, clock); gl.uniform1f(u.reach, reach); }
-  else if (ship) {   // the ship points where it is going, its deck a little towards us; the truck tumbles slowly
-   let X, Y; const s1 = b.th + clock * b.pace, t = clock * .11 + .6, back = unit(s.p.map(v => -v));
-   if (b.craft) { const e = add(N0.map(v => v * .8), U0, -.6), f = square(V0, unit(e)); X = add(f.map(v => v * Math.cos(t)), cross(unit(e), f), Math.sin(t)); Y = square(add(unit(e), X, .35 * Math.sin(t * .6)), X); Y = add(Y.map(v => v * Math.cos(t * .37)), cross(X, Y), Math.sin(t * .37)); }
-   else { X = unit(add(U0.map(v => -v * Math.sin(s1)), LEAN, Math.cos(s1))); Y = square(add(N0, back, .55), X); }
-   const near = b.round && seen.find(o => o.b.id === b.round);
-   kit.tag ||= nameplate(gl); gl.activeTexture(gl.TEXTURE7); gl.bindTexture(gl.TEXTURE_2D, kit.tag); gl.activeTexture(gl.TEXTURE0); gl.uniform1i(u.tag, 7);
-   gl.uniformMatrix3fv(u.M, false, flat(mul([X, Y, cross(X, Y)], tq)));
-   gl.uniform3fv(u.L, app(Q, unit(add(SUN, s.p, -1)))); gl.uniform3fv(u.K, app(Q, near ? unit(add(near.p, s.p, -1)) : back)); gl.uniform1f(u.time, clock);
+  else if (ship) {   // the ship points where it is going; the truck tumbles slowly
+   const pic = kit[b.id + 'Pic'] ||= picture(gl, b.craft ? 'truck' : 'ship');
+   if (!pic.size) { late = late || !pic.bad; continue; }
+   const s1 = b.th + clock * b.pace, go = b.craft ? null : app(Q, add(U0.map(v => -v * Math.sin(s1)), LEAN, Math.cos(s1))), l = go && Math.hypot(go[0], go[1]), t = .15 + clock * .12, wide = b.craft ? 1.12 : 1.06;
+   gl.uniform2f(u.way, ...(!go ? [Math.cos(t), Math.sin(t)] : l > .05 ? [go[0] / l, go[1] / l] : [1, 0]));
+   gl.uniform2f(u.box, wide, wide * pic.size[1] / pic.size[0]); gl.uniform1f(u.which, b.craft); gl.uniform1f(u.time, clock);
+   gl.uniform1f(u.sun, .26 + .66 * smooth(-.7, .6, app(Q, unit(add(SUN, s.p, -1)))[2]));   // darker when the Sun stands behind it
+   gl.activeTexture(gl.TEXTURE7); gl.bindTexture(gl.TEXTURE_2D, pic.t); gl.activeTexture(gl.TEXTURE0); gl.uniform1i(u.pic, 7);
   } else {
    const ax = unit(add(add(N0, U0, b.tilt[0]), V0, b.tilt[1])), x0 = square(U0, ax), t = clock * b.spin * 2, X = add(x0.map(v => v * Math.cos(t)), cross(x0, ax), Math.sin(t));
    gl.uniformMatrix3fv(u.M, false, flat(mul([X, ax, cross(X, ax)], tq)));

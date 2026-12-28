@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.0.62 (2026-12-28)
+
+Data
+
+- Lithuania is in the atlas: Panevėžys, closed in 2009.
+- Four more closed landfills: Henchir El Yahoudia, Tunis, with nine wells in the waste; Sungai Kembong, Malaysia; and two in Wisconsin, United States, that the paper does not name.
+- More values for Ampar Tenang (Malaysia), Hrybovychi (Lviv, Ukraine, after reclamation) and Akouédo (Abidjan). Akouédo is now listed as closed, because its last waste came in 2019.
+- Flagged, each with its reason: the chloride of Henchir El Yahoudia, the conductivity and ammonia of Ampar Tenang in Yusoff et al. 2013, three values of Lviv and the acetone of the Wisconsin landfills.
+- Read but not entered: Adewuyi & Opasina 2010 (Aperin, Nigeria), whose "leachate" was made in the laboratory from soil of the dump.
+
 ## 0.0.61 (2026-12-28)
 
 Data

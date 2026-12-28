@@ -1,14 +1,14 @@
 {
- "version": "0.0.62",
+ "version": "0.0.63",
  "generated": "2026-12-28",
  "counts": {
   "checked": 0,
-  "sources": 445,
-  "sites": 870,
-  "samples": 2467,
-  "measurements": 57306,
+  "sources": 448,
+  "sites": 875,
+  "samples": 2526,
+  "measurements": 57593,
   "parameters": 153,
-  "screening_log": 617
+  "screening_log": 621
  },
  "countries": [
   {
@@ -226,8 +226,8 @@
    "iso_n3": "752",
    "name": "Sweden",
    "continent": "Europe",
-   "sites": 6,
-   "values": 1052,
+   "sites": 7,
+   "values": 1076,
    "regs": 0,
    "results": 0
   },
@@ -646,8 +646,8 @@
    "iso_n3": "410",
    "name": "South Korea",
    "continent": "Asia",
-   "sites": 9,
-   "values": 152,
+   "sites": 13,
+   "values": 415,
    "regs": 0,
    "results": 0
   },
@@ -3957,6 +3957,27 @@
    "doi": "10.2306/scienceasia1513-1874.2013.39.392",
    "url": "https://doi.org/10.2306/scienceasia1513-1874.2013.39.392",
    "year": 2013
+  },
+  "S0447": {
+   "short": "Kim et al. 1997",
+   "citation": "Kim, Kim, Sung & Heo 1997, Korean Journal of Environmental Agriculture 16(2):136-141",
+   "doi": "",
+   "url": "https://openalex.org/W897632051",
+   "year": 1997
+  },
+  "S0448": {
+   "short": "Paik & Kam 2021",
+   "citation": "Paik & Kam 2021, Journal of Environmental Science International 30(8):673-684",
+   "doi": "10.5322/JESI.2021.30.8.673",
+   "url": "https://doi.org/10.5322/JESI.2021.30.8.673",
+   "year": 2021
+  },
+  "S0449": {
+   "short": "Wirström 2026",
+   "citation": "Wirström 2026, bachelor thesis, Linnaeus University, Sweden (urn:nbn:se:lnu:diva-147518)",
+   "doi": "",
+   "url": "http://urn.kb.se/resolve?urn=urn:nbn:se:lnu:diva-147518",
+   "year": 2026
   }
  },
  "typical": {
@@ -4131,34 +4152,34 @@
   "nh3n": {
    "unit": "mg/L",
    "all": [
-    503,
+    506,
     3,
-    894.3,
-    530.0,
+    899.4,
+    533.0,
     false
    ],
    "active": [
-    243,
+    244,
     0,
-    1056.0,
-    722.0,
+    1061.0,
+    734.4,
     false
    ],
    "inactive": [
-    101,
+    103,
     0,
-    680.8,
-    356.0,
+    695.2,
+    357.7,
     false
    ]
   },
   "bod5": {
    "unit": "mg/L",
    "all": [
-    452,
+    455,
     21,
-    1832.0,
-    253.0,
+    1822.0,
+    254.0,
     false
    ],
    "active": [
@@ -4179,10 +4200,10 @@
   "cod": {
    "unit": "mg/L",
    "all": [
-    529,
+    532,
     1,
-    6219.0,
-    2280.0,
+    6194.0,
+    2266.0,
     false
    ],
    "active": [
@@ -4203,96 +4224,96 @@
   "pfos": {
    "unit": "ng/L",
    "all": [
-    325,
+    328,
     19,
-    277.4,
-    107.5,
+    275.2,
+    105.7,
     false
    ],
    "active": [
-    132,
+    145,
     7,
-    328.5,
+    325.8,
     160.0,
     false
    ],
    "inactive": [
-    82,
+    85,
     3,
-    275.6,
-    83.7,
+    280.7,
+    84.4,
     false
    ]
   },
   "pfoa": {
    "unit": "ng/L",
    "all": [
-    325,
+    328,
     0,
-    1714.0,
-    538.0,
+    1705.0,
+    539.0,
     false
    ],
    "active": [
-    133,
+    146,
     0,
-    2808.0,
-    749.9,
+    2664.0,
+    767.4,
     false
    ],
    "inactive": [
-    81,
+    84,
     0,
-    714.5,
-    238.0,
+    746.8,
+    276.0,
     false
    ]
   },
   "pfhxa": {
    "unit": "ng/L",
    "all": [
-    258,
+    261,
     1,
-    1446.0,
-    886.0,
+    1432.0,
+    880.0,
     false
    ],
    "active": [
-    103,
+    116,
     0,
-    1650.0,
-    1200.0,
+    1624.0,
+    1187.0,
     false
    ],
    "inactive": [
-    44,
+    47,
     0,
-    978.9,
-    316.0,
+    993.9,
+    355.0,
     false
    ]
   },
   "pfbs": {
    "unit": "ng/L",
    "all": [
-    274,
+    277,
     19,
-    2850.0,
-    302.4,
+    2827.0,
+    310.0,
     false
    ],
    "active": [
-    84,
+    97,
     5,
-    2799.0,
-    830.0,
+    2549.0,
+    715.0,
     false
    ],
    "inactive": [
-    74,
+    77,
     7,
-    1287.0,
-    73.55,
+    1270.0,
+    96.7,
     false
    ]
   },
@@ -4306,17 +4327,17 @@
     false
    ],
    "active": [
-    7,
-    0,
-    28130.0,
-    22800.0,
+    20,
+    2,
+    11380.0,
+    3491.0,
     false
    ],
    "inactive": [
-    9,
+    12,
     0,
-    10290.0,
-    11600.0,
+    8070.0,
+    2107.0,
     false
    ]
   },
@@ -4491,7 +4512,7 @@
   "ph": {
    "unit": "pH units",
    "all": [
-    663,
+    666,
     0,
     7.673,
     7.73,
@@ -29973,7 +29994,7 @@
    "country": "US",
    "region": "Florida",
    "type": "landfill",
-   "status": "not stated",
+   "status": "active",
    "opened": null,
    "closed": null,
    "waste": "municipal",
@@ -29987,8 +30008,12 @@
    "tier_c": false,
    "first": "not stated",
    "last": "not stated",
-   "state": "not stated",
-   "first_waste": null,
+   "state": "active",
+   "first_waste": {
+    "min": 39,
+    "max": 39,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0161"
@@ -30121,7 +30146,7 @@
    "country": "US",
    "region": "Florida",
    "type": "landfill",
-   "status": "not stated",
+   "status": "active",
    "opened": null,
    "closed": null,
    "waste": "municipal",
@@ -30135,8 +30160,12 @@
    "tier_c": false,
    "first": "2019-02",
    "last": "2020-07",
-   "state": "not stated",
-   "first_waste": null,
+   "state": "active",
+   "first_waste": {
+    "min": 51,
+    "max": 51,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0161"
@@ -30195,7 +30224,7 @@
    "country": "US",
    "region": "Florida",
    "type": "landfill",
-   "status": "not stated",
+   "status": "active",
    "opened": null,
    "closed": null,
    "waste": "municipal",
@@ -30209,8 +30238,12 @@
    "tier_c": false,
    "first": "not stated",
    "last": "not stated",
-   "state": "not stated",
-   "first_waste": null,
+   "state": "active",
+   "first_waste": {
+    "min": 23,
+    "max": 23,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0161"
@@ -30269,7 +30302,7 @@
    "country": "US",
    "region": "Florida",
    "type": "landfill",
-   "status": "not stated",
+   "status": "active",
    "opened": null,
    "closed": null,
    "waste": "municipal",
@@ -30283,8 +30316,12 @@
    "tier_c": false,
    "first": "not stated",
    "last": "not stated",
-   "state": "not stated",
-   "first_waste": null,
+   "state": "active",
+   "first_waste": {
+    "min": 7,
+    "max": 27,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0161"
@@ -30343,7 +30380,7 @@
    "country": "US",
    "region": "Florida",
    "type": "landfill",
-   "status": "not stated",
+   "status": "active",
    "opened": null,
    "closed": null,
    "waste": "municipal",
@@ -30357,8 +30394,12 @@
    "tier_c": false,
    "first": "2019-03",
    "last": "not stated",
-   "state": "not stated",
-   "first_waste": null,
+   "state": "active",
+   "first_waste": {
+    "min": 31,
+    "max": 31,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0161",
@@ -30418,7 +30459,7 @@
    "country": "US",
    "region": "Florida",
    "type": "landfill",
-   "status": "not stated",
+   "status": "active",
    "opened": null,
    "closed": null,
    "waste": "municipal",
@@ -30432,8 +30473,12 @@
    "tier_c": false,
    "first": "not stated",
    "last": "not stated",
-   "state": "not stated",
-   "first_waste": null,
+   "state": "active",
+   "first_waste": {
+    "min": 44,
+    "max": 44,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0161"
@@ -30492,7 +30537,7 @@
    "country": "US",
    "region": "Florida",
    "type": "landfill",
-   "status": "not stated",
+   "status": "active",
    "opened": null,
    "closed": null,
    "waste": "municipal",
@@ -30506,8 +30551,12 @@
    "tier_c": false,
    "first": "not stated",
    "last": "not stated",
-   "state": "not stated",
-   "first_waste": null,
+   "state": "mixed",
+   "first_waste": {
+    "min": 9,
+    "max": 31,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0161"
@@ -30566,7 +30615,7 @@
    "country": "US",
    "region": "Florida",
    "type": "landfill",
-   "status": "not stated",
+   "status": "active",
    "opened": null,
    "closed": null,
    "waste": "municipal",
@@ -30580,8 +30629,12 @@
    "tier_c": false,
    "first": "not stated",
    "last": "not stated",
-   "state": "not stated",
-   "first_waste": null,
+   "state": "active",
+   "first_waste": {
+    "min": 12,
+    "max": 30,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0161"
@@ -30640,7 +30693,7 @@
    "country": "US",
    "region": "Florida",
    "type": "landfill",
-   "status": "not stated",
+   "status": "active",
    "opened": null,
    "closed": null,
    "waste": "municipal",
@@ -30654,8 +30707,12 @@
    "tier_c": false,
    "first": "not stated",
    "last": "not stated",
-   "state": "not stated",
-   "first_waste": null,
+   "state": "active",
+   "first_waste": {
+    "min": 36,
+    "max": 36,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0161"
@@ -30705,7 +30762,7 @@
    "country": "US",
    "region": "Florida",
    "type": "landfill",
-   "status": "not stated",
+   "status": "active",
    "opened": null,
    "closed": null,
    "waste": "municipal",
@@ -30719,8 +30776,12 @@
    "tier_c": false,
    "first": "not stated",
    "last": "not stated",
-   "state": "not stated",
-   "first_waste": null,
+   "state": "mixed",
+   "first_waste": {
+    "min": 5,
+    "max": 27,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0161"
@@ -30779,7 +30840,7 @@
    "country": "US",
    "region": "Florida",
    "type": "landfill",
-   "status": "not stated",
+   "status": "active",
    "opened": null,
    "closed": null,
    "waste": "municipal",
@@ -30793,8 +30854,12 @@
    "tier_c": false,
    "first": "not stated",
    "last": "not stated",
-   "state": "not stated",
-   "first_waste": null,
+   "state": "active",
+   "first_waste": {
+    "min": 28,
+    "max": 28,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0161"
@@ -30853,7 +30918,7 @@
    "country": "US",
    "region": "Florida",
    "type": "landfill",
-   "status": "not stated",
+   "status": "active",
    "opened": null,
    "closed": null,
    "waste": "municipal",
@@ -30867,8 +30932,12 @@
    "tier_c": false,
    "first": "not stated",
    "last": "not stated",
-   "state": "not stated",
-   "first_waste": null,
+   "state": "active",
+   "first_waste": {
+    "min": 31,
+    "max": 31,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0161"
@@ -30927,7 +30996,7 @@
    "country": "US",
    "region": "Florida",
    "type": "landfill",
-   "status": "not stated",
+   "status": "active",
    "opened": null,
    "closed": null,
    "waste": "municipal",
@@ -30941,8 +31010,12 @@
    "tier_c": false,
    "first": "not stated",
    "last": "not stated",
-   "state": "not stated",
-   "first_waste": null,
+   "state": "mixed",
+   "first_waste": {
+    "min": 19,
+    "max": 42,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0161"
@@ -95236,8 +95309,12 @@
    "tier_c": true,
    "first": "not stated",
    "last": "not stated",
-   "state": "not stated",
-   "first_waste": null,
+   "state": "mixed",
+   "first_waste": {
+    "min": 3,
+    "max": 58,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0382"
@@ -95310,8 +95387,12 @@
    "tier_c": true,
    "first": "not stated",
    "last": "not stated",
-   "state": "not stated",
-   "first_waste": null,
+   "state": "mixed",
+   "first_waste": {
+    "min": 9,
+    "max": 64,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0382"
@@ -95384,8 +95465,12 @@
    "tier_c": true,
    "first": "not stated",
    "last": "not stated",
-   "state": "not stated",
-   "first_waste": null,
+   "state": "mixed",
+   "first_waste": {
+    "min": 3,
+    "max": 39,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
     "S0382"
@@ -101371,17 +101456,22 @@
    "lat": 35.21,
    "lon": 129.13,
    "coord": "locality",
-   "samples": 1,
-   "values": 18,
+   "samples": 11,
+   "values": 52,
    "flagged": 0,
    "tier_c": false,
-   "first": "1993",
+   "first": "1987",
    "last": "2024",
-   "state": "inactive",
-   "first_waste": null,
+   "state": "mixed",
+   "first_waste": {
+    "min": 0.3,
+    "max": 3.1,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
-    "S0424"
+    "S0424",
+    "S0447"
    ],
    "key": {
     "ph": {
@@ -101411,6 +101501,15 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "nh3n": {
+     "n": 3,
+     "med": 2400.0,
+     "lo": 2300.0,
+     "hi": 3275.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "tss": {
      "n": 1,
      "med": 27.0,
@@ -101436,17 +101535,22 @@
    "lat": 35.1,
    "lon": 128.94,
    "coord": "locality",
-   "samples": 1,
-   "values": 18,
-   "flagged": 0,
+   "samples": 22,
+   "values": 81,
+   "flagged": 5,
    "tier_c": false,
-   "first": "1997",
+   "first": "1993",
    "last": "2024",
-   "state": "inactive",
-   "first_waste": null,
+   "state": "mixed",
+   "first_waste": {
+    "min": 0.5,
+    "max": 2.4,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
-    "S0424"
+    "S0424",
+    "S0447"
    ],
    "key": {
     "ph": {
@@ -101472,6 +101576,15 @@
      "med": 128.0,
      "lo": 1.0,
      "hi": 1412.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 4,
+     "med": 2287.0,
+     "lo": 1006.0,
+     "hi": 2662.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -103639,6 +103752,441 @@
      "lo": 3446.0,
      "hi": 3446.0,
      "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "KR-26-0003",
+   "name": "Hwamyeong, Busan",
+   "country": "KR",
+   "region": "Busan",
+   "type": "sanitary landfill",
+   "status": "inactive",
+   "opened": 1985,
+   "closed": 1987,
+   "waste": "municipal",
+   "operation": "two sheets of PE film as liner; leachate treated on site",
+   "lat": 35.235,
+   "lon": 129.01,
+   "coord": "locality",
+   "samples": 14,
+   "values": 40,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "1985",
+   "last": "1995",
+   "state": "mixed",
+   "first_waste": {
+    "min": 0.2,
+    "max": 3.8,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 1,
+    "max": 2
+   },
+   "sources": [
+    "S0447"
+   ],
+   "key": {
+    "nh3n": {
+     "n": 4,
+     "med": 580.0,
+     "lo": 530.0,
+     "hi": 660.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "KR-49-0001",
+   "name": "Landfill HL, Jeju (Paik & Kam, not named)",
+   "country": "KR",
+   "region": "Jeju City, Jeju Island",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "raw leachate goes to a municipal wastewater treatment plant",
+   "lat": 33.5,
+   "lon": 126.53,
+   "coord": "area",
+   "samples": 2,
+   "values": 42,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014",
+   "last": "2015-10",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0448"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.9,
+     "lo": 7.5,
+     "hi": 8.3,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 1641.0,
+     "lo": 1429.0,
+     "hi": 2041.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 374.0,
+     "lo": 298.0,
+     "hi": 494.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 41.0,
+     "lo": 22.0,
+     "hi": 63.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 37.0,
+     "lo": 24.0,
+     "hi": 48.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 305.0,
+     "lo": 165.0,
+     "hi": 352.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 157.0,
+     "lo": 105.0,
+     "hi": 226.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 317.0,
+     "lo": 131.0,
+     "hi": 508.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "KR-49-0002",
+   "name": "Landfill WL, Jeju (Paik & Kam, not named)",
+   "country": "KR",
+   "region": "Jeju City, Jeju Island",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "raw leachate goes to a municipal wastewater treatment plant",
+   "lat": 33.5,
+   "lon": 126.53,
+   "coord": "area",
+   "samples": 2,
+   "values": 42,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014",
+   "last": "2015-10",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0448"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.5,
+     "lo": 7.3,
+     "hi": 7.8,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 1410.0,
+     "lo": 1231.0,
+     "hi": 1633.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 408.0,
+     "lo": 216.0,
+     "hi": 720.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 127.0,
+     "lo": 26.0,
+     "hi": 310.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 38.0,
+     "lo": 20.0,
+     "hi": 66.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 789.0,
+     "lo": 343.0,
+     "hi": 1032.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 333.0,
+     "lo": 157.0,
+     "hi": 665.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 697.0,
+     "lo": 354.0,
+     "hi": 1025.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "KR-49-0003",
+   "name": "Landfill EL, Jeju (Paik & Kam, not named)",
+   "country": "KR",
+   "region": "Jeju City, Jeju Island",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "raw leachate goes to a municipal wastewater treatment plant",
+   "lat": 33.5,
+   "lon": 126.53,
+   "coord": "area",
+   "samples": 2,
+   "values": 42,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2014",
+   "last": "2015-10",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0448"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.0,
+     "lo": 7.7,
+     "hi": 8.3,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 2266.0,
+     "lo": 2041.0,
+     "hi": 2564.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 353.0,
+     "lo": 247.0,
+     "hi": 525.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 41.0,
+     "lo": 36.0,
+     "hi": 46.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 40.0,
+     "lo": 26.0,
+     "hi": 59.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 1110.0,
+     "lo": 899.0,
+     "hi": 1301.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 235.0,
+     "lo": 176.0,
+     "hi": 283.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 1253.0,
+     "lo": 944.0,
+     "hi": 1578.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "SE-F-0001",
+   "name": "Flishult, Vetlanda",
+   "country": "SE",
+   "region": "Jönköping County",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1974,
+   "closed": null,
+   "waste": "municipal and industrial, non-hazardous",
+   "operation": "leachate passes an aerated pond and a settling pond (both from 2010) before it is pumped to the municipal treatment plant",
+   "lat": 57.43,
+   "lon": 14.98,
+   "coord": "area",
+   "samples": 8,
+   "values": 24,
+   "flagged": 1,
+   "tier_c": true,
+   "first": "1997",
+   "last": "2025",
+   "state": "active",
+   "first_waste": {
+    "min": 23,
+    "max": 51,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0449"
+   ],
+   "key": {
+    "zn": {
+     "n": 1,
+     "med": 264.0,
+     "lo": 264.0,
+     "hi": 264.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 37.6,
+     "lo": 37.6,
+     "hi": 37.6,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 23.0,
+     "lo": 23.0,
+     "hi": 43.7,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 9.3,
+     "lo": 9.3,
+     "hi": 9.3,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "as": {
+     "n": 1,
+     "med": 21.5,
+     "lo": 21.5,
+     "hi": 21.5,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 63.7,
+     "lo": 63.7,
+     "hi": 63.7,
+     "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     }

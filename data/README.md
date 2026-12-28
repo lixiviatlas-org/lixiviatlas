@@ -1,19 +1,19 @@
 # The data
 
 <!-- version -->
-Version 0.0.62 (2026-12-28).
+Version 0.0.63 (2026-12-28).
 <!-- end version -->
 Linked CSV tables, UTF-8, comma separated, one header row. `datapackage.json` at the top of the repository describes every column (Frictionless Data Package standard), so tools such as `frictionless validate datapackage.json` can check the files.
 
 <!-- tables -->
 | File | Rows | What one row is |
 |---|---:|---|
-| `data/sources.csv` | 445 | One paper, thesis, report or dataset that reports leachate values. |
-| `data/sites.csv` | 870 | One landfill or dumpsite. One site keeps one ID across every source that reports it. |
-| `data/samples.csv` | 2,467 | One sampling event, or one summary of n sampling events as a source reports it. |
-| `data/measurements.csv` | 57,306 | One reported value. Long format: one row per value, never overwritten. |
+| `data/sources.csv` | 448 | One paper, thesis, report or dataset that reports leachate values. |
+| `data/sites.csv` | 875 | One landfill or dumpsite. One site keeps one ID across every source that reports it. |
+| `data/samples.csv` | 2,526 | One sampling event, or one summary of n sampling events as a source reports it. |
+| `data/measurements.csv` | 57,593 | One reported value. Long format: one row per value, never overwritten. |
 | `data/search_log.csv` | 32 | Every search run to find papers and reports: where, when, the exact words, and how many results. |
-| `data/screening_log.csv` | 617 | Every candidate source screened, with the decision and the reason, included or not. |
+| `data/screening_log.csv` | 621 | Every candidate source screened, with the decision and the reason, included or not. |
 | `data/countries.csv` | 83 | Countries that have at least one landfill, from papers or regulators. |
 | `data/parameters.csv` | 153 | One parameter: its code, name, and the one unit the atlas keeps it in. |
 | `data/regulators/landfills.csv` | 181 | One landfill in a regulator's open records. |
@@ -67,28 +67,28 @@ Codes used in every table, with the unit and basis the values are kept in (`para
 <!-- parameters -->
 | Code | Parameter | Standard unit | Basis | Values from papers |
 |---|---|---|---|---:|
-| `ph` | pH | pH units |  | 2089 |
+| `ph` | pH | pH units |  | 2100 |
 | `ec` | Electrical conductivity | uS/cm |  | 1480 |
 | `alk` | Total alkalinity | mg/L | as CaCO3 | 961 |
 | `do` | Dissolved oxygen | mg/L |  | 166 |
-| `color` | Apparent colour | CU | apparent colour, platinum-cobalt units | 157 |
+| `color` | Apparent colour | CU | apparent colour, platinum-cobalt units | 166 |
 | `temp` | Temperature | degC |  | 321 |
-| `cod` | Chemical oxygen demand | mg/L | as O2 | 1756 |
-| `bod5` | Five-day biochemical oxygen demand | mg/L | as O2 | 1436 |
-| `toc` | Total organic carbon | mg/L | as C | 476 |
+| `cod` | Chemical oxygen demand | mg/L | as O2 | 1766 |
+| `bod5` | Five-day biochemical oxygen demand | mg/L | as O2 | 1446 |
+| `toc` | Total organic carbon | mg/L | as C | 478 |
 | `doc` | Dissolved organic carbon | mg/L | as C | 377 |
 | `vfa` | Volatile fatty acids (total) | mg/L | as acetic acid | 53 |
-| `nh3n` | Ammonia nitrogen | mg/L | as N | 1545 |
-| `no3n` | Nitrate nitrogen | mg/L | as N | 855 |
+| `nh3n` | Ammonia nitrogen | mg/L | as N | 1556 |
+| `no3n` | Nitrate nitrogen | mg/L | as N | 865 |
 | `noxn` | Nitrate plus nitrite nitrogen | mg/L | as N | 146 |
 | `tkn` | Total Kjeldahl nitrogen | mg/L | as N | 660 |
 | `orgn` | Organic nitrogen | mg/L | as N | 83 |
-| `tn` | Total nitrogen (form as printed) | mg/L | as N (form as printed) | 292 |
+| `tn` | Total nitrogen (form as printed) | mg/L | as N (form as printed) | 334 |
 | `po4` | Phosphate (basis not stated) | mg/L | as reported (PO4 or P not stated) | 411 |
-| `p` | Phosphorus (form not stated) | mg/L | form not stated | 650 |
+| `p` | Phosphorus (form not stated) | mg/L | form not stated | 685 |
 | `tds` | Total dissolved solids | mg/L |  | 793 |
 | `ts` | Total solids | mg/L |  | 314 |
-| `tss` | Total suspended solids | mg/L |  | 818 |
+| `tss` | Total suspended solids | mg/L |  | 827 |
 | `tfs` | Total fixed solids | mg/L |  | 58 |
 | `tvs` | Total volatile solids | mg/L |  | 130 |
 | `fss` | Fixed suspended solids | mg/L |  | 26 |
@@ -103,18 +103,18 @@ Codes used in every table, with the unit and basis the values are kept in (`para
 | `ca` | Calcium | mg/L |  | 845 |
 | `mg` | Magnesium | mg/L |  | 925 |
 | `sio2` | Silica | mg/L | as SiO2 | 61 |
-| `fe` | Iron | mg/L |  | 1307 |
+| `fe` | Iron | mg/L |  | 1309 |
 | `fe2` | Iron (II) | mg/L |  | 16 |
 | `mn` | Manganese | mg/L |  | 913 |
-| `zn` | Zinc | ug/L |  | 1215 |
-| `ni` | Nickel | ug/L |  | 948 |
-| `cu` | Copper | ug/L |  | 1105 |
-| `pb` | Lead | ug/L |  | 1098 |
-| `cr` | Chromium | ug/L |  | 1080 |
-| `cr6` | Chromium (VI) | ug/L |  | 40 |
-| `cd` | Cadmium | ug/L |  | 977 |
-| `as` | Arsenic | ug/L |  | 405 |
-| `hg` | Mercury | ug/L |  | 242 |
+| `zn` | Zinc | ug/L |  | 1224 |
+| `ni` | Nickel | ug/L |  | 950 |
+| `cu` | Copper | ug/L |  | 1114 |
+| `pb` | Lead | ug/L |  | 1106 |
+| `cr` | Chromium | ug/L |  | 1089 |
+| `cr6` | Chromium (VI) | ug/L |  | 42 |
+| `cd` | Cadmium | ug/L |  | 983 |
+| `as` | Arsenic | ug/L |  | 410 |
+| `hg` | Mercury | ug/L |  | 245 |
 | `se` | Selenium | ug/L |  | 174 |
 | `co` | Cobalt | ug/L |  | 444 |
 | `v` | Vanadium | ug/L |  | 295 |
@@ -132,25 +132,25 @@ Codes used in every table, with the unit and basis the values are kept in (`para
 | `pfpra` | Perfluoropropanoic acid (PFPrA) | ng/L |  | 5 |
 | `pfba` | Perfluorobutanoic acid (PFBA) | ng/L |  | 554 |
 | `pfpea` | Perfluoropentanoic acid (PFPeA) | ng/L |  | 542 |
-| `pfhxa` | Perfluorohexanoic acid (PFHxA) | ng/L |  | 676 |
+| `pfhxa` | Perfluorohexanoic acid (PFHxA) | ng/L |  | 685 |
 | `pfhpa` | Perfluoroheptanoic acid (PFHpA) | ng/L |  | 650 |
-| `pfoa` | Perfluorooctanoic acid (PFOA) | ng/L |  | 767 |
-| `pfna` | Perfluorononanoic acid (PFNA) | ng/L |  | 693 |
-| `pfda` | Perfluorodecanoic acid (PFDA) | ng/L |  | 620 |
-| `pfunda` | Perfluoroundecanoic acid (PFUnDA) | ng/L |  | 604 |
-| `pfdoda` | Perfluorododecanoic acid (PFDoDA) | ng/L |  | 598 |
+| `pfoa` | Perfluorooctanoic acid (PFOA) | ng/L |  | 776 |
+| `pfna` | Perfluorononanoic acid (PFNA) | ng/L |  | 702 |
+| `pfda` | Perfluorodecanoic acid (PFDA) | ng/L |  | 629 |
+| `pfunda` | Perfluoroundecanoic acid (PFUnDA) | ng/L |  | 607 |
+| `pfdoda` | Perfluorododecanoic acid (PFDoDA) | ng/L |  | 601 |
 | `pftrda` | Perfluorotridecanoic acid (PFTrDA) | ng/L |  | 415 |
 | `pfteda` | Perfluorotetradecanoic acid (PFTeDA) | ng/L |  | 409 |
 | `pfhxda` | Perfluorohexadecanoic acid (PFHxDA) | ng/L |  | 131 |
 | `pfoda` | Perfluorooctadecanoic acid (PFODA) | ng/L |  | 123 |
 | `pfprs` | Perfluoropropane sulfonate (PFPrS) | ng/L |  | 36 |
-| `pfbs` | Perfluorobutane sulfonate (PFBS) | ng/L |  | 622 |
+| `pfbs` | Perfluorobutane sulfonate (PFBS) | ng/L |  | 631 |
 | `pfpes` | Perfluoropentane sulfonate (PFPeS) | ng/L |  | 358 |
-| `pfhxs` | Perfluorohexane sulfonate (PFHxS) | ng/L |  | 695 |
+| `pfhxs` | Perfluorohexane sulfonate (PFHxS) | ng/L |  | 704 |
 | `pfhps` | Perfluoroheptane sulfonate (PFHpS) | ng/L |  | 375 |
-| `pfos` | Perfluorooctane sulfonate (PFOS) | ng/L |  | 766 |
+| `pfos` | Perfluorooctane sulfonate (PFOS) | ng/L |  | 776 |
 | `pfns` | Perfluorononane sulfonate (PFNS) | ng/L |  | 266 |
-| `pfds` | Perfluorodecane sulfonate (PFDS) | ng/L |  | 442 |
+| `pfds` | Perfluorodecane sulfonate (PFDS) | ng/L |  | 445 |
 | `pfechs` | Perfluoroethylcyclohexane sulfonate (PFECHS) | ng/L |  | 84 |
 | `fts42` | 4:2 Fluorotelomer sulfonate (4:2 FTS) | ng/L |  | 344 |
 | `fts62` | 6:2 Fluorotelomer sulfonate (6:2 FTS) | ng/L |  | 397 |
@@ -180,7 +180,7 @@ Codes used in every table, with the unit and basis the values are kept in (`para
 | `f53b` | 9Cl-PF3ONS (F-53B major component) | ng/L |  | 31 |
 | `dipap62` | 6:2 Fluorotelomer phosphate diester (6:2 diPAP) | ng/L |  | 138 |
 | `pfas6` | Sum of six PFAS (PFOA, PFOS, PFHpA, PFHxS, PFNA, PFDA) | ng/L |  | 11 |
-| `pfas_sum` | Sum of all PFAS measured (the number of compounds differs by study) | ng/L |  | 191 |
+| `pfas_sum` | Sum of all PFAS measured (the number of compounds differs by study) | ng/L |  | 201 |
 | `phenols` | Phenols | mg/L |  | 349 |
 | `oilgrease` | Hexane-extractable material (oil and grease) | mg/L |  | 57 |
 | `mecoprop` | Mecoprop (MCPP) | ug/L |  | 16 |

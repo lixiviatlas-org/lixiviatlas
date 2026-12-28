@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.0.63 (2026-12-28)
+
+Data
+
+- South Korea: Hwamyeong, Busan, closed in 1987, and early values of Seokdae and Eulsukdo from the first weeks of filling on; three landfills on Jeju Island with PFAS. The Busan paper calls the landfills closed, but its days run from the start of filling, so most samples are entered as active.
+- Sweden: Flishult, Vetlanda, with metals, nitrogen and PFAS. The leachate had already passed two ponds, so it is kept out of the medians.
+- Thirteen Florida landfills with PFAS (Chen et al. 2022) now have a status, cell by cell, from the supplement of Chen et al. 2023. The same supplement gives the status and age of 88 more Florida samples; it does not say which landfill they come from, so they stay out of the medians.
+- Flagged, each with its reason: two total nitrogen values of Hwamyeong; one phosphorus value and the BOD, COD and pH of Eulsukdo in Kim et al. 1997; the 2025 mercury of Flishult.
+- Read but not entered: Levalier et al. 2026 (Sweden), who mixed the leachates of three landfills into one sample.
+
 ## 0.0.62 (2026-12-28)
 
 Data

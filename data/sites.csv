@@ -725,7 +725,7 @@ RU-VLA-0001,Maryinsky,RU,RU-VLA,Vladimir Region,landfill,not stated,,,municipal,
 NP-P3-0002,"Gokarna, Kathmandu",NP,NP-P3,Bagmati Province,landfill,inactive,1986,2000,municipal,,,27.74,85.39,locality,"Gokarna, Kathmandu"
 NP-P4-0001,Pokhara,NP,NP-P4,Gandaki Province,landfill,active,2004,,municipal,,about 80 t/d,28.2,83.99,locality,Pokhara
 NP-P5-0001,"Karaute Dada, Dang",NP,NP-P5,Lumbini Province,landfill,active,2005,,municipal,,about 7 t/d,28.04,82.49,locality,"Ghorahi, Dang"
-PK-PB-0002,"Mehmood Booti, Lahore",PK,PK-PB,Punjab,landfill,not stated,,,municipal,,about 1 km from the Ravi river,31.61,74.382,paper,printed coordinates
+PK-PB-0002,"Mehmood Booti, Lahore",PK,PK-PB,Punjab,dumpsite,active,1997,,municipal,open dump; no leachate collection,about 1 km from the Ravi river,31.61,74.382,paper,printed coordinates
 TR-42-0001,Konya,TR,TR-42,Konya,landfill,active,,,municipal,detention pond,24 ha in use,37.87,32.49,area,city of Konya
 VN-CT-0001,"Dong Thang, Can Tho",VN,VN-CT,Can Tho,landfill,active,,,municipal and agricultural,,about 180 t/d of unsorted waste,10.1,105.53,area,"Dong Thang commune, Co Do district"
 GH-AA-0001,"Sarbah, Weija",GH,GH-AA,Greater Accra,landfill,not stated,,,municipal,reservoirs being built to hold the leachate,,5.56,-0.33,locality,"Weija, Accra"
@@ -898,3 +898,6 @@ BR-MG-0012,"Uberaba, Minas Gerais",BR,BR-MG,Uberaba,sanitary landfill,active,,,m
 BR-MG-0013,"Uberlândia, Minas Gerais",BR,BR-MG,Uberlândia,sanitary landfill,active,,,municipal,no treatment on site; leachate goes to a municipal plant,600 t a day,-18.8774,-48.3250,paper,"UTM coordinates printed in the thesis, converted"
 BR-MG-0011,"Juiz de Fora, Minas Gerais",BR,BR-MG,Juiz de Fora,sanitary landfill,active,,,municipal,"ponds, flotation and reverse osmosis",700 t a day,-21.6218,-43.4388,paper,"UTM coordinates printed in the thesis, converted"
 BR-MG-0014,João Monlevade (CPGRS),BR,BR-MG,João Monlevade,sanitary landfill,active,2006,,municipal,"anaerobic pond, facultative pond and a natural wetland","24.5 ha, 80 t a day; run by a consortium of towns",-19.81,-43.17,locality,"João Monlevade; the landfill is on road MG 123, km 3"
+PK-PB-0003,"Saggian, Lahore",PK,PK-PB,Punjab,dumpsite,active,1995,,municipal,open dump; no leachate collection,"unofficial dump on the Ravi river, northwest Lahore",31.59,74.28,area,"Saggian, along the Ravi river"
+PK-PB-0004,"Baggrian, Lahore",PK,PK-PB,Punjab,dumpsite,active,,,municipal,open dump; no leachate collection,"unofficial dump in south Lahore, in use for less than 5 years in 2014",31.43,74.31,area,"Baggrian, south Lahore"
+ID-KT-0001,Palangka Raya,ID,ID-KT,Central Kalimantan,controlled landfill,active,,,municipal,"built as a controlled landfill, used as an open dump; leachate treated in ponds",261 t a day,-2.13,113.82,area,"Bukit Tunggal, Jekan Raya district; the landfill is named for the city"

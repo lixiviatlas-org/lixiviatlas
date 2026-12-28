@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.0.65 (2026-12-28)
+
+Data
+
+- Palangka Raya, Indonesia: the active cell, a closed cell and the inlet of the treatment plant, 2021.
+- Lahore, Pakistan: two more dumps, Saggian and Baggrian, and more values for Mehmood Booti, in winter and summer.
+- More values for landfills that were already in the atlas: Sisdole, Pokhara and Karaute Dada (Nepal, 2013); the closed and the new landfill of Marrakech and the landfill of Agadir (Morocco, 2016).
+- Flagged: five sets of values of the Lahore dumps, because the printed mean lies outside the printed range.
+
 ## 0.0.64 (2026-12-28)
 
 Data

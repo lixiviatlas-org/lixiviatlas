@@ -1,14 +1,14 @@
 {
- "version": "0.0.65",
+ "version": "0.0.66",
  "generated": "2026-12-28",
  "counts": {
   "checked": 0,
-  "sources": 458,
-  "sites": 902,
-  "samples": 2582,
-  "measurements": 58790,
+  "sources": 463,
+  "sites": 910,
+  "samples": 2608,
+  "measurements": 59215,
   "parameters": 153,
-  "screening_log": 631
+  "screening_log": 636
  },
  "countries": [
   {
@@ -796,8 +796,8 @@
    "iso_n3": "120",
    "name": "Cameroon",
    "continent": "Africa",
-   "sites": 1,
-   "values": 8,
+   "sites": 2,
+   "values": 46,
    "regs": 0,
    "results": 0
   },
@@ -848,6 +848,46 @@
    "continent": "Europe",
    "sites": 3,
    "values": 97,
+   "regs": 0,
+   "results": 0
+  },
+  {
+   "code": "KG",
+   "iso_n3": "417",
+   "name": "Kyrgyzstan",
+   "continent": "Asia",
+   "sites": 1,
+   "values": 12,
+   "regs": 0,
+   "results": 0
+  },
+  {
+   "code": "ML",
+   "iso_n3": "466",
+   "name": "Mali",
+   "continent": "Africa",
+   "sites": 1,
+   "values": 63,
+   "regs": 0,
+   "results": 0
+  },
+  {
+   "code": "MG",
+   "iso_n3": "450",
+   "name": "Madagascar",
+   "continent": "Africa",
+   "sites": 1,
+   "values": 252,
+   "regs": 0,
+   "results": 0
+  },
+  {
+   "code": "LV",
+   "iso_n3": "428",
+   "name": "Latvia",
+   "continent": "Europe",
+   "sites": 4,
+   "values": 60,
    "regs": 0,
    "results": 0
   }
@@ -4058,6 +4098,41 @@
    "doi": "10.5004/dwt.2019.24017",
    "url": "https://doi.org/10.5004/dwt.2019.24017",
    "year": 2019
+  },
+  "S0460": {
+   "short": "Edilbek Kyzy et al. 2021",
+   "citation": "Edilbek Kyzy, Şaykiyeva, Kemelov, Dolaz & Kobya 2021, MANAS Journal of Engineering 9(2):122-128",
+   "doi": "10.51354/mjen.928670",
+   "url": "https://doi.org/10.51354/mjen.928670",
+   "year": 2021
+  },
+  "S0461": {
+   "short": "Feuyit et al. 2019",
+   "citation": "Feuyit, Lambi, Njoyim-Tamungang & Laminsi 2019, Journal of Chemistry 2019:6362134",
+   "doi": "10.1155/2019/6362134",
+   "url": "https://doi.org/10.1155/2019/6362134",
+   "year": 2019
+  },
+  "S0462": {
+   "short": "Diakité et al. 2023",
+   "citation": "Diakité, Sangaré, Ibrahim & Traoré 2023, Journal of Environmental Science, Computer Science and Engineering & Technology 12(1):47-56",
+   "doi": "10.24214/jecet.A.12.1.04756",
+   "url": "https://doi.org/10.24214/jecet.A.12.1.04756",
+   "year": 2023
+  },
+  "S0463": {
+   "short": "Rajaona et al. 2022",
+   "citation": "Rajaona, Ravelonandro, Mitantsoa & Andrianony 2022, European Journal of Environment and Earth Sciences 3(3):13-18",
+   "doi": "10.24018/ejgeo.2022.3.3.271",
+   "url": "https://doi.org/10.24018/ejgeo.2022.3.3.271",
+   "year": 2022
+  },
+  "S0464": {
+   "short": "Teirumnieks & Abricka 2003",
+   "citation": "Teirumnieks & Abricka 2003, Environment. Technology. Resources 2003, vol. 1:276-283",
+   "doi": "10.17770/etr2003vol1.2018",
+   "url": "https://doi.org/10.17770/etr2003vol1.2018",
+   "year": 2003
   }
  },
  "typical": {
@@ -4232,17 +4307,17 @@
   "nh3n": {
    "unit": "mg/L",
    "all": [
-    519,
+    523,
     3,
-    916.7,
-    546.0,
+    910.0,
+    536.0,
     false
    ],
    "active": [
-    257,
+    261,
     0,
-    1082.0,
-    768.7,
+    1066.0,
+    746.8,
     false
    ],
    "inactive": [
@@ -4256,17 +4331,17 @@
   "bod5": {
    "unit": "mg/L",
    "all": [
-    472,
+    474,
     21,
-    1825.0,
+    1819.0,
     298.2,
     false
    ],
    "active": [
-    257,
+    258,
     4,
-    2579.0,
-    690.0,
+    2569.0,
+    681.0,
     false
    ],
    "inactive": [
@@ -4280,16 +4355,16 @@
   "cod": {
    "unit": "mg/L",
    "all": [
-    559,
+    564,
     1,
-    6137.0,
-    2301.0,
+    6125.0,
+    2300.0,
     false
    ],
    "active": [
-    298,
+    302,
     0,
-    7919.0,
+    7891.0,
     3799.0,
     false
    ],
@@ -4592,16 +4667,16 @@
   "ph": {
    "unit": "pH units",
    "all": [
-    682,
+    684,
     0,
-    7.681,
-    7.748,
+    7.684,
+    7.75,
     false
    ],
    "active": [
-    361,
+    362,
     0,
-    7.711,
+    7.714,
     7.8,
     false
    ],
@@ -107405,6 +107480,746 @@
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "KG-GB-0001",
+   "name": "Bishkek",
+   "country": "KG",
+   "region": "Bishkek",
+   "type": "dumpsite",
+   "status": "active",
+   "opened": 1976,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "open dump, not compacted or covered, no leachate treatment; a lined landfill was planned next to it",
+   "lat": 42.98,
+   "lon": 74.58,
+   "coord": "area",
+   "samples": 1,
+   "values": 12,
+   "flagged": 0,
+   "tier_c": true,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0460"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.1,
+     "lo": 8.1,
+     "hi": 8.1,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 1400.0,
+     "lo": 1400.0,
+     "hi": 1400.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 20.0,
+     "lo": 20.0,
+     "hi": 20.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 315.0,
+     "lo": 315.0,
+     "hi": 315.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 14300.0,
+     "lo": 14300.0,
+     "hi": 14300.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 540.0,
+     "lo": 540.0,
+     "hi": 540.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CM-CE-0001",
+   "name": "Nkolfoulou, Yaoundé",
+   "country": "CM",
+   "region": "Centre Region",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1989,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "450 m3 of leachate a day, of which 54 m3 is collected",
+   "lat": 3.926,
+   "lon": 11.573,
+   "coord": "locality",
+   "samples": 2,
+   "values": 38,
+   "flagged": 4,
+   "tier_c": false,
+   "first": "2014-01",
+   "last": "2014-05",
+   "state": "active",
+   "first_waste": {
+    "min": 25,
+    "max": 25,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0461"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 8.55,
+     "lo": 8.2,
+     "hi": 8.9,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 1550.0,
+     "lo": 1350.0,
+     "hi": 1750.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 2,
+     "med": 120.0,
+     "lo": 100.0,
+     "hi": 140.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 47.37,
+     "lo": 30.68,
+     "hi": 64.06,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 524.1,
+     "lo": 345.5,
+     "hi": 702.7,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 2,
+     "med": 20450.0,
+     "lo": 17500.0,
+     "hi": 23400.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "alk": {
+     "n": 2,
+     "med": 653.1,
+     "lo": 558.1,
+     "hi": 748.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 30.42,
+     "lo": 10.6,
+     "hi": 50.24,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 2,
+     "med": 332.9,
+     "lo": 200.6,
+     "hi": 465.2,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 2,
+     "med": 291.1,
+     "lo": 231.4,
+     "hi": 350.8,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 2,
+     "med": 43.41,
+     "lo": 40.86,
+     "hi": 45.96,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 2,
+     "med": 67.68,
+     "lo": 60.13,
+     "hi": 75.23,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 2,
+     "med": 100.2,
+     "lo": 70.2,
+     "hi": 130.2,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 2,
+     "med": 7400.0,
+     "lo": 7000.0,
+     "hi": 7800.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    }
+   }
+  },
+  {
+   "id": "ML-BKO-0001",
+   "name": "Lafiabougou, Bamako",
+   "country": "ML",
+   "region": "Bamako",
+   "type": "dumpsite",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "uncontrolled public dump; no leachate collection",
+   "lat": 12.64,
+   "lon": -8.05,
+   "coord": "area",
+   "samples": 1,
+   "values": 63,
+   "flagged": 3,
+   "tier_c": true,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0462"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.05,
+     "lo": 7.04,
+     "hi": 8.76,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 2248.0,
+     "lo": 260.0,
+     "hi": 4235.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 530.0,
+     "lo": 38.0,
+     "hi": 1022.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 73.77,
+     "lo": 7.765,
+     "hi": 139.8,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 7705.0,
+     "lo": 2380.0,
+     "hi": 16140.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 154.0,
+     "lo": 72.0,
+     "hi": 217.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 92.0,
+     "lo": 26.0,
+     "hi": 159.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 170.5,
+     "lo": 80.0,
+     "hi": 261.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 1,
+     "med": 64.5,
+     "lo": 30.0,
+     "hi": 90.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 680.0,
+     "lo": 240.0,
+     "hi": 1150.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 9650.0,
+     "lo": 8000.0,
+     "hi": 9500.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "ni": {
+     "n": 1,
+     "med": 190.0,
+     "lo": 70.0,
+     "hi": 310.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 2300.0,
+     "lo": 100.0,
+     "hi": 4500.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 890.0,
+     "lo": 600.0,
+     "hi": 1350.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 190.0,
+     "lo": 120.0,
+     "hi": 270.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "MG-T-0001",
+   "name": "Andralanitra, Antananarivo",
+   "country": "MG",
+   "region": "Antananarivo",
+   "type": "dumpsite",
+   "status": "active",
+   "opened": 1966,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "open dump with an old and a new part",
+   "lat": -18.9097,
+   "lon": 47.5768,
+   "coord": "paper",
+   "samples": 18,
+   "values": 252,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-02",
+   "last": "2019-07",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0463"
+   ],
+   "key": {
+    "ph": {
+     "n": 18,
+     "med": 8.369,
+     "lo": 8.12,
+     "hi": 8.607,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 18,
+     "med": 989.6,
+     "lo": 622.6,
+     "hi": 1374.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 18,
+     "med": 435.7,
+     "lo": 322.0,
+     "hi": 614.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 18,
+     "med": 10100.0,
+     "lo": 5792.0,
+     "hi": 16790.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 18,
+     "med": 23.2,
+     "lo": 13.95,
+     "hi": 37.28,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "LV-077-0001",
+   "name": "Rītiņi, Rēzekne",
+   "country": "LV",
+   "region": "Rēzekne Municipality",
+   "type": "dumpsite",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "spread and compacted with a bulldozer",
+   "lat": 56.44,
+   "lon": 27.28,
+   "coord": "area",
+   "samples": 1,
+   "values": 15,
+   "flagged": 3,
+   "tier_c": false,
+   "first": "2002-04",
+   "last": "2002-11",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0464"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 8000.0,
+     "lo": 772.0,
+     "hi": 15630.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 38.83,
+     "lo": 20.19,
+     "hi": 57.46,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 260.0,
+     "lo": 128.0,
+     "hi": 565.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 90000.0,
+     "lo": 5500.0,
+     "hi": 198500.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": true
+    }
+   }
+  },
+  {
+   "id": "LV-077-0002",
+   "name": "Mostovaja, Malta",
+   "country": "LV",
+   "region": "Rēzekne Municipality",
+   "type": "dumpsite",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "sawdust (more than 80%), some municipal",
+   "operation": "",
+   "lat": 56.33,
+   "lon": 27.2,
+   "coord": "area",
+   "samples": 1,
+   "values": 15,
+   "flagged": 3,
+   "tier_c": true,
+   "first": "2002-04",
+   "last": "2002-11",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0464"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 1800.0,
+     "lo": 586.0,
+     "hi": 4893.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 17.08,
+     "lo": 2.174,
+     "hi": 24.07,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 175.0,
+     "lo": 87.0,
+     "hi": 363.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 17000.0,
+     "lo": 4700.0,
+     "hi": 35640.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": true
+    }
+   }
+  },
+  {
+   "id": "LV-068-0001",
+   "name": "Zvirgzdene, Ludza",
+   "country": "LV",
+   "region": "Ludza Municipality",
+   "type": "dumpsite",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "heaped with a bulldozer, not compacted",
+   "lat": 56.59,
+   "lon": 27.71,
+   "coord": "area",
+   "samples": 1,
+   "values": 15,
+   "flagged": 3,
+   "tier_c": false,
+   "first": "2002-04",
+   "last": "2002-11",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0464"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 12000.0,
+     "lo": 568.0,
+     "hi": 16890.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 50.47,
+     "lo": 38.05,
+     "hi": 65.23,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 250.0,
+     "lo": 66.0,
+     "hi": 651.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 120000.0,
+     "lo": 5602.0,
+     "hi": 194500.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": true
+    }
+   }
+  },
+  {
+   "id": "LV-068-0002",
+   "name": "Zelčeva, Kārsava",
+   "country": "LV",
+   "region": "Ludza Municipality",
+   "type": "dumpsite",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "heaped with a bulldozer, not compacted",
+   "lat": 56.84,
+   "lon": 27.75,
+   "coord": "area",
+   "samples": 1,
+   "values": 15,
+   "flagged": 3,
+   "tier_c": false,
+   "first": "2002-04",
+   "last": "2002-11",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0464"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 1700.0,
+     "lo": 799.0,
+     "hi": 2360.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 34.94,
+     "lo": 14.75,
+     "hi": 74.54,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 160.0,
+     "lo": 68.0,
+     "hi": 517.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 25000.0,
+     "lo": 7940.0,
+     "hi": 87450.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": true
     }
    }
   }

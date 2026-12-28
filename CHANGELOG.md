@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.0.66 (2026-12-28)
+
+Data
+
+- Four new countries: Kyrgyzstan (Bishkek), Mali (Lafiabougou, Bamako), Madagascar (Andralanitra, Antananarivo, nine stations in two seasons of 2019) and Latvia (the dumps Rītiņi, Zvirgzdene, Zelčeva and Mostovaja, 2002).
+- Cameroon: Nkolfoulou, Yaoundé, in the dry and the wet season of 2014.
+- Kept out of the medians, each with its reason: Bishkek, which may be pond water; Lafiabougou, where the abstract and the tables disagree; and Mostovaja, which holds mostly sawdust.
+- Flagged: the conductivity of the four Latvian dumps, which is probably printed in the wrong unit; the conductivity and dissolved solids of Nkolfoulou, which do not fit its ions; and the zinc of Lafiabougou, whose mean lies outside its range.
+
 ## 0.0.65 (2026-12-28)
 
 Data

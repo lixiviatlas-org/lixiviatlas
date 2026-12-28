@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.0.67 (2026-12-28)
+
+Data
+
+- Latvia: Getliņi, the landfill of Riga and the largest in the country, seven samples of 2003 and 2004 from the new cells with leachate recirculation.
+- Flagged: the COD of 17 August 2004, which the paper itself doubts.
+- On hold: a 2026 study of 15 landfills in the Akmola region of Kazakhstan. Its leachate table repeats values between landfills, so nothing is entered before the authors have explained it.
+
 ## 0.0.66 (2026-12-28)
 
 Data

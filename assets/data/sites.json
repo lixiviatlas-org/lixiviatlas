@@ -1,14 +1,14 @@
 {
- "version": "0.0.66",
+ "version": "0.0.67",
  "generated": "2026-12-28",
  "counts": {
   "checked": 0,
-  "sources": 463,
-  "sites": 910,
-  "samples": 2608,
-  "measurements": 59215,
+  "sources": 464,
+  "sites": 911,
+  "samples": 2615,
+  "measurements": 59321,
   "parameters": 153,
-  "screening_log": 636
+  "screening_log": 638
  },
  "countries": [
   {
@@ -886,8 +886,8 @@
    "iso_n3": "428",
    "name": "Latvia",
    "continent": "Europe",
-   "sites": 4,
-   "values": 60,
+   "sites": 5,
+   "values": 166,
    "regs": 0,
    "results": 0
   }
@@ -4133,23 +4133,30 @@
    "doi": "10.17770/etr2003vol1.2018",
    "url": "https://doi.org/10.17770/etr2003vol1.2018",
    "year": 2003
+  },
+  "S0465": {
+   "short": "Teirumnieks et al. 2005",
+   "citation": "Teirumnieks, Prols & Dēliņa 2005, Environment. Technology. Resources 2005, vol. 1:207-213",
+   "doi": "10.17770/etr2005vol1.2149",
+   "url": "https://doi.org/10.17770/etr2005vol1.2149",
+   "year": 2005
   }
  },
  "typical": {
   "zn": {
    "unit": "ug/L",
    "all": [
-    365,
+    366,
     13,
-    1826.0,
-    300.0,
+    1825.0,
+    301.8,
     false
    ],
    "active": [
-    189,
+    190,
     7,
-    2488.0,
-    516.5,
+    2483.0,
+    528.2,
     false
    ],
    "inactive": [
@@ -4211,17 +4218,17 @@
   "hg": {
    "unit": "ug/L",
    "all": [
-    101,
+    102,
     21,
-    9.306,
-    0.056,
+    9.23,
+    0.058,
     false
    ],
    "active": [
-    43,
+    44,
     4,
-    18.3,
-    0.4,
+    17.91,
+    0.449,
     false
    ],
    "inactive": [
@@ -4307,17 +4314,17 @@
   "nh3n": {
    "unit": "mg/L",
    "all": [
-    523,
+    524,
     3,
-    910.0,
-    536.0,
+    908.8,
+    535.0,
     false
    ],
    "active": [
-    261,
+    262,
     0,
-    1066.0,
-    746.8,
+    1063.0,
+    734.4,
     false
    ],
    "inactive": [
@@ -4331,17 +4338,17 @@
   "bod5": {
    "unit": "mg/L",
    "all": [
-    474,
+    475,
     21,
-    1819.0,
-    298.2,
+    1825.0,
+    305.5,
     false
    ],
    "active": [
-    258,
+    259,
     4,
-    2569.0,
-    681.0,
+    2578.0,
+    690.0,
     false
    ],
    "inactive": [
@@ -4355,17 +4362,17 @@
   "cod": {
    "unit": "mg/L",
    "all": [
-    564,
+    565,
     1,
-    6125.0,
-    2300.0,
+    6130.0,
+    2301.0,
     false
    ],
    "active": [
-    302,
+    303,
     0,
-    7891.0,
-    3799.0,
+    7893.0,
+    3805.0,
     false
    ],
    "inactive": [
@@ -4667,16 +4674,16 @@
   "ph": {
    "unit": "pH units",
    "all": [
-    684,
+    685,
     0,
-    7.684,
+    7.683,
     7.75,
     false
    ],
    "active": [
-    362,
+    363,
     0,
-    7.714,
+    7.713,
     7.8,
     false
    ],
@@ -108220,6 +108227,143 @@
      "u": "uS/cm",
      "left_out": 0,
      "flagged_only": true
+    }
+   }
+  },
+  {
+   "id": "LV-080-0001",
+   "name": "Getliņi, Riga",
+   "country": "LV",
+   "region": "Ropaži Municipality",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1973,
+   "closed": null,
+   "waste": "household 70%, industrial 20%, construction 8%, green 2% (2002)",
+   "operation": "old dump covered with clay; new lined cells with leachate recirculation and landfill gas collection",
+   "lat": 56.89,
+   "lon": 24.25,
+   "coord": "locality",
+   "samples": 7,
+   "values": 106,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2003-02-11",
+   "last": "2004-08-17",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0465"
+   ],
+   "key": {
+    "ph": {
+     "n": 7,
+     "med": 7.3,
+     "lo": 6.29,
+     "hi": 8.26,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 6,
+     "med": 8562.0,
+     "lo": 2916.0,
+     "hi": 18590.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 7,
+     "med": 4830.0,
+     "lo": 711.0,
+     "hi": 7870.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 7,
+     "med": 279.5,
+     "lo": 48.14,
+     "hi": 1082.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 7,
+     "med": 1086.0,
+     "lo": 649.0,
+     "hi": 3794.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 7,
+     "med": 11990.0,
+     "lo": 5720.0,
+     "hi": 23100.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 7,
+     "med": 142.0,
+     "lo": 29.6,
+     "hi": 370.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 7,
+     "med": 18.5,
+     "lo": 2.88,
+     "hi": 149.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 7,
+     "med": 2.3,
+     "lo": 0.133,
+     "hi": 11.3,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 7,
+     "med": 10010.0,
+     "lo": 5865.0,
+     "hi": 22960.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 7,
+     "med": 1440.0,
+     "lo": 445.0,
+     "hi": 9570.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 7,
+     "med": 178.0,
+     "lo": 93.0,
+     "hi": 286.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
     }
    }
   }

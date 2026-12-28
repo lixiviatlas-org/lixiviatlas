@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.0.64 (2026-12-28)
+
+Data
+
+- Bosnia and Herzegovina is in the atlas: Sarajevo, Tuzla and Zenica, 2016 to 2018. Zenica is kept out of the medians, because its 2017 results look like treated water.
+- Minas Gerais, Brazil: nine named landfills from one thesis; three sanitary landfills and one industrial landfill near Belo Horizonte from another, which does not name them; and a year of monthly results for the closed landfill of Belo Horizonte.
+- Norway: seven landfills with 5-year means of COD, nitrogen, iron and zinc. The paper does not name them; three may already be in the atlas under other names, and their entries say so.
+- Vietnam: Tay Mo, Hanoi, closed in 2000, with PFAS; leachate of Nam Binh Duong after heavy rain, before and after a new cell opened.
+- Flagged, each with its reason: the magnesium of Tuzla, one chloride mean of Nam Binh Duong, the fluoride of landfill A4, the phosphorus of Santana do Paraíso and the ammonia of Juiz de Fora.
+
 ## 0.0.63 (2026-12-28)
 
 Data

@@ -1,14 +1,14 @@
 {
- "version": "0.0.63",
+ "version": "0.0.64",
  "generated": "2026-12-28",
  "counts": {
   "checked": 0,
-  "sources": 448,
-  "sites": 875,
-  "samples": 2526,
-  "measurements": 57593,
+  "sources": 454,
+  "sites": 899,
+  "samples": 2564,
+  "measurements": 58397,
   "parameters": 153,
-  "screening_log": 621
+  "screening_log": 627
  },
  "countries": [
   {
@@ -56,8 +56,8 @@
    "iso_n3": "076",
    "name": "Brazil",
    "continent": "South America",
-   "sites": 26,
-   "values": 1728,
+   "sites": 39,
+   "values": 2354,
    "regs": 0,
    "results": 0
   },
@@ -186,8 +186,8 @@
    "iso_n3": "704",
    "name": "Vietnam",
    "continent": "Asia",
-   "sites": 4,
-   "values": 308,
+   "sites": 5,
+   "values": 360,
    "regs": 0,
    "results": 0
   },
@@ -576,8 +576,8 @@
    "iso_n3": "578",
    "name": "Norway",
    "continent": "Europe",
-   "sites": 16,
-   "values": 465,
+   "sites": 23,
+   "values": 494,
    "regs": 0,
    "results": 0
   },
@@ -838,6 +838,16 @@
    "continent": "Europe",
    "sites": 1,
    "values": 7,
+   "regs": 0,
+   "results": 0
+  },
+  {
+   "code": "BA",
+   "iso_n3": "070",
+   "name": "Bosnia and Herzegovina",
+   "continent": "Europe",
+   "sites": 3,
+   "values": 97,
    "regs": 0,
    "results": 0
   }
@@ -3978,53 +3988,95 @@
    "doi": "",
    "url": "http://urn.kb.se/resolve?urn=urn:nbn:se:lnu:diva-147518",
    "year": 2026
+  },
+  "S0450": {
+   "short": "Ngoc et al. 2021",
+   "citation": "Ngoc, Vi, Viet & Anh 2021, Vietnam Journal of Chemistry 59(2):239-246",
+   "doi": "10.1002/vjch.202000157",
+   "url": "https://doi.org/10.1002/vjch.202000157",
+   "year": 2021
+  },
+  "S0451": {
+   "short": "Simeunčević et al. 2022",
+   "citation": "Simeunčević, Basta & Mihajlović 2022, Quality of Life 13(3-4):89-96",
+   "doi": "10.7251/QOL2203089S",
+   "url": "https://doi.org/10.7251/QOL2203089S",
+   "year": 2022
+  },
+  "S0452": {
+   "short": "Modesto 2021",
+   "citation": "Modesto 2021, master thesis, Universidade Federal de Itajubá, Itabira, Brazil",
+   "doi": "",
+   "url": "https://repositorio.unifei.edu.br/jspui/handle/123456789/3187",
+   "year": 2021
+  },
+  "S0453": {
+   "short": "Maria 2010",
+   "citation": "Maria 2010, master thesis, Universidade Federal de Minas Gerais, Belo Horizonte, Brazil",
+   "doi": "",
+   "url": "http://hdl.handle.net/1843/ENGD-8CVM9Q",
+   "year": 2010
+  },
+  "S0454": {
+   "short": "Linh et al. 2020",
+   "citation": "Linh, Komiya, Nakayama & Shimaoka 2020, Journal of Japan Society of Civil Engineers, Ser. G 76(7):III_287-III_298",
+   "doi": "10.2208/jscejer.76.7_III_287",
+   "url": "https://doi.org/10.2208/jscejer.76.7_III_287",
+   "year": 2020
+  },
+  "S0455": {
+   "short": "Haarstad & Mæhlum 2013",
+   "citation": "Haarstad & Mæhlum 2013, Isotopes in Environmental and Health Studies 49(1):48-61",
+   "doi": "10.1080/10256016.2012.668902",
+   "url": "https://doi.org/10.1080/10256016.2012.668902",
+   "year": 2013
   }
  },
  "typical": {
   "zn": {
    "unit": "ug/L",
    "all": [
-    343,
+    362,
     13,
-    1911.0,
-    297.0,
+    1835.0,
+    301.8,
     false
    ],
    "active": [
-    172,
+    187,
     7,
-    2682.0,
-    508.2,
+    2513.0,
+    540.0,
     false
    ],
    "inactive": [
-    64,
+    67,
     4,
-    774.7,
-    177.8,
+    742.1,
+    165.0,
     false
    ]
   },
   "cu": {
    "unit": "ug/L",
    "all": [
-    318,
+    330,
     20,
-    486.6,
-    53.04,
+    480.8,
+    54.25,
     false
    ],
    "active": [
-    169,
+    181,
     9,
-    582.4,
+    565.3,
     100.0,
     false
    ],
    "inactive": [
     53,
     5,
-    242.7,
+    243.1,
     45.0,
     false
    ]
@@ -4032,23 +4084,23 @@
   "ni": {
    "unit": "ug/L",
    "all": [
-    288,
+    299,
     16,
-    498.4,
-    157.6,
+    492.3,
+    158.2,
     false
    ],
    "active": [
-    150,
+    161,
     7,
-    629.7,
-    220.5,
+    609.4,
+    216.0,
     false
    ],
    "inactive": [
     46,
     3,
-    336.3,
+    336.4,
     82.0,
     false
    ]
@@ -4080,17 +4132,17 @@
   "cd": {
    "unit": "ug/L",
    "all": [
-    255,
+    259,
     61,
-    81.16,
-    2.7,
+    80.4,
+    3.0,
     false
    ],
    "active": [
-    128,
+    132,
     23,
-    101.3,
-    5.9,
+    99.21,
+    6.842,
     false
    ],
    "inactive": [
@@ -4152,23 +4204,23 @@
   "nh3n": {
    "unit": "mg/L",
    "all": [
-    506,
+    517,
     3,
-    899.4,
-    533.0,
+    902.3,
+    538.1,
     false
    ],
    "active": [
-    244,
+    255,
     0,
-    1061.0,
-    734.4,
+    1060.0,
+    768.7,
     false
    ],
    "inactive": [
     103,
     0,
-    695.2,
+    695.4,
     357.7,
     false
    ]
@@ -4176,17 +4228,17 @@
   "bod5": {
    "unit": "mg/L",
    "all": [
-    455,
+    467,
     21,
-    1822.0,
-    254.0,
+    1815.0,
+    279.0,
     false
    ],
    "active": [
-    239,
+    251,
     4,
-    2635.0,
-    610.0,
+    2582.0,
+    652.5,
     false
    ],
    "inactive": [
@@ -4200,34 +4252,34 @@
   "cod": {
    "unit": "mg/L",
    "all": [
-    532,
+    555,
     1,
-    6194.0,
-    2266.0,
+    6092.0,
+    2296.0,
     false
    ],
    "active": [
-    274,
+    293,
     0,
-    8128.0,
-    3799.0,
+    7891.0,
+    3793.0,
     false
    ],
    "inactive": [
-    132,
+    135,
     1,
-    2636.0,
-    812.2,
+    2583.0,
+    767.0,
     false
    ]
   },
   "pfos": {
    "unit": "ng/L",
    "all": [
-    328,
+    329,
     19,
-    275.2,
-    105.7,
+    274.4,
+    104.4,
     false
    ],
    "active": [
@@ -4238,20 +4290,20 @@
     false
    ],
    "inactive": [
-    85,
+    86,
     3,
-    280.7,
-    84.4,
+    277.6,
+    83.7,
     false
    ]
   },
   "pfoa": {
    "unit": "ng/L",
    "all": [
-    328,
+    329,
     0,
-    1705.0,
-    539.0,
+    1700.0,
+    538.0,
     false
    ],
    "active": [
@@ -4262,10 +4314,10 @@
     false
    ],
    "inactive": [
-    84,
+    85,
     0,
-    746.8,
-    276.0,
+    738.4,
+    271.0,
     false
    ]
   },
@@ -4512,23 +4564,23 @@
   "ph": {
    "unit": "pH units",
    "all": [
-    666,
+    679,
     0,
-    7.673,
-    7.73,
+    7.682,
+    7.75,
     false
    ],
    "active": [
-    344,
+    357,
     0,
-    7.7,
+    7.717,
     7.8,
     false
    ],
    "inactive": [
     159,
     0,
-    7.687,
+    7.686,
     7.8,
     false
    ]
@@ -65248,19 +65300,57 @@
    "lat": 11.13,
    "lon": 106.65,
    "coord": "area",
-   "samples": 1,
-   "values": 26,
-   "flagged": 0,
+   "samples": 5,
+   "values": 66,
+   "flagged": 2,
    "tier_c": false,
-   "first": "not stated",
+   "first": "2013",
    "last": "not stated",
    "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [
-    "S0214"
+    "S0214",
+    "S0454"
    ],
-   "key": {}
+   "key": {
+    "cod": {
+     "n": 4,
+     "med": 3163.0,
+     "lo": 1282.0,
+     "hi": 6659.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 4,
+     "med": 1488.0,
+     "lo": 426.0,
+     "hi": 3217.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 4,
+     "med": 980.0,
+     "lo": 566.0,
+     "hi": 1339.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 3,
+     "med": 2552.0,
+     "lo": 1872.0,
+     "hi": 2657.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    }
+   }
   },
   {
    "id": "CA-QC-0015",
@@ -81183,30 +81273,31 @@
    "lat": -19.91,
    "lon": -44.01,
    "coord": "locality",
-   "samples": 6,
-   "values": 139,
+   "samples": 7,
+   "values": 229,
    "flagged": 4,
    "tier_c": false,
-   "first": "2024-12",
+   "first": "2009-11",
    "last": "not stated",
    "state": "inactive",
    "first_waste": {
-    "min": 49,
+    "min": 35,
     "max": 50,
     "gt": false
    },
    "last_waste": {
-    "min": 17,
+    "min": 3,
     "max": 18
    },
    "sources": [
     "S0265",
-    "S0435"
+    "S0435",
+    "S0453"
    ],
    "key": {
     "ph": {
-     "n": 3,
-     "med": 8.21,
+     "n": 4,
+     "med": 8.155,
      "lo": 6.31,
      "hi": 8.4,
      "u": "pH units",
@@ -81214,10 +81305,10 @@
      "flagged_only": false
     },
     "cod": {
-     "n": 1,
-     "med": 2354.0,
-     "lo": 2220.0,
-     "hi": 2428.0,
+     "n": 2,
+     "med": 2458.0,
+     "lo": 1348.0,
+     "hi": 4972.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -81232,28 +81323,46 @@
      "flagged_only": false
     },
     "nh3n": {
-     "n": 1,
-     "med": 1055.0,
-     "lo": 941.0,
-     "hi": 1144.0,
+     "n": 2,
+     "med": 1084.0,
+     "lo": 94.0,
+     "hi": 1644.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "cl": {
-     "n": 1,
-     "med": 2190.0,
-     "lo": 2033.0,
-     "hi": 2333.0,
+     "n": 2,
+     "med": 2046.0,
+     "lo": 818.0,
+     "hi": 2679.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
+    "ec": {
+     "n": 1,
+     "med": 15200.0,
+     "lo": 11000.0,
+     "hi": 18600.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "alk": {
-     "n": 3,
-     "med": 5227.0,
+     "n": 4,
+     "med": 5224.0,
      "lo": 2636.0,
-     "hi": 6041.0,
+     "hi": 6575.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 87.9,
+     "lo": 87.9,
+     "hi": 238.4,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -81295,8 +81404,8 @@
      "flagged_only": false
     },
     "fe": {
-     "n": 3,
-     "med": 2.985,
+     "n": 4,
+     "med": 4.332,
      "lo": 0.649,
      "hi": 10.35,
      "u": "mg/L",
@@ -81322,37 +81431,37 @@
      "flagged_only": false
     },
     "toc": {
-     "n": 1,
-     "med": 1052.0,
-     "lo": 1008.0,
-     "hi": 1090.0,
+     "n": 2,
+     "med": 902.5,
+     "lo": 257.0,
+     "hi": 1097.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "zn": {
-     "n": 4,
-     "med": 130.0,
-     "lo": 70.0,
+     "n": 5,
+     "med": 115.0,
+     "lo": 20.0,
      "hi": 173.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ni": {
-     "n": 3,
-     "med": 135.0,
+     "n": 4,
+     "med": 141.0,
      "lo": 35.0,
-     "hi": 147.0,
+     "hi": 820.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     },
     "cu": {
-     "n": 3,
-     "med": 51.2,
+     "n": 4,
+     "med": 70.6,
      "lo": 36.3,
-     "hi": 114.0,
+     "hi": 130.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
@@ -81367,10 +81476,10 @@
      "flagged_only": false
     },
     "cr": {
-     "n": 4,
-     "med": 66.1,
+     "n": 5,
+     "med": 67.0,
      "lo": 28.0,
-     "hi": 490.0,
+     "hi": 500.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
@@ -104187,6 +104296,2444 @@
      "lo": 63.7,
      "hi": 63.7,
      "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "VN-HN-0002",
+   "name": "Tay Mo, Hanoi",
+   "country": "VN",
+   "region": "Hanoi",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1997,
+   "closed": 2000,
+   "waste": "municipal",
+   "operation": "leachate hardly treated; some waste still lies in open piles",
+   "lat": 21.01,
+   "lon": 105.74,
+   "coord": "area",
+   "samples": 4,
+   "values": 12,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": {
+    "min": 20,
+    "max": 20
+   },
+   "sources": [
+    "S0450"
+   ],
+   "key": {
+    "pfos": {
+     "n": 4,
+     "med": 11.98,
+     "lo": 6.66,
+     "hi": 45.91,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 4,
+     "med": 32.41,
+     "lo": 28.9,
+     "hi": 110.8,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BA-BIH-0001",
+   "name": "Smiljevići, Sarajevo",
+   "country": "BA",
+   "region": "Sarajevo",
+   "type": "sanitary landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "the membrane plant for the leachate stopped after a few months of use",
+   "lat": 43.87,
+   "lon": 18.34,
+   "coord": "area",
+   "samples": 3,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2016",
+   "last": "2018",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0451"
+   ],
+   "key": {
+    "ph": {
+     "n": 3,
+     "med": 8.78,
+     "lo": 8.34,
+     "hi": 10.21,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 3,
+     "med": 1555.0,
+     "lo": 1291.0,
+     "hi": 2818.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 3,
+     "med": 410.3,
+     "lo": 380.4,
+     "hi": 851.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 3,
+     "med": 759.4,
+     "lo": 492.3,
+     "hi": 1422.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 3,
+     "med": 272.6,
+     "lo": 192.1,
+     "hi": 479.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 3,
+     "med": 25.3,
+     "lo": 15.5,
+     "hi": 32.75,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BA-BIH-0002",
+   "name": "Desetine, Tuzla",
+   "country": "BA",
+   "region": "Tuzla",
+   "type": "sanitary landfill",
+   "status": "active",
+   "opened": 1990,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "sealed base with drains; leachate goes to a sewer collector",
+   "lat": 44.55,
+   "lon": 18.65,
+   "coord": "area",
+   "samples": 3,
+   "values": 39,
+   "flagged": 3,
+   "tier_c": false,
+   "first": "2016",
+   "last": "2018",
+   "state": "active",
+   "first_waste": {
+    "min": 26,
+    "max": 28,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0451"
+   ],
+   "key": {
+    "ph": {
+     "n": 3,
+     "med": 7.5,
+     "lo": 7.46,
+     "hi": 7.61,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 3,
+     "med": 501.0,
+     "lo": 327.0,
+     "hi": 840.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 3,
+     "med": 148.0,
+     "lo": 95.0,
+     "hi": 270.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 3,
+     "med": 672.0,
+     "lo": 211.0,
+     "hi": 820.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 3,
+     "med": 22.3,
+     "lo": 17.9,
+     "hi": 56.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 3,
+     "med": 0.33,
+     "lo": 0.27,
+     "hi": 0.75,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "fe": {
+     "n": 1,
+     "med": 4.3,
+     "lo": 4.3,
+     "hi": 4.3,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 3,
+     "med": 23.5,
+     "lo": 21.03,
+     "hi": 24.8,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 3,
+     "med": 710.0,
+     "lo": 340.0,
+     "hi": 1840.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 3,
+     "med": 19.0,
+     "lo": 18.0,
+     "hi": 70.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 3,
+     "med": 130.0,
+     "lo": 50.0,
+     "hi": 220.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BA-BIH-0003",
+   "name": "Mošćanica, Zenica",
+   "country": "BA",
+   "region": "Zenica",
+   "type": "sanitary landfill",
+   "status": "active",
+   "opened": 2008,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "leachate is treated and partly put back on the landfill",
+   "lat": 44.21,
+   "lon": 18.05,
+   "coord": "area",
+   "samples": 3,
+   "values": 34,
+   "flagged": 0,
+   "tier_c": true,
+   "first": "2016",
+   "last": "2018",
+   "state": "active",
+   "first_waste": {
+    "min": 8,
+    "max": 10,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0451"
+   ],
+   "key": {
+    "ph": {
+     "n": 3,
+     "med": 8.27,
+     "lo": 8.0,
+     "hi": 8.56,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 3,
+     "med": 1607.0,
+     "lo": 96.0,
+     "hi": 2320.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 3,
+     "med": 463.0,
+     "lo": 26.9,
+     "hi": 682.3,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 1596.0,
+     "lo": 72.3,
+     "hi": 3119.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 203.2,
+     "lo": 189.5,
+     "hi": 216.8,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 3,
+     "med": 290.0,
+     "lo": 41.0,
+     "hi": 725.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 3,
+     "med": 60.0,
+     "lo": 28.7,
+     "hi": 150.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 3,
+     "med": 13.4,
+     "lo": 1.0,
+     "hi": 50.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 3,
+     "med": 43.1,
+     "lo": 1.0,
+     "hi": 80.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 3,
+     "med": 3.0,
+     "lo": 1.0,
+     "hi": 3.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NO-XX-0011",
+   "name": "Landfill 1 (Haarstad & Mæhlum, not named)",
+   "country": "NO",
+   "region": "Southeastern Norway",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1969,
+   "closed": 2007,
+   "waste": "municipal",
+   "operation": "leachate to a municipal plant after an aerated lagoon",
+   "lat": 60.0,
+   "lon": 10.8,
+   "coord": "area",
+   "samples": 1,
+   "values": 4,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2005",
+   "last": "2010",
+   "state": "not stated",
+   "first_waste": {
+    "min": 38,
+    "max": 38,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0455"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 350.0,
+     "lo": 350.0,
+     "hi": 350.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 24.0,
+     "lo": 24.0,
+     "hi": 24.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 20.0,
+     "lo": 20.0,
+     "hi": 20.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NO-XX-0012",
+   "name": "Landfill 2 (Haarstad & Mæhlum, not named)",
+   "country": "NO",
+   "region": "Southeastern Norway",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1962,
+   "closed": 1997,
+   "waste": "municipal",
+   "operation": "aerated lagoon",
+   "lat": 60.0,
+   "lon": 10.8,
+   "coord": "area",
+   "samples": 1,
+   "values": 4,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2005",
+   "last": "2010",
+   "state": "inactive",
+   "first_waste": {
+    "min": 45,
+    "max": 45,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 10,
+    "max": 10
+   },
+   "sources": [
+    "S0455"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 239.0,
+     "lo": 239.0,
+     "hi": 239.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 35.0,
+     "lo": 35.0,
+     "hi": 35.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 48.0,
+     "lo": 48.0,
+     "hi": 48.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NO-XX-0013",
+   "name": "Landfill 3 (Haarstad & Mæhlum, not named)",
+   "country": "NO",
+   "region": "Southeastern Norway",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1970,
+   "closed": 1995,
+   "waste": "municipal",
+   "operation": "aerated lagoon and wetland",
+   "lat": 60.0,
+   "lon": 10.8,
+   "coord": "area",
+   "samples": 1,
+   "values": 5,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2005",
+   "last": "2010",
+   "state": "inactive",
+   "first_waste": {
+    "min": 37,
+    "max": 37,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 12,
+    "max": 12
+   },
+   "sources": [
+    "S0455"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 86.0,
+     "lo": 86.0,
+     "hi": 86.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 25.0,
+     "lo": 25.0,
+     "hi": 25.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 73.0,
+     "lo": 73.0,
+     "hi": 73.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NO-XX-0014",
+   "name": "Landfill 4 (Haarstad & Mæhlum, not named)",
+   "country": "NO",
+   "region": "Southeastern Norway",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1961,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "aerated lagoon, then infiltration",
+   "lat": 60.0,
+   "lon": 10.8,
+   "coord": "area",
+   "samples": 1,
+   "values": 4,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2005",
+   "last": "2010",
+   "state": "active",
+   "first_waste": {
+    "min": 46,
+    "max": 46,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0455"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 10610.0,
+     "lo": 10610.0,
+     "hi": 10610.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 69.0,
+     "lo": 69.0,
+     "hi": 69.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 83.0,
+     "lo": 83.0,
+     "hi": 83.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NO-XX-0015",
+   "name": "Landfill 5 (Haarstad & Mæhlum, not named)",
+   "country": "NO",
+   "region": "Southeastern Norway",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1965,
+   "closed": 1999,
+   "waste": "municipal",
+   "operation": "aerated lagoon and wetland",
+   "lat": 60.0,
+   "lon": 10.8,
+   "coord": "area",
+   "samples": 1,
+   "values": 4,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2005",
+   "last": "2010",
+   "state": "inactive",
+   "first_waste": {
+    "min": 42,
+    "max": 42,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 8,
+    "max": 8
+   },
+   "sources": [
+    "S0455"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 300.0,
+     "lo": 300.0,
+     "hi": 300.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 45.0,
+     "lo": 45.0,
+     "hi": 45.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 32.0,
+     "lo": 32.0,
+     "hi": 32.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NO-XX-0016",
+   "name": "Landfill 6 (Haarstad & Mæhlum, not named)",
+   "country": "NO",
+   "region": "Southeastern Norway",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1974,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "aerated lagoon",
+   "lat": 60.0,
+   "lon": 10.8,
+   "coord": "area",
+   "samples": 1,
+   "values": 4,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2005",
+   "last": "2010",
+   "state": "active",
+   "first_waste": {
+    "min": 33,
+    "max": 33,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0455"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 431.0,
+     "lo": 431.0,
+     "hi": 431.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 6.0,
+     "lo": 6.0,
+     "hi": 6.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 89.0,
+     "lo": 89.0,
+     "hi": 89.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NO-XX-0017",
+   "name": "Landfill 7 (Haarstad & Mæhlum, not named)",
+   "country": "NO",
+   "region": "Southeastern Norway",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1962,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "reverse osmosis",
+   "lat": 60.0,
+   "lon": 10.8,
+   "coord": "area",
+   "samples": 1,
+   "values": 4,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2005",
+   "last": "2010",
+   "state": "active",
+   "first_waste": {
+    "min": 45,
+    "max": 45,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0455"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 1688.0,
+     "lo": 1688.0,
+     "hi": 1688.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 37.0,
+     "lo": 37.0,
+     "hi": 37.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 208.0,
+     "lo": 208.0,
+     "hi": 208.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BR-MG-0002",
+   "name": "Landfill A1, Belo Horizonte region (Maria, not named)",
+   "country": "BR",
+   "region": "Metropolitan region of Belo Horizonte",
+   "type": "sanitary landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal, no inert waste",
+   "operation": "clay liner, soil cover",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 90,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2009-11",
+   "last": "2010-10",
+   "state": "active",
+   "first_waste": {
+    "min": 14,
+    "max": 14,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0453"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.2,
+     "lo": 7.7,
+     "hi": 8.4,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 3817.0,
+     "lo": 1341.0,
+     "hi": 4814.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 1600.0,
+     "lo": 166.0,
+     "hi": 2206.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 2449.0,
+     "lo": 860.0,
+     "hi": 3616.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 21000.0,
+     "lo": 7500.0,
+     "hi": 25700.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 8755.0,
+     "lo": 3050.0,
+     "hi": 10820.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 75.7,
+     "lo": 75.7,
+     "hi": 115.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 32.54,
+     "lo": 17.05,
+     "hi": 78.62,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 1365.0,
+     "lo": 242.0,
+     "hi": 2254.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 1380.0,
+     "lo": 960.0,
+     "hi": 1900.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 650.0,
+     "lo": 320.0,
+     "hi": 920.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 230.0,
+     "lo": 150.0,
+     "hi": 280.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 610.0,
+     "lo": 300.0,
+     "hi": 800.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BR-MG-0003",
+   "name": "Landfill A2, Belo Horizonte region (Maria, not named)",
+   "country": "BR",
+   "region": "Metropolitan region of Belo Horizonte",
+   "type": "sanitary landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal, no inert waste",
+   "operation": "clay liner, membrane on the slopes, soil cover",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 90,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2009-11",
+   "last": "2010-10",
+   "state": "active",
+   "first_waste": {
+    "min": 13,
+    "max": 13,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0453"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.2,
+     "lo": 7.7,
+     "hi": 8.4,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 5040.0,
+     "lo": 2853.0,
+     "hi": 10980.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 1266.0,
+     "lo": 129.0,
+     "hi": 1665.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 2571.0,
+     "lo": 1529.0,
+     "hi": 4367.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 19800.0,
+     "lo": 14300.0,
+     "hi": 24000.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 7467.0,
+     "lo": 5200.0,
+     "hi": 8675.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 67.1,
+     "lo": 67.1,
+     "hi": 117.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 12.79,
+     "lo": 4.98,
+     "hi": 26.12,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 1184.0,
+     "lo": 559.0,
+     "hi": 1934.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 660.0,
+     "lo": 410.0,
+     "hi": 1080.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 620.0,
+     "lo": 340.0,
+     "hi": 980.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 180.0,
+     "lo": 100.0,
+     "hi": 290.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 540.0,
+     "lo": 140.0,
+     "hi": 910.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BR-MG-0004",
+   "name": "Industrial landfill A3, Belo Horizonte region (Maria, not named)",
+   "country": "BR",
+   "region": "Metropolitan region of Belo Horizonte",
+   "type": "industrial landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "industrial, hazardous and non-hazardous (class I and II)",
+   "operation": "clay or HDPE liner; the hazardous part has a tarpaulin cover",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 90,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2010-01",
+   "last": "2010-10",
+   "state": "active",
+   "first_waste": {
+    "min": 6,
+    "max": 6,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0453"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.4,
+     "lo": 8.3,
+     "hi": 8.5,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 2668.0,
+     "lo": 1393.0,
+     "hi": 5056.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 285.0,
+     "lo": 229.0,
+     "hi": 428.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 6522.0,
+     "lo": 3697.0,
+     "hi": 9285.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 23900.0,
+     "lo": 20000.0,
+     "hi": 28100.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 2945.0,
+     "lo": 2000.0,
+     "hi": 5500.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 442.7,
+     "lo": 442.7,
+     "hi": 1058.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 4.47,
+     "lo": 2.43,
+     "hi": 10.32,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 522.0,
+     "lo": 357.0,
+     "hi": 1228.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 750.0,
+     "lo": 340.0,
+     "hi": 1320.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 680.0,
+     "lo": 480.0,
+     "hi": 900.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 290.0,
+     "lo": 190.0,
+     "hi": 540.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 2520.0,
+     "lo": 360.0,
+     "hi": 10810.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BR-MG-0005",
+   "name": "Landfill A4, Belo Horizonte region (Maria, not named)",
+   "country": "BR",
+   "region": "Metropolitan region of Belo Horizonte",
+   "type": "sanitary landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal, with inert waste",
+   "operation": "HDPE liner; cover of inert waste and soil",
+   "lat": null,
+   "lon": null,
+   "coord": "withheld",
+   "samples": 1,
+   "values": 90,
+   "flagged": 3,
+   "tier_c": false,
+   "first": "2009-11",
+   "last": "2010-10",
+   "state": "active",
+   "first_waste": {
+    "min": 5,
+    "max": 5,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0453"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.8,
+     "lo": 7.3,
+     "hi": 8.1,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 6611.0,
+     "lo": 2052.0,
+     "hi": 20790.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 1382.0,
+     "lo": 104.0,
+     "hi": 1990.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 2617.0,
+     "lo": 1299.0,
+     "hi": 6317.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 19400.0,
+     "lo": 16400.0,
+     "hi": 22900.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 7952.0,
+     "lo": 6650.0,
+     "hi": 11880.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 95.2,
+     "lo": 95.2,
+     "hi": 286.3,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 35.76,
+     "lo": 8.24,
+     "hi": 144.2,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 1208.0,
+     "lo": 543.0,
+     "hi": 2255.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 760.0,
+     "lo": 430.0,
+     "hi": 1520.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 540.0,
+     "lo": 420.0,
+     "hi": 830.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 160.0,
+     "lo": 90.0,
+     "hi": 290.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 670.0,
+     "lo": 500.0,
+     "hi": 1080.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BR-MG-0006",
+   "name": "Além Paraíba, Minas Gerais",
+   "country": "BR",
+   "region": "Além Paraíba",
+   "type": "sanitary landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "leachate goes to a settling tank, an anaerobic tank and a pond",
+   "lat": -21.7946,
+   "lon": -42.7115,
+   "coord": "paper",
+   "samples": 1,
+   "values": 18,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0452"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.9,
+     "lo": 8.9,
+     "hi": 8.9,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 4308.0,
+     "lo": 4308.0,
+     "hi": 4308.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 1770.0,
+     "lo": 1770.0,
+     "hi": 1770.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 1290.0,
+     "lo": 1290.0,
+     "hi": 1290.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 2950.0,
+     "lo": 2950.0,
+     "hi": 2950.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 16510.0,
+     "lo": 16510.0,
+     "hi": 16510.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 1300.0,
+     "lo": 1300.0,
+     "hi": 1300.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 150.0,
+     "lo": 150.0,
+     "hi": 150.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 30.0,
+     "lo": 30.0,
+     "hi": 30.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 70.0,
+     "lo": 70.0,
+     "hi": 70.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 540.0,
+     "lo": 540.0,
+     "hi": 540.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BR-MG-0007",
+   "name": "Conselheiro Lafaiete, Minas Gerais",
+   "country": "BR",
+   "region": "Conselheiro Lafaiete",
+   "type": "sanitary landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "two anaerobic ponds and a facultative pond",
+   "lat": -20.5987,
+   "lon": -43.7685,
+   "coord": "paper",
+   "samples": 1,
+   "values": 4,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0452"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 12430.0,
+     "lo": 12430.0,
+     "hi": 12430.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 4821.0,
+     "lo": 4821.0,
+     "hi": 4821.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BR-MG-0008",
+   "name": "Contagem, Minas Gerais",
+   "country": "BR",
+   "region": "Contagem",
+   "type": "sanitary landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "no treatment on site; leachate goes to a municipal plant",
+   "lat": -19.915,
+   "lon": -44.056,
+   "coord": "paper",
+   "samples": 1,
+   "values": 29,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0452"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.05,
+     "lo": 8.05,
+     "hi": 8.05,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 3555.0,
+     "lo": 3555.0,
+     "hi": 3555.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 1694.0,
+     "lo": 1694.0,
+     "hi": 1694.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 527.6,
+     "lo": 527.6,
+     "hi": 527.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 3344.0,
+     "lo": 3344.0,
+     "hi": 3344.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 15370.0,
+     "lo": 15370.0,
+     "hi": 15370.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 150.0,
+     "lo": 150.0,
+     "hi": 150.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 150.0,
+     "lo": 150.0,
+     "hi": 150.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 10.0,
+     "lo": 10.0,
+     "hi": 10.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 10.0,
+     "lo": 10.0,
+     "hi": 10.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 170.0,
+     "lo": 170.0,
+     "hi": 170.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 10.0,
+     "lo": 10.0,
+     "hi": 10.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BR-MG-0009",
+   "name": "Santana do Paraíso, Minas Gerais",
+   "country": "BR",
+   "region": "Santana do Paraíso",
+   "type": "sanitary landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "lined tanks; leachate goes to a municipal plant",
+   "lat": -19.4407,
+   "lon": -42.5074,
+   "coord": "paper",
+   "samples": 1,
+   "values": 27,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0452"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.8,
+     "lo": 7.8,
+     "hi": 7.8,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 5008.0,
+     "lo": 5008.0,
+     "hi": 5008.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 2117.0,
+     "lo": 2117.0,
+     "hi": 2117.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 1384.0,
+     "lo": 1384.0,
+     "hi": 1384.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 2827.0,
+     "lo": 2827.0,
+     "hi": 2827.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 20680.0,
+     "lo": 20680.0,
+     "hi": 20680.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 540.0,
+     "lo": 540.0,
+     "hi": 540.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 140.0,
+     "lo": 140.0,
+     "hi": 140.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 780.0,
+     "lo": 780.0,
+     "hi": 780.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 10.0,
+     "lo": 10.0,
+     "hi": 10.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 280.0,
+     "lo": 280.0,
+     "hi": 280.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BR-MG-0010",
+   "name": "Sabará, Minas Gerais",
+   "country": "BR",
+   "region": "Sabará",
+   "type": "sanitary landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "lined storage tanks; leachate goes to a municipal plant",
+   "lat": -19.8508,
+   "lon": -43.8562,
+   "coord": "paper",
+   "samples": 1,
+   "values": 29,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0452"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.28,
+     "lo": 8.28,
+     "hi": 8.28,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 3512.0,
+     "lo": 3512.0,
+     "hi": 3512.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 728.9,
+     "lo": 728.9,
+     "hi": 728.9,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 1232.0,
+     "lo": 1232.0,
+     "hi": 1232.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 2705.0,
+     "lo": 2705.0,
+     "hi": 2705.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 15440.0,
+     "lo": 15440.0,
+     "hi": 15440.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 320.0,
+     "lo": 320.0,
+     "hi": 320.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 310.0,
+     "lo": 310.0,
+     "hi": 310.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 30.0,
+     "lo": 30.0,
+     "hi": 30.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 340.0,
+     "lo": 340.0,
+     "hi": 340.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 130.0,
+     "lo": 130.0,
+     "hi": 130.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 20.0,
+     "lo": 20.0,
+     "hi": 20.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BR-MG-0012",
+   "name": "Uberaba, Minas Gerais",
+   "country": "BR",
+   "region": "Uberaba",
+   "type": "sanitary landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "seven ponds in series",
+   "lat": -19.8858,
+   "lon": -47.925,
+   "coord": "paper",
+   "samples": 1,
+   "values": 28,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0452"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.24,
+     "lo": 8.24,
+     "hi": 8.24,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 2510.0,
+     "lo": 2510.0,
+     "hi": 2510.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 792.5,
+     "lo": 792.5,
+     "hi": 792.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 296.2,
+     "lo": 296.2,
+     "hi": 296.2,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 418.5,
+     "lo": 418.5,
+     "hi": 418.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 4229.0,
+     "lo": 4229.0,
+     "hi": 4229.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 540.0,
+     "lo": 540.0,
+     "hi": 540.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 180.0,
+     "lo": 180.0,
+     "hi": 180.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 2130.0,
+     "lo": 2130.0,
+     "hi": 2130.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 70.0,
+     "lo": 70.0,
+     "hi": 70.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 130.0,
+     "lo": 130.0,
+     "hi": 130.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 80.0,
+     "lo": 80.0,
+     "hi": 80.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BR-MG-0013",
+   "name": "Uberlândia, Minas Gerais",
+   "country": "BR",
+   "region": "Uberlândia",
+   "type": "sanitary landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "no treatment on site; leachate goes to a municipal plant",
+   "lat": -18.8774,
+   "lon": -48.325,
+   "coord": "paper",
+   "samples": 1,
+   "values": 29,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0452"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.69,
+     "lo": 7.69,
+     "hi": 7.69,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 4862.0,
+     "lo": 4862.0,
+     "hi": 4862.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 1908.0,
+     "lo": 1908.0,
+     "hi": 1908.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 1095.0,
+     "lo": 1095.0,
+     "hi": 1095.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 2197.0,
+     "lo": 2197.0,
+     "hi": 2197.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 13630.0,
+     "lo": 13630.0,
+     "hi": 13630.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 380.0,
+     "lo": 380.0,
+     "hi": 380.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 140.0,
+     "lo": 140.0,
+     "hi": 140.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 40.0,
+     "lo": 40.0,
+     "hi": 40.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 10.0,
+     "lo": 10.0,
+     "hi": 10.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 160.0,
+     "lo": 160.0,
+     "hi": 160.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 20.0,
+     "lo": 20.0,
+     "hi": 20.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BR-MG-0011",
+   "name": "Juiz de Fora, Minas Gerais",
+   "country": "BR",
+   "region": "Juiz de Fora",
+   "type": "sanitary landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "ponds, flotation and reverse osmosis",
+   "lat": -21.6218,
+   "lon": -43.4388,
+   "coord": "paper",
+   "samples": 1,
+   "values": 10,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0452"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.2,
+     "lo": 8.2,
+     "hi": 8.2,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 3438.0,
+     "lo": 3438.0,
+     "hi": 3438.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 2062.0,
+     "lo": 2062.0,
+     "hi": 2062.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 0.2,
+     "lo": 0.2,
+     "hi": 0.2,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "cl": {
+     "n": 1,
+     "med": 2481.0,
+     "lo": 2481.0,
+     "hi": 2481.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 700.0,
+     "lo": 700.0,
+     "hi": 700.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 100.0,
+     "lo": 100.0,
+     "hi": 100.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 4.0,
+     "lo": 4.0,
+     "hi": 4.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 300.0,
+     "lo": 300.0,
+     "hi": 300.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 200.0,
+     "lo": 200.0,
+     "hi": 200.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BR-MG-0014",
+   "name": "João Monlevade (CPGRS)",
+   "country": "BR",
+   "region": "João Monlevade",
+   "type": "sanitary landfill",
+   "status": "active",
+   "opened": 2006,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "anaerobic pond, facultative pond and a natural wetland",
+   "lat": -19.81,
+   "lon": -43.17,
+   "coord": "locality",
+   "samples": 1,
+   "values": 2,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020",
+   "last": "2020",
+   "state": "active",
+   "first_waste": {
+    "min": 14,
+    "max": 14,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0452"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 9370.0,
+     "lo": 9370.0,
+     "hi": 9370.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 336.0,
+     "lo": 336.0,
+     "hi": 336.0,
+     "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     }

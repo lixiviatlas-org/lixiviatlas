@@ -678,6 +678,7 @@ window.L10N = {
 "RS": "Serbie",
 "MY": "Malaisie",
 "PE": "Pérou",
+"BA": "Bosnie-Herzégovine",
 "BR": "Brésil",
 "NG": "Nigeria",
 "GH": "Ghana",

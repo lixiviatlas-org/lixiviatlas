@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.0.57 (2026-12-28)
+
+Data
+
+- Loma de los Cocos, the landfill of Cartagena, Colombia: two leachate ponds sampled in February 2019, from a report of the national regulator (Superintendencia de Servicios Públicos Domiciliarios). Conductivity and dissolved solids contradict each other in the report and are flagged.
+
+Website (changes since 0.0.54 that were not listed)
+
+- The globe, the landfill list, the charts and the tables follow the size of the screen, up to very large monitors.
+- The zoom is about 15 times sharper. The Earth image is now NASA Blue Marble at 500 m per pixel: two levels are kept in the repository and the closest ones load from NASA GIBS. `scripts/get_tiles.py` replaces `scripts/make_tiles.py`.
+
 ## 0.0.56 (2026-12-28)
 
 Data

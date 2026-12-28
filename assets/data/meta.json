@@ -1,5 +1,5 @@
 {
- "version": "0.0.56",
+ "version": "0.0.57",
  "generated": "2026-12-28",
  "countries": [
   {
@@ -4659,6 +4659,16 @@
    "type": "journal article",
    "access": "public abstract only (the article itself is not open and was not used)",
    "url": "https://doi.org/10.1061/%28asce%290733-9372%282001%29127:7%28666%29"
+  },
+  {
+   "source_id": "S0419",
+   "doi": "",
+   "citation": "Superintendencia de Servicios Públicos Domiciliarios 2019, Informe de seguimiento a sitios de disposición final: Caribe Verde S.A. E.S.P., Parque Ambiental Loma de los Cocos, Bogotá, Colombia",
+   "short": "SSPD Colombia 2019 (Loma de los Cocos)",
+   "year": 2019,
+   "type": "government report",
+   "access": "open access",
+   "url": "https://www.superservicios.gov.co/sites/default/files/inline-files/caribe_verde_s.a._e.s.p.pdf"
   }
  ],
  "sites": [
@@ -19853,6 +19863,24 @@
    "lon": 114.15,
    "coord_precision": "area",
    "coord_basis": "the source gives only Hong Kong"
+  },
+  {
+   "site_id": "CO-BOL-0001",
+   "name": "Loma de los Cocos, Cartagena",
+   "country": "CO",
+   "subdivision": "CO-BOL",
+   "region": "Bolívar",
+   "site_type": "sanitary landfill",
+   "status": "active",
+   "opened": 2005,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "leachate drains by gravity to storage ponds; recirculated into the waste",
+   "notes": "64 ha, of which 41.5 ha for waste; waste since 10 May 2005; about 1,390 t a day in 2019; the operating contract was due to end in 2025",
+   "lat": 10.272939,
+   "lon": -75.480918,
+   "coord_precision": "paper",
+   "coord_basis": "coordinates printed in the report of the regulator"
   }
  ],
  "samples": [
@@ -61199,6 +61227,44 @@
    "waste_scope": "landfill",
    "tier": "C (provisional)",
    "note": "values from the public abstract; the abstract does not say whether they are single results or averages"
+  },
+  {
+   "sample_id": "CO-BOL-0001-S0419-P1",
+   "site_id": "CO-BOL-0001",
+   "source_id": "S0419",
+   "sample_point": "leachate pond 1",
+   "kind": "single sample",
+   "label": "pond 1",
+   "n": 1,
+   "date_start": "2019-02-28",
+   "date_end": "2019-02-28",
+   "age_y": 14,
+   "age_qual": "",
+   "age_basis": "since opening (2019 minus 2005)",
+   "waste_status": "active",
+   "last_waste_y": 0,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "the report does not say whether the ponds hold only untreated leachate"
+  },
+  {
+   "sample_id": "CO-BOL-0001-S0419-P6",
+   "site_id": "CO-BOL-0001",
+   "source_id": "S0419",
+   "sample_point": "leachate pond 6",
+   "kind": "single sample",
+   "label": "pond 6",
+   "n": 1,
+   "date_start": "2019-02-28",
+   "date_end": "2019-02-28",
+   "age_y": 14,
+   "age_qual": "",
+   "age_basis": "since opening (2019 minus 2005)",
+   "waste_status": "active",
+   "last_waste_y": 0,
+   "waste_scope": "landfill",
+   "tier": "B (provisional)",
+   "note": "the report does not say whether the ponds hold only untreated leachate"
   }
  ]
 }

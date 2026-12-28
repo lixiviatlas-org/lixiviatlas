@@ -1,14 +1,14 @@
 {
- "version": "0.0.59",
+ "version": "0.0.60",
  "generated": "2026-12-28",
  "counts": {
   "checked": 0,
-  "sources": 428,
-  "sites": 856,
-  "samples": 2282,
-  "measurements": 55730,
+  "sources": 433,
+  "sites": 860,
+  "samples": 2392,
+  "measurements": 56694,
   "parameters": 153,
-  "screening_log": 598
+  "screening_log": 603
  },
  "countries": [
   {
@@ -56,8 +56,8 @@
    "iso_n3": "076",
    "name": "Brazil",
    "continent": "South America",
-   "sites": 22,
-   "values": 915,
+   "sites": 25,
+   "values": 1664,
    "regs": 0,
    "results": 0
   },
@@ -586,8 +586,8 @@
    "iso_n3": "414",
    "name": "Kuwait",
    "continent": "Asia",
-   "sites": 1,
-   "values": 104,
+   "sites": 2,
+   "values": 319,
    "regs": 0,
    "results": 0
   },
@@ -3818,29 +3818,64 @@
    "doi": "10.2166/wqrj.2009.036",
    "url": "https://doi.org/10.2166/wqrj.2009.036",
    "year": 2009
+  },
+  "S0430": {
+   "short": "Al-Yaqout 2017",
+   "citation": "Al-Yaqout 2017, Journal of Engineering Research 5(1):89-104",
+   "doi": "10.1016/s2307-1877(25)00579-6",
+   "url": "https://doi.org/10.1016/s2307-1877(25)00579-6",
+   "year": 2017
+  },
+  "S0431": {
+   "short": "Paes 2003",
+   "citation": "Paes R.F.C. 2003, Caracterização do chorume produzido no Aterro da Muribeca-PE, MSc thesis, Universidade Federal de Campina Grande",
+   "doi": "",
+   "url": "https://dspace.sti.ufcg.edu.br/handle/riufcg/11174",
+   "year": 2003
+  },
+  "S0432": {
+   "short": "Silva Júnior 2019",
+   "citation": "Silva Júnior M.J. 2019, Avaliação do monitoramento ambiental de um aterro de resíduos sólidos urbanos encerrado, MSc thesis, Universidade Federal de Pernambuco",
+   "doi": "",
+   "url": "https://repositorio.ufpe.br/handle/123456789/40726",
+   "year": 2019
+  },
+  "S0433": {
+   "short": "Silva 2019",
+   "citation": "Silva C.A. 2019, Panorama do antigo lixão de Maceió após 8 anos de encerramento, MSc thesis, Universidade Federal de Pernambuco",
+   "doi": "",
+   "url": "https://repositorio.ufpe.br/handle/123456789/34080",
+   "year": 2019
+  },
+  "S0434": {
+   "short": "Araújo et al. 2020",
+   "citation": "Araújo, Ferreira, Norberto, Mariano & Callado 2020, Research, Society and Development 9(7):e594974435",
+   "doi": "10.33448/rsd-v9i7.4435",
+   "url": "https://doi.org/10.33448/rsd-v9i7.4435",
+   "year": 2020
   }
  },
  "typical": {
   "zn": {
    "unit": "ug/L",
    "all": [
-    339,
+    342,
     13,
-    1929.0,
-    292.0,
+    1915.0,
+    291.0,
     false
    ],
    "active": [
-    171,
+    172,
     7,
-    2694.0,
-    500.0,
+    2682.0,
+    508.2,
     false
    ],
    "inactive": [
-    61,
+    63,
     4,
-    800.9,
+    781.8,
     177.0,
     false
    ]
@@ -3848,33 +3883,33 @@
   "cu": {
    "unit": "ug/L",
    "all": [
-    312,
+    315,
     20,
-    483.8,
+    480.2,
     50.0,
     true
    ],
    "active": [
-    168,
+    169,
     9,
-    584.8,
-    99.5,
+    582.4,
+    100.0,
     false
    ],
    "inactive": [
-    48,
+    50,
     5,
-    207.4,
-    41.5,
+    201.9,
+    43.5,
     false
    ]
   },
   "ni": {
    "unit": "ug/L",
    "all": [
-    282,
+    284,
     16,
-    492.7,
+    490.2,
     155.1,
     false
    ],
@@ -3886,9 +3921,9 @@
     false
    ],
    "inactive": [
-    41,
+    43,
     3,
-    285.0,
+    278.0,
     60.0,
     false
    ]
@@ -3896,10 +3931,10 @@
   "hg": {
    "unit": "ug/L",
    "all": [
-    98,
+    99,
     21,
-    9.455,
-    0.051,
+    9.46,
+    0.052,
     false
    ],
    "active": [
@@ -3910,43 +3945,43 @@
     false
    ],
    "inactive": [
-    11,
+    12,
     5,
-    3.351,
-    0.032,
+    3.905,
+    0.046,
     false
    ]
   },
   "cd": {
    "unit": "ug/L",
    "all": [
-    249,
-    59,
-    80.84,
+    251,
+    60,
+    80.42,
     2.6,
     false
    ],
    "active": [
-    127,
+    128,
     23,
-    101.7,
-    5.7,
+    101.3,
+    5.9,
     false
    ],
    "inactive": [
-    41,
-    8,
-    47.72,
-    3.7,
+    42,
+    9,
+    46.61,
+    3.6,
     false
    ]
   },
   "as": {
    "unit": "ug/L",
    "all": [
-    146,
-    9,
-    161.5,
+    148,
+    10,
+    161.9,
     16.0,
     false
    ],
@@ -3958,9 +3993,9 @@
     false
    ],
    "inactive": [
-    22,
-    2,
-    129.5,
+    24,
+    3,
+    134.6,
     10.5,
     false
    ]
@@ -3992,72 +4027,72 @@
   "nh3n": {
    "unit": "mg/L",
    "all": [
-    496,
+    499,
     3,
-    896.8,
-    527.0,
+    897.5,
+    530.0,
     false
    ],
    "active": [
-    241,
+    243,
     0,
     1056.0,
     722.0,
     false
    ],
    "inactive": [
-    95,
+    97,
     0,
-    690.1,
-    311.0,
+    688.7,
+    352.5,
     false
    ]
   },
   "bod5": {
    "unit": "mg/L",
    "all": [
-    445,
+    449,
     21,
-    1841.0,
-    250.0,
+    1834.0,
+    253.0,
     false
    ],
    "active": [
-    236,
+    239,
     4,
-    2641.0,
-    568.1,
+    2635.0,
+    610.0,
     false
    ],
    "inactive": [
-    70,
+    73,
     3,
-    1076.0,
-    131.0,
+    1050.0,
+    134.0,
     false
    ]
   },
   "cod": {
    "unit": "mg/L",
    "all": [
-    522,
+    526,
     1,
-    6252.0,
+    6224.0,
     2262.0,
     false
    ],
    "active": [
-    271,
+    274,
     0,
-    8157.0,
-    3729.0,
+    8128.0,
+    3799.0,
     false
    ],
    "inactive": [
-    126,
+    129,
     1,
-    2609.0,
-    777.5,
+    2585.0,
+    788.0,
     false
    ]
   },
@@ -4328,10 +4363,10 @@
   "s2": {
    "unit": "ug/L",
    "all": [
-    15,
+    16,
     1,
-    4590.0,
-    2465.0,
+    4601.0,
+    2736.0,
     false
    ],
    "active": [
@@ -4340,29 +4375,36 @@
     7043.0,
     6400.0,
     false
+   ],
+   "inactive": [
+    1,
+    0,
+    4770.0,
+    4770.0,
+    false
    ]
   },
   "ph": {
    "unit": "pH units",
    "all": [
-    656,
+    660,
     0,
-    7.668,
-    7.717,
+    7.67,
+    7.73,
     false
    ],
    "active": [
-    341,
+    344,
     0,
-    7.696,
+    7.7,
     7.8,
     false
    ],
    "inactive": [
-    153,
+    156,
     0,
-    7.671,
-    7.77,
+    7.678,
+    7.8,
     false
    ]
   }
@@ -101863,6 +101905,643 @@
      "hi": 80.0,
      "u": "ug/L",
      "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "KW-XX-0002",
+   "name": "Al-Sulaibiya (Al-Sulaibyah)",
+   "country": "KW",
+   "region": "Amghara, near Kuwait City",
+   "type": "unlined landfill",
+   "status": "inactive",
+   "opened": 1982,
+   "closed": 2005,
+   "waste": "municipal, commercial, agricultural, construction and demolition, liquid waste",
+   "operation": "no liner, no collection of leachate or gas",
+   "lat": 29.31,
+   "lon": 47.77,
+   "coord": "paper",
+   "samples": 2,
+   "values": 215,
+   "flagged": 20,
+   "tier_c": false,
+   "first": "2009-07",
+   "last": "2010-01",
+   "state": "inactive",
+   "first_waste": {
+    "min": 27,
+    "max": 27,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 4,
+    "max": 4
+   },
+   "sources": [
+    "S0430"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 8.025,
+     "lo": 7.27,
+     "hi": 8.56,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 633.6,
+     "lo": 227.0,
+     "hi": 995.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 2,
+     "med": 83.16,
+     "lo": 30.0,
+     "hi": 145.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 3143.0,
+     "lo": 462.3,
+     "hi": 5739.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 2,
+     "med": 10650.0,
+     "lo": 5080.0,
+     "hi": 26530.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 2118.0,
+     "lo": 465.2,
+     "hi": 11950.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 3138.0,
+     "lo": 1328.0,
+     "hi": 5240.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 468.6,
+     "lo": 186.5,
+     "hi": 1308.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 2,
+     "med": 436.3,
+     "lo": 29.8,
+     "hi": 1800.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 1,
+     "med": 429.9,
+     "lo": 192.1,
+     "hi": 939.5,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 2,
+     "med": 1.115,
+     "lo": 0.07,
+     "hi": 6.21,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 2,
+     "med": 5489.0,
+     "lo": 2540.0,
+     "hi": 13270.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 2,
+     "med": 838.8,
+     "lo": 113.2,
+     "hi": 2560.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 1,
+     "med": 8140.0,
+     "lo": 3670.0,
+     "hi": 13860.0,
+     "u": "ug/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 160.0,
+     "lo": 10.0,
+     "hi": 1900.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 2,
+     "med": 255.0,
+     "lo": 30.0,
+     "hi": 1500.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 2,
+     "med": 45.0,
+     "lo": 10.0,
+     "hi": 300.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 2,
+     "med": 10.0,
+     "lo": 10.0,
+     "hi": 30.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 2,
+     "med": 85.0,
+     "lo": 10.0,
+     "hi": 380.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "as": {
+     "n": 2,
+     "med": 370.0,
+     "lo": 10.0,
+     "hi": 3140.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BR-PE-0001",
+   "name": "Muribeca",
+   "country": "BR",
+   "region": "Jaboatão dos Guararapes, Recife",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1985,
+   "closed": 2009,
+   "waste": "municipal and industrial",
+   "operation": "open dump until 1994, then nine cells on compacted soil; leachate treated on site from 2002",
+   "lat": -8.16,
+   "lon": -34.99,
+   "coord": "locality",
+   "samples": 37,
+   "values": 385,
+   "flagged": 5,
+   "tier_c": false,
+   "first": "1996-03",
+   "last": "2018",
+   "state": "mixed",
+   "first_waste": {
+    "min": 4,
+    "max": 31,
+    "gt": true
+   },
+   "last_waste": {
+    "min": 2,
+    "max": 7
+   },
+   "sources": [
+    "S0431",
+    "S0432"
+   ],
+   "key": {
+    "ph": {
+     "n": 11,
+     "med": 8.04,
+     "lo": 7.0,
+     "hi": 8.62,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 9,
+     "med": 2913.0,
+     "lo": 679.0,
+     "hi": 37900.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 8,
+     "med": 1136.0,
+     "lo": 59.0,
+     "hi": 18850.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 887.3,
+     "lo": 276.3,
+     "hi": 1555.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 9,
+     "med": 2663.0,
+     "lo": 158.0,
+     "hi": 7501.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 16950.0,
+     "lo": 11030.0,
+     "hi": 21220.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 8,
+     "med": 6312.0,
+     "lo": 172.3,
+     "hi": 12590.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 23,
+     "med": 0.64,
+     "lo": 0.15,
+     "hi": 2.95,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 659.9,
+     "lo": 609.1,
+     "hi": 1125.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 1,
+     "med": 7039.0,
+     "lo": 5225.0,
+     "hi": 8584.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 26,
+     "med": 565.0,
+     "lo": 150.0,
+     "hi": 10790.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 25,
+     "med": 170.0,
+     "lo": 30.0,
+     "hi": 2400.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 24,
+     "med": 620.0,
+     "lo": 90.0,
+     "hi": 2630.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 21,
+     "med": 160.0,
+     "lo": 40.0,
+     "hi": 650.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 24,
+     "med": 55.0,
+     "lo": 7.0,
+     "hi": 350.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BR-AL-0001",
+   "name": "Maceió former dump",
+   "country": "BR",
+   "region": "Jacarecica, Maceió",
+   "type": "dumpsite",
+   "status": "inactive",
+   "opened": 1967,
+   "closed": 2010,
+   "waste": "municipal",
+   "operation": "open dump without liner, covered with soil after closure",
+   "lat": -9.62,
+   "lon": -35.7,
+   "coord": "locality",
+   "samples": 8,
+   "values": 122,
+   "flagged": 4,
+   "tier_c": false,
+   "first": "2009",
+   "last": "2016",
+   "state": "mixed",
+   "first_waste": {
+    "min": 42,
+    "max": 49,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 1,
+    "max": 6
+   },
+   "sources": [
+    "S0433"
+   ],
+   "key": {
+    "ph": {
+     "n": 8,
+     "med": 7.89,
+     "lo": 7.13,
+     "hi": 8.54,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 6,
+     "med": 2180.0,
+     "lo": 52.0,
+     "hi": 6400.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 8,
+     "med": 815.0,
+     "lo": 30.0,
+     "hi": 2860.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 7,
+     "med": 295.4,
+     "lo": 70.0,
+     "hi": 532.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 4,
+     "med": 10240.0,
+     "lo": 5930.0,
+     "hi": 16020.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 3,
+     "med": 1980.0,
+     "lo": 1812.0,
+     "hi": 3950.0,
+     "u": "mg/L",
+     "left_out": 2,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 7,
+     "med": 3.02,
+     "lo": 0.756,
+     "hi": 4.21,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 6,
+     "med": 0.09,
+     "lo": 0.038,
+     "hi": 0.221,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 6,
+     "med": 234.5,
+     "lo": 36.0,
+     "hi": 322.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 5,
+     "med": 12.0,
+     "lo": 2.0,
+     "hi": 101.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 6,
+     "med": 93.0,
+     "lo": 33.0,
+     "hi": 202.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 2,
+     "med": 5.0,
+     "lo": 5.0,
+     "hi": 5.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 7,
+     "med": 37.0,
+     "lo": 17.0,
+     "hi": 129.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 2,
+     "med": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "as": {
+     "n": 1,
+     "med": 71.0,
+     "lo": 71.0,
+     "hi": 71.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "BR-AL-0002",
+   "name": "Maceió sanitary landfill",
+   "country": "BR",
+   "region": "Benedito Bentes, Maceió",
+   "type": "sanitary landfill",
+   "status": "active",
+   "opened": 2010,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "leachate treatment on site",
+   "lat": -9.5606,
+   "lon": -35.6921,
+   "coord": "paper",
+   "samples": 63,
+   "values": 242,
+   "flagged": 10,
+   "tier_c": false,
+   "first": "2010-06",
+   "last": "2019-03",
+   "state": "active",
+   "first_waste": {
+    "min": 0,
+    "max": 8,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0434"
+   ],
+   "key": {
+    "ph": {
+     "n": 50,
+     "med": 8.01,
+     "lo": 5.78,
+     "hi": 8.63,
+     "u": "pH units",
+     "left_out": 3,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 58,
+     "med": 4880.0,
+     "lo": 1610.0,
+     "hi": 27800.0,
+     "u": "mg/L",
+     "left_out": 3,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 54,
+     "med": 2336.0,
+     "lo": 422.0,
+     "hi": 11880.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 37,
+     "med": 1853.0,
+     "lo": 418.0,
+     "hi": 3300.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 33,
+     "med": 9380.0,
+     "lo": 1160.0,
+     "hi": 17100.0,
+     "u": "mg/L",
+     "left_out": 3,
      "flagged_only": false
     }
    }

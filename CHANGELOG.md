@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.0.60 (2026-12-28)
+
+Data
+
+- Four more landfills from five studies: Al-Sulaibiya, Kuwait, closed in 2005; Muribeca, near Recife, Brazil, while it was in use (1996 to 2002) and after it closed (2009 to 2018); the former dump of Maceió, Brazil, closed in 2010; and the sanitary landfill that replaced it, month by month from 2010 to 2019.
+- The BOD of Muribeca from 2009 to 2013 is flagged: the table gives a mean of 98 mg/L, but the figure of the same thesis shows about ten times more.
+- Potassium to boron of the new boreholes at Al-Sulaibiya are flagged, because several means lie outside their own range.
+- Ten monthly values of the Maceió landfill are flagged, each with its reason.
+
 ## 0.0.59 (2026-12-28)
 
 Data

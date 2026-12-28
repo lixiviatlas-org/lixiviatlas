@@ -412,7 +412,7 @@ C0207,"Im, Woo, Choi, Han & Kim 2001, Water Research 35(10):2403-2410",10.1016/s
 C0208,"Timur & Ozturk 1999, Water Research 33(15):3225-3230",10.1016/s0043-1354(99)00048-2,TR,included,one young landfill,2026-12-23
 C0209,"Wu, Wu, Ma & Chang 2004, Chemosphere 54(7):997-1003",10.1016/j.chemosphere.2003.10.006,TW,included,one landfill; organic carbon and alkalinity flagged,2026-12-23
 C0210,"Wang, Zhang, Lin, Deng, Tao & Zhuo 2002, Journal of Hazardous Materials 95(1-2):153-159",10.1016/s0304-3894(02)00116-4,CN,included,"one landfill, three parameters",2026-12-23
-C0211,"Lau, Wang & Fang 2001, Journal of Environmental Engineering 127(7):666-669",10.1061/(asce)0733-9372(2001)127:7(666),HK,held out,"one landfill, three parameters; the publisher reserves text and data mining, so it waits until the terms are confirmed",2026-12-23
+C0211,"Lau, Wang & Fang 2001, Journal of Environmental Engineering 127(7):666-669",10.1061/(asce)0733-9372(2001)127:7(666),HK,included,"two values, COD and ammonia, from the public abstract; the article itself was not used, because the publisher's terms do not allow text and data mining without written permission",2026-12-28
 C0212,"Cho, Hong & Hong 2002, Applied Catalysis B: Environmental 39(2):125-133",10.1016/s0926-3373(02)00079-6,KR,excluded,the leachate had already been treated biologically,2026-12-23
 C0213,"Naveen & Malik 2019, Pollution 5(2):313-322",10.22059/poll.2018.266991.527,IN,excluded: same data,"five landfills, all values taken from earlier studies",2026-12-23
 C0214,"Ojoawo, Agbede & Sangodoyin 2012, Open Journal of Civil Engineering 2(1)",10.4236/ojce.2012.21006,NG,excluded,averages over five dumpsites for each local government area; no values by site,2026-12-23

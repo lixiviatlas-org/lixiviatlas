@@ -1,5 +1,5 @@
 {
- "version": "0.0.55",
+ "version": "0.0.56",
  "generated": "2026-12-28",
  "countries": [
   {
@@ -4649,6 +4649,16 @@
    "type": "journal article",
    "access": "subscription (PDF supplied by the project lead; not hosted)",
    "url": "https://doi.org/10.1007/s10661-026-16004-7"
+  },
+  {
+   "source_id": "S0418",
+   "doi": "10.1061/(asce)0733-9372(2001)127:7(666)",
+   "citation": "Lau, Wang & Fang 2001, Journal of Environmental Engineering 127(7):666-669",
+   "short": "Lau et al. 2001",
+   "year": 2001,
+   "type": "journal article",
+   "access": "public abstract only (the article itself is not open and was not used)",
+   "url": "https://doi.org/10.1061/%28asce%290733-9372%282001%29127:7%28666%29"
   }
  ],
  "sites": [
@@ -19825,6 +19835,24 @@
    "lon": 6.96,
    "coord_precision": "area",
    "coord_basis": "the source gives only the local government area"
+  },
+  {
+   "site_id": "HK-XX-0011",
+   "name": "Hong Kong landfill (Lau et al., not named)",
+   "country": "HK",
+   "subdivision": "",
+   "region": "",
+   "site_type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "not stated",
+   "operation": "",
+   "notes": "the abstract says only a Hong Kong landfill, so it may be one of the named ones already here",
+   "lat": 22.35,
+   "lon": 114.15,
+   "coord_precision": "area",
+   "coord_basis": "the source gives only Hong Kong"
   }
  ],
  "samples": [
@@ -61152,6 +61180,25 @@
    "waste_scope": "landfill",
    "tier": "B (provisional)",
    "note": "COD and organic carbon after filtration at 0.22 um"
+  },
+  {
+   "sample_id": "HK-XX-0011-S0418",
+   "site_id": "HK-XX-0011",
+   "source_id": "S0418",
+   "sample_point": "leachate fed to a laboratory UASB reactor",
+   "kind": "not stated",
+   "label": "raw leachate",
+   "n": null,
+   "date_start": "not stated",
+   "date_end": "not stated",
+   "age_y": null,
+   "age_qual": "",
+   "age_basis": "",
+   "waste_status": "not stated",
+   "last_waste_y": null,
+   "waste_scope": "landfill",
+   "tier": "C (provisional)",
+   "note": "values from the public abstract; the abstract does not say whether they are single results or averages"
   }
  ]
 }

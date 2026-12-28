@@ -54222,3 +54222,5 @@ M54222,IN-UP-0002-S0417-post-monsoon,S0417,pb,mean,1.21,mg/L,1210.0,ug/L,,,,Tabl
 M54223,IN-UP-0002-S0417-post-monsoon,S0417,pb,SD,0.24,mg/L,240.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
 M54224,IN-UP-0002-S0417-post-monsoon,S0417,ni,mean,1.41,mg/L,1410.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
 M54225,IN-UP-0002-S0417-post-monsoon,S0417,ni,SD,1.30,mg/L,1300.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and page image), single extraction",unverified,
+M54226,HK-XX-0011-S0418,S0418,cod,not stated,15700,mg/L,15700.0,mg/L,as O2,,,Abstract,"LLM-assisted (public abstract), single extraction",unverified,
+M54227,HK-XX-0011-S0418,S0418,nh3n,not stated,2260,mg/L,2260.0,mg/L,as N,,,Abstract,"LLM-assisted (public abstract), single extraction",unverified,

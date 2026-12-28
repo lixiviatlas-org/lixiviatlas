@@ -1,12 +1,12 @@
 {
- "version": "0.0.55",
+ "version": "0.0.56",
  "generated": "2026-12-28",
  "counts": {
   "checked": 0,
-  "sources": 416,
-  "sites": 843,
-  "samples": 2175,
-  "measurements": 54223,
+  "sources": 417,
+  "sites": 844,
+  "samples": 2176,
+  "measurements": 54225,
   "parameters": 153,
   "screening_log": 583
  },
@@ -626,8 +626,8 @@
    "iso_n3": "344",
    "name": "Hong Kong",
    "continent": "Asia",
-   "sites": 10,
-   "values": 306,
+   "sites": 11,
+   "values": 308,
    "regs": 0,
    "results": 0
   },
@@ -3734,6 +3734,13 @@
    "doi": "10.1007/s10661-026-16004-7",
    "url": "https://doi.org/10.1007/s10661-026-16004-7",
    "year": 2026
+  },
+  "S0418": {
+   "short": "Lau et al. 2001",
+   "citation": "Lau, Wang & Fang 2001, Journal of Environmental Engineering 127(7):666-669",
+   "doi": "10.1061/(asce)0733-9372(2001)127:7(666)",
+   "url": "https://doi.org/10.1061/%28asce%290733-9372%282001%29127:7%28666%29",
+   "year": 2001
   }
  },
  "typical": {
@@ -100042,6 +100049,53 @@
      "lo": 180.0,
      "hi": 180.0,
      "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "HK-XX-0011",
+   "name": "Hong Kong landfill (Lau et al., not named)",
+   "country": "HK",
+   "region": "",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "not stated",
+   "operation": "",
+   "lat": 22.35,
+   "lon": 114.15,
+   "coord": "area",
+   "samples": 1,
+   "values": 2,
+   "flagged": 0,
+   "tier_c": true,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0418"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 15700.0,
+     "lo": 15700.0,
+     "hi": 15700.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 2260.0,
+     "lo": 2260.0,
+     "hi": 2260.0,
+     "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     }

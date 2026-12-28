@@ -1,17 +1,17 @@
 # The data
 
 <!-- version -->
-Version 0.0.55 (2026-12-28).
+Version 0.0.56 (2026-12-28).
 <!-- end version -->
 Linked CSV tables, UTF-8, comma separated, one header row. `datapackage.json` at the top of the repository describes every column (Frictionless Data Package standard), so tools such as `frictionless validate datapackage.json` can check the files.
 
 <!-- tables -->
 | File | Rows | What one row is |
 |---|---:|---|
-| `data/sources.csv` | 416 | One paper, thesis, report or dataset that reports leachate values. |
-| `data/sites.csv` | 843 | One landfill or dumpsite. One site keeps one ID across every source that reports it. |
-| `data/samples.csv` | 2,175 | One sampling event, or one summary of n sampling events as a source reports it. |
-| `data/measurements.csv` | 54,223 | One reported value. Long format: one row per value, never overwritten. |
+| `data/sources.csv` | 417 | One paper, thesis, report or dataset that reports leachate values. |
+| `data/sites.csv` | 844 | One landfill or dumpsite. One site keeps one ID across every source that reports it. |
+| `data/samples.csv` | 2,176 | One sampling event, or one summary of n sampling events as a source reports it. |
+| `data/measurements.csv` | 54,225 | One reported value. Long format: one row per value, never overwritten. |
 | `data/search_log.csv` | 32 | Every search run to find papers and reports: where, when, the exact words, and how many results. |
 | `data/screening_log.csv` | 583 | Every candidate source screened, with the decision and the reason, included or not. |
 | `data/countries.csv` | 81 | Countries that have at least one landfill, from papers or regulators. |
@@ -73,12 +73,12 @@ Codes used in every table, with the unit and basis the values are kept in (`para
 | `do` | Dissolved oxygen | mg/L |  | 161 |
 | `color` | Apparent colour | CU | apparent colour, platinum-cobalt units | 152 |
 | `temp` | Temperature | degC |  | 314 |
-| `cod` | Chemical oxygen demand | mg/L | as O2 | 1504 |
+| `cod` | Chemical oxygen demand | mg/L | as O2 | 1505 |
 | `bod5` | Five-day biochemical oxygen demand | mg/L | as O2 | 1276 |
 | `toc` | Total organic carbon | mg/L | as C | 435 |
 | `doc` | Dissolved organic carbon | mg/L | as C | 301 |
 | `vfa` | Volatile fatty acids (total) | mg/L | as acetic acid | 53 |
-| `nh3n` | Ammonia nitrogen | mg/L | as N | 1382 |
+| `nh3n` | Ammonia nitrogen | mg/L | as N | 1383 |
 | `no3n` | Nitrate nitrogen | mg/L | as N | 812 |
 | `noxn` | Nitrate plus nitrite nitrogen | mg/L | as N | 24 |
 | `tkn` | Total Kjeldahl nitrogen | mg/L | as N | 584 |

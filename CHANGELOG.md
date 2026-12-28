@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.0.56 (2026-12-28)
+
+Data
+
+- One more landfill, in Hong Kong and not named: COD and ammonia of raw leachate, taken from the public abstract of Lau et al. 2001. The article itself was not used, because the publisher's terms do not allow text and data mining without written permission.
+
 ## 0.0.55 (2026-12-28)
 
 Website

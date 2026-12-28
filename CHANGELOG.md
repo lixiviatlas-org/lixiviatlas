@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.0.59 (2026-12-28)
+
+Data
+
+- Four more landfills: the Onitsha dumpsite, Nigeria, with its active and its abandoned part; Hatfield, Hertfordshire, closed, and Masons, Suffolk, in use, England; the Neihu garbage dump, Taipei, closed in 1985, before and after rain.
+- The dissolved solids of the abandoned part of Onitsha are flagged: they are far more than the conductivity of the same sample allows.
+- Read but not entered, because no values are printed by landfill: Martins dos Santos et al. 2023 (Portugal), Lott et al. 2025 (Florida) and Chen et al. 2025 (China).
+
 ## 0.0.58 (2026-12-28)
 
 Data

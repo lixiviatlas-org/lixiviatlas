@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.0.58 (2026-12-28)
+
+Data
+
+- Seven more studies, mostly of closed landfills: Ekebyboda, Uppsala, Sweden, closed in 1970, with four wells followed from 1990 to 2014; Small Dole, Sussex, and Bleakdown, Isle of Wight, England; Seokdae and Eulsukdo, Busan, South Korea; an active landfill in Middle Pomerania, Poland; Soluos 1, 2 and 3, Lagos, Nigeria; the old and new areas of Cedar Hills, near Seattle, United States.
+- The calcium of Soluos 1 is flagged because it is calcium hardness: with the magnesium it adds up to the total hardness of each sample.
+- Read but not entered: Kåstrup, Denmark (Poulsen et al. 2002), whose leachate values are only drawn in figures.
+
 ## 0.0.57 (2026-12-28)
 
 Data

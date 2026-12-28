@@ -10,7 +10,8 @@ files the web pages load:
     assets/data/sites.json         one summary per site, for the globe
     assets/data/regulators.json    one summary per regulator landfill, for the globe and the compare page
 
-and the version, dates and counts in README.md, data/README.md, datapackage.json and
+the pages of the site in the other languages (scripts/build_languages.py does that part), and
+the version, dates and counts in README.md, data/README.md, datapackage.json and
 CITATION.cff. In the two README files only the parts between <!-- name --> and
 <!-- end name --> are rewritten; the rest is yours to edit.
 
@@ -34,6 +35,8 @@ import pathlib
 import re
 import statistics
 import sys
+
+import build_languages
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -381,7 +384,7 @@ def documents(t, cfg, files):
 
 
 def pages():
-    """The pages, with each script and style marked by a code of its content, so that browsers never mix old and new files."""
+    """The English pages, with each script and style marked by a code of its content, so that browsers never mix old and new files."""
     def mark(m):
         body = (ROOT / m.group(2)).read_bytes().replace(b"\r\n", b"\n")   # the same code on Windows
         return f'{m.group(1)}="{m.group(2)}?v={hashlib.sha256(body).hexdigest()[:8]}"'
@@ -415,19 +418,21 @@ def main():
     n = {k: len(t[k]) for k in ("sources", "sites", "samples", "measurements")}
     print(f"Tables link up: {n['sources']} sources, {n['sites']} sites, {n['samples']} samples, "
           f"{n['measurements']} values (version {cfg['version']}).")
+    marked, missing = build_languages.build(pages())   # the pages in every language
+    for lang, texts in missing.items():
+        if texts:
+            print(f"Note: {len(texts)} text(s) show in English on the {lang} pages. python3 scripts/build_languages.py --missing lists them; add them to i18n/{lang}.json.")
     if only_check:
-        if any((ROOT / k).read_text(encoding="utf-8") != body for k, body in pages().items()):
-            print("Note: a script or style has changed since the pages were marked. Run python3 scripts/build_site_data.py before you publish.")
+        stale += [k for k, body in marked.items() if not (ROOT / k).exists() or (ROOT / k).read_text(encoding="utf-8") != body]
         if stale:
             print("Out of date: " + ", ".join(stale) + ". Run python3 scripts/build_site_data.py and commit the result.")
             sys.exit(1)
         print("Website data files and documents are up to date.")
         return
-    marked = pages()
     files.update(marked)
-    stale += [k for k, body in marked.items() if (ROOT / k).read_text(encoding="utf-8") != body]
-    OUT.mkdir(parents=True, exist_ok=True)
+    stale += [k for k, body in marked.items() if not (ROOT / k).exists() or (ROOT / k).read_text(encoding="utf-8") != body]
     for name in stale:
+        (ROOT / name).parent.mkdir(parents=True, exist_ok=True)
         with open(ROOT / name, "w", encoding="utf-8", newline="\n") as f:
             f.write(files[name])
     print("Wrote " + ", ".join(stale) if stale else "Everything was already up to date.")

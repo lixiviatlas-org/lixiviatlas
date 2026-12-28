@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<!-- Made by scripts/build_languages.py from ../explore.html and ../i18n/es.json: edit those, not this page. -->
+<html lang="es" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explorar los datos · LixiviATLAS</title>
+<meta name="description" content="Explore la calidad de los lixiviados: represente los parámetros según los años desde los últimos residuos, vea cada valor con su fuente y copie o descargue los datos.">
+<link rel="canonical" href="https://lixiviatlas.org/es/explore.html">
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://lixiviatlas.org/explore.html">
+<link rel="alternate" hreflang="fr" href="https://lixiviatlas.org/fr/explore.html">
+<link rel="alternate" hreflang="es" href="https://lixiviatlas.org/es/explore.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://lixiviatlas.org/zh/explore.html">
+<link rel="alternate" hreflang="x-default" href="https://lixiviatlas.org/explore.html">
+<!-- end languages -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LixiviATLAS">
+<meta property="og:title" content="Explorar los datos · LixiviATLAS">
+<meta property="og:description" content="Explore la calidad de los lixiviados: represente los parámetros según los años desde los últimos residuos, vea cada valor con su fuente y copie o descargue los datos.">
+<meta property="og:url" content="https://lixiviatlas.org/es/explore.html">
+<meta property="og:image" content="https://lixiviatlas.org/assets/img/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="LixiviATLAS, el atlas abierto de lixiviados de vertederos, junto a una gota ámbar dibujada como un globo terráqueo">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/site.css?v=51a8a24d">
+<link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+</head>
+<body>
+<header class="top"><div class="wrap topin">
+ <a class="brand" href="index.html"><img src="../assets/img/icon.svg" width="26" height="26" alt="">LixiviATLAS</a>
+ <nav class="tnav scroll" aria-label="Sitio"><a href="index.html">Atlas</a><a href="explore.html" aria-current="page">Explorar</a><a href="compare.html">Comparar</a><a href="index.html#data">Datos</a><a href="index.html#contribute">Contribuir</a><a href="index.html#about">Acerca de</a></nav>
+ <!-- language menu --><details class="lang"><summary aria-label="Idioma: Español"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M1.5 8h13M8 1.5c4 4 4 9 0 13M8 1.5c-4 4-4 9 0 13"/></svg><span>Español</span></summary><ul><li><a href="../explore.html" hreflang="en" lang="en">English</a></li><li><a href="../fr/explore.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../es/explore.html" hreflang="es" lang="es" aria-current="true">Español</a></li><li><a href="../zh/explore.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details><!-- end language menu -->
+ <span class="tag" id="tag">Prototipo</span>
+</div></header>
+
+<style>
+.head{border-bottom:1px solid var(--rule);padding-bottom:20px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.nav{display:flex;gap:22px;margin-top:22px;font-size:15px}
+.nav a{flex:none;text-decoration:none;padding:8px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-bottom-color:var(--link)}
+@media(min-width:900px){.navbar{position:sticky;top:0;z-index:5;background:var(--bg)}}
+@media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+.head .kf{grid-template-columns:repeat(5,minmax(max-content,1fr));gap:12px}
+@media(max-width:600px){.head{padding-bottom:12px}.head .kf{gap:8px}}
+</style>
+<header class="band head">
+ <div class="wrap hgrid">
+  <div>
+   <h1>Explorar los datos</h1>
+   <p class="lede">Valores de artículos e informes, representados según la edad del vertedero y listados con su tabla de origen, seguidos de <a href="#regulators">los vertederos del monitoreo gubernamental</a>. También se puede elegir un vertedero en el <a href="index.html">globo</a>.</p>
+   <p class="proto" id="proto">Prototipo · datos piloto de artículos de acceso abierto · extracción única, aún no verificada · no citar</p>
+  </div>
+  <dl class="kf" id="kf">
+   <div><dt title="Artículos, tesis e informes">Artículos</dt><dd id="k-src">·</dd></div>
+   <div><dt>Vertederos</dt><dd id="k-site">·</dd></div>
+   <div><dt>Muestras</dt><dd id="k-smp">·</dd></div>
+   <div><dt>Valores</dt><dd id="k-val">·</dd></div>
+   <div><dt>Marcado</dt><dd id="k-flag">·</dd></div>
+  </dl>
+ </div>
+</header>
+<div class="navbar" style="padding:0 max(5vw,16px)"><nav class="wrap scroll nav" style="margin-top:0" aria-label="Secciones"><a href="#explore">Explorar</a><a href="#records">Registros</a><a href="#sites">Vertederos</a><a href="#regulators">Monitoreo gubernamental</a><a href="#schema">Esquema</a><a href="#contribute">Contribuir</a><a href="#about">Acerca de</a></nav></div>
+
+<style>
+.ehead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px}
+.controls{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin:18px 0 10px}
+.controls select{min-height:44px;padding:6px 10px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);min-width:15em}
+.chk{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--link)}
+.readout{margin:4px 0 8px;font-size:15px;min-height:1.6em}
+.fig{position:relative;min-height:440px;height:min(56vh,760px);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;touch-action:manipulation}
+.fig svg text{font-family:inherit}
+.ax{fill:var(--mute);font-size:13px}
+.lab{fill:var(--ink);font-size:13px;paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.tip{position:absolute;z-index:3;max-width:300px;background:var(--bg);border:1px solid var(--ink);border-radius:6px;padding:10px 12px;font-size:14px;line-height:1.4;pointer-events:none;box-shadow:0 2px 0 var(--rule)}
+.tip b{font-weight:600}
+.tip .q{color:var(--warn)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin:12px 0 4px;font-size:14px;align-items:center}
+.legend>span{display:inline-flex;align-items:center;gap:7px}
+.sw{width:11px;height:11px;border-radius:50%;display:inline-block;flex:none}
+.note{font-size:14px;color:var(--mute);max-width:90ch;margin:8px 0 0}
+.linkbtn{background:none;border:0;color:var(--link);text-decoration:underline;cursor:pointer;padding:10px 0;min-height:44px}
+.ex{display:flex;flex-direction:column}
+@media(max-width:600px){.ex .readout{order:2}.ex .fig{order:3;min-height:380px;height:380px}.ex .controls{order:4;margin-top:12px}.ex .legend{order:5}.ex .note{order:6}.controls{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 14px}.controls select{min-width:0;width:100%}.controls .chk,.controls .linkbtn{grid-column:1/-1;justify-self:start}}
+</style>
+<section id="explore" class="band">
+ <div class="wrap ex">
+  <div class="ehead"><h2>Valores según la edad del vertedero</h2><p class="small mute" style="margin:0">Datos piloto: extracción única, aún no verificada por una segunda persona.</p></div>
+  <div class="controls">
+   <label for="par" class="small mute">Parámetro</label>
+   <select id="par"></select>
+   <label for="clk" class="small mute">Años desde</label>
+   <select id="clk"><option value="last">el último depósito de residuos</option><option value="first">el primer depósito de residuos</option></select>
+   <label class="chk"><input type="checkbox" id="flg" checked> Mostrar valores marcados</label>
+   <label class="chk"><input type="checkbox" id="lg" checked> Escala logarítmica</label>
+   <label class="chk" id="rgpl" hidden><input type="checkbox" id="rgp" checked> Vertederos del monitoreo gubernamental</label>
+   <button class="linkbtn" id="totable" type="button">Mostrar estos valores en la tabla</button>
+  </div>
+  <p id="readout" class="readout">Cargando los archivos de datos…</p>
+  <div class="fig" id="fig"><svg id="chart" role="img" aria-label="Diagrama de dispersión del parámetro elegido según la edad de los residuos"></svg><div id="tip" class="tip" hidden></div></div>
+  <div class="legend" id="legend">
+   <span><i class="sw" style="border:2px solid var(--mute)"></i>Valor marcado</span>
+   <span><svg width="14" height="16" aria-hidden="true"><path d="M7 1V15M3 1H11M3 15H11" stroke="var(--mute)" stroke-width="1.5"/></svg>Mín. a máx. publicados</span>
+   <span><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="6" fill="var(--mute)"/><path d="M4 7H10" stroke="var(--bg)" stroke-width="2"/></svg>Inactivo al muestrear</span>
+   <span id="lgt" hidden><svg width="22" height="10" aria-hidden="true"><path d="M2 5H18M14 1L19 5L14 9" fill="none" stroke="var(--mute)" stroke-width="1.5"/></svg>La edad es un límite inferior</span>
+  </div>
+  <p class="note">El color indica el continente. Pase el cursor o toque un punto para ver su país, muestra y fuente. Cada punto es el valor central de una muestra tal como se publicó: una mediana, una media o una medición única. Las barras muestran el mínimo y el máximo publicados, entre campañas de muestreo o réplicas analíticas. Las marcas pequeñas y pálidas son vertederos del monitoreo gubernamental, una por vertedero en su mediana. Los vertederos muestreados más de 20 veces tienen puntos más pequeños, para que los registros largos no oculten a los demás.</p>
+  <p class="note"><b>Dos medidas de la edad.</b> Los años desde la apertura describen solo los residuos más antiguos. Un vertedero que abrió hace 50 años y sigue recibiendo residuos continúa generando lixiviado joven, o una mezcla de lixiviado joven y viejo. Por eso, de forma predeterminada, el gráfico usa los años desde el último depósito de residuos. Los vertederos activos se agrupan a la izquierda, una columna cada uno, con los más antiguos hacia la derecha. Los inactivos siguen según los años desde su último depósito. También se pueden elegir los años desde la apertura.</p>
+  <p class="note"><b>Interpretación.</b> El lixiviado de un vertedero activo puede parecerse a un lixiviado viejo, porque los residuos antiguos situados bajo los nuevos tratan en parte el lixiviado que percola hacia abajo (<a href="https://doi.org/10.1177/0734242X8300100125">Stegmann 1983</a>). Pocos vertederos inactivos tienen una fecha conocida para los últimos residuos, y cerca de un tercio de ellos son pequeños vertederos ingleses con lixiviado diluido, de modo que parte de la diferencia refleja dilución y no edad. Las muestras sin estado de operación publicado aparecen en la tabla, pero no en el gráfico.</p>
+ </div>
+</section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end;margin:16px 0 12px}
+.filters label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+.filters select,.filters input[type=search]{min-height:44px;padding:6px 10px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);color:var(--ink)}
+.btn{min-height:44px;padding:8px 14px;border:1px solid var(--ink);border-radius:6px;background:var(--bg);cursor:pointer}
+.btn:hover{background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:13px;color:var(--mute);border-bottom:1px solid var(--ink)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+#stab td:first-child{white-space:nowrap}
+@media(min-width:601px){#rtab td:first-child{min-width:14em}}
+.pill{display:inline-block;font-size:13px;padding:1px 8px;border-radius:999px;border:1px solid var(--mute);white-space:nowrap}
+.pill.f{border-color:var(--warn);color:var(--warn);font-weight:600}
+.qn{display:block;color:var(--warn);font-size:13px;margin-top:3px;max-width:34ch}
+.pager{display:flex;gap:12px;align-items:center;margin-top:12px;flex-wrap:wrap}
+#copybox,.copybox{width:100%;min-height:160px;margin-top:10px;font:13px/1.4 ui-monospace,Menlo,Consolas,monospace;background:var(--panel);color:var(--ink);border:1px solid var(--rule);border-radius:6px;padding:8px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);text-align:left}.stack td:empty{display:none}}
+</style>
+<section id="records" class="band" style="background:var(--panel)">
+ <div class="wrap">
+  <h2>Valores publicados y fuentes</h2>
+  <p class="mute" style="max-width:70ch">Cada fila es un valor publicado, en formato largo. El valor y la unidad publicados se muestran junto al valor normalizado, y cada fila indica la tabla de origen.</p>
+  <div class="filters">
+   <label for="fpar">Parámetro<select id="fpar"></select></label>
+   <label for="fcty">País<select id="fcty"><option value="">Todos</option></select></label>
+   <label for="fsite">Vertedero<select id="fsite"><option value="">Todos</option></select></label>
+   <label for="fqa">Control de calidad<select id="fqa"><option value="">Todos</option><option value="unverified">Sin verificar</option><option value="flagged">Marcado</option></select></label>
+   <button class="btn" id="cpm" type="button">Copiar estas filas como CSV</button>
+   <button class="btn" id="cps" type="button">Copiar los vertederos como CSV</button>
+   <span id="cpmsg" class="small mute" role="status"></span>
+  </div>
+  <div class="scroll"><table class="stack" id="rtab"><thead><tr><th>Vertedero</th><th class="num">Años desde los primeros residuos</th><th>Parámetro</th><th>Estadístico</th><th class="num">Valor</th><th>Unidad</th><th>Tal como se publicó</th><th>Fuente</th><th>Calidad</th></tr></thead><tbody></tbody></table></div>
+  <div class="pager"><button class="btn" id="prev" type="button">Anterior</button><button class="btn" id="next" type="button">Siguiente</button><span id="pinfo" class="small mute"></span></div>
+  <textarea id="copybox" hidden aria-label="Texto CSV para copiar"></textarea>
+ </div>
+</section>
+
+<section id="sites" class="band">
+ <div class="wrap">
+  <h2>Vertederos de los artículos</h2>
+  <p class="mute" style="max-width:70ch"><span id="sitecount">Vertederos y botaderos</span>. Los identificadores usan los códigos ISO 3166 de país y subdivisión, para que un sitio conserve el mismo identificador en todos los artículos que lo describen. XX indica una subdivisión sin confirmar.</p>
+  <div class="filters"><label for="sfind">Buscar un vertedero, lugar o país<input id="sfind" type="search" autocomplete="off" placeholder="Marruecos"></label></div>
+  <div class="scroll"><table class="stack" id="stab"><thead><tr><th>Identificador</th><th>Nombre</th><th>Región</th><th>Tipo</th><th>Estado</th><th>Operación</th><th>Manejo del lixiviado</th><th>Notas</th><th>Fuente</th></tr></thead><tbody></tbody></table></div>
+  <div class="pager"><button class="btn" id="sprev" type="button">Anterior</button><button class="btn" id="snext" type="button">Siguiente</button><span id="sinfo" class="small mute" role="status"></span></div>
+ </div>
+</section>
+
+<style>
+.rg td.num b{font-weight:600}
+.rg .strip{display:block;width:220px;height:20px}
+.rg .strip line{stroke:var(--mute);stroke-width:1.2}
+.rg .strip rect{fill:var(--link);fill-opacity:.28}
+.rg .strip path{stroke:var(--link);stroke-width:2.5}
+.rg .strip circle{fill:var(--bg);stroke:var(--link);stroke-width:1.8}
+.rg th .ends{display:flex;justify-content:space-between;width:220px;font-weight:400}
+@media(max-width:600px){.rg .strip{width:170px}.rg.one td[data-l=Parameter]{display:none}}
+</style>
+<section id="regulators" class="band" style="background:var(--panel)">
+ <div class="wrap">
+  <h2>Vertederos del monitoreo gubernamental</h2>
+  <p class="mute" style="max-width:74ch" id="gintro">Resultados de lixiviado crudo publicados por gobiernos.</p>
+  <div class="filters">
+   <label for="gpar">Parámetro<select id="gpar"></select></label>
+   <label for="gsite">Vertedero<select id="gsite"></select></label>
+   <label for="gprog">Registros<select id="gprog"></select></label>
+   <label for="gwst">Residuos<select id="gwst"><option value="">Todos, o no indicado</option><option value="m">Recibió residuos domésticos</option></select></label>
+   <label for="gst">Estado al muestrear<select id="gst"><option value="">Todos, o no indicado</option><option value="active">Activo</option><option value="inactive">Inactivo</option><option value="mixed">Mixto</option></select></label>
+   <button class="btn" id="cpg" type="button">Copiar estas filas como CSV</button>
+   <span id="cpgmsg" class="small mute" role="status"></span>
+  </div>
+  <p id="gread" class="readout">Cargando el resumen del monitoreo…</p>
+  <div class="scroll"><table class="stack rg" id="gtab"><thead><tr><th>Vertedero</th><th>Parámetro</th><th class="num">Resultados</th><th class="num">Mínimo</th><th class="num">25%</th><th class="num">Mediana</th><th class="num">75%</th><th class="num">Máximo</th><th>Unidad</th><th id="gscale">Dispersión</th><th>Muestreado</th></tr></thead><tbody></tbody></table></div>
+  <div class="pager"><button class="btn" id="gprev" type="button">Anterior</button><button class="btn" id="gnext" type="button">Siguiente</button><span id="ginfo" class="small mute"></span></div>
+  <textarea id="copybox3" class="copybox" hidden aria-label="Texto CSV para copiar"></textarea>
+  <p class="note">Un percentil con «&lt;» se sitúa entre los resultados por debajo del límite de detección, y no se sustituye ningún valor. En la columna de dispersión, la línea va del resultado más bajo al más alto, la caja cubre el rango intercuartílico y la barra marca la mediana, o un círculo vacío cuando la mediana está por debajo de la detección. Los resultados individuales están en los <a href="index.html#data">archivos de descarga</a>.</p>
+ </div>
+</section>
+
+<style>
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:14px;margin:18px 0 26px}
+.tcard{border:1px solid var(--rule);border-radius:8px;padding:14px 16px;background:var(--bg)}
+.tcard.key{border-color:var(--link);border-width:2px}
+.tcard.p2{border-style:dashed}
+.tcard p{margin:4px 0 8px;font-size:14px;color:var(--mute)}
+.tcard ul{margin:0;padding-left:18px;font-size:14px}
+.cols2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+@media(max-width:820px){.cols2{grid-template-columns:minmax(0,1fr)}}
+.checks{margin:10px 0 0;padding-left:20px;font-size:15px}
+.checks li{margin-bottom:6px}
+</style>
+<section id="schema" class="band">
+ <div class="wrap">
+  <h2>Esquema de la base de datos</h2>
+  <p class="mute" style="max-width:72ch">Las tablas de los artículos están enlazadas y en formato largo, y los registros de monitoreo gubernamental se guardan aparte. Cada valor puede rastrearse, a través de su muestra, hasta un sitio y una fuente. Los valores publicados no se alteran.</p>
+  <div class="tgrid">
+   <div class="tcard"><h3>sources</h3><p>Un artículo, informe, tesis o conjunto de datos</p><ul><li>DOI o URL, referencia, año</li><li>Tipo y licencia</li></ul></div>
+   <div class="tcard"><h3>sites</h3><p>Un vertedero o botadero</p><ul><li>País y subdivisión ISO</li><li>Tipo de sitio, residuos, operación, impermeabilización</li><li>Años de los primeros y los últimos residuos</li></ul></div>
+   <div class="tcard"><h3>samples</h3><p>Un muestreo, o el resumen de n muestras</p><ul><li>Punto de muestreo, clase, n, fechas</li><li>Años desde los primeros y los últimos residuos, activo o inactivo</li><li>Nivel de calidad</li></ul></div>
+   <div class="tcard key"><h3>measurements</h3><p>Un valor publicado</p><ul><li>Parámetro, estadístico</li><li>Valor y unidad tal como se publicaron</li><li>Valor y unidad normalizados</li><li>Censura, método, ubicación en la fuente</li><li>Extractor, verificador, marca de calidad</li></ul></div>
+   <div class="tcard"><h3>regulators</h3><p>Un resultado de un registro abierto de monitoreo gubernamental</p><ul><li>Vertedero, punto de muestreo, fecha</li><li>Nombre, código, valor y unidad tal como se publicaron</li><li>Valor normalizado, límite de detección</li><li>Motivo para excluir un punto o un resultado</li></ul></div>
+   <div class="tcard p2"><h3>sistemas de tratamiento</h3><p>Fase 2: un reactor o tren de tratamiento</p><ul><li>Proceso, escala, volumen, medio</li><li>TRH, TRS, temperatura, carga</li><li>Muestras de entrada y salida enlazadas</li></ul></div>
+  </div>
+  <div class="cols2">
+   <div>
+    <h3 style="margin-bottom:10px">Unidades normalizadas</h3>
+    <div class="scroll"><table>
+     <thead><tr><th>Parámetro</th><th>Unidad</th><th>Base</th><th>A partir de formas habituales</th></tr></thead>
+     <tbody>
+      <tr><td>Nitrógeno amoniacal</td><td>mg/L</td><td>como N</td><td>NH4+ × 0,7765; NH3 × 0,8224</td></tr>
+      <tr><td>Nitrato, nitrito</td><td>mg/L</td><td>como N</td><td>NO3 × 0,2259; NO2 × 0,3045</td></tr>
+      <tr><td>Ortofosfato</td><td>mg/L</td><td>como P</td><td>PO4 × 0,3261</td></tr>
+      <tr><td>Alcalinidad</td><td>mg/L</td><td>como CaCO3</td><td>HCO3 × 0,8202; meq/L × 50,04</td></tr>
+      <tr><td>DQO, DBO5, DBOC5</td><td>mg/L</td><td>como O2</td><td>g/L × 1000; DBO5 y DBOC5 se mantienen separadas</td></tr>
+      <tr><td>Conductividad</td><td>µS/cm</td><td>a 25 °C</td><td>mS/cm × 1000</td></tr>
+      <tr><td>Fe, Mn, iones mayoritarios</td><td>mg/L</td><td></td><td>tal como se publicó</td></tr>
+      <tr><td>Metales traza</td><td>µg/L</td><td>total o disuelto</td><td>mg/L × 1000</td></tr>
+     </tbody>
+    </table></div>
+   </div>
+   <div>
+    <h3>Controles de calidad</h3>
+    <ol class="checks">
+     <li>pH entre 3 y 11</li>
+     <li>DBO5 no superior a la DQO, DBOC5 no superior a la DBO5, carbono orgánico disuelto no superior al COT</li>
+     <li>NH3-N no superior al NTK, NTK no superior al nitrógeno total</li>
+     <li>Mínimo, mediana y máximo en orden</li>
+     <li>Relación entre sólidos disueltos totales y conductividad entre 0,4 y 1,0</li>
+     <li>Errores de unidad, como una DQO de lixiviado crudo inferior a 1 mg/L</li>
+     <li>DQO no inverosímilmente baja respecto al cloruro o la conductividad de la muestra</li>
+     <li>Medias publicadas coherentes con las réplicas publicadas</li>
+    </ol>
+    <p class="small" style="margin-top:10px">Por ejemplo, la mediana publicada del nitrógeno amoniacal en Legnica (460,91 mg/L) supera la mediana del NTK (300,91 mg/L). En el botadero activo de Port Harcourt, la DQO publicada de 14,87 mg/L no concuerda con 2261 mg/L de cloruro ni con una conductividad de 9197 µS/cm, y una media publicada no coincide con sus réplicas. Estos valores están marcados para revisarlos en el artículo. Los valores marcados se conservan.</p>
+    <p class="small">Los valores por debajo de la detección conservan el «&lt;» y el límite publicado, y no se sustituye ningún valor.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.steps{counter-reset:s;list-style:none;padding:0;margin:18px 0;display:grid;gap:12px;max-width:760px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:4px 12px}
+.steps li::before{content:counter(s);font-weight:600;font-size:20px;line-height:1.2;color:var(--link)}
+.steps b{font-weight:600}
+</style>
+<section id="contribute" class="band" style="background:var(--panel)">
+ <div class="wrap cols2">
+  <div>
+   <h2>Proponer un estudio</h2>
+   <ol class="steps">
+    <li><span><b>Compruebe si está duplicado.</b> Busque primero el DOI en los registros. Las publicaciones repetidas de los mismos datos se enlazan y no se introducen dos veces.</span></li>
+    <li><span><b>Complete la plantilla.</b> Use una fila por valor publicado, con la tabla o figura de origen. Escriba el valor y la unidad exactamente como se publicaron.</span></li>
+    <li><span><b>Envíe los datos.</b> Las filas nuevas pueden enviarse por correo electrónico a <a href="mailto:papers@lixiviatlas.org">papers@lixiviatlas.org</a>, o en GitHub como pull request o mediante un formulario.</span></li>
+    <li><span><b>Revisión.</b> La validación del esquema y las reglas de plausibilidad se ejecutan automáticamente. Después, una segunda persona verifica los valores con el artículo.</span></li>
+    <li><span><b>Reconocimiento.</b> Las filas aceptadas aparecen aquí y en la versión siguiente, y los contribuyentes figuran en la lista de contribuyentes. Las versiones verificadas se archivarán en Zenodo, cada una con su propio DOI.</span></li>
+   </ol>
+   <button class="btn" id="cpt" type="button">Copiar la plantilla CSV</button>
+   <span id="cptmsg" class="small mute" role="status" style="margin-left:10px"></span>
+   <textarea id="copybox2" class="copybox" hidden aria-label="Texto de la plantilla CSV para copiar"></textarea>
+  </div>
+  <div>
+   <div id="planbox" hidden><h3>Plan del proyecto</h3>
+   <p class="small">El plan del proyecto contiene el alcance, el protocolo de búsqueda, el modelo de datos, las reglas de calidad, el plan de publicación y el calendario.</p>
+   <p class="small"><a id="planlink" href="index.html">Leer el plan del proyecto</a> (privado para el equipo del proyecto)</p></div>
+   <h3 style="margin-top:22px">Fuentes admisibles</h3>
+   <p class="small">Mediciones primarias de lixiviados de vertederos y botaderos, publicadas con unidades y al menos la edad del vertedero, la fecha de muestreo o la ubicación. También son admisibles los registros abiertos de monitoreo gubernamental. Las revisiones se usan para localizar fuentes primarias y no se introducen como datos.</p>
+  </div>
+ </div>
+</section>
+
+<style>
+.foot{border-top:1px solid var(--rule);font-size:14px;color:var(--mute)}
+.srcs{padding-left:18px;font-size:15px}
+.srcs li{margin-bottom:6px}
+</style>
+<section id="about" class="band">
+ <div class="wrap cols2">
+  <div>
+   <h2>Estado y uso</h2>
+   <p>Este prototipo muestra el diseño de la base de datos con datos piloto de <span id="nsrc">unos pocos</span> artículos e informes, de acceso abierto o aportados por el equipo del proyecto. Están enlazados y no se alojan aquí. Cada valor se extrajo una vez con ayuda de IA y aún no ha sido comprobado por una segunda persona. Los valores son provisionales y no deben citarse. Los artículos examinados y excluidos figuran en un registro de selección con el motivo.</p>
+   <p>Todo el contenido de este sitio está disponible en GitHub. Las versiones verificadas se archivarán en Zenodo, cada una con su propio DOI. Los datos se publican bajo CC BY 4.0 y el código bajo MIT, ambas propuestas para la primera versión. Los artículos se enlazan por DOI y no se alojan aquí.</p>
+  </div>
+  <div>
+   <h3>Fuentes piloto</h3>
+   <ol class="srcs" id="srcs"></ol>
+   <button class="btn" id="srcall" type="button" aria-controls="srcs" aria-expanded="false" hidden>Mostrar todo</button>
+  </div>
+ </div>
+</section>
+<footer class="band foot"><div class="wrap"><p><b>LixiviATLAS</b> prototipo <span id="ver"></span> · publicado el <span id="built"></span> · director del proyecto: Patrick D'Aoust · <a href="mailto:contact@lixiviatlas.org">contact@lixiviatlas.org</a></p><p>Valores aún no verificados, por favor no los cite · datos CC BY 4.0 (propuesta) · código MIT · tipografía: IBM Plex Sans (SIL Open Font License)</p><p>Esta página se tradujo del inglés con ayuda de IA y aún no ha sido revisada por una persona; en caso de duda, prevalece la versión inglesa. Los nombres de lugares, las notas y los detalles del muestreo siguen en inglés, tal como se registraron; en ellos, «COD» es la DQO. ¿Un error? Escriba a <a href="mailto:contact@lixiviatlas.org">contact@lixiviatlas.org</a>.</p></div></footer>
+
+<script src="../assets/i18n/es.js?v=4300b4c9"></script>
+<script src="../assets/lang.js?v=7329be92"></script>
+<script src="../assets/explore.js?v=62567589"></script>
+</body>
+</html>

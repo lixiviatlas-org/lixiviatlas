@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<!-- Made by scripts/build_languages.py from ../explore.html and ../i18n/fr.json: edit those, not this page. -->
+<html lang="fr" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explorer les données · LixiviATLAS</title>
+<meta name="description" content="Explorez la qualité des lixiviats : tracez les paramètres selon les années écoulées depuis les derniers déchets, consultez chaque valeur avec sa source, et copiez ou téléchargez les données.">
+<link rel="canonical" href="https://lixiviatlas.org/fr/explore.html">
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://lixiviatlas.org/explore.html">
+<link rel="alternate" hreflang="fr" href="https://lixiviatlas.org/fr/explore.html">
+<link rel="alternate" hreflang="es" href="https://lixiviatlas.org/es/explore.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://lixiviatlas.org/zh/explore.html">
+<link rel="alternate" hreflang="x-default" href="https://lixiviatlas.org/explore.html">
+<!-- end languages -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LixiviATLAS">
+<meta property="og:title" content="Explorer les données · LixiviATLAS">
+<meta property="og:description" content="Explorez la qualité des lixiviats : tracez les paramètres selon les années écoulées depuis les derniers déchets, consultez chaque valeur avec sa source, et copiez ou téléchargez les données.">
+<meta property="og:url" content="https://lixiviatlas.org/fr/explore.html">
+<meta property="og:image" content="https://lixiviatlas.org/assets/img/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="LixiviATLAS, l'atlas ouvert des lixiviats de lieux d'enfouissement, à côté d'une goutte ambrée dessinée comme un globe">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/site.css?v=51a8a24d">
+<link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+</head>
+<body>
+<header class="top"><div class="wrap topin">
+ <a class="brand" href="index.html"><img src="../assets/img/icon.svg" width="26" height="26" alt="">LixiviATLAS</a>
+ <nav class="tnav scroll" aria-label="Site"><a href="index.html">Atlas</a><a href="explore.html" aria-current="page">Explorer</a><a href="compare.html">Comparer</a><a href="index.html#data">Données</a><a href="index.html#contribute">Contribuer</a><a href="index.html#about">À propos</a></nav>
+ <!-- language menu --><details class="lang"><summary aria-label="Langue: Français"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M1.5 8h13M8 1.5c4 4 4 9 0 13M8 1.5c-4 4-4 9 0 13"/></svg><span>Français</span></summary><ul><li><a href="../explore.html" hreflang="en" lang="en">English</a></li><li><a href="../fr/explore.html" hreflang="fr" lang="fr" aria-current="true">Français</a></li><li><a href="../es/explore.html" hreflang="es" lang="es">Español</a></li><li><a href="../zh/explore.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details><!-- end language menu -->
+ <span class="tag" id="tag">Prototype</span>
+</div></header>
+
+<style>
+.head{border-bottom:1px solid var(--rule);padding-bottom:20px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.nav{display:flex;gap:22px;margin-top:22px;font-size:15px}
+.nav a{flex:none;text-decoration:none;padding:8px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-bottom-color:var(--link)}
+@media(min-width:900px){.navbar{position:sticky;top:0;z-index:5;background:var(--bg)}}
+@media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+.head .kf{grid-template-columns:repeat(5,minmax(max-content,1fr));gap:12px}
+@media(max-width:600px){.head{padding-bottom:12px}.head .kf{gap:8px}}
+</style>
+<header class="band head">
+ <div class="wrap hgrid">
+  <div>
+   <h1>Explorer les données</h1>
+   <p class="lede">Valeurs tirées d'articles et de rapports, tracées selon l'âge du lieu d'enfouissement et listées avec leur tableau d'origine, suivies des <a href="#regulators">lieux d'enfouissement du suivi gouvernemental</a>. On peut aussi choisir un lieu sur le <a href="index.html">globe</a>.</p>
+   <p class="proto" id="proto">Prototype · données pilotes d'articles en libre accès · extraction unique, non encore vérifiée · ne pas citer</p>
+  </div>
+  <dl class="kf" id="kf">
+   <div><dt title="Articles, thèses et rapports">Articles</dt><dd id="k-src">·</dd></div>
+   <div><dt>Sites</dt><dd id="k-site">·</dd></div>
+   <div><dt>Échantillons</dt><dd id="k-smp">·</dd></div>
+   <div><dt>Valeurs</dt><dd id="k-val">·</dd></div>
+   <div><dt>Signalé</dt><dd id="k-flag">·</dd></div>
+  </dl>
+ </div>
+</header>
+<div class="navbar" style="padding:0 max(5vw,16px)"><nav class="wrap scroll nav" style="margin-top:0" aria-label="Sections"><a href="#explore">Explorer</a><a href="#records">Données</a><a href="#sites">Sites</a><a href="#regulators">Suivi gouvernemental</a><a href="#schema">Schéma</a><a href="#contribute">Contribuer</a><a href="#about">À propos</a></nav></div>
+
+<style>
+.ehead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px}
+.controls{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin:18px 0 10px}
+.controls select{min-height:44px;padding:6px 10px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);min-width:15em}
+.chk{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--link)}
+.readout{margin:4px 0 8px;font-size:15px;min-height:1.6em}
+.fig{position:relative;min-height:440px;height:min(56vh,760px);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;touch-action:manipulation}
+.fig svg text{font-family:inherit}
+.ax{fill:var(--mute);font-size:13px}
+.lab{fill:var(--ink);font-size:13px;paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.tip{position:absolute;z-index:3;max-width:300px;background:var(--bg);border:1px solid var(--ink);border-radius:6px;padding:10px 12px;font-size:14px;line-height:1.4;pointer-events:none;box-shadow:0 2px 0 var(--rule)}
+.tip b{font-weight:600}
+.tip .q{color:var(--warn)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin:12px 0 4px;font-size:14px;align-items:center}
+.legend>span{display:inline-flex;align-items:center;gap:7px}
+.sw{width:11px;height:11px;border-radius:50%;display:inline-block;flex:none}
+.note{font-size:14px;color:var(--mute);max-width:90ch;margin:8px 0 0}
+.linkbtn{background:none;border:0;color:var(--link);text-decoration:underline;cursor:pointer;padding:10px 0;min-height:44px}
+.ex{display:flex;flex-direction:column}
+@media(max-width:600px){.ex .readout{order:2}.ex .fig{order:3;min-height:380px;height:380px}.ex .controls{order:4;margin-top:12px}.ex .legend{order:5}.ex .note{order:6}.controls{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 14px}.controls select{min-width:0;width:100%}.controls .chk,.controls .linkbtn{grid-column:1/-1;justify-self:start}}
+</style>
+<section id="explore" class="band">
+ <div class="wrap ex">
+  <div class="ehead"><h2>Valeurs selon l'âge du lieu d'enfouissement</h2><p class="small mute" style="margin:0">Données pilotes : extraction unique, non encore vérifiée par une deuxième personne.</p></div>
+  <div class="controls">
+   <label for="par" class="small mute">Paramètre</label>
+   <select id="par"></select>
+   <label for="clk" class="small mute">Années depuis</label>
+   <select id="clk"><option value="last">les derniers dépôts de déchets</option><option value="first">les premiers dépôts de déchets</option></select>
+   <label class="chk"><input type="checkbox" id="flg" checked> Afficher les valeurs signalées</label>
+   <label class="chk"><input type="checkbox" id="lg" checked> Échelle logarithmique</label>
+   <label class="chk" id="rgpl" hidden><input type="checkbox" id="rgp" checked> Lieux d'enfouissement du suivi gouvernemental</label>
+   <button class="linkbtn" id="totable" type="button">Afficher ces valeurs dans le tableau</button>
+  </div>
+  <p id="readout" class="readout">Chargement des fichiers de données…</p>
+  <div class="fig" id="fig"><svg id="chart" role="img" aria-label="Nuage de points du paramètre choisi selon l'âge des déchets"></svg><div id="tip" class="tip" hidden></div></div>
+  <div class="legend" id="legend">
+   <span><i class="sw" style="border:2px solid var(--mute)"></i>Valeur signalée</span>
+   <span><svg width="14" height="16" aria-hidden="true"><path d="M7 1V15M3 1H11M3 15H11" stroke="var(--mute)" stroke-width="1.5"/></svg>Min. à max. tels que déclarés</span>
+   <span><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="6" fill="var(--mute)"/><path d="M4 7H10" stroke="var(--bg)" stroke-width="2"/></svg>Inactif lors de l'échantillonnage</span>
+   <span id="lgt" hidden><svg width="22" height="10" aria-hidden="true"><path d="M2 5H18M14 1L19 5L14 9" fill="none" stroke="var(--mute)" stroke-width="1.5"/></svg>L'âge est une limite inférieure</span>
+  </div>
+  <p class="note">La couleur indique le continent. Survolez ou touchez un point pour voir son pays, son échantillon et sa source. Chaque point est la valeur centrale d'un échantillon telle que déclarée : une médiane, une moyenne ou une mesure unique. Les barres vont du minimum au maximum déclarés, entre campagnes d'échantillonnage ou entre réplicats d'analyse. Les petites marques pâles sont les lieux d'enfouissement du suivi gouvernemental, une par lieu, à sa médiane. Les lieux échantillonnés plus de 20 fois ont des points plus petits, afin que les longues séries ne cachent pas les autres.</p>
+  <p class="note"><b>Deux mesures de l'âge.</b> Les années depuis l'ouverture ne décrivent que les déchets les plus anciens. Un lieu ouvert il y a 50 ans qui reçoit encore des déchets continue de produire du lixiviat jeune, ou un mélange de lixiviat jeune et ancien. Par défaut, le graphique utilise donc les années depuis les derniers dépôts de déchets. Les lieux actifs sont regroupés à gauche, une colonne chacun, les plus anciens vers la droite. Les lieux inactifs suivent selon les années depuis leurs derniers dépôts. On peut aussi choisir les années depuis l'ouverture.</p>
+  <p class="note"><b>Interprétation.</b> Le lixiviat d'un lieu actif peut ressembler à un lixiviat ancien, car les vieux déchets sous les déchets récents traitent en partie le lixiviat qui percole vers le bas (<a href="https://doi.org/10.1177/0734242X8300100125">Stegmann 1983</a>). Peu de lieux inactifs ont une date connue pour les derniers déchets, et environ le tiers d'entre eux sont de petits lieux anglais au lixiviat dilué; une partie de l'écart reflète donc la dilution et non l'âge. Les échantillons sans état d'exploitation déclaré figurent dans le tableau, mais pas sur le graphique.</p>
+ </div>
+</section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end;margin:16px 0 12px}
+.filters label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+.filters select,.filters input[type=search]{min-height:44px;padding:6px 10px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);color:var(--ink)}
+.btn{min-height:44px;padding:8px 14px;border:1px solid var(--ink);border-radius:6px;background:var(--bg);cursor:pointer}
+.btn:hover{background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:13px;color:var(--mute);border-bottom:1px solid var(--ink)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+#stab td:first-child{white-space:nowrap}
+@media(min-width:601px){#rtab td:first-child{min-width:14em}}
+.pill{display:inline-block;font-size:13px;padding:1px 8px;border-radius:999px;border:1px solid var(--mute);white-space:nowrap}
+.pill.f{border-color:var(--warn);color:var(--warn);font-weight:600}
+.qn{display:block;color:var(--warn);font-size:13px;margin-top:3px;max-width:34ch}
+.pager{display:flex;gap:12px;align-items:center;margin-top:12px;flex-wrap:wrap}
+#copybox,.copybox{width:100%;min-height:160px;margin-top:10px;font:13px/1.4 ui-monospace,Menlo,Consolas,monospace;background:var(--panel);color:var(--ink);border:1px solid var(--rule);border-radius:6px;padding:8px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);text-align:left}.stack td:empty{display:none}}
+</style>
+<section id="records" class="band" style="background:var(--panel)">
+ <div class="wrap">
+  <h2>Valeurs déclarées et sources</h2>
+  <p class="mute" style="max-width:70ch">Chaque ligne est une valeur déclarée, en format long. La valeur et l'unité déclarées figurent à côté de la valeur normalisée, et chaque ligne indique le tableau d'origine.</p>
+  <div class="filters">
+   <label for="fpar">Paramètre<select id="fpar"></select></label>
+   <label for="fcty">Pays<select id="fcty"><option value="">Tous</option></select></label>
+   <label for="fsite">Lieu d'enfouissement<select id="fsite"><option value="">Tous</option></select></label>
+   <label for="fqa">Contrôle de qualité<select id="fqa"><option value="">Tous</option><option value="unverified">Non vérifié</option><option value="flagged">Signalé</option></select></label>
+   <button class="btn" id="cpm" type="button">Copier ces lignes en CSV</button>
+   <button class="btn" id="cps" type="button">Copier les lieux en CSV</button>
+   <span id="cpmsg" class="small mute" role="status"></span>
+  </div>
+  <div class="scroll"><table class="stack" id="rtab"><thead><tr><th>Lieu d'enfouissement</th><th class="num">Années depuis les premiers déchets</th><th>Paramètre</th><th>Statistique</th><th class="num">Valeur</th><th>Unité</th><th>Tel que déclaré</th><th>Source</th><th>Qualité</th></tr></thead><tbody></tbody></table></div>
+  <div class="pager"><button class="btn" id="prev" type="button">Précédent</button><button class="btn" id="next" type="button">Suivant</button><span id="pinfo" class="small mute"></span></div>
+  <textarea id="copybox" hidden aria-label="Texte CSV à copier"></textarea>
+ </div>
+</section>
+
+<section id="sites" class="band">
+ <div class="wrap">
+  <h2>Lieux d'enfouissement tirés d'articles</h2>
+  <p class="mute" style="max-width:70ch"><span id="sitecount">Lieux d'enfouissement et dépotoirs</span>. Les identifiants utilisent les codes ISO 3166 de pays et de subdivision, afin qu'un site garde le même identifiant dans tous les articles qui le décrivent. XX indique une subdivision non confirmée.</p>
+  <div class="filters"><label for="sfind">Trouver un lieu d'enfouissement, une localité ou un pays<input id="sfind" type="search" autocomplete="off" placeholder="Maroc"></label></div>
+  <div class="scroll"><table class="stack" id="stab"><thead><tr><th>Identifiant</th><th>Nom</th><th>Région</th><th>Type</th><th>État</th><th>Exploitation</th><th>Gestion du lixiviat</th><th>Notes</th><th>Source</th></tr></thead><tbody></tbody></table></div>
+  <div class="pager"><button class="btn" id="sprev" type="button">Précédent</button><button class="btn" id="snext" type="button">Suivant</button><span id="sinfo" class="small mute" role="status"></span></div>
+ </div>
+</section>
+
+<style>
+.rg td.num b{font-weight:600}
+.rg .strip{display:block;width:220px;height:20px}
+.rg .strip line{stroke:var(--mute);stroke-width:1.2}
+.rg .strip rect{fill:var(--link);fill-opacity:.28}
+.rg .strip path{stroke:var(--link);stroke-width:2.5}
+.rg .strip circle{fill:var(--bg);stroke:var(--link);stroke-width:1.8}
+.rg th .ends{display:flex;justify-content:space-between;width:220px;font-weight:400}
+@media(max-width:600px){.rg .strip{width:170px}.rg.one td[data-l=Parameter]{display:none}}
+</style>
+<section id="regulators" class="band" style="background:var(--panel)">
+ <div class="wrap">
+  <h2>Lieux d'enfouissement du suivi gouvernemental</h2>
+  <p class="mute" style="max-width:74ch" id="gintro">Résultats de lixiviat brut publiés par des gouvernements.</p>
+  <div class="filters">
+   <label for="gpar">Paramètre<select id="gpar"></select></label>
+   <label for="gsite">Lieu d'enfouissement<select id="gsite"></select></label>
+   <label for="gprog">Données<select id="gprog"></select></label>
+   <label for="gwst">Déchets<select id="gwst"><option value="">Tous, ou non précisé</option><option value="m">A reçu des ordures ménagères</option></select></label>
+   <label for="gst">État lors de l'échantillonnage<select id="gst"><option value="">Tous, ou non précisé</option><option value="active">Actif</option><option value="inactive">Inactif</option><option value="mixed">Mixte</option></select></label>
+   <button class="btn" id="cpg" type="button">Copier ces lignes en CSV</button>
+   <span id="cpgmsg" class="small mute" role="status"></span>
+  </div>
+  <p id="gread" class="readout">Chargement du sommaire du suivi…</p>
+  <div class="scroll"><table class="stack rg" id="gtab"><thead><tr><th>Lieu d'enfouissement</th><th>Paramètre</th><th class="num">Résultats</th><th class="num">Minimum</th><th class="num">25%</th><th class="num">Médiane</th><th class="num">75%</th><th class="num">Maximum</th><th>Unité</th><th id="gscale">Dispersion</th><th>Échantillonné</th></tr></thead><tbody></tbody></table></div>
+  <div class="pager"><button class="btn" id="gprev" type="button">Précédent</button><button class="btn" id="gnext" type="button">Suivant</button><span id="ginfo" class="small mute"></span></div>
+  <textarea id="copybox3" class="copybox" hidden aria-label="Texte CSV à copier"></textarea>
+  <p class="note">Un percentile précédé de « &lt; » se situe parmi les résultats sous la limite de détection, et aucune valeur n'y est substituée. Dans la colonne de dispersion, la ligne va du résultat le plus bas au plus élevé, la boîte couvre l'intervalle interquartile et le trait marque la médiane, ou un cercle vide quand la médiane est sous la limite de détection. Les résultats individuels se trouvent dans les <a href="index.html#data">fichiers à télécharger</a>.</p>
+ </div>
+</section>
+
+<style>
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:14px;margin:18px 0 26px}
+.tcard{border:1px solid var(--rule);border-radius:8px;padding:14px 16px;background:var(--bg)}
+.tcard.key{border-color:var(--link);border-width:2px}
+.tcard.p2{border-style:dashed}
+.tcard p{margin:4px 0 8px;font-size:14px;color:var(--mute)}
+.tcard ul{margin:0;padding-left:18px;font-size:14px}
+.cols2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+@media(max-width:820px){.cols2{grid-template-columns:minmax(0,1fr)}}
+.checks{margin:10px 0 0;padding-left:20px;font-size:15px}
+.checks li{margin-bottom:6px}
+</style>
+<section id="schema" class="band">
+ <div class="wrap">
+  <h2>Schéma de la base de données</h2>
+  <p class="mute" style="max-width:72ch">Les tables des articles sont liées et en format long, et les données de suivi gouvernemental sont stockées à part. Chaque valeur peut être retracée, par son échantillon, jusqu'à un site et une source. Les valeurs déclarées ne sont pas modifiées.</p>
+  <div class="tgrid">
+   <div class="tcard"><h3>sources</h3><p>Un article, un rapport, une thèse ou un jeu de données</p><ul><li>DOI ou URL, référence, année</li><li>Type et licence</li></ul></div>
+   <div class="tcard"><h3>sites</h3><p>Un lieu d'enfouissement ou un dépotoir</p><ul><li>Pays et subdivision ISO</li><li>Type de site, déchets, exploitation, membrane</li><li>Années des premiers et des derniers déchets</li></ul></div>
+   <div class="tcard"><h3>samples</h3><p>Un prélèvement, ou le résumé de n échantillons</p><ul><li>Point de prélèvement, nature, n, dates</li><li>Années depuis les premiers et les derniers déchets, actif ou inactif</li><li>Niveau de qualité</li></ul></div>
+   <div class="tcard key"><h3>measurements</h3><p>Une valeur déclarée</p><ul><li>Paramètre, statistique</li><li>Valeur et unité telles que déclarées</li><li>Valeur et unité normalisées</li><li>Censure, méthode, emplacement dans la source</li><li>Extracteur, vérificateur, indicateur de qualité</li></ul></div>
+   <div class="tcard"><h3>regulators</h3><p>Un résultat des données ouvertes de suivi gouvernemental</p><ul><li>Lieu d'enfouissement, point de prélèvement, date</li><li>Nom, code, valeur et unité tels que déclarés</li><li>Valeur normalisée, limite de détection</li><li>Raison d'exclure un point ou un résultat</li></ul></div>
+   <div class="tcard p2"><h3>systèmes de traitement</h3><p>Phase 2 : un réacteur ou une chaîne de traitement</p><ul><li>Procédé, échelle, volume, média</li><li>TRH, âge des boues, température, charge</li><li>Échantillons d'affluent et d'effluent liés</li></ul></div>
+  </div>
+  <div class="cols2">
+   <div>
+    <h3 style="margin-bottom:10px">Unités normalisées</h3>
+    <div class="scroll"><table>
+     <thead><tr><th>Paramètre</th><th>Unité</th><th>Base</th><th>À partir des formes courantes</th></tr></thead>
+     <tbody>
+      <tr><td>Azote ammoniacal</td><td>mg/L</td><td>en N</td><td>NH4+ × 0,7765; NH3 × 0,8224</td></tr>
+      <tr><td>Nitrate, nitrite</td><td>mg/L</td><td>en N</td><td>NO3 × 0,2259; NO2 × 0,3045</td></tr>
+      <tr><td>Orthophosphate</td><td>mg/L</td><td>en P</td><td>PO4 × 0,3261</td></tr>
+      <tr><td>Alcalinité</td><td>mg/L</td><td>en CaCO3</td><td>HCO3 × 0,8202; méq/L × 50,04</td></tr>
+      <tr><td>DCO, DBO5, DBOC5</td><td>mg/L</td><td>en O2</td><td>g/L × 1000; DBO5 et DBOC5 gardées séparées</td></tr>
+      <tr><td>Conductivité</td><td>µS/cm</td><td>à 25 °C</td><td>mS/cm × 1000</td></tr>
+      <tr><td>Fe, Mn, ions majeurs</td><td>mg/L</td><td></td><td>tel que déclaré</td></tr>
+      <tr><td>Métaux traces</td><td>µg/L</td><td>total ou dissous</td><td>mg/L × 1000</td></tr>
+     </tbody>
+    </table></div>
+   </div>
+   <div>
+    <h3>Contrôles de qualité</h3>
+    <ol class="checks">
+     <li>pH entre 3 et 11</li>
+     <li>DBO5 pas au-dessus de la DCO, DBOC5 pas au-dessus de la DBO5, carbone organique dissous pas au-dessus du COT</li>
+     <li>NH3-N pas au-dessus du NTK, NTK pas au-dessus de l'azote total</li>
+     <li>Minimum, médiane et maximum dans l'ordre</li>
+     <li>Rapport des solides dissous totaux à la conductivité entre 0,4 et 1,0</li>
+     <li>Erreurs d'unité, comme une DCO de lixiviat brut sous 1 mg/L</li>
+     <li>DCO pas invraisemblablement basse par rapport aux chlorures ou à la conductivité de l'échantillon</li>
+     <li>Moyennes déclarées cohérentes avec les réplicats déclarés</li>
+    </ol>
+    <p class="small" style="margin-top:10px">Par exemple, la médiane déclarée de l'azote ammoniacal à Legnica (460,91 mg/L) dépasse la médiane du NTK (300,91 mg/L). Au dépotoir actif de Port Harcourt, la DCO déclarée de 14,87 mg/L ne concorde pas avec 2 261 mg/L de chlorures et une conductivité de 9 197 µS/cm, et une moyenne déclarée ne correspond pas à ses réplicats. Ces valeurs sont signalées pour être revues dans l'article. Les valeurs signalées sont conservées.</p>
+    <p class="small">Les valeurs sous la limite de détection gardent le « &lt; » et la limite déclarée, et aucune valeur n'y est substituée.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.steps{counter-reset:s;list-style:none;padding:0;margin:18px 0;display:grid;gap:12px;max-width:760px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:4px 12px}
+.steps li::before{content:counter(s);font-weight:600;font-size:20px;line-height:1.2;color:var(--link)}
+.steps b{font-weight:600}
+</style>
+<section id="contribute" class="band" style="background:var(--panel)">
+ <div class="wrap cols2">
+  <div>
+   <h2>Proposer une étude</h2>
+   <ol class="steps">
+    <li><span><b>Vérifiez les doublons.</b> Cherchez d'abord le DOI dans les données. Les mêmes données publiées plusieurs fois sont liées et ne sont pas saisies deux fois.</span></li>
+    <li><span><b>Remplissez le modèle.</b> Une ligne par valeur déclarée, avec le tableau ou la figure d'origine. Saisissez la valeur et l'unité exactement comme déclarées.</span></li>
+    <li><span><b>Envoyez les données.</b> Les nouvelles lignes peuvent être envoyées par courriel à <a href="mailto:papers@lixiviatlas.org">papers@lixiviatlas.org</a>, ou sur GitHub par une demande de tirage (pull request) ou un formulaire.</span></li>
+    <li><span><b>Révision.</b> La validation du schéma et les règles de plausibilité s'exécutent automatiquement. Une deuxième personne vérifie ensuite les valeurs dans l'article.</span></li>
+    <li><span><b>Reconnaissance.</b> Les lignes acceptées paraissent ici et dans la version suivante, et les contributeurs sont nommés dans la liste des contributeurs. Les versions vérifiées seront archivées sur Zenodo, chacune avec son DOI.</span></li>
+   </ol>
+   <button class="btn" id="cpt" type="button">Copier le modèle CSV</button>
+   <span id="cptmsg" class="small mute" role="status" style="margin-left:10px"></span>
+   <textarea id="copybox2" class="copybox" hidden aria-label="Texte du modèle CSV à copier"></textarea>
+  </div>
+  <div>
+   <div id="planbox" hidden><h3>Plan du projet</h3>
+   <p class="small">Le plan du projet contient la portée, le protocole de recherche, le modèle de données, les règles de qualité, le plan de publication et l'échéancier.</p>
+   <p class="small"><a id="planlink" href="index.html">Lire le plan du projet</a> (réservé à l'équipe du projet)</p></div>
+   <h3 style="margin-top:22px">Sources admissibles</h3>
+   <p class="small">Mesures primaires de lixiviat de lieux d'enfouissement et de dépotoirs, déclarées avec des unités et au moins l'âge du lieu, la date d'échantillonnage ou l'emplacement. Les données ouvertes de suivi gouvernemental sont aussi admissibles. Les revues de littérature servent à repérer les sources primaires et ne sont pas saisies comme données.</p>
+  </div>
+ </div>
+</section>
+
+<style>
+.foot{border-top:1px solid var(--rule);font-size:14px;color:var(--mute)}
+.srcs{padding-left:18px;font-size:15px}
+.srcs li{margin-bottom:6px}
+</style>
+<section id="about" class="band">
+ <div class="wrap cols2">
+  <div>
+   <h2>État et utilisation</h2>
+   <p>Ce prototype présente la conception de la base avec des données pilotes de <span id="nsrc">quelques</span> articles et rapports, en libre accès ou fournis par l'équipe du projet. Ils sont liés et non hébergés ici. Chaque valeur a été extraite une seule fois avec l'aide de l'IA et n'a pas encore été vérifiée par une deuxième personne. Les valeurs sont provisoires et ne doivent pas être citées. Les articles examinés puis exclus figurent dans un registre de sélection avec la raison.</p>
+   <p>Tout le contenu de ce site est disponible sur GitHub. Les versions vérifiées seront archivées sur Zenodo, chacune avec son DOI. Les données sont publiées sous CC BY 4.0 et le code sous MIT, deux licences proposées pour la première version. Les articles sont liés par DOI et ne sont pas hébergés ici.</p>
+  </div>
+  <div>
+   <h3>Sources pilotes</h3>
+   <ol class="srcs" id="srcs"></ol>
+   <button class="btn" id="srcall" type="button" aria-controls="srcs" aria-expanded="false" hidden>Tout afficher</button>
+  </div>
+ </div>
+</section>
+<footer class="band foot"><div class="wrap"><p><b>LixiviATLAS</b> prototype <span id="ver"></span> · publié le <span id="built"></span> · responsable du projet : Patrick D'Aoust · <a href="mailto:contact@lixiviatlas.org">contact@lixiviatlas.org</a></p><p>Valeurs non encore vérifiées, prière de ne pas citer · données CC BY 4.0 (proposé) · code MIT · caractères : IBM Plex Sans (SIL Open Font License)</p><p>Cette page a été traduite de l'anglais avec l'aide de l'IA et n'a pas encore été révisée par une personne; en cas de doute, la version anglaise fait foi. Les noms de lieux, les notes et les détails d'échantillonnage restent en anglais, tels que consignés; « COD » y désigne la DCO. Une erreur? Écrivez à <a href="mailto:contact@lixiviatlas.org">contact@lixiviatlas.org</a>.</p></div></footer>
+
+<script src="../assets/i18n/fr.js?v=57f8b5cc"></script>
+<script src="../assets/lang.js?v=7329be92"></script>
+<script src="../assets/explore.js?v=62567589"></script>
+</body>
+</html>

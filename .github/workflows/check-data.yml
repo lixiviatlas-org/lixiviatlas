@@ -1,9 +1,9 @@
 name: Check data
 on:
   push:
-    paths: ["data/**", "assets/data/**", "scripts/**", "atlas.json"]
+    paths: ["data/**", "assets/data/**", "scripts/**", "atlas.json", "*.html", "i18n/**", "fr/**", "es/**", "zh/**", "assets/*.js", "assets/*.css", "assets/i18n/**"]
   pull_request:
-    paths: ["data/**", "assets/data/**", "scripts/**", "atlas.json"]
+    paths: ["data/**", "assets/data/**", "scripts/**", "atlas.json", "*.html", "i18n/**", "fr/**", "es/**", "zh/**", "assets/*.js", "assets/*.css", "assets/i18n/**"]
 permissions:
   contents: read
 jobs:

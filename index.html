@@ -6,6 +6,13 @@
 <title>LixiviATLAS: the open landfill leachate atlas</title>
 <meta name="description" content="LixiviATLAS, the open landfill leachate atlas: an open, versioned database of landfill leachate quality compiled from published studies and government monitoring records.">
 <link rel="canonical" href="https://lixiviatlas.org/">
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://lixiviatlas.org/">
+<link rel="alternate" hreflang="fr" href="https://lixiviatlas.org/fr/">
+<link rel="alternate" hreflang="es" href="https://lixiviatlas.org/es/">
+<link rel="alternate" hreflang="zh-Hans" href="https://lixiviatlas.org/zh/">
+<link rel="alternate" hreflang="x-default" href="https://lixiviatlas.org/">
+<!-- end languages -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LixiviATLAS">
 <meta property="og:title" content="LixiviATLAS: the open landfill leachate atlas">
@@ -16,7 +23,7 @@
 <meta property="og:image:height" content="640">
 <meta property="og:image:alt" content="LixiviATLAS, the open landfill leachate atlas, beside an amber drop drawn as a globe">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/site.css?v=52d9205c">
+<link rel="stylesheet" href="assets/site.css?v=51a8a24d">
 <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/img/icon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
@@ -26,6 +33,7 @@
 <header class="top"><div class="wrap topin">
  <a class="brand" href="index.html"><img src="assets/img/icon.svg" width="26" height="26" alt="">LixiviATLAS</a>
  <nav class="tnav scroll" aria-label="Site"><a href="index.html" aria-current="page">Atlas</a><a href="explore.html">Explore</a><a href="compare.html">Compare</a><a href="#data">Data</a><a href="#contribute">Contribute</a><a href="#about">About</a></nav>
+ <!-- language menu --><details class="lang"><summary aria-label="Language: English"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M1.5 8h13M8 1.5c4 4 4 9 0 13M8 1.5c-4 4-4 9 0 13"/></svg><span>English</span></summary><ul><li><a href="index.html" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="fr/index.html" hreflang="fr" lang="fr">Français</a></li><li><a href="es/index.html" hreflang="es" lang="es">Español</a></li><li><a href="zh/index.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details><!-- end language menu -->
  <span class="tag" id="tag">Prototype</span>
 </div></header>
 
@@ -314,7 +322,7 @@ Ctrl or ⌘ and scroll to zoom</p>
   <div id="about">
    <h2>About</h2>
    <p>Leachate data are distributed across hundreds of papers, in different units and with varying detail on how samples were collected. LixiviATLAS compiles them in one open, versioned dataset to help engineers and researchers compare sites, support preliminary treatment design and identify data gaps.</p>
-   <p>The name combines <i lang="fr">lixiviat</i>, the French word for leachate, and atlas, and is the same in both languages.</p>
+   <p>The name comes from <i lang="la">lixivium</i>, Latin for lye: the liquid obtained by running water through ashes, much as rain running through waste produces leachate. It also matches the French word for leachate, <i lang="fr">lixiviat</i>.</p>
    <p>Phase 1 covers leachate quality, including PFAS. Treatment performance is planned for a later phase.</p>
    <h3 style="margin-top:20px">Team</h3>
    <p id="team">Led by Patrick D'Aoust, P.Eng., Polytechnique Montréal. Collaborators welcome.</p>
@@ -326,12 +334,13 @@ Ctrl or ⌘ and scroll to zoom</p>
 <footer class="band foot"><div class="wrap">
  <p><b>LixiviATLAS</b> <span id="fver"></span> · <span id="fstage">prototype: values not yet verified, please do not cite</span> · <a href="mailto:contact@lixiviatlas.org">contact@lixiviatlas.org</a></p>
  <p>Data <span id="flic">CC BY 4.0</span> · code MIT · country outlines from Natural Earth via world-atlas · Earth imagery: NASA Blue Marble Next Generation, from NASA GIBS, part of ESDIS (close zoom loads from NASA) · type: IBM Plex Sans and Rajdhani (SIL Open Font License)</p>
-</div></footer>
+<!-- translation note --></div></footer>
 
 <script src="assets/vendor/d3-array.min.js?v=80aa70d0"></script>
 <script src="assets/vendor/d3-geo.min.js?v=23e574f1"></script>
 <script src="assets/vendor/topojson-client.min.js?v=25cd02ae"></script>
-<script src="assets/space.js?v=def0f6ee"></script>
-<script src="assets/home.js?v=ac218cfe"></script>
+<script src="assets/lang.js?v=7329be92"></script>
+<script src="assets/space.js?v=f29d4884"></script>
+<script src="assets/home.js?v=d52d8b85"></script>
 </body>
 </html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<!-- Made by scripts/build_languages.py from ../compare.html and ../i18n/fr.json: edit those, not this page. -->
+<html lang="fr" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparez votre lixiviat · LixiviATLAS</title>
+<meta name="description" content="Comparez vos résultats de lixiviat à ceux des lieux d'enfouissement de LixiviATLAS, paramètre par paramètre.">
+<link rel="canonical" href="https://lixiviatlas.org/fr/compare.html">
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://lixiviatlas.org/compare.html">
+<link rel="alternate" hreflang="fr" href="https://lixiviatlas.org/fr/compare.html">
+<link rel="alternate" hreflang="es" href="https://lixiviatlas.org/es/compare.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://lixiviatlas.org/zh/compare.html">
+<link rel="alternate" hreflang="x-default" href="https://lixiviatlas.org/compare.html">
+<!-- end languages -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LixiviATLAS">
+<meta property="og:title" content="Comparez votre lixiviat · LixiviATLAS">
+<meta property="og:description" content="Comparez vos résultats de lixiviat à ceux des lieux d'enfouissement de LixiviATLAS, paramètre par paramètre.">
+<meta property="og:url" content="https://lixiviatlas.org/fr/compare.html">
+<meta property="og:image" content="https://lixiviatlas.org/assets/img/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="LixiviATLAS, l'atlas ouvert des lixiviats de lieux d'enfouissement, à côté d'une goutte ambrée dessinée comme un globe">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/site.css?v=51a8a24d">
+<link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+</head>
+<body>
+<header class="top"><div class="wrap topin">
+ <a class="brand" href="index.html"><img src="../assets/img/icon.svg" width="26" height="26" alt="">LixiviATLAS</a>
+ <nav class="tnav scroll" aria-label="Site"><a href="index.html">Atlas</a><a href="explore.html">Explorer</a><a href="compare.html" aria-current="page">Comparer</a><a href="index.html#data">Données</a><a href="index.html#contribute">Contribuer</a><a href="index.html#about">À propos</a></nav>
+ <!-- language menu --><details class="lang"><summary aria-label="Langue: Français"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M1.5 8h13M8 1.5c4 4 4 9 0 13M8 1.5c-4 4-4 9 0 13"/></svg><span>Français</span></summary><ul><li><a href="../compare.html" hreflang="en" lang="en">English</a></li><li><a href="../fr/compare.html" hreflang="fr" lang="fr" aria-current="true">Français</a></li><li><a href="../es/compare.html" hreflang="es" lang="es">Español</a></li><li><a href="../zh/compare.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details><!-- end language menu -->
+ <span class="tag" id="tag">Prototype</span>
+</div></header>
+
+<style>
+.chead{padding-bottom:0}
+.verdict{font-size:clamp(20px,2.2vw,26px);line-height:1.3;font-weight:600;max-width:44ch;margin:0 0 6px;text-wrap:balance}
+.fset{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end;margin:22px 0 0;padding:14px 0;border-block:1px solid var(--rule)}
+.fset label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+.fset select,.fset input{min-height:44px;padding:6px 10px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);color:var(--ink)}
+.fset .btn{margin-left:auto}
+.fset input{width:min(340px,86vw)}
+.pct .sec{color:var(--ink)}
+@media(max-width:600px){.fset label,.fset select,.fset input{width:100%}.fset .btn{margin-left:0}}
+</style>
+<section class="band chead"><div class="wrap">
+ <h1>Comparez vos résultats de lixiviat</h1>
+ <p class="lede">Entrez vos résultats dans la première colonne, ou partez d'un lieu d'enfouissement de l'atlas. Chaque bande montre les lieux de l'atlas, un trait par lieu à sa valeur typique (médiane), avec votre résultat marqué au-dessus. Vos résultats restent dans ce navigateur et ne sont envoyés nulle part.</p>
+ <div class="fset">
+  <label for="pick">Partir d'un lieu d'enfouissement<input id="pick" list="lfs" placeholder="Nom ou pays" autocomplete="off"></label>
+  <label for="two">Ajouter un deuxième lieu d'enfouissement<input id="two" list="lfs" placeholder="Nom ou pays" autocomplete="off"></label>
+  <datalist id="lfs"></datalist>
+ </div>
+ <div class="fset" style="margin-top:0;border-top:0">
+  <label for="grp">Comparer avec<select id="grp"></select></label>
+  <label for="wst">Déchets<select id="wst"><option value="">Tous, ou non précisé</option><option value="m">A reçu des ordures ménagères</option></select></label>
+  <label for="sts">État lors de l'échantillonnage<select id="sts"><option value="">Tous, ou non précisé</option><option value="active">Actif</option><option value="inactive">Inactif</option></select></label>
+  <button class="btn" type="button" id="clear">Effacer mes résultats</button>
+ </div>
+</div></section>
+
+<style>
+.res{padding-top:26px}
+.row{display:grid;grid-template-columns:minmax(150px,1.1fr) 150px minmax(0,3.4fr) minmax(170px,1.3fr);gap:6px 20px;align-items:center;padding:11px 0;border-bottom:1px solid var(--rule)}
+.row.h{font-size:13px;color:var(--mute);border-bottom-color:var(--ink);padding:0 0 6px}
+.row label{font-weight:600;line-height:1.25}
+.row label span{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.row input{width:100%;min-height:44px;padding:6px 10px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);font-variant-numeric:tabular-nums}
+.row input.bad{border-color:#b0101c}
+.strip{display:block;width:100%;height:58px;overflow:visible}
+.strip text{font-size:13px;fill:var(--mute)}
+.strip .you{font-size:13px;font-weight:600;fill:var(--ink)}
+.pct{font-size:15px;line-height:1.3}
+.pct b{font-size:18px;font-variant-numeric:tabular-nums}
+.pct span{display:block;font-size:13px;color:var(--mute)}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13px;color:var(--mute);margin:0 0 16px}
+.key span{display:inline-flex;align-items:center;gap:7px}
+@media(max-width:860px){.row{grid-template-columns:minmax(0,1fr) 130px}.row.h{display:none}.row .sv,.row .pct{grid-column:1/-1}}
+</style>
+<section class="band res"><div class="wrap">
+ <p class="verdict" id="verdict">Chargement de l'atlas…</p>
+ <p class="mute small" id="vnote" style="margin:0 0 20px"></p>
+ <p class="key"><span><svg width="26" height="16" aria-hidden="true"><path d="M3 1v14M8 1v14M10 1v14M21 1v14" stroke="var(--link)" stroke-opacity=".45" stroke-width="1.5"/></svg>un lieu d'enfouissement</span><span><svg width="26" height="16" aria-hidden="true"><rect y="1" width="26" height="14" fill="var(--link)" fill-opacity=".14"/></svg>intervalle interquartile des lieux d'enfouissement</span><span><svg width="16" height="16" aria-hidden="true"><path d="M8 14L2 4h12z" fill="var(--warn)"/></svg>votre valeur</span><span id="k2" hidden><svg width="16" height="16" aria-hidden="true"><path d="M8 2l6 6-6 6-6-6z" fill="var(--ink)"/></svg><span id="k2n"></span></span></p>
+ <div class="row h" aria-hidden="true"><span>Paramètre</span><span>Votre valeur</span><span>Lieux d'enfouissement de l'atlas, échelle log (pH linéaire)</span><span>Comparaison</span></div>
+ <div id="rows"></div>
+ <p style="margin:18px 0 0"><button class="btn" type="button" id="copy">Copier la comparaison</button> <span class="small mute" id="cnote" role="status"></span></p>
+ <textarea id="cbox" hidden aria-label="Comparaison à copier" style="width:100%;min-height:160px;margin-top:10px;font:13px/1.4 ui-monospace,Menlo,Consolas,monospace;background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-radius:6px;padding:8px"></textarea>
+</div></section>
+
+<style>
+.cav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px clamp(20px,3vw,44px);margin-top:18px}
+.cav h3{margin:0 0 6px}.cav p{margin:0;font-size:15px}
+@media(max-width:820px){.cav{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="background:var(--panel)"><div class="wrap">
+ <h2>Interpréter les percentiles</h2>
+ <div class="cav">
+  <div><h3>Une valeur par lieu d'enfouissement</h3><p>Un lieu échantillonné pendant 200 jours a le même poids qu'un lieu échantillonné une fois. Sa valeur typique est la médiane de ses résultats de lixiviat brut, ou de ses échantillons quand les données viennent d'un article.</p></div>
+  <div><h3>Résultats sous la limite de détection</h3><p>Un lieu dont la médiane est sous sa limite de détection n'est compté comme inférieur à votre résultat que si cette limite est égale ou inférieure à votre valeur. Sinon, il est exclu du compte. Aucune valeur n'est substituée.</p></div>
+  <div><h3>Représentativité</h3><p>Les données penchent vers l'Angleterre de 2000 à 2008 et vers les lieux qui ont été choisis pour l'échantillonnage. L'âge, les déchets et le climat diffèrent d'un lieu à l'autre. La comparaison convient à un premier examen, mais pas à la conception. <span id="wnote"></span></p></div>
+ </div>
+</div></section>
+
+<footer class="band foot"><div class="wrap"><p><b>LixiviATLAS</b> prototype <span id="ver"></span> · les valeurs tirées d'articles ne sont pas encore vérifiées, prière de ne pas citer · <a href="mailto:contact@lixiviatlas.org">contact@lixiviatlas.org</a></p><p id="src"></p><p>Cette page a été traduite de l'anglais avec l'aide de l'IA et n'a pas encore été révisée par une personne; en cas de doute, la version anglaise fait foi. Les noms de lieux, les notes et les détails d'échantillonnage restent en anglais, tels que consignés; « COD » y désigne la DCO. Une erreur? Écrivez à <a href="mailto:contact@lixiviatlas.org">contact@lixiviatlas.org</a>.</p></div></footer>
+
+<script src="../assets/i18n/fr.js?v=57f8b5cc"></script>
+<script src="../assets/lang.js?v=7329be92"></script>
+<script src="../assets/compare.js?v=bf39de9d"></script>
+</body>
+</html>

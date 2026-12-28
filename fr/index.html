@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<!-- Made by scripts/build_languages.py from ../index.html and ../i18n/fr.json: edit those, not this page. -->
+<html lang="fr" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LixiviATLAS : l'atlas ouvert des lixiviats de lieux d'enfouissement</title>
+<meta name="description" content="LixiviATLAS, l'atlas ouvert des lixiviats de lieux d'enfouissement : une base de données ouverte et versionnée sur la qualité des lixiviats, compilée à partir d'études publiées et de données de suivi gouvernementales.">
+<link rel="canonical" href="https://lixiviatlas.org/fr/">
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://lixiviatlas.org/">
+<link rel="alternate" hreflang="fr" href="https://lixiviatlas.org/fr/">
+<link rel="alternate" hreflang="es" href="https://lixiviatlas.org/es/">
+<link rel="alternate" hreflang="zh-Hans" href="https://lixiviatlas.org/zh/">
+<link rel="alternate" hreflang="x-default" href="https://lixiviatlas.org/">
+<!-- end languages -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LixiviATLAS">
+<meta property="og:title" content="LixiviATLAS : l'atlas ouvert des lixiviats de lieux d'enfouissement">
+<meta property="og:description" content="LixiviATLAS, l'atlas ouvert des lixiviats de lieux d'enfouissement : une base de données ouverte et versionnée sur la qualité des lixiviats, compilée à partir d'études publiées et de données de suivi gouvernementales.">
+<meta property="og:url" content="https://lixiviatlas.org/fr/">
+<meta property="og:image" content="https://lixiviatlas.org/assets/img/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="LixiviATLAS, l'atlas ouvert des lixiviats de lieux d'enfouissement, à côté d'une goutte ambrée dessinée comme un globe">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/site.css?v=51a8a24d">
+<link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+</head>
+<body>
+
+<header class="top"><div class="wrap topin">
+ <a class="brand" href="index.html"><img src="../assets/img/icon.svg" width="26" height="26" alt="">LixiviATLAS</a>
+ <nav class="tnav scroll" aria-label="Site"><a href="index.html" aria-current="page">Atlas</a><a href="explore.html">Explorer</a><a href="compare.html">Comparer</a><a href="#data">Données</a><a href="#contribute">Contribuer</a><a href="#about">À propos</a></nav>
+ <!-- language menu --><details class="lang"><summary aria-label="Langue: Français"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M1.5 8h13M8 1.5c4 4 4 9 0 13M8 1.5c-4 4-4 9 0 13"/></svg><span>Français</span></summary><ul><li><a href="../index.html" hreflang="en" lang="en">English</a></li><li><a href="../fr/index.html" hreflang="fr" lang="fr" aria-current="true">Français</a></li><li><a href="../es/index.html" hreflang="es" lang="es">Español</a></li><li><a href="../zh/index.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details><!-- end language menu -->
+ <span class="tag" id="tag">Prototype</span>
+</div></header>
+
+<style>
+.atlas{position:relative;background:var(--band,var(--night));color:var(--nink);padding:0 max(3vw,12px)}
+#stars,#sky{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+#sky{bottom:auto;opacity:0;transition:opacity .9s}#sky.on{opacity:1}
+.atlas a{color:var(--nlink)}
+.agrid{position:relative;z-index:1;max-width:var(--wide);margin:0 auto;display:grid;grid-template-columns:minmax(300px,clamp(410px,21vw,560px)) minmax(0,1fr);grid-template-areas:"intro stage" "panel stage";grid-template-rows:auto minmax(calc(clamp(440px,64vh,600px) + 44px),1fr);align-items:start;column-gap:clamp(16px,3vw,40px);--gh:max(620px,min(calc(100vh - 64px),62vw))}
+.gcol{grid-area:stage;position:sticky;top:0;height:var(--gh)}
+.intro{grid-area:intro;padding-top:clamp(22px,3vw,40px)}
+.atlas .proto{color:var(--amber);margin:8px 0 0}
+.q{position:relative;width:18px;height:18px;padding:0;border-radius:50%;border:1px solid currentColor;background:none;color:inherit;font-size:12px;line-height:1;cursor:pointer}.q::after{content:"";position:absolute;inset:-13px}
+.resdef{font-size:14px;color:var(--nmute);margin:10px 0 0}
+.str{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px;line-height:1.35}
+.str th,.str td{padding:6px 10px 6px 0;border-top:1px solid var(--nrule);text-align:left;vertical-align:baseline;font-weight:400}
+.str th{font-weight:600}.str td:last-child{padding-right:0;color:var(--nmute)}.str .no{color:var(--amber)!important}
+.atlas .kf{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.atlas .kf div{border-top-color:var(--nrule)}
+.panel{grid-area:panel;align-self:stretch;contain:size;overflow-y:auto;margin:18px 0 26px;padding:16px 4px 22px 0;border-top:1px solid var(--nrule);scrollbar-color:var(--nrule) transparent}
+.stage{position:absolute;inset:0;-webkit-user-select:none;user-select:none}
+#globe,#globegl{position:absolute;inset:0;display:block;width:100%;height:100%}
+#globe{touch-action:none;cursor:grab}
+#globegl{pointer-events:none}
+#globe:active{cursor:grabbing}
+#globe:focus-visible{outline:2px solid var(--nlink);outline-offset:-6px}
+.gload{position:absolute;inset:0;display:grid;place-items:center;margin:0;color:var(--nmute)}
+.gtip{position:absolute;z-index:3;pointer-events:none;background:#fff;color:#10131a;border-radius:6px;padding:6px 9px;font-size:14px;line-height:1.35;max-width:260px;box-shadow:0 2px 12px rgba(0,0,0,.35)}
+.ghint{position:absolute;top:12px;right:12px;margin:0;font-size:13px;color:var(--nmute);text-align:right;white-space:pre-line;text-shadow:0 0 3px #000,0 0 8px #000;pointer-events:none;max-width:60%}
+.gsay{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);background:var(--glass,rgba(8,26,46,.92));border:1px solid var(--nrule);border-radius:8px;padding:8px 12px;font-size:14px;pointer-events:none}
+.gctl{position:absolute;right:10px;bottom:14px;display:flex;flex-direction:column;gap:6px;z-index:2}
+.gctl button{width:44px;height:44px;border-radius:8px;border:1px solid var(--nrule);background:var(--glass,rgba(8,26,46,.86));color:var(--nink);cursor:pointer;display:grid;place-items:center;padding:0}
+.gctl button:hover{border-color:var(--amber)}
+.gbar{position:absolute;left:6px;bottom:14px;z-index:2;max-width:min(400px,calc(100% - 90px));background:var(--glass,rgba(8,26,46,.86));border:1px solid var(--nrule);border-radius:10px;padding:10px 12px}
+.brand{touch-action:manipulation}.brand img:hover{filter:drop-shadow(0 0 5px var(--amber))}
+.augx{position:absolute;top:14px;left:14px;z-index:2;min-height:44px;padding:4px 16px;border-radius:999px;border:1px solid var(--nrule);background:var(--glass);color:var(--nink);cursor:pointer;font-size:15px}
+.augx:hover{border-color:var(--amber)}
+.atlas[data-look=augmented]{--nink:#f3e7cc;--nmute:#c4ab7c;--nlink:#ffcf6b;--nrule:rgba(201,138,43,.32);--night2:#16100a;--hudc:rgba(201,138,43,.65);font-family:Rajdhani,"Arial Narrow",sans-serif;letter-spacing:.01em}
+.atlas[data-look=augmented] h1{text-transform:uppercase;letter-spacing:.05em;font-weight:600}
+.atlas[data-look=augmented] :is(h2,h3,.kf dd,.proto){letter-spacing:.04em}
+.atlas[data-look=augmented] .lede{font-size:18px}
+.atlas[data-look=augmented] .stage::after{content:"";position:absolute;inset:8px;z-index:1;pointer-events:none;background:linear-gradient(var(--hudc),var(--hudc)) left top/26px 1.5px no-repeat,linear-gradient(var(--hudc),var(--hudc)) left top/1.5px 26px no-repeat,linear-gradient(var(--hudc),var(--hudc)) right top/26px 1.5px no-repeat,linear-gradient(var(--hudc),var(--hudc)) right top/1.5px 26px no-repeat,linear-gradient(var(--hudc),var(--hudc)) left bottom/26px 1.5px no-repeat,linear-gradient(var(--hudc),var(--hudc)) left bottom/1.5px 26px no-repeat,linear-gradient(var(--hudc),var(--hudc)) right bottom/26px 1.5px no-repeat,linear-gradient(var(--hudc),var(--hudc)) right bottom/1.5px 26px no-repeat}
+.cb{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--nmute)}
+.cb select{min-height:44px;padding:6px 10px;border-radius:6px;border:1px solid var(--nrule);background:var(--night2);color:var(--nink);flex:1}
+.lay{display:flex;flex-wrap:wrap;gap:0 18px;font-size:14px;margin-top:4px}
+.lay label{display:inline-flex;align-items:center;gap:8px;min-height:40px;cursor:pointer}
+.lay input{width:19px;height:19px;accent-color:var(--amber)}
+.lay i{border-radius:50%;background:var(--nmute);width:12px;height:12px;margin-right:-2px}
+.lay i.small{width:6px;height:6px}
+.lay span{color:var(--nmute)}
+.glegend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:13px;align-items:center}
+.glegend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:11px;height:11px;border-radius:50%;display:inline-block;flex:none;border:1px solid rgba(255,255,255,.85)}
+.sw.none{background:transparent;border:1.5px solid rgba(172,188,208,.75)}
+.glegend .note{width:100%;color:var(--nmute);font-size:13px}
+@media(max-width:899px){
+ .agrid{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "stage" "bar" "panel";grid-template-rows:auto auto auto auto;align-items:stretch}
+ .gcol{display:contents}
+ .stage{grid-area:stage;position:relative;inset:auto;height:min(100vw,68vh);min-height:300px}
+ .gbar{grid-area:bar;position:static;justify-self:stretch;max-width:none;margin:4px 0 0}
+ .panel{contain:none;overflow:visible;margin:14px 0 0}
+ .ghint{display:none}.ghint.out{display:block}
+ #sky{-webkit-mask-image:linear-gradient(#000 calc(100% - 90px),transparent);mask-image:linear-gradient(#000 calc(100% - 90px),transparent)}
+ .gctl{flex-direction:row;bottom:8px;right:8px}
+}
+@media(min-width:900px){.agrid.picked .intro{display:none}.agrid.picked .panel{border-top:0;margin:0;padding-top:24px;height:var(--gh)}}
+</style>
+<section class="atlas" aria-label="Atlas">
+ <canvas id="sky" aria-hidden="true" hidden></canvas>
+ <canvas id="stars" aria-hidden="true"></canvas>
+ <div class="agrid" id="agrid">
+  <div class="intro">
+   <h1>Un atlas mondial de la qualité des lixiviats de lieux d'enfouissement</h1>
+   <p class="lede">Une base de données ouverte et versionnée de résultats tirés d'études publiées et du suivi gouvernemental. Choisissez un lieu d'enfouissement, consultez la <a href="#typical">composition typique d'un lixiviat</a> ou <a href="compare.html">comparez vos propres résultats</a>.</p>
+   <dl class="kf">
+    <div><dt>Sites</dt><dd id="k-site">·</dd></div>
+    <div><dt>Pays</dt><dd id="k-cty">·</dd></div>
+    <div><dt title="Articles, thèses et rapports">Articles</dt><dd id="k-src">·</dd></div>
+    <div><dt>Résultats <button type="button" class="q" id="qres" aria-expanded="false" aria-controls="resdef" aria-label="Ce qui compte comme un résultat">?</button></dt><dd id="k-val">·</dd></div>
+   </dl>
+   <p class="resdef" id="resdef" hidden>« Articles » compte les articles, thèses et rapports d'où viennent les données; les données gouvernementales forment trois bases ouvertes. Un résultat est un nombre déclaré pour un paramètre. Quand un article ne donne qu'une moyenne, une plage ou un écart type, chacun de ces nombres compte comme un résultat.</p>
+   <table class="str" id="streams"><caption class="vh">Origine des données et état de leur vérification</caption></table>
+   <p class="proto" id="proto">Prototype, ne pas citer</p>
+  </div>
+  <div class="gcol">
+  <div class="stage" id="stage">
+   <canvas id="globegl" aria-hidden="true" hidden></canvas>
+   <canvas id="globe" tabindex="0" role="img" aria-label="Globe des sites disposant de données sur les lixiviats. Glissez pour le faire tourner, maintenez Maj en glissant pour déplacer la caméra autour, ou choisissez un site dans la liste. Quand le globe est sélectionné, les flèches le font tourner, Maj et les flèches déplacent la caméra, et plus et moins règlent le zoom."></canvas>
+   <p class="gload" id="gload">Chargement du globe…</p>
+   <div class="gtip" id="gtip" hidden></div>
+   <p class="ghint" id="ghint">Glisser pour tourner
+Maj et glisser pour se déplacer autour
+Ctrl ou ⌘ et défiler pour zoomer</p>
+   <div class="gsay" id="gsay" hidden></div>
+   <button type="button" class="augx" id="augx" hidden>Quitter le mode augmenté</button>
+   <div class="gctl">
+    <button type="button" id="zin" aria-label="Zoom avant" title="Zoom avant"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v12M3 9h12" stroke="currentColor" stroke-width="2"/></svg></button>
+    <button type="button" id="zout" aria-label="Zoom arrière" title="Zoom arrière"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12" stroke="currentColor" stroke-width="2"/></svg></button>
+    <button type="button" id="spin" aria-label="Arrêter la rotation" title="Arrêter la rotation"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path id="spinico" d="M5 3v12M13 3v12" stroke="currentColor" stroke-width="2.4"/></svg></button>
+    <button type="button" id="home" aria-label="Réinitialiser la vue" title="Réinitialiser la vue"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="9" r="2" fill="currentColor"/></svg></button>
+   </div>
+  </div>
+  <div class="gbar">
+   <label class="cb" for="colorby">Colorer selon <select id="colorby"></select></label>
+   <div class="lay" role="group" aria-label="Lieux d'enfouissement affichés"><label><input type="checkbox" id="layS" checked><i class="big" aria-hidden="true"></i>Articles <span id="nS"></span></label><label><input type="checkbox" id="layR" checked><i class="small" aria-hidden="true"></i>Suivi gouvernemental <span id="nR"></span></label></div>
+   <div class="glegend" id="glegend"></div>
+  </div>
+  </div>
+  <div class="panel" id="panel" aria-live="polite"></div>
+ </div>
+</section>
+
+<style>
+.ph{font-size:20px}
+.pp{margin:8px 0 14px;font-size:15px;color:var(--nmute)}
+.grp{margin:0 0 10px}
+.grp p{margin:0 0 4px;font-size:13px;color:var(--nmute)}
+.chip{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:6px 13px;margin:0 6px 6px 0;border-radius:999px;border:1px solid var(--nrule);background:transparent;color:var(--nink);cursor:pointer;font-size:15px;text-align:left}
+.chip:hover{border-color:var(--amber)}
+.find{width:100%;min-height:44px;padding:8px 12px;margin:0 0 12px;border-radius:6px;border:1px solid var(--nrule);background:var(--night2);color:var(--nink)}
+.find::placeholder{color:var(--nmute)}
+.rgl{border-top:1px solid var(--nrule)}
+.rgl summary{cursor:pointer;min-height:44px;padding:11px 0;font-size:16px}
+.rgl summary span{color:var(--nmute);font-size:13px;margin-left:4px}
+.rgl>div{padding:2px 0 12px}
+.back{background:none;border:0;padding:10px 0;min-height:44px;color:var(--nlink);cursor:pointer;text-decoration:underline;font-size:15px}
+.sd h2{font-size:26px;margin-top:4px}
+.where{color:var(--nmute);font-size:14px;margin:6px 0 14px}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 14px;font-size:14px;margin:0 0 16px}
+.facts dt{color:var(--nmute)}.facts dd{margin:0}
+.vt{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:8px}
+.vt caption{text-align:left;color:var(--nmute);font-size:13px;padding-bottom:6px}
+.vt th,.vt td{padding:6px 8px 6px 0;border-bottom:1px solid var(--nrule);text-align:left;vertical-align:baseline;font-weight:400}
+.vt thead th{font-size:13px;color:var(--nmute)}
+.vt .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.vt .u{color:var(--nmute);font-size:13px}
+.fl{color:var(--amber);font-size:13px}
+.srcl{font-size:14px;margin:12px 0}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:6px;border:1px solid var(--nink);color:var(--nink)!important;text-decoration:none;margin:4px 0 10px}
+.go:hover{border-color:var(--amber)}
+.fine{font-size:13px;color:var(--nmute);margin:6px 0 0}
+</style>
+
+<style>
+.synh{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin:18px 0 20px}
+.seg{display:inline-flex;border:1px solid var(--ink);border-radius:6px;overflow:hidden}
+.seg button{min-height:44px;padding:8px 14px;border:0;background:var(--bg);cursor:pointer}
+.seg button+button{border-left:1px solid var(--ink)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg button:focus-visible{outline-offset:-4px}
+.key{display:flex;gap:18px;font-size:14px}
+.key span{display:inline-flex;align-items:center;gap:7px}
+.key i{width:26px;height:10px;border-radius:0 3px 3px 0}
+.md{background:var(--link)}
+.mn{border:1.5px solid var(--link);border-left:0}
+.syn{columns:2;column-gap:clamp(28px,5vw,72px)}
+.syn section{break-inside:avoid;padding-bottom:20px}
+.syn h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;border-bottom:1px solid var(--rule);padding-bottom:6px;margin-bottom:4px}
+.syn h3 span{font-size:13px;font-weight:400;color:var(--mute)}
+.syn .r{display:grid;grid-template-columns:minmax(0,9.6em) minmax(0,1fr);gap:0 14px;align-items:center;padding:6px 0;font-size:15px;line-height:1.3}
+.syn .r small{display:block;font-size:13px;color:var(--mute)}
+.syn .p{display:grid;gap:2px}
+.syn .p>span{display:flex;align-items:center;gap:8px;font-size:14px;line-height:18px;font-variant-numeric:tabular-nums}
+.syn .p i{flex:none;height:10px;border-radius:0 3px 3px 0}
+.syn .p .o{color:var(--mute)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:820px){.syn{columns:1}}
+@media(max-width:420px){.syn .r{grid-template-columns:minmax(0,7.6em) minmax(0,1fr)}}
+</style>
+<section id="typical" class="band" style="background:var(--panel)">
+ <div class="wrap">
+  <h2>Composition typique d'un lixiviat de lieu d'enfouissement</h2>
+  <p class="mute" style="max-width:72ch;margin:10px 0 0">La médiane décrit mieux un lieu d'enfouissement typique : quelques lixiviats très concentrés font monter la moyenne.</p>
+  <div class="synh"><div class="seg" id="synseg" role="group" aria-label="Lieux d'enfouissement comptés"><button type="button" data-s="all" aria-pressed="true">Tous les lieux d'enfouissement</button><button type="button" data-s="active" aria-pressed="false">Actif</button><button type="button" data-s="inactive" aria-pressed="false">Inactif</button></div><div class="key" aria-hidden="true"><span><i class="md"></i>Médiane</span><span><i class="mn"></i>Moyenne</span></div></div>
+  <div class="syn" id="syn" aria-live="polite"></div>
+  <details class="small mute" style="max-width:84ch;margin:4px 0 0"><summary style="cursor:pointer;padding:6px 0">Méthode de calcul</summary>
+   <p style="margin:6px 0 0">Chaque lieu d'enfouissement compte une fois, à sa propre médiane. Les valeurs signalées et les lieux de déchets dangereux sont exclus. Un résultat sous la limite de détection compte à cette limite, ou est exclu quand elle dépasse la médiane des lieux ayant des résultats mesurés; &lt; indique une médiane à la limite de détection. Les barres d'un même groupe partagent la même échelle. Le sulfure représente le sulfure d'hydrogène.</p>
+   <p style="margin:6px 0 0">Ordre des groupes : un sondage auprès de 32 décideurs de stations de traitement sur ce qui compte pour accepter un lixiviat (<a href="https://engrxiv.org/preprint/view/9033">D'Aoust et al. 2026, prépublication</a>).</p></details>
+ </div>
+</section>
+
+<style>
+.bars{display:grid;gap:9px;margin-top:20px;max-width:max(920px,62vw)}
+.bar{display:grid;grid-template-columns:minmax(8em,12em) minmax(0,1fr) minmax(9em,auto);gap:14px;align-items:center;font-size:15px}
+.bar[hidden]{display:none}
+.bar .t{height:14px;background:var(--rule);border-radius:3px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--link);border-radius:3px}
+.bar .n{font-variant-numeric:tabular-nums;color:var(--mute);font-size:14px;white-space:nowrap}
+.bar .c{color:var(--mute);font-size:13px;display:block}
+.bar .t2{display:flex;gap:2px;height:14px}.bar .t2 i{border-radius:0 3px 3px 0}
+#conts .bar{grid-template-columns:minmax(8em,12em) minmax(0,1fr) 15em}
+@media(max-width:600px){#conts .bar{grid-template-columns:minmax(0,1fr)}.bar .t2{grid-column:1/-1}}
+@media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr) auto;gap:4px 10px}.bar .t{grid-column:1/-1;grid-row:2}}
+</style>
+<section id="coverage" class="band">
+ <div class="wrap">
+  <h2 id="covh">Couverture des données</h2>
+  <p class="mute" style="max-width:68ch;margin:10px 0 0" id="covp">Valeurs des données pilotes, par pays.</p>
+  <div class="key" style="margin-top:18px" aria-hidden="true"><span><i class="md"></i>Articles</span><span><i class="mn"></i>Suivi gouvernemental</span></div>
+  <div class="bars" id="conts"></div>
+  <h3 style="margin-top:30px">Par pays</h3>
+  <div class="bars" id="bars"></div>
+  <button class="btn" id="morebars" type="button" style="margin-top:16px" hidden>Afficher tous les pays</button>
+ </div>
+</section>
+
+<style>
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin:22px 0 0;padding:0;list-style:none;counter-reset:h}
+.how li{counter-increment:h;border-top:2px solid var(--ink);padding-top:10px}
+.how li::before{content:counter(h);display:block;font-weight:600;font-size:20px;color:var(--link);margin-bottom:2px}
+.how b{display:block;font-size:18px;margin-bottom:4px}
+.how p{margin:0;font-size:15px;color:var(--mute)}
+@media(max-width:860px){.how{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.how{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="how" class="band" style="background:var(--panel)">
+ <div class="wrap">
+  <h2>Comment la base de données est constituée</h2>
+  <ol class="how">
+   <li><b>Repérer</b><p>Les recherches documentaires et les décisions de sélection sont consignées, et les revues de littérature servent à repérer les études primaires. Les données ouvertes de suivi gouvernemental ajoutent des lieux d'enfouissement absents des articles. Une décision et sa raison sont notées pour chaque article et chaque point d'échantillonnage.</p></li>
+   <li><b>Extraire</b><p>Chaque valeur est consignée telle que déclarée, avec son unité, sa statistique et le tableau d'origine, ainsi que les dates d'échantillonnage et le temps écoulé depuis les premiers et les derniers dépôts de déchets.</p></li>
+   <li><b>Vérifier</b><p>Les valeurs normalisées sont conservées à côté des valeurs déclarées. Des règles de plausibilité, par exemple une DBO5 qui ne dépasse pas la DCO, signalent les valeurs douteuses pour examen. Les valeurs signalées sont conservées.</p></li>
+   <li><b>Publier</b><p>Chaque version est publiée sur GitHub. Les versions vérifiées seront archivées sur Zenodo, chacune avec son DOI, afin qu'un article puisse citer exactement les données utilisées.</p></li>
+  </ol>
+  <p class="small" style="margin-top:20px"><a href="explore.html">Explorer les valeurs selon l'âge du site</a> · <a href="explore.html#schema">Voir le schéma et les contrôles de qualité</a></p>
+ </div>
+</section>
+
+<style>
+.cols2{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(22px,4vw,56px)}
+@media(max-width:820px){.cols2{grid-template-columns:minmax(0,1fr)}}
+.dl{border-collapse:collapse;width:100%;font-size:15px;margin-top:14px}
+.dl th,.dl td{text-align:left;padding:9px 10px 9px 0;border-bottom:1px solid var(--rule);vertical-align:middle}
+.dl th{font-size:13px;color:var(--mute);font-weight:600;border-bottom-color:var(--ink)}
+.dl td.num{text-align:right;font-variant-numeric:tabular-nums}
+.dl code{font-size:13px}
+.dl .act{text-align:right}
+.dl .btn{min-height:40px;padding:6px 11px;margin-left:6px;font-size:14px}
+.rel{display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 16px;font-size:15px;margin:10px 0 0}.rel dt{color:var(--mute)}.rel dd{margin:0;font-variant-numeric:tabular-nums}
+.cite{background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:12px 14px;font-size:15px;margin:8px 0 10px}
+.copybox{width:100%;min-height:120px;margin-top:10px;font:13px/1.4 ui-monospace,Menlo,Consolas,monospace;background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-radius:6px;padding:8px}
+@media(min-width:601px){.dl .act{white-space:nowrap}}
+@media(max-width:600px){.dl .hold{display:none}.dl thead{display:none}.dl tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:9px 0;border-bottom:1px solid var(--rule)}.dl td{border:0;padding:0}.dl td.act{grid-column:1/-1;text-align:left}.dl .btn{margin:6px 8px 0 0}.dl code{overflow-wrap:anywhere}}
+</style>
+<section id="data" class="band">
+ <div class="wrap cols2">
+  <div>
+   <h2>Utiliser les données</h2>
+   <p style="max-width:62ch">Les données sont fournies en tables CSV liées, en format long : d'abord les articles et rapports, puis les données de suivi gouvernemental. Le nombre et l'unité déclarés figurent à côté des valeurs normalisées, afin que chaque conversion puisse être vérifiée.</p>
+   <table class="dl">
+    <thead><tr><th>Table</th><th class="num">Lignes</th><th class="hold">Contenu</th><th></th></tr></thead>
+    <tbody id="dlrows"></tbody>
+   </table>
+   <p class="small mute" id="dlnote" role="status"></p>
+   <textarea id="copybox" class="copybox" hidden aria-label="Texte à copier"></textarea>
+  </div>
+  <div>
+   <h3>Cette version</h3>
+   <dl class="rel" id="rel"></dl>
+   <h3 style="margin-top:22px">Licence</h3>
+   <p id="lic" class="small">Données sous CC BY 4.0, code sous MIT.</p>
+   <p class="small">Les tables de suivi gouvernemental contiennent de l'information visée par la licence Open Government Licence - British Columbia et par la Licence du gouvernement ouvert - Canada, ainsi que de l'information du secteur public visée par l'Open Government Licence v3.0 (Environment Agency). Veuillez inclure cet énoncé si vous réutilisez ces tables.</p>
+   <h3 style="margin-top:22px">Comment citer</h3>
+   <p class="cite" id="cite"></p>
+   <button class="btn" id="copycite" type="button">Copier la citation</button>
+   <p class="small mute" id="citenote" style="margin-top:10px"></p>
+  </div>
+ </div>
+</section>
+
+<style>
+.steps{list-style:none;padding:0;margin:16px 0;display:grid;gap:14px;max-width:640px}
+.steps b{font-weight:600}
+.steps li{padding-left:16px;border-left:3px solid var(--link)}
+</style>
+<section id="contribute" class="band" style="background:var(--panel)">
+ <div class="wrap cols2">
+  <div>
+   <h2>Contribuer</h2>
+   <ul class="steps">
+    <li><b>Proposer une étude.</b> Envoyez le DOI ou un lien vers des articles, thèses et rapports contenant des données sur les lixiviats à <a href="mailto:papers@lixiviatlas.org">papers@lixiviatlas.org</a>. Chaque proposition est examinée et la décision est consignée.</li>
+    <li><b>Vérifier des valeurs.</b> Chaque valeur doit être comparée à sa source par une deuxième personne. Les vérificateurs sont nommés dans chaque version.</li>
+    <li><b>Signaler une erreur.</b> Écrivez à <a href="mailto:contact@lixiviatlas.org">contact@lixiviatlas.org</a>. Les valeurs et les emplacements erronés sont corrigés dans la version suivante, et la modification est consignée.</li>
+   </ul>
+   <p id="contrib"></p>
+  </div>
+  <div id="about">
+   <h2>À propos</h2>
+   <p>Les données sur les lixiviats sont dispersées dans des centaines d'articles, dans des unités différentes et avec plus ou moins de détails sur le prélèvement des échantillons. LixiviATLAS les réunit dans un jeu de données ouvert et versionné pour aider les ingénieurs et les chercheurs à comparer des sites, à étayer la conception préliminaire du traitement et à repérer les données manquantes.</p>
+   <p>Le nom vient du latin <i lang="la">lixivium</i>, la lessive : le liquide obtenu en faisant couler de l'eau à travers des cendres, un peu comme la pluie qui traverse les déchets produit du lixiviat. Il rejoint aussi tout naturellement le mot français <i>lixiviat</i>.</p>
+   <p>La phase 1 porte sur la qualité des lixiviats, y compris les PFAS. La performance des traitements est prévue pour une phase ultérieure.</p>
+   <h3 style="margin-top:20px">Équipe</h3>
+   <p id="team">Dirigé par Patrick D'Aoust, P.Eng., Polytechnique Montréal. Les collaborations sont les bienvenues.</p>
+   <p id="plan" class="small" hidden></p>
+  </div>
+ </div>
+</section>
+
+<footer class="band foot"><div class="wrap">
+ <p><b>LixiviATLAS</b> <span id="fver"></span> · <span id="fstage">prototype : valeurs non encore vérifiées, prière de ne pas citer</span> · <a href="mailto:contact@lixiviatlas.org">contact@lixiviatlas.org</a></p>
+ <p>Données <span id="flic">CC BY 4.0</span> · code MIT · contours des pays : Natural Earth via world-atlas · imagerie de la Terre : NASA Blue Marble Next Generation, par NASA GIBS, membre d'ESDIS (le zoom rapproché est chargé depuis la NASA) · caractères : IBM Plex Sans et Rajdhani (SIL Open Font License)</p>
+<p>Cette page a été traduite de l'anglais avec l'aide de l'IA et n'a pas encore été révisée par une personne; en cas de doute, la version anglaise fait foi. Les noms de lieux, les notes et les détails d'échantillonnage restent en anglais, tels que consignés; « COD » y désigne la DCO. Une erreur? Écrivez à <a href="mailto:contact@lixiviatlas.org">contact@lixiviatlas.org</a>.</p></div></footer>
+
+<script src="../assets/vendor/d3-array.min.js?v=80aa70d0"></script>
+<script src="../assets/vendor/d3-geo.min.js?v=23e574f1"></script>
+<script src="../assets/vendor/topojson-client.min.js?v=25cd02ae"></script>
+<script src="../assets/i18n/fr.js?v=57f8b5cc"></script>
+<script src="../assets/lang.js?v=7329be92"></script>
+<script src="../assets/space.js?v=f29d4884"></script>
+<script src="../assets/home.js?v=d52d8b85"></script>
+</body>
+</html>

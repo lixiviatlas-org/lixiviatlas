@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.0.55 (2026-12-28)
+
+Website
+
+- The site is now in English, French, Spanish and Simplified Chinese, with a language menu at the top of every page. Chinese has the most landfills in the atlas after English, with 102 in China, Taiwan and Hong Kong.
+- The translations were made with AI assistance and have not been reviewed by a person; each translated page says so. Place names, notes and sampling details stay in English, as recorded. CSV files are the same in every language.
+- Compare: on the French and Spanish pages a comma is read as the decimal mark, so 7,5 is seven and a half.
+- sitemap.xml and links between the languages, for search engines.
+- The name is explained from Latin lixivium (lye). It said French lixiviat, which it also matches.
+- The ship and the truck in the sky are flat pictures again, which is lighter for the graphics card. The lamp of the truck flashes faster.
+
 ## 0.0.54 (2026-12-26)
 
 Data

@@ -1,11 +1,11 @@
 # LixiviATLAS: the open landfill leachate atlas
 
-An open, versioned database of landfill leachate quality, built from published studies and open government monitoring records, with an interactive globe and a page to compare your own results. Every value keeps the number and unit as reported, where it came from, and its quality-check status. The name joins *lixiviat*, French for leachate, and atlas.
+An open, versioned database of landfill leachate quality, built from published studies and open government monitoring records, with an interactive globe and a page to compare your own results. Every value keeps the number and unit as reported, where it came from, and its quality-check status. The name joins *lixivium*, Latin for lye (the liquid obtained by running water through ashes), and atlas; it also matches *lixiviat*, French for leachate.
 
 **Open the atlas: [lixiviatlas.org](https://lixiviatlas.org)**
 
 <!-- status -->
-**Status: prototype 0.0.54 (2026-12-26).** Pilot data from 416 papers and reports: 843 landfills and dumpsites in 81 countries and territories, 2175 samples and 54,223 values, of which 1176 are flagged by the plausibility checks. Beside them, 181 landfills from open government monitoring records: 15 from British Columbia (61,699 results, 1972 to 2026), 156 from England (73,605 results, 2000 to 2016) and 10 from Canada's federal program (8,194 results, 2011 to 2023).
+**Status: prototype 0.0.55 (2026-12-28).** Pilot data from 416 papers and reports: 843 landfills and dumpsites in 81 countries and territories, 2175 samples and 54,223 values, of which 1176 are flagged by the plausibility checks. Beside them, 181 landfills from open government monitoring records: 15 from British Columbia (61,699 results, 1972 to 2026), 156 from England (73,605 results, 2000 to 2016) and 10 from Canada's federal program (8,194 results, 2011 to 2023).
 <!-- end status -->
 
 Each value from a paper was extracted once, with AI assistance, and has not yet been checked by a second person. Government monitoring results are shown as reported. Please do not cite the values until the first verified release, which will carry a DOI.
@@ -18,9 +18,12 @@ Each value from a paper was extracted once, with AI assistance, and has not yet 
 | `data/regulators/` | Landfills, sampling points, percentiles and every result from open government monitoring records |
 | `datapackage.json` | Column-by-column description of the tables (Frictionless Data Package) |
 | `index.html`, `explore.html`, `compare.html` | The website: the globe, the explorer with every value, and the page that ranks your own leachate against the atlas |
+| `fr/`, `es/`, `zh/` | The same pages in French, Spanish and Simplified Chinese, made by `scripts/build_languages.py`: do not edit them |
+| `i18n/` | The translations, one file for each language |
 | `assets/` | Website styles, script, fonts, map outlines, Earth images and the built data files |
 | `assets/img/`, `assets/tiles/` | Earth images for the globe (a whole-globe image, plus tiles loaded only for the part in view once people zoom in) and the site icon, `assets/img/icon.svg` |
 | `scripts/build_site_data.py` | Checks the tables, rebuilds `assets/data/`, refreshes the version and counts in the documents, and marks changed scripts and styles so browsers fetch them |
+| `scripts/build_languages.py` | Makes the pages in the other languages from the English ones, the language menu and `sitemap.xml`; the script above runs it |
 | `scripts/check_sources.py` | Looks up every paper on Crossref: retracted, corrected, or cited wrongly? |
 | `scripts/import_regulators.py` | Downloads and sorts the government monitoring records |
 | `scripts/compare_active_inactive.py` | Prints how active landfills differ from inactive ones |
@@ -43,6 +46,12 @@ Download the CSV files in `data/`, or the whole repository as a zip. Cite the ve
 5. For a release, raise the version and date in `atlas.json`, run step 2 again (it carries them everywhere else), add a line to `CHANGELOG.md`, and publish a GitHub release; Zenodo then archives it with a DOI.
 
 To refresh the government monitoring records, run `python3 scripts/import_regulators.py fetch raw` and then `build raw`, with `raw` a folder outside the repository. British Columbia's archive alone is an 8 GB read, so leave it running.
+
+## Translations
+
+The English pages and scripts are the originals. To correct a translation, change it in `i18n/fr.json`, `i18n/es.json` or `i18n/zh.json` (English on the left, translation on the right) and run `python3 scripts/build_site_data.py`. After changing English text, run `python3 scripts/build_languages.py --missing` to list what needs a translation; until then it shows in English. To add a language, add it to `LANGUAGES` in that script and copy one of the files in `i18n/`.
+
+The translations were made with AI assistance and have not been reviewed by a person. Corrections are welcome at contact@lixiviatlas.org.
 
 ## Finding papers
 

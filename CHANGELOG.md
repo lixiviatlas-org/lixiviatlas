@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.0.61 (2026-12-28)
+
+Data
+
+- The Netherlands is in the atlas: Braambergen, Wieringermeer and Kragge, with yearly means of five closed cells from 2017 to 2024. Air is drawn through the waste of the first two, and treated leachate is put back into the third; each sample says so.
+- AV Miljø, near Copenhagen, Denmark: one closed cell before and during aeration, with some PFAS.
+- The former Roger dump, João Pessoa, Brazil, closed in 2003: only the range of COD is printed.
+- Belo Horizonte, Brazil: metals and alkalinity of three leachate points in 2024 and 2025; the opening and closing years of the landfill (1975 and 2007) are now filled in.
+- The 2024 Kjeldahl nitrogen of Braambergen cell 11N is flagged: its SD is twice its mean.
+- Read but not entered: Hrad & Huber-Humer 2026 (Austria), whose concentrations are only drawn in figures.
+
 ## 0.0.60 (2026-12-28)
 
 Data

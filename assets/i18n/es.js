@@ -778,6 +778,7 @@ window.L10N = {
 "PR": "Puerto Rico",
 "IE": "Irlanda",
 "BG": "Bulgaria",
+"NL": "Países Bajos",
 "NO": "Noruega",
 "KW": "Kuwait",
 "DK": "Dinamarca",

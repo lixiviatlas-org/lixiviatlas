@@ -1,14 +1,14 @@
 {
- "version": "0.0.60",
+ "version": "0.0.61",
  "generated": "2026-12-28",
  "counts": {
   "checked": 0,
-  "sources": 433,
-  "sites": 860,
-  "samples": 2392,
-  "measurements": 56694,
+  "sources": 438,
+  "sites": 865,
+  "samples": 2446,
+  "measurements": 57029,
   "parameters": 153,
-  "screening_log": 603
+  "screening_log": 609
  },
  "countries": [
   {
@@ -56,8 +56,8 @@
    "iso_n3": "076",
    "name": "Brazil",
    "continent": "South America",
-   "sites": 25,
-   "values": 1664,
+   "sites": 26,
+   "values": 1728,
    "regs": 0,
    "results": 0
   },
@@ -596,8 +596,8 @@
    "iso_n3": "208",
    "name": "Denmark",
    "continent": "Europe",
-   "sites": 12,
-   "values": 284,
+   "sites": 13,
+   "values": 336,
    "regs": 0,
    "results": 0
   },
@@ -818,6 +818,16 @@
    "continent": "South America",
    "sites": 1,
    "values": 7,
+   "regs": 0,
+   "results": 0
+  },
+  {
+   "code": "NL",
+   "iso_n3": "528",
+   "name": "Netherlands",
+   "continent": "Europe",
+   "sites": 3,
+   "values": 219,
    "regs": 0,
    "results": 0
   }
@@ -3853,6 +3863,41 @@
    "doi": "10.33448/rsd-v9i7.4435",
    "url": "https://doi.org/10.33448/rsd-v9i7.4435",
    "year": 2020
+  },
+  "S0435": {
+   "short": "Coimbra et al. 2026",
+   "citation": "Coimbra, Knupp, Carvalho Filho & Silva 2026, XVII Congresso Brasileiro de Gestão Ambiental, paper III-039",
+   "doi": "10.55449/congea.17.26.III-039",
+   "url": "https://doi.org/10.55449/congea.17.26.III-039",
+   "year": 2026
+  },
+  "S0436": {
+   "short": "Medeiros et al. 2023",
+   "citation": "Medeiros, Nóbrega, Gadelha & Lins 2023, Revista DAE 71(242):6-16",
+   "doi": "10.36659/dae.2023.052",
+   "url": "https://doi.org/10.36659/dae.2023.052",
+   "year": 2023
+  },
+  "S0437": {
+   "short": "Prado et al. 2026",
+   "citation": "Prado, Kissas, Fjelsted, Kjeldsen, Larsen, Christensen & Scheutz 2026, Waste Management 218:115523",
+   "doi": "10.1016/j.wasman.2026.115523",
+   "url": "https://doi.org/10.1016/j.wasman.2026.115523",
+   "year": 2026
+  },
+  "S0438": {
+   "short": "Meza Ramos 2026",
+   "citation": "Meza Ramos 2026, Landfill Response to In-situ Stabilisation, PhD thesis, Delft University of Technology",
+   "doi": "10.4233/uuid:0c8dd8ff-f5cb-4b15-bd9a-1c9252f0c9e5",
+   "url": "https://doi.org/10.4233/uuid:0c8dd8ff-f5cb-4b15-bd9a-1c9252f0c9e5",
+   "year": 2026
+  },
+  "S0439": {
+   "short": "Hu 2020",
+   "citation": "Hu R. 2020, Reducing the Measurement Frequency of Chloride and Ammonium Concentrations in Wieringermeer Landfill Leachate via SARIMAX Model, additional thesis, Delft University of Technology",
+   "doi": "",
+   "url": "http://resolver.tudelft.nl/uuid:513ccfe0-8b97-4702-9ccd-6e9dd131ce63",
+   "year": 2020
   }
  },
  "typical": {
@@ -3875,7 +3920,7 @@
    "inactive": [
     63,
     4,
-    781.8,
+    782.2,
     177.0,
     false
    ]
@@ -3883,11 +3928,11 @@
   "cu": {
    "unit": "ug/L",
    "all": [
-    315,
+    316,
     20,
-    480.2,
-    50.0,
-    true
+    478.8,
+    50.6,
+    false
    ],
    "active": [
     169,
@@ -3897,20 +3942,20 @@
     false
    ],
    "inactive": [
-    50,
+    51,
     5,
-    201.9,
-    43.5,
+    198.9,
+    45.0,
     false
    ]
   },
   "ni": {
    "unit": "ug/L",
    "all": [
-    284,
+    285,
     16,
-    490.2,
-    155.1,
+    488.9,
+    153.1,
     false
    ],
    "active": [
@@ -3921,10 +3966,10 @@
     false
    ],
    "inactive": [
-    43,
+    44,
     3,
-    278.0,
-    60.0,
+    274.7,
+    67.0,
     false
    ]
   },
@@ -3955,10 +4000,10 @@
   "cd": {
    "unit": "ug/L",
    "all": [
-    251,
-    60,
-    80.42,
-    2.6,
+    252,
+    61,
+    80.1,
+    2.532,
     false
    ],
    "active": [
@@ -3969,20 +4014,20 @@
     false
    ],
    "inactive": [
-    42,
-    9,
-    46.61,
-    3.6,
+    43,
+    10,
+    45.53,
+    3.5,
     false
    ]
   },
   "as": {
    "unit": "ug/L",
    "all": [
-    148,
+    149,
     10,
-    161.9,
-    16.0,
+    161.0,
+    17.0,
     false
    ],
    "active": [
@@ -3993,20 +4038,20 @@
     false
    ],
    "inactive": [
-    24,
+    25,
     3,
-    134.6,
-    10.5,
+    130.1,
+    11.0,
     false
    ]
   },
   "tkn": {
    "unit": "mg/L",
    "all": [
-    99,
+    102,
     0,
-    1445.0,
-    978.0,
+    1425.0,
+    933.6,
     false
    ],
    "active": [
@@ -4017,19 +4062,19 @@
     false
    ],
    "inactive": [
-    20,
+    23,
     0,
-    606.8,
-    238.5,
+    627.5,
+    304.0,
     false
    ]
   },
   "nh3n": {
    "unit": "mg/L",
    "all": [
-    499,
+    501,
     3,
-    897.5,
+    895.3,
     530.0,
     false
    ],
@@ -4041,9 +4086,9 @@
     false
    ],
    "inactive": [
-    97,
+    99,
     0,
-    688.7,
+    681.3,
     352.5,
     false
    ]
@@ -4051,10 +4096,10 @@
   "bod5": {
    "unit": "mg/L",
    "all": [
-    449,
+    450,
     21,
-    1834.0,
-    253.0,
+    1830.0,
+    251.5,
     false
    ],
    "active": [
@@ -4065,20 +4110,20 @@
     false
    ],
    "inactive": [
-    73,
+    74,
     3,
-    1050.0,
-    134.0,
+    1036.0,
+    131.0,
     false
    ]
   },
   "cod": {
    "unit": "mg/L",
    "all": [
-    526,
+    527,
     1,
-    6224.0,
-    2262.0,
+    6213.0,
+    2260.0,
     false
    ],
    "active": [
@@ -4089,20 +4134,20 @@
     false
    ],
    "inactive": [
-    129,
+    130,
     1,
-    2585.0,
-    788.0,
+    2569.0,
+    777.5,
     false
    ]
   },
   "pfos": {
    "unit": "ng/L",
    "all": [
-    324,
+    325,
     19,
-    277.0,
-    107.2,
+    277.4,
+    107.5,
     false
    ],
    "active": [
@@ -4113,10 +4158,10 @@
     false
    ],
    "inactive": [
-    81,
+    82,
     3,
-    273.8,
-    83.0,
+    275.6,
+    83.7,
     false
    ]
   },
@@ -4171,10 +4216,10 @@
   "pfbs": {
    "unit": "ng/L",
    "all": [
-    273,
+    274,
     19,
-    2858.0,
-    294.8,
+    2850.0,
+    302.4,
     false
    ],
    "active": [
@@ -4185,11 +4230,11 @@
     false
    ],
    "inactive": [
-    73,
+    74,
     7,
-    1295.0,
-    66.6,
-    true
+    1287.0,
+    73.55,
+    false
    ]
   },
   "ftca53": {
@@ -4403,7 +4448,7 @@
    "inactive": [
     156,
     0,
-    7.678,
+    7.677,
     7.8,
     false
    ]
@@ -80933,30 +80978,38 @@
    "region": "Minas Gerais",
    "type": "landfill",
    "status": "inactive",
-   "opened": null,
-   "closed": null,
+   "opened": 1975,
+   "closed": 2007,
    "waste": "municipal",
    "operation": "cells of different age; leachate treatment plant with an equalization tank",
    "lat": -19.91,
    "lon": -44.01,
    "coord": "locality",
-   "samples": 1,
-   "values": 81,
+   "samples": 6,
+   "values": 139,
    "flagged": 4,
    "tier_c": false,
-   "first": "not stated",
+   "first": "2024-12",
    "last": "not stated",
    "state": "inactive",
-   "first_waste": null,
-   "last_waste": null,
+   "first_waste": {
+    "min": 49,
+    "max": 50,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 17,
+    "max": 18
+   },
    "sources": [
-    "S0265"
+    "S0265",
+    "S0435"
    ],
    "key": {
     "ph": {
-     "n": 1,
-     "med": 8.3,
-     "lo": 8.1,
+     "n": 3,
+     "med": 8.21,
+     "lo": 6.31,
      "hi": 8.4,
      "u": "pH units",
      "left_out": 0,
@@ -80999,19 +81052,64 @@
      "flagged_only": false
     },
     "alk": {
-     "n": 1,
-     "med": 5263.0,
-     "lo": 4791.0,
+     "n": 3,
+     "med": 5227.0,
+     "lo": 2636.0,
      "hi": 6041.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
+    "na": {
+     "n": 3,
+     "med": 777.7,
+     "lo": 263.0,
+     "hi": 916.4,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 3,
+     "med": 823.8,
+     "lo": 289.4,
+     "hi": 942.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 3,
+     "med": 89.47,
+     "lo": 58.91,
+     "hi": 102.9,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 3,
+     "med": 64.81,
+     "lo": 50.48,
+     "hi": 64.99,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "fe": {
-     "n": 1,
-     "med": 5.68,
-     "lo": 2.2,
+     "n": 3,
+     "med": 2.985,
+     "lo": 0.649,
      "hi": 10.35,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 3,
+     "med": 0.125,
+     "lo": 0.0947,
+     "hi": 0.129,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -81035,18 +81133,45 @@
      "flagged_only": false
     },
     "zn": {
-     "n": 1,
-     "med": 100.0,
+     "n": 4,
+     "med": 130.0,
      "lo": 70.0,
-     "hi": 140.0,
+     "hi": 173.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 3,
+     "med": 135.0,
+     "lo": 35.0,
+     "hi": 147.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 3,
+     "med": 51.2,
+     "lo": 36.3,
+     "hi": 114.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 3,
+     "med": 34.5,
+     "lo": 30.8,
+     "hi": 209.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     },
     "cr": {
-     "n": 1,
-     "med": 230.0,
-     "lo": 230.0,
+     "n": 4,
+     "med": 66.1,
+     "lo": 28.0,
      "hi": 490.0,
      "u": "ug/L",
      "left_out": 0,
@@ -81060,6 +81185,15 @@
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": true
+    },
+    "as": {
+     "n": 3,
+     "med": 21.8,
+     "lo": 5.81,
+     "hi": 32.8,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
     }
    }
   },
@@ -102545,6 +102679,274 @@
      "flagged_only": false
     }
    }
+  },
+  {
+   "id": "BR-PB-0001",
+   "name": "Roger, former dump",
+   "country": "BR",
+   "region": "João Pessoa",
+   "type": "dumpsite",
+   "status": "inactive",
+   "opened": 1958,
+   "closed": 2003,
+   "waste": "municipal",
+   "operation": "open dump in a mangrove, later divided into five cells; two of them restored",
+   "lat": -7.11,
+   "lon": -34.89,
+   "coord": "locality",
+   "samples": 2,
+   "values": 6,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2006-09",
+   "last": "2018-11",
+   "state": "inactive",
+   "first_waste": {
+    "min": 54,
+    "max": 54,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 9,
+    "max": 9
+   },
+   "sources": [
+    "S0436"
+   ],
+   "key": {}
+  },
+  {
+   "id": "DK-84-0002",
+   "name": "AV Miljø",
+   "country": "DK",
+   "region": "Avedøre Holme, Hvidovre, near Copenhagen",
+   "type": "lined landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "industrial, construction and other waste that does not burn",
+   "operation": "cells with leachate collection; air blown into cell 1C since 3 May 2023",
+   "lat": 55.61,
+   "lon": 12.44,
+   "coord": "locality",
+   "samples": 8,
+   "values": 52,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2023-02-21",
+   "last": "2025-06-17",
+   "state": "inactive",
+   "first_waste": {
+    "min": 31,
+    "max": 33,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 19,
+    "max": 21
+   },
+   "sources": [
+    "S0437"
+   ],
+   "key": {
+    "cod": {
+     "n": 5,
+     "med": 490.0,
+     "lo": 117.8,
+     "hi": 527.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 4,
+     "med": 11.4,
+     "lo": 2.6,
+     "hi": 24.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 4,
+     "med": 83.95,
+     "lo": 56.1,
+     "hi": 142.7,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 4,
+     "med": 954.0,
+     "lo": 230.0,
+     "hi": 1940.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 2,
+     "med": 36.15,
+     "lo": 32.4,
+     "hi": 39.9,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 3,
+     "med": 75.8,
+     "lo": 51.0,
+     "hi": 192.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 2,
+     "med": 425.0,
+     "lo": 390.0,
+     "hi": 460.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 660.0,
+     "lo": 660.0,
+     "hi": 660.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NL-FL-0001",
+   "name": "Braambergen",
+   "country": "NL",
+   "region": "Almere, Flevoland",
+   "type": "lined landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "mainly contaminated soil and treatment residues (81 % by mass in the cells sampled)",
+   "operation": "composite liner; air drawn through the waste since September 2017",
+   "lat": 52.337,
+   "lon": 5.289,
+   "coord": "paper",
+   "samples": 24,
+   "values": 135,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "2017",
+   "last": "2024",
+   "state": "inactive",
+   "first_waste": {
+    "min": 18,
+    "max": 25,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 9,
+    "max": 16
+   },
+   "sources": [
+    "S0438"
+   ],
+   "key": {}
+  },
+  {
+   "id": "NL-NH-0001",
+   "name": "Wieringermeer",
+   "country": "NL",
+   "region": "Medemblik, North Holland",
+   "type": "lined landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "mostly commercial waste (72 % by mass in the cell sampled)",
+   "operation": "HDPE liner; air drawn through the waste since August 2017",
+   "lat": 52.77,
+   "lon": 5.072,
+   "coord": "paper",
+   "samples": 9,
+   "values": 50,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017",
+   "last": "2024",
+   "state": "inactive",
+   "first_waste": {
+    "min": 25,
+    "max": 32,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 14,
+    "max": 21
+   },
+   "sources": [
+    "S0438",
+    "S0439"
+   ],
+   "key": {
+    "nh3n": {
+     "n": 1,
+     "med": 564.3,
+     "lo": 564.3,
+     "hi": 564.3,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 605.6,
+     "lo": 605.6,
+     "hi": 605.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NL-NB-0001",
+   "name": "Kragge",
+   "country": "NL",
+   "region": "Bergen op Zoom, North Brabant",
+   "type": "lined landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "mainly household waste in the cell sampled",
+   "operation": "HDPE liner; treated leachate put back into the waste since March 2018",
+   "lat": 51.507,
+   "lon": 4.344,
+   "coord": "paper",
+   "samples": 6,
+   "values": 34,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2018",
+   "last": "2023",
+   "state": "inactive",
+   "first_waste": {
+    "min": 25,
+    "max": 30,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 20,
+    "max": 25
+   },
+   "sources": [
+    "S0438"
+   ],
+   "key": {}
   }
  ]
 }

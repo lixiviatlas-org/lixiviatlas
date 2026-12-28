@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.0.68 (2026-12-28)
+
+Data
+
+- Fresh Kills, New York, once the largest landfill in the world: more than 1,000 values of 1987 to 1990, from the leachate streams, the pumping station and 17 wells in the waste.
+- Ano Liosia, Athens: the collection pond and two trenches, 1991 to 1996. The pond is kept out of the medians.
+- Ibb, Yemen: three points in the dry season.
+- Loma de los Cocos, Cartagena, Colombia: five more dates, 2014 and 2015.
+- Flagged: seven metals of the two trenches of Ano Liosia, whose names look shuffled in the tables; the fluoride of Ibb, which could not stay dissolved beside its calcium; and 21 values of Fresh Kills, mostly misprints that show against the printed averages, among them a zinc row that repeats the calcium row.
+
 ## 0.0.67 (2026-12-28)
 
 Data

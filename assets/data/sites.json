@@ -1,14 +1,14 @@
 {
- "version": "0.0.69",
+ "version": "0.0.70",
  "generated": "2026-12-28",
  "counts": {
   "checked": 0,
-  "sources": 474,
-  "sites": 918,
-  "samples": 2701,
-  "measurements": 60922,
+  "sources": 478,
+  "sites": 1022,
+  "samples": 2992,
+  "measurements": 68450,
   "parameters": 153,
-  "screening_log": 650
+  "screening_log": 656
  },
  "countries": [
   {
@@ -266,8 +266,8 @@
    "iso_n3": "840",
    "name": "United States",
    "continent": "North America",
-   "sites": 183,
-   "values": 11984,
+   "sites": 286,
+   "values": 19431,
    "regs": 0,
    "results": 0
   },
@@ -556,8 +556,8 @@
    "iso_n3": "372",
    "name": "Ireland",
    "continent": "Europe",
-   "sites": 48,
-   "values": 1528,
+   "sites": 49,
+   "values": 1609,
    "regs": 0,
    "results": 0
   },
@@ -4220,16 +4220,44 @@
    "doi": "10.23939/nwrcr.2026.267",
    "url": "https://doi.org/10.23939/nwrcr.2026.267",
    "year": 2026
+  },
+  "S0476": {
+   "short": "California Water Boards 2026 (GeoTracker)",
+   "citation": "California State Water Resources Control Board, GeoTracker, PFAS data for all locations, statewide export of 28 December 2026",
+   "doi": "",
+   "url": "https://geotracker.waterboards.ca.gov/map/pfas_map",
+   "year": 2026
+  },
+  "S0477": {
+   "short": "Vermont DEC 2020",
+   "citation": "Weston & Sampson 2020, Poly- and Perfluoroalkyl Substances at Wastewater Treatment Facilities and Landfill Leachate, 2019 Summary Report, for the Vermont Department of Environmental Conservation, 30 January 2020",
+   "doi": "",
+   "url": "https://dec.vermont.gov/sites/dec/files/wmp/SolidWaste/Documents/02.03.20_PFAS%20in%20LF%20and%20WWTF%20Final%20Report.pdf",
+   "year": 2020
+  },
+  "S0478": {
+   "short": "Waterford Council 2018 (Tramore)",
+   "citation": "Waterford City and County Council (Regan) 2018, Tramore Waste Disposal Site, Annual Environmental Report 2017, waste licence W0075-02",
+   "doi": "",
+   "url": "https://epawebapp.epa.ie/licences/lic_eDMS/090151b2806950cd.pdf",
+   "year": 2018
+  },
+  "S0479": {
+   "short": "Maine DEP 2024 (landfill capacity)",
+   "citation": "Brown and Caldwell 2024, Assessment of Landfill Capacity for Biosolids and Initial Evaluation of Leachate Treatment Approaches in Maine, technical memorandum for the Maine Department of Environmental Protection, 26 February 2024",
+   "doi": "",
+   "url": "https://www.maine.gov/dep/publications/documents/archive/legislative%20reports/2024/Maine-Task%201%20-%20Landfill%20Capacity%20Assessment%20TM%20-%20Final%202024%2002%2026.pdf",
+   "year": 2024
   }
  },
  "typical": {
   "zn": {
    "unit": "ug/L",
    "all": [
-    369,
+    370,
     13,
-    1966.0,
-    303.5,
+    1961.0,
+    301.8,
     false
    ],
    "active": [
@@ -4240,20 +4268,20 @@
     false
    ],
    "inactive": [
-    69,
+    70,
     4,
-    749.6,
-    165.0,
+    738.9,
+    162.5,
     false
    ]
   },
   "cu": {
    "unit": "ug/L",
    "all": [
-    335,
-    20,
-    545.3,
-    55.0,
+    336,
+    21,
+    543.7,
+    54.75,
     false
    ],
    "active": [
@@ -4264,9 +4292,9 @@
     false
    ],
    "inactive": [
-    54,
-    5,
-    238.7,
+    55,
+    6,
+    234.4,
     45.0,
     false
    ]
@@ -4274,10 +4302,10 @@
   "ni": {
    "unit": "ug/L",
    "all": [
-    307,
+    308,
     17,
-    492.2,
-    159.0,
+    490.7,
+    158.6,
     false
    ],
    "active": [
@@ -4288,9 +4316,9 @@
     false
    ],
    "inactive": [
-    48,
+    49,
     3,
-    348.2,
+    341.3,
     90.0,
     false
    ]
@@ -4298,10 +4326,10 @@
   "hg": {
    "unit": "ug/L",
    "all": [
-    103,
-    21,
-    9.16,
-    0.06,
+    104,
+    22,
+    9.072,
+    0.058,
     false
    ],
    "active": [
@@ -4312,20 +4340,20 @@
     false
    ],
    "inactive": [
-    14,
-    5,
-    3.587,
-    0.07,
+    15,
+    6,
+    3.348,
+    0.06,
     true
    ]
   },
   "cd": {
    "unit": "ug/L",
    "all": [
-    278,
-    73,
-    80.57,
-    3.55,
+    279,
+    74,
+    80.28,
+    3.5,
     false
    ],
    "active": [
@@ -4336,10 +4364,10 @@
     false
    ],
    "inactive": [
-    49,
-    10,
-    57.94,
-    4.0,
+    50,
+    11,
+    56.78,
+    3.85,
     false
    ]
   },
@@ -4394,10 +4422,10 @@
   "nh3n": {
    "unit": "mg/L",
    "all": [
-    530,
+    531,
     3,
-    911.2,
-    543.0,
+    912.3,
+    546.0,
     false
    ],
    "active": [
@@ -4408,20 +4436,20 @@
     false
    ],
    "inactive": [
-    105,
+    106,
     0,
-    715.2,
-    382.0,
+    722.3,
+    390.0,
     false
    ]
   },
   "bod5": {
    "unit": "mg/L",
    "all": [
-    479,
+    480,
     21,
-    1817.0,
-    306.8,
+    1814.0,
+    306.1,
     false
    ],
    "active": [
@@ -4432,9 +4460,9 @@
     false
    ],
    "inactive": [
-    77,
+    78,
     3,
-    1067.0,
+    1054.0,
     145.0,
     false
    ]
@@ -4442,10 +4470,10 @@
   "cod": {
    "unit": "mg/L",
    "all": [
-    571,
+    572,
     1,
-    6130.0,
-    2350.0,
+    6122.0,
+    2326.0,
     false
    ],
    "active": [
@@ -4456,130 +4484,130 @@
     false
    ],
    "inactive": [
-    137,
+    138,
     1,
-    2602.0,
-    836.5,
+    2595.0,
+    847.6,
     false
    ]
   },
   "pfos": {
    "unit": "ng/L",
    "all": [
-    330,
-    19,
-    276.1,
-    105.7,
+    427,
+    34,
+    246.3,
+    97.0,
     false
    ],
    "active": [
-    145,
-    7,
-    325.8,
-    160.0,
+    211,
+    21,
+    266.1,
+    130.0,
     false
    ],
    "inactive": [
-    87,
+    116,
     3,
-    283.9,
-    84.4,
+    256.3,
+    90.25,
     false
    ]
   },
   "pfoa": {
    "unit": "ng/L",
    "all": [
-    330,
+    428,
     0,
-    1753.0,
-    539.0,
+    1590.0,
+    611.8,
     false
    ],
    "active": [
-    146,
+    213,
     0,
-    2664.0,
-    767.4,
+    2196.0,
+    780.0,
     false
    ],
    "inactive": [
-    86,
+    115,
     0,
-    950.7,
-    276.0,
+    901.9,
+    350.0,
     false
    ]
   },
   "pfhxa": {
    "unit": "ng/L",
    "all": [
-    262,
-    1,
-    1431.0,
-    881.0,
+    357,
+    2,
+    1794.0,
+    1105.0,
     false
    ],
    "active": [
-    116,
-    0,
-    1624.0,
-    1187.0,
+    182,
+    1,
+    2267.0,
+    1722.0,
     false
    ],
    "inactive": [
-    48,
+    75,
     0,
-    999.2,
-    385.0,
+    1139.0,
+    450.0,
     false
    ]
   },
   "pfbs": {
    "unit": "ng/L",
    "all": [
-    278,
-    19,
-    2834.0,
-    313.5,
+    375,
+    26,
+    2271.0,
+    241.0,
     false
    ],
    "active": [
-    97,
-    5,
-    2549.0,
-    715.0,
+    163,
+    10,
+    1875.0,
+    440.0,
     false
    ],
    "inactive": [
-    78,
-    7,
-    1314.0,
-    98.85,
+    107,
+    8,
+    1008.0,
+    63.2,
     false
    ]
   },
   "ftca53": {
    "unit": "ng/L",
    "all": [
-    85,
-    2,
-    6695.0,
-    2770.0,
+    98,
+    5,
+    6117.0,
+    2396.0,
     false
    ],
    "active": [
-    20,
+    26,
     2,
-    11380.0,
-    3491.0,
+    9833.0,
+    3841.0,
     false
    ],
    "inactive": [
-    12,
-    0,
-    8070.0,
-    2107.0,
+    19,
+    3,
+    5227.0,
+    259.1,
     false
    ]
   },
@@ -4754,10 +4782,10 @@
   "ph": {
    "unit": "pH units",
    "all": [
-    690,
+    691,
     0,
     7.687,
-    7.76,
+    7.755,
     false
    ],
    "active": [
@@ -4768,10 +4796,10 @@
     false
    ],
    "inactive": [
-    160,
+    161,
     0,
-    7.694,
-    7.825,
+    7.691,
+    7.8,
     false
    ]
   }
@@ -36427,12 +36455,12 @@
    "lat": 44.981,
    "lon": -68.725,
    "coord": "locality",
-   "samples": 1,
-   "values": 2,
+   "samples": 2,
+   "values": 24,
    "flagged": 0,
    "tier_c": false,
    "first": "2021",
-   "last": "2023",
+   "last": "not stated",
    "state": "active",
    "first_waste": {
     "min": 25,
@@ -36441,7 +36469,8 @@
    },
    "last_waste": null,
    "sources": [
-    "S0169"
+    "S0169",
+    "S0479"
    ],
    "key": {}
   },
@@ -109627,6 +109656,7279 @@
      "med": 808.6,
      "lo": 808.6,
      "hi": 808.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0001",
+   "name": "28th Street, Sacramento",
+   "country": "US",
+   "region": "Sacramento County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1968,
+   "closed": 1994,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 38.585,
+   "lon": -121.464,
+   "coord": "locality",
+   "samples": 2,
+   "values": 48,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2019-11-14",
+   "last": "2019-11-14",
+   "state": "inactive",
+   "first_waste": {
+    "min": 51,
+    "max": 51,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 25,
+    "max": 25
+   },
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 31.0,
+     "lo": 31.0,
+     "hi": 31.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 230.0,
+     "lo": 230.0,
+     "hi": 230.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 310.0,
+     "lo": 310.0,
+     "hi": 310.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 24.0,
+     "lo": 24.0,
+     "hi": 24.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0002",
+   "name": "Acme Fill",
+   "country": "US",
+   "region": "Contra Costa County, California",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": 1954,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 38.025,
+   "lon": -122.075,
+   "coord": "locality",
+   "samples": 2,
+   "values": 41,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-02-03",
+   "last": "2020-02-03",
+   "state": "not stated",
+   "first_waste": {
+    "min": 66,
+    "max": 66,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 108.0,
+     "lo": 108.0,
+     "hi": 108.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 350.6,
+     "lo": 75.2,
+     "hi": 626.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 2,
+     "med": 658.0,
+     "lo": 306.0,
+     "hi": 1010.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0003",
+   "name": "Altamont",
+   "country": "US",
+   "region": "Alameda County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1980,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.749,
+   "lon": -121.65,
+   "coord": "locality",
+   "samples": 3,
+   "values": 72,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-11-15",
+   "last": "2019-11-15",
+   "state": "active",
+   "first_waste": {
+    "min": 39,
+    "max": 39,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 3,
+     "med": 59.0,
+     "lo": 26.0,
+     "hi": 110.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 3,
+     "med": 1200.0,
+     "lo": 130.0,
+     "hi": 1600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 3,
+     "med": 4000.0,
+     "lo": 940.0,
+     "hi": 5100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 3,
+     "med": 2200.0,
+     "lo": 83.0,
+     "hi": 3300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0004",
+   "name": "American Avenue",
+   "country": "US",
+   "region": "Fresno County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1971,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 36.666,
+   "lon": -120.131,
+   "coord": "locality",
+   "samples": 3,
+   "values": 81,
+   "flagged": 6,
+   "tier_c": false,
+   "first": "2020-02-11",
+   "last": "2020-02-11",
+   "state": "active",
+   "first_waste": {
+    "min": 49,
+    "max": 49,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfoa": {
+     "n": 3,
+     "med": 860.0,
+     "lo": 92.0,
+     "hi": 2400.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 135.0,
+     "lo": 120.0,
+     "hi": 150.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0005",
+   "name": "Anderson",
+   "country": "US",
+   "region": "Shasta County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1977,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 40.415,
+   "lon": -122.358,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-11-18",
+   "last": "2019-11-18",
+   "state": "active",
+   "first_waste": {
+    "min": 42,
+    "max": 42,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 440.0,
+     "lo": 440.0,
+     "hi": 440.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 2400.0,
+     "lo": 2400.0,
+     "hi": 2400.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 3700.0,
+     "lo": 3700.0,
+     "hi": 3700.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 300.0,
+     "lo": 300.0,
+     "hi": 300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0006",
+   "name": "Antelope Valley",
+   "country": "US",
+   "region": "Los Angeles County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1958,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 34.567,
+   "lon": -118.15,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-11-21",
+   "last": "2019-11-21",
+   "state": "active",
+   "first_waste": {
+    "min": 61,
+    "max": 61,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 27.0,
+     "lo": 27.0,
+     "hi": 27.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 140.0,
+     "lo": 140.0,
+     "hi": 140.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1100.0,
+     "lo": 1100.0,
+     "hi": 1100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 66.0,
+     "lo": 66.0,
+     "hi": 66.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0007",
+   "name": "Avenal",
+   "country": "US",
+   "region": "Kings County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1976,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 36.009,
+   "lon": -120.116,
+   "coord": "locality",
+   "samples": 1,
+   "values": 23,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-08-20",
+   "last": "2019-08-20",
+   "state": "active",
+   "first_waste": {
+    "min": 43,
+    "max": 43,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 110.0,
+     "lo": 110.0,
+     "hi": 110.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 1700.0,
+     "lo": 1700.0,
+     "hi": 1700.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 4300.0,
+     "lo": 4300.0,
+     "hi": 4300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 740.0,
+     "lo": 740.0,
+     "hi": 740.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0008",
+   "name": "Azusa Land Reclamation",
+   "country": "US",
+   "region": "Los Angeles County, California",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": 1968,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 34.12,
+   "lon": -117.93,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-10-18",
+   "last": "2019-10-18",
+   "state": "not stated",
+   "first_waste": {
+    "min": 51,
+    "max": 51,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfoa": {
+     "n": 1,
+     "med": 1100.0,
+     "lo": 1100.0,
+     "hi": 1100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 3100.0,
+     "lo": 3100.0,
+     "hi": 3100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 160.0,
+     "lo": 160.0,
+     "hi": 160.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0009",
+   "name": "Badlands",
+   "country": "US",
+   "region": "Riverside County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1966,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 33.953,
+   "lon": -117.118,
+   "coord": "locality",
+   "samples": 1,
+   "values": 23,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2018-12-18",
+   "last": "2018-12-18",
+   "state": "active",
+   "first_waste": {
+    "min": 52,
+    "max": 52,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 30.0,
+     "lo": 30.0,
+     "hi": 30.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 170.0,
+     "lo": 170.0,
+     "hi": 170.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1300.0,
+     "lo": 1300.0,
+     "hi": 1300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0010",
+   "name": "Bakersfield Metropolitan (Bena)",
+   "country": "US",
+   "region": "Kern County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1992,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 35.349,
+   "lon": -118.763,
+   "coord": "locality",
+   "samples": 2,
+   "values": 48,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-12-13",
+   "last": "2019-12-13",
+   "state": "active",
+   "first_waste": {
+    "min": 27,
+    "max": 27,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 2,
+     "med": 38.5,
+     "lo": 11.0,
+     "hi": 66.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 1450.0,
+     "lo": 1200.0,
+     "hi": 1700.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 2,
+     "med": 2650.0,
+     "lo": 2000.0,
+     "hi": 3300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 165.0,
+     "lo": 40.0,
+     "hi": 290.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0011",
+   "name": "Barstow",
+   "country": "US",
+   "region": "San Bernardino County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1963,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 34.835,
+   "lon": -117.018,
+   "coord": "locality",
+   "samples": 1,
+   "values": 37,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2023-01-05",
+   "last": "2023-01-05",
+   "state": "active",
+   "first_waste": {
+    "min": 60,
+    "max": 60,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 77.0,
+     "lo": 77.0,
+     "hi": 77.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 300.0,
+     "lo": 300.0,
+     "hi": 300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 920.0,
+     "lo": 920.0,
+     "hi": 920.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 50.0,
+     "lo": 50.0,
+     "hi": 50.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 1,
+     "med": 620.0,
+     "lo": 620.0,
+     "hi": 620.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0012",
+   "name": "Bedwell Bayfront Park (Marsh Road)",
+   "country": "US",
+   "region": "San Mateo County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1960,
+   "closed": 1982,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.49,
+   "lon": -122.177,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-08-19",
+   "last": "2019-08-19",
+   "state": "inactive",
+   "first_waste": {
+    "min": 59,
+    "max": 59,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 37,
+    "max": 37
+   },
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 120.0,
+     "lo": 120.0,
+     "hi": 120.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 360.0,
+     "lo": 360.0,
+     "hi": 360.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 350.0,
+     "lo": 350.0,
+     "hi": 350.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 32.0,
+     "lo": 32.0,
+     "hi": 32.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0013",
+   "name": "Benton, Redding",
+   "country": "US",
+   "region": "Shasta County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": 1990,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 40.571,
+   "lon": -122.41,
+   "coord": "locality",
+   "samples": 1,
+   "values": 33,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-06-09",
+   "last": "2020-06-09",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": {
+    "min": 30,
+    "max": 30
+   },
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 49.0,
+     "lo": 49.0,
+     "hi": 49.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 190.0,
+     "lo": 190.0,
+     "hi": 190.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 140.0,
+     "lo": 140.0,
+     "hi": 140.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 17.0,
+     "lo": 17.0,
+     "hi": 17.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0014",
+   "name": "Billy Wright",
+   "country": "US",
+   "region": "Merced County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1974,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.04,
+   "lon": -120.974,
+   "coord": "locality",
+   "samples": 1,
+   "values": 27,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-03-05",
+   "last": "2020-03-05",
+   "state": "active",
+   "first_waste": {
+    "min": 46,
+    "max": 46,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfoa": {
+     "n": 1,
+     "med": 63.0,
+     "lo": 63.0,
+     "hi": 63.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 440.0,
+     "lo": 440.0,
+     "hi": 440.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 66.0,
+     "lo": 66.0,
+     "hi": 66.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0015",
+   "name": "Bradley",
+   "country": "US",
+   "region": "Los Angeles County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1958,
+   "closed": 2007,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 34.239,
+   "lon": -118.384,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2019-10-11",
+   "last": "2019-10-11",
+   "state": "inactive",
+   "first_waste": {
+    "min": 61,
+    "max": 61,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 12,
+    "max": 12
+   },
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 410.0,
+     "lo": 410.0,
+     "hi": 410.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 2600.0,
+     "lo": 2600.0,
+     "hi": 2600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 4900.0,
+     "lo": 4900.0,
+     "hi": 4900.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 1400.0,
+     "lo": 1400.0,
+     "hi": 1400.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0016",
+   "name": "Buena Vista",
+   "country": "US",
+   "region": "Santa Cruz County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1981,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 36.915,
+   "lon": -121.814,
+   "coord": "locality",
+   "samples": 16,
+   "values": 452,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-06-10",
+   "last": "2025-10-21",
+   "state": "active",
+   "first_waste": {
+    "min": 39,
+    "max": 44,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 12,
+     "med": 83.0,
+     "lo": 13.0,
+     "hi": 280.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 16,
+     "med": 1850.0,
+     "lo": 300.0,
+     "hi": 3900.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 16,
+     "med": 4700.0,
+     "lo": 1400.0,
+     "hi": 6500.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 16,
+     "med": 235.0,
+     "lo": 30.0,
+     "hi": 980.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0017",
+   "name": "Burbank",
+   "country": "US",
+   "region": "Los Angeles County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1968,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 34.205,
+   "lon": -118.314,
+   "coord": "locality",
+   "samples": 1,
+   "values": 27,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-10-22",
+   "last": "2019-10-22",
+   "state": "active",
+   "first_waste": {
+    "min": 51,
+    "max": 51,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 120.0,
+     "lo": 120.0,
+     "hi": 120.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 660.0,
+     "lo": 660.0,
+     "hi": 660.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 3100.0,
+     "lo": 3100.0,
+     "hi": 3100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 190.0,
+     "lo": 190.0,
+     "hi": 190.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0018",
+   "name": "Burlingame",
+   "country": "US",
+   "region": "San Mateo County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.59,
+   "lon": -122.359,
+   "coord": "locality",
+   "samples": 3,
+   "values": 95,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-09-27",
+   "last": "2024-02-23",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 3,
+     "med": 50.0,
+     "lo": 37.0,
+     "hi": 80.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 3,
+     "med": 140.0,
+     "lo": 75.0,
+     "hi": 290.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 3,
+     "med": 270.0,
+     "lo": 110.0,
+     "hi": 530.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 19.5,
+     "lo": 18.0,
+     "hi": 21.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0019",
+   "name": "Calabasas",
+   "country": "US",
+   "region": "Los Angeles County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1961,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 34.155,
+   "lon": -118.724,
+   "coord": "locality",
+   "samples": 3,
+   "values": 69,
+   "flagged": 3,
+   "tier_c": false,
+   "first": "2019-08-22",
+   "last": "2019-08-22",
+   "state": "active",
+   "first_waste": {
+    "min": 58,
+    "max": 58,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 3,
+     "med": 130.0,
+     "lo": 71.0,
+     "hi": 990.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 3,
+     "med": 720.0,
+     "lo": 630.0,
+     "hi": 2100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 3,
+     "med": 3100.0,
+     "lo": 1400.0,
+     "hi": 3100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 610.0,
+     "lo": 270.0,
+     "hi": 950.0,
+     "u": "ng/L",
+     "left_out": 1,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0020",
+   "name": "Camp Roberts",
+   "country": "US",
+   "region": "San Luis Obispo County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 35.774,
+   "lon": -120.735,
+   "coord": "locality",
+   "samples": 8,
+   "values": 252,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "2020-12-09",
+   "last": "2025-11-18",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 4,
+     "med": 9.85,
+     "lo": 3.3,
+     "hi": 36.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 7,
+     "med": 67.0,
+     "lo": 13.0,
+     "hi": 150.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 6,
+     "med": 1250.0,
+     "lo": 60.0,
+     "hi": 2600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 8,
+     "med": 87.0,
+     "lo": 18.0,
+     "hi": 160.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 1,
+     "med": 21.0,
+     "lo": 21.0,
+     "hi": 21.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0021",
+   "name": "Chicago Grade",
+   "country": "US",
+   "region": "San Luis Obispo County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1970,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 35.523,
+   "lon": -120.631,
+   "coord": "locality",
+   "samples": 4,
+   "values": 105,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-09-16",
+   "last": "2026-08-20",
+   "state": "active",
+   "first_waste": {
+    "min": 49,
+    "max": 56,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 4,
+     "med": 135.0,
+     "lo": 97.0,
+     "hi": 330.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 4,
+     "med": 652.5,
+     "lo": 453.0,
+     "hi": 1900.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 3600.0,
+     "lo": 3600.0,
+     "hi": 3600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 4,
+     "med": 325.0,
+     "lo": 180.0,
+     "hi": 896.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0022",
+   "name": "Chiquita Canyon",
+   "country": "US",
+   "region": "Los Angeles County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1970,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 34.434,
+   "lon": -118.647,
+   "coord": "locality",
+   "samples": 1,
+   "values": 27,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-10-17",
+   "last": "2019-10-17",
+   "state": "active",
+   "first_waste": {
+    "min": 49,
+    "max": 49,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 200.0,
+     "lo": 200.0,
+     "hi": 200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 2800.0,
+     "lo": 2800.0,
+     "hi": 2800.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 6000.0,
+     "lo": 6000.0,
+     "hi": 6000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 7100.0,
+     "lo": 7100.0,
+     "hi": 7100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0023",
+   "name": "Clover Flat",
+   "country": "US",
+   "region": "Napa County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1963,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 38.585,
+   "lon": -122.534,
+   "coord": "locality",
+   "samples": 2,
+   "values": 46,
+   "flagged": 7,
+   "tier_c": false,
+   "first": "2020-03-30",
+   "last": "2020-03-30",
+   "state": "active",
+   "first_waste": {
+    "min": 57,
+    "max": 57,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 2,
+     "med": 107.0,
+     "lo": 74.0,
+     "hi": 140.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 655.0,
+     "lo": 580.0,
+     "hi": 730.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 2,
+     "med": 1450.0,
+     "lo": 1400.0,
+     "hi": 1500.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 63.0,
+     "lo": 44.0,
+     "hi": 82.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": true
+    }
+   }
+  },
+  {
+   "id": "US-CA-0024",
+   "name": "Cold Canyon",
+   "country": "US",
+   "region": "San Luis Obispo County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1965,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 35.187,
+   "lon": -120.598,
+   "coord": "locality",
+   "samples": 3,
+   "values": 83,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "2020-02-19",
+   "last": "2025-10-29",
+   "state": "active",
+   "first_waste": {
+    "min": 55,
+    "max": 60,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 2,
+     "med": 93.45,
+     "lo": 16.9,
+     "hi": 170.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 3,
+     "med": 860.0,
+     "lo": 456.0,
+     "hi": 1000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 2,
+     "med": 4500.0,
+     "lo": 4200.0,
+     "hi": 4800.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 238.5,
+     "lo": 137.0,
+     "hi": 340.0,
+     "u": "ng/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 1,
+     "med": 8430.0,
+     "lo": 8430.0,
+     "hi": 8430.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0025",
+   "name": "Davis Street (Oyster Bay)",
+   "country": "US",
+   "region": "Alameda County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1942,
+   "closed": 1980,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.708,
+   "lon": -122.198,
+   "coord": "locality",
+   "samples": 1,
+   "values": 34,
+   "flagged": 0,
+   "tier_c": true,
+   "first": "2026-02-02",
+   "last": "2026-02-02",
+   "state": "inactive",
+   "first_waste": {
+    "min": 84,
+    "max": 84,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 46,
+    "max": 46
+   },
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 240.0,
+     "lo": 240.0,
+     "hi": 240.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 740.0,
+     "lo": 740.0,
+     "hi": 740.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 420.0,
+     "lo": 420.0,
+     "hi": 420.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 57.0,
+     "lo": 57.0,
+     "hi": 57.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 1,
+     "med": 65.0,
+     "lo": 65.0,
+     "hi": 65.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0026",
+   "name": "Eastern Regional",
+   "country": "US",
+   "region": "Placer County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": 1994,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 39.293,
+   "lon": -120.215,
+   "coord": "locality",
+   "samples": 1,
+   "values": 23,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2020-06-16",
+   "last": "2020-06-16",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": {
+    "min": 26,
+    "max": 26
+   },
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 170.0,
+     "lo": 170.0,
+     "hi": 170.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 420.0,
+     "lo": 420.0,
+     "hi": 420.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 550.0,
+     "lo": 550.0,
+     "hi": 550.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 34.0,
+     "lo": 34.0,
+     "hi": 34.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0027",
+   "name": "Eastlake",
+   "country": "US",
+   "region": "Lake County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1972,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 38.954,
+   "lon": -122.602,
+   "coord": "locality",
+   "samples": 2,
+   "values": 48,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2019-10-28",
+   "last": "2019-10-28",
+   "state": "active",
+   "first_waste": {
+    "min": 47,
+    "max": 47,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 2,
+     "med": 61.0,
+     "lo": 22.0,
+     "hi": 100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 725.0,
+     "lo": 250.0,
+     "hi": 1200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 2,
+     "med": 2270.0,
+     "lo": 540.0,
+     "hi": 4000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 99.0,
+     "lo": 18.0,
+     "hi": 180.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0028",
+   "name": "El Sobrante",
+   "country": "US",
+   "region": "Riverside County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1986,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 33.799,
+   "lon": -117.468,
+   "coord": "locality",
+   "samples": 5,
+   "values": 118,
+   "flagged": 3,
+   "tier_c": false,
+   "first": "2017-03-24",
+   "last": "2022-03-03",
+   "state": "active",
+   "first_waste": {
+    "min": 31,
+    "max": 36,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 4,
+     "med": 71.0,
+     "lo": 3.5,
+     "hi": 230.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 5,
+     "med": 1700.0,
+     "lo": 350.0,
+     "hi": 26000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 5,
+     "med": 5900.0,
+     "lo": 680.0,
+     "hi": 51000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 5,
+     "med": 270.0,
+     "lo": 73.0,
+     "hi": 5200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 2,
+     "med": 9400.0,
+     "lo": 1800.0,
+     "hi": 17000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0029",
+   "name": "Fairmead",
+   "country": "US",
+   "region": "Madera County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1971,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.064,
+   "lon": -120.197,
+   "coord": "locality",
+   "samples": 2,
+   "values": 46,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2019-12-11",
+   "last": "2019-12-11",
+   "state": "active",
+   "first_waste": {
+    "min": 48,
+    "max": 48,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 2,
+     "med": 61.5,
+     "lo": 13.0,
+     "hi": 110.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 745.0,
+     "lo": 390.0,
+     "hi": 1100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 2,
+     "med": 3250.0,
+     "lo": 2200.0,
+     "hi": 4300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 94.0,
+     "lo": 58.0,
+     "hi": 130.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0030",
+   "name": "Fink Road",
+   "country": "US",
+   "region": "Stanislaus County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1973,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.389,
+   "lon": -121.138,
+   "coord": "locality",
+   "samples": 5,
+   "values": 120,
+   "flagged": 3,
+   "tier_c": false,
+   "first": "2019-11-04",
+   "last": "2019-11-04",
+   "state": "active",
+   "first_waste": {
+    "min": 46,
+    "max": 46,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 3,
+     "med": 26.0,
+     "lo": 3.4,
+     "hi": 89.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 5,
+     "med": 440.0,
+     "lo": 15.0,
+     "hi": 1000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 5,
+     "med": 2700.0,
+     "lo": 85.0,
+     "hi": 3400.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 5,
+     "med": 110.0,
+     "lo": 30.0,
+     "hi": 350.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0031",
+   "name": "Forward",
+   "country": "US",
+   "region": "San Joaquin County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1973,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.874,
+   "lon": -121.187,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-01-22",
+   "last": "2020-01-22",
+   "state": "active",
+   "first_waste": {
+    "min": 47,
+    "max": 47,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 860.0,
+     "lo": 860.0,
+     "hi": 860.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 2000.0,
+     "lo": 2000.0,
+     "hi": 2000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 6200.0,
+     "lo": 6200.0,
+     "hi": 6200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 870.0,
+     "lo": 870.0,
+     "hi": 870.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0032",
+   "name": "Frank R. Bowerman",
+   "country": "US",
+   "region": "Orange County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1990,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 33.712,
+   "lon": -117.708,
+   "coord": "locality",
+   "samples": 1,
+   "values": 23,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-08-29",
+   "last": "2017-08-29",
+   "state": "active",
+   "first_waste": {
+    "min": 27,
+    "max": 27,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfoa": {
+     "n": 1,
+     "med": 1000.0,
+     "lo": 1000.0,
+     "hi": 1000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1600.0,
+     "lo": 1600.0,
+     "hi": 1600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 110.0,
+     "lo": 110.0,
+     "hi": 110.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0033",
+   "name": "Gopher Hill",
+   "country": "US",
+   "region": "Plumas County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": 2002,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 39.954,
+   "lon": -121.031,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2019-08-28",
+   "last": "2019-08-28",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": {
+    "min": 17,
+    "max": 17
+   },
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 4.7,
+     "lo": 4.7,
+     "hi": 4.7,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 24.0,
+     "lo": 24.0,
+     "hi": 24.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 16.0,
+     "lo": 16.0,
+     "hi": 16.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 0.73,
+     "lo": 0.73,
+     "hi": 0.73,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0034",
+   "name": "Guadalupe",
+   "country": "US",
+   "region": "Santa Clara County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1929,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.213,
+   "lon": -121.901,
+   "coord": "locality",
+   "samples": 3,
+   "values": 72,
+   "flagged": 4,
+   "tier_c": false,
+   "first": "2020-04-27",
+   "last": "2020-04-27",
+   "state": "active",
+   "first_waste": {
+    "min": 91,
+    "max": 91,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 3,
+     "med": 160.0,
+     "lo": 55.0,
+     "hi": 330.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 3,
+     "med": 960.0,
+     "lo": 260.0,
+     "hi": 1600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 3,
+     "med": 1100.0,
+     "lo": 570.0,
+     "hi": 3100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 3,
+     "med": 92.0,
+     "lo": 30.0,
+     "hi": 1600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0035",
+   "name": "Hewitt Pit, North Hollywood",
+   "country": "US",
+   "region": "Los Angeles County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 34.203,
+   "lon": -118.401,
+   "coord": "locality",
+   "samples": 22,
+   "values": 748,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2024-07-10",
+   "last": "2026-07-16",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 22,
+     "med": 390.0,
+     "lo": 48.0,
+     "hi": 4400.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 22,
+     "med": 575.0,
+     "lo": 200.0,
+     "hi": 2500.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 22,
+     "med": 475.0,
+     "lo": 130.0,
+     "hi": 1800.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 18,
+     "med": 56.0,
+     "lo": 25.0,
+     "hi": 230.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 19,
+     "med": 420.0,
+     "lo": 26.0,
+     "hi": 1000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0036",
+   "name": "Highway 59",
+   "country": "US",
+   "region": "Merced County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1973,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.393,
+   "lon": -120.499,
+   "coord": "locality",
+   "samples": 2,
+   "values": 54,
+   "flagged": 5,
+   "tier_c": false,
+   "first": "2020-03-31",
+   "last": "2020-03-31",
+   "state": "active",
+   "first_waste": {
+    "min": 47,
+    "max": 47,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 31.0,
+     "lo": 31.0,
+     "hi": 31.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 500.0,
+     "lo": 100.0,
+     "hi": 900.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 2,
+     "med": 2300.0,
+     "lo": 1300.0,
+     "hi": 3300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 51.0,
+     "lo": 24.0,
+     "hi": 78.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0037",
+   "name": "Imperial",
+   "country": "US",
+   "region": "Imperial County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1971,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 32.855,
+   "lon": -115.519,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-02-12",
+   "last": "2020-02-12",
+   "state": "active",
+   "first_waste": {
+    "min": 49,
+    "max": 49,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfoa": {
+     "n": 1,
+     "med": 390.0,
+     "lo": 390.0,
+     "hi": 390.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1300.0,
+     "lo": 1300.0,
+     "hi": 1300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0038",
+   "name": "Intermountain",
+   "country": "US",
+   "region": "Shasta County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 40.939,
+   "lon": -121.59,
+   "coord": "locality",
+   "samples": 1,
+   "values": 20,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-09-25",
+   "last": "2019-09-25",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 97.0,
+     "lo": 97.0,
+     "hi": 97.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 670.0,
+     "lo": 670.0,
+     "hi": 670.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 470.0,
+     "lo": 470.0,
+     "hi": 470.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 20.0,
+     "lo": 20.0,
+     "hi": 20.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0039",
+   "name": "John Smith Road",
+   "country": "US",
+   "region": "San Benito County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1968,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 36.824,
+   "lon": -121.323,
+   "coord": "locality",
+   "samples": 1,
+   "values": 23,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-01-03",
+   "last": "2020-01-03",
+   "state": "active",
+   "first_waste": {
+    "min": 52,
+    "max": 52,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 190.0,
+     "lo": 190.0,
+     "hi": 190.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 550.0,
+     "lo": 550.0,
+     "hi": 550.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 2200.0,
+     "lo": 2200.0,
+     "hi": 2200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 130.0,
+     "lo": 130.0,
+     "hi": 130.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0040",
+   "name": "Johnson Canyon",
+   "country": "US",
+   "region": "Monterey County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1976,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 36.531,
+   "lon": -121.407,
+   "coord": "locality",
+   "samples": 6,
+   "values": 179,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "2019-09-25",
+   "last": "2026-03-16",
+   "state": "active",
+   "first_waste": {
+    "min": 43,
+    "max": 50,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 5,
+     "med": 180.0,
+     "lo": 120.0,
+     "hi": 430.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 6,
+     "med": 1850.0,
+     "lo": 1200.0,
+     "hi": 3100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 6,
+     "med": 3650.0,
+     "lo": 2200.0,
+     "hi": 6000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 6,
+     "med": 510.0,
+     "lo": 300.0,
+     "hi": 2100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0041",
+   "name": "Keller Canyon",
+   "country": "US",
+   "region": "Contra Costa County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1992,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.996,
+   "lon": -121.936,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-01-15",
+   "last": "2020-01-15",
+   "state": "active",
+   "first_waste": {
+    "min": 28,
+    "max": 28,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfoa": {
+     "n": 1,
+     "med": 1500.0,
+     "lo": 1500.0,
+     "hi": 1500.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 5500.0,
+     "lo": 5500.0,
+     "hi": 5500.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 440.0,
+     "lo": 440.0,
+     "hi": 440.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0042",
+   "name": "Kettleman Hills, landfill B-17",
+   "country": "US",
+   "region": "Kings County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 35.964,
+   "lon": -120.01,
+   "coord": "locality",
+   "samples": 2,
+   "values": 48,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2021-07-27",
+   "last": "2021-07-27",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfoa": {
+     "n": 2,
+     "med": 1450.0,
+     "lo": 300.0,
+     "hi": 2600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 2,
+     "med": 5100.0,
+     "lo": 3300.0,
+     "hi": 6900.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 350.0,
+     "lo": 350.0,
+     "hi": 350.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0043",
+   "name": "Kiefer",
+   "country": "US",
+   "region": "Sacramento County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1967,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 38.513,
+   "lon": -121.192,
+   "coord": "locality",
+   "samples": 4,
+   "values": 75,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2016-08-04",
+   "last": "2019-11-05",
+   "state": "active",
+   "first_waste": {
+    "min": 49,
+    "max": 52,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 3,
+     "med": 150.0,
+     "lo": 120.0,
+     "hi": 160.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 4,
+     "med": 2050.0,
+     "lo": 1100.0,
+     "hi": 3800.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 3,
+     "med": 4800.0,
+     "lo": 3800.0,
+     "hi": 8200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 3,
+     "med": 1200.0,
+     "lo": 400.0,
+     "hi": 2500.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0044",
+   "name": "Kirby Canyon",
+   "country": "US",
+   "region": "Santa Clara County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1986,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.183,
+   "lon": -121.679,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-02-18",
+   "last": "2020-02-18",
+   "state": "active",
+   "first_waste": {
+    "min": 34,
+    "max": 34,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 38.0,
+     "lo": 38.0,
+     "hi": 38.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 220.0,
+     "lo": 220.0,
+     "hi": 220.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1000.0,
+     "lo": 1000.0,
+     "hi": 1000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 690.0,
+     "lo": 690.0,
+     "hi": 690.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0045",
+   "name": "L and D",
+   "country": "US",
+   "region": "Sacramento County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1977,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 38.529,
+   "lon": -121.379,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-11-07",
+   "last": "2019-11-07",
+   "state": "active",
+   "first_waste": {
+    "min": 42,
+    "max": 42,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 63.0,
+     "lo": 63.0,
+     "hi": 63.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 280.0,
+     "lo": 280.0,
+     "hi": 280.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 530.0,
+     "lo": 530.0,
+     "hi": 530.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 25.0,
+     "lo": 25.0,
+     "hi": 25.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0046",
+   "name": "Lamb Canyon",
+   "country": "US",
+   "region": "Riverside County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1970,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 33.883,
+   "lon": -116.999,
+   "coord": "locality",
+   "samples": 1,
+   "values": 23,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-01-08",
+   "last": "2019-01-08",
+   "state": "active",
+   "first_waste": {
+    "min": 49,
+    "max": 49,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 61.0,
+     "lo": 61.0,
+     "hi": 61.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 740.0,
+     "lo": 740.0,
+     "hi": 740.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 2500.0,
+     "lo": 2500.0,
+     "hi": 2500.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0047",
+   "name": "Landers",
+   "country": "US",
+   "region": "San Bernardino County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1965,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 34.235,
+   "lon": -116.369,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-12-13",
+   "last": "2019-12-13",
+   "state": "active",
+   "first_waste": {
+    "min": 54,
+    "max": 54,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 5.9,
+     "lo": 5.9,
+     "hi": 5.9,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 170.0,
+     "lo": 170.0,
+     "hi": 170.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 6200.0,
+     "lo": 6200.0,
+     "hi": 6200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 900.0,
+     "lo": 900.0,
+     "hi": 900.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0048",
+   "name": "Lopez Canyon",
+   "country": "US",
+   "region": "Los Angeles County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1975,
+   "closed": 1996,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 34.29,
+   "lon": -118.395,
+   "coord": "locality",
+   "samples": 1,
+   "values": 35,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-08-07",
+   "last": "2019-08-07",
+   "state": "inactive",
+   "first_waste": {
+    "min": 44,
+    "max": 44,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 23,
+    "max": 23
+   },
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 15.4,
+     "lo": 15.4,
+     "hi": 15.4,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 1320.0,
+     "lo": 1320.0,
+     "hi": 1320.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 4610.0,
+     "lo": 4610.0,
+     "hi": 4610.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 516.0,
+     "lo": 516.0,
+     "hi": 516.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 1,
+     "med": 1340.0,
+     "lo": 1340.0,
+     "hi": 1340.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0049",
+   "name": "Mariposa County",
+   "country": "US",
+   "region": "Mariposa County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.503,
+   "lon": -120.007,
+   "coord": "locality",
+   "samples": 1,
+   "values": 23,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-12-18",
+   "last": "2019-12-18",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 310.0,
+     "lo": 310.0,
+     "hi": 310.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 620.0,
+     "lo": 620.0,
+     "hi": 620.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 820.0,
+     "lo": 820.0,
+     "hi": 820.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 80.0,
+     "lo": 80.0,
+     "hi": 80.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0050",
+   "name": "Monterey Peninsula",
+   "country": "US",
+   "region": "Monterey County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1966,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 36.71,
+   "lon": -121.763,
+   "coord": "locality",
+   "samples": 3,
+   "values": 79,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "2020-03-17",
+   "last": "2025-09-10",
+   "state": "active",
+   "first_waste": {
+    "min": 54,
+    "max": 59,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 3,
+     "med": 58.6,
+     "lo": 54.3,
+     "hi": 120.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 3,
+     "med": 1170.0,
+     "lo": 192.0,
+     "hi": 1600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 5600.0,
+     "lo": 5600.0,
+     "hi": 5600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 3,
+     "med": 284.0,
+     "lo": 120.0,
+     "hi": 1200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0051",
+   "name": "Mussel Rock, Daly City",
+   "country": "US",
+   "region": "San Mateo County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.667,
+   "lon": -122.494,
+   "coord": "locality",
+   "samples": 2,
+   "values": 48,
+   "flagged": 1,
+   "tier_c": true,
+   "first": "2019-08-07",
+   "last": "2019-08-07",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 2,
+     "med": 106.5,
+     "lo": 63.0,
+     "hi": 150.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 165.0,
+     "lo": 110.0,
+     "hi": 220.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 2,
+     "med": 115.0,
+     "lo": 110.0,
+     "hi": 120.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 6.3,
+     "lo": 6.3,
+     "hi": 6.3,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0052",
+   "name": "Neal Road",
+   "country": "US",
+   "region": "Butte County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1970,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 39.676,
+   "lon": -121.73,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-08-05",
+   "last": "2019-08-05",
+   "state": "active",
+   "first_waste": {
+    "min": 49,
+    "max": 49,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 160.0,
+     "lo": 160.0,
+     "hi": 160.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 1100.0,
+     "lo": 1100.0,
+     "hi": 1100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 3300.0,
+     "lo": 3300.0,
+     "hi": 3300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 200.0,
+     "lo": 200.0,
+     "hi": 200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0053",
+   "name": "Newby Island",
+   "country": "US",
+   "region": "Santa Clara County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1938,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.458,
+   "lon": -121.942,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-10-17",
+   "last": "2019-10-17",
+   "state": "active",
+   "first_waste": {
+    "min": 81,
+    "max": 81,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 290.0,
+     "lo": 290.0,
+     "hi": 290.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 1000.0,
+     "lo": 1000.0,
+     "hi": 1000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 4300.0,
+     "lo": 4300.0,
+     "hi": 4300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 9400.0,
+     "lo": 9400.0,
+     "hi": 9400.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0054",
+   "name": "North County",
+   "country": "US",
+   "region": "San Joaquin County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1991,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 38.095,
+   "lon": -121.101,
+   "coord": "locality",
+   "samples": 3,
+   "values": 72,
+   "flagged": 3,
+   "tier_c": false,
+   "first": "2020-01-28",
+   "last": "2020-01-28",
+   "state": "active",
+   "first_waste": {
+    "min": 29,
+    "max": 29,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 3,
+     "med": 10.0,
+     "lo": 1.6,
+     "hi": 110.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 3,
+     "med": 430.0,
+     "lo": 74.0,
+     "hi": 1200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 3,
+     "med": 2600.0,
+     "lo": 980.0,
+     "hi": 7500.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 3,
+     "med": 70.0,
+     "lo": 7.4,
+     "hi": 85.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0055",
+   "name": "Olinda Alpha",
+   "country": "US",
+   "region": "Orange County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1960,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 33.933,
+   "lon": -117.838,
+   "coord": "locality",
+   "samples": 1,
+   "values": 23,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2017-08-23",
+   "last": "2017-08-23",
+   "state": "active",
+   "first_waste": {
+    "min": 57,
+    "max": 57,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfoa": {
+     "n": 1,
+     "med": 360.0,
+     "lo": 360.0,
+     "hi": 360.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1300.0,
+     "lo": 1300.0,
+     "hi": 1300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0056",
+   "name": "Ostrom Road",
+   "country": "US",
+   "region": "Yuba County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1995,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 39.073,
+   "lon": -121.394,
+   "coord": "locality",
+   "samples": 4,
+   "values": 96,
+   "flagged": 6,
+   "tier_c": false,
+   "first": "2019-11-07",
+   "last": "2019-11-07",
+   "state": "active",
+   "first_waste": {
+    "min": 24,
+    "max": 24,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 3,
+     "med": 310.0,
+     "lo": 200.0,
+     "hi": 1200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 4,
+     "med": 1750.0,
+     "lo": 710.0,
+     "hi": 2700.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 4,
+     "med": 3350.0,
+     "lo": 2600.0,
+     "hi": 4100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 4,
+     "med": 190.0,
+     "lo": 150.0,
+     "hi": 430.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0057",
+   "name": "Otay",
+   "country": "US",
+   "region": "San Diego County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1963,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 32.599,
+   "lon": -117.009,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-11-06",
+   "last": "2019-11-06",
+   "state": "active",
+   "first_waste": {
+    "min": 56,
+    "max": 56,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 1200.0,
+     "lo": 1200.0,
+     "hi": 1200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 2500.0,
+     "lo": 2500.0,
+     "hi": 2500.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 6200.0,
+     "lo": 6200.0,
+     "hi": 6200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 7600.0,
+     "lo": 7600.0,
+     "hi": 7600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0058",
+   "name": "Ox Mountain",
+   "country": "US",
+   "region": "San Mateo County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1977,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.5,
+   "lon": -122.411,
+   "coord": "locality",
+   "samples": 2,
+   "values": 48,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-10-10",
+   "last": "2019-10-10",
+   "state": "active",
+   "first_waste": {
+    "min": 42,
+    "max": 42,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 2,
+     "med": 345.0,
+     "lo": 330.0,
+     "hi": 360.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 1400.0,
+     "lo": 1000.0,
+     "hi": 1800.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 2,
+     "med": 2950.0,
+     "lo": 1800.0,
+     "hi": 4100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 755.0,
+     "lo": 310.0,
+     "hi": 1200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0059",
+   "name": "Palo Alto",
+   "country": "US",
+   "region": "Santa Clara County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1955,
+   "closed": 2011,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.448,
+   "lon": -122.107,
+   "coord": "locality",
+   "samples": 1,
+   "values": 23,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-12-06",
+   "last": "2019-12-06",
+   "state": "inactive",
+   "first_waste": {
+    "min": 64,
+    "max": 64,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 8,
+    "max": 8
+   },
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 3.4,
+     "lo": 3.4,
+     "hi": 3.4,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 3.8,
+     "lo": 3.8,
+     "hi": 3.8,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 6.5,
+     "lo": 6.5,
+     "hi": 6.5,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 1.9,
+     "lo": 1.9,
+     "hi": 1.9,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0060",
+   "name": "Paso Robles",
+   "country": "US",
+   "region": "San Luis Obispo County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1970,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 35.663,
+   "lon": -120.532,
+   "coord": "locality",
+   "samples": 4,
+   "values": 98,
+   "flagged": 7,
+   "tier_c": false,
+   "first": "2020-03-04",
+   "last": "2026-07-16",
+   "state": "active",
+   "first_waste": {
+    "min": 50,
+    "max": 56,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 4,
+     "med": 221.5,
+     "lo": 38.0,
+     "hi": 531.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 4,
+     "med": 2685.0,
+     "lo": 1400.0,
+     "hi": 5700.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 2,
+     "med": 4400.0,
+     "lo": 3000.0,
+     "hi": 5800.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 4,
+     "med": 1125.0,
+     "lo": 560.0,
+     "hi": 1820.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0061",
+   "name": "Potrero Hills",
+   "country": "US",
+   "region": "Solano County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1986,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 38.211,
+   "lon": -121.978,
+   "coord": "locality",
+   "samples": 2,
+   "values": 46,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-12-16",
+   "last": "2019-12-16",
+   "state": "active",
+   "first_waste": {
+    "min": 33,
+    "max": 33,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 2,
+     "med": 205.0,
+     "lo": 40.0,
+     "hi": 370.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 8750.0,
+     "lo": 2500.0,
+     "hi": 15000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 2,
+     "med": 5950.0,
+     "lo": 5900.0,
+     "hi": 6000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 350.0,
+     "lo": 350.0,
+     "hi": 350.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0062",
+   "name": "Prima Deshecha",
+   "country": "US",
+   "region": "Orange County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1976,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 33.486,
+   "lon": -117.625,
+   "coord": "locality",
+   "samples": 1,
+   "values": 25,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2019-09-26",
+   "last": "2019-09-26",
+   "state": "active",
+   "first_waste": {
+    "min": 43,
+    "max": 43,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfoa": {
+     "n": 1,
+     "med": 460.0,
+     "lo": 460.0,
+     "hi": 460.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 2800.0,
+     "lo": 2800.0,
+     "hi": 2800.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 43.0,
+     "lo": 43.0,
+     "hi": 43.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0063",
+   "name": "Puente Hills",
+   "country": "US",
+   "region": "Los Angeles County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1957,
+   "closed": 2013,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 34.021,
+   "lon": -118.002,
+   "coord": "locality",
+   "samples": 2,
+   "values": 46,
+   "flagged": 4,
+   "tier_c": false,
+   "first": "2019-09-13",
+   "last": "2019-09-13",
+   "state": "inactive",
+   "first_waste": {
+    "min": 62,
+    "max": 62,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 6,
+    "max": 6
+   },
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 810.0,
+     "lo": 810.0,
+     "hi": 810.0,
+     "u": "ng/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 872.0,
+     "lo": 44.0,
+     "hi": 1700.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 2,
+     "med": 1455.0,
+     "lo": 110.0,
+     "hi": 2800.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 241.0,
+     "lo": 22.0,
+     "hi": 460.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0064",
+   "name": "Ramona",
+   "country": "US",
+   "region": "San Diego County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1962,
+   "closed": 2009,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 33.085,
+   "lon": -116.863,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-11-07",
+   "last": "2019-11-07",
+   "state": "inactive",
+   "first_waste": {
+    "min": 57,
+    "max": 57,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 10,
+    "max": 10
+   },
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 130.0,
+     "lo": 130.0,
+     "hi": 130.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 2100.0,
+     "lo": 2100.0,
+     "hi": 2100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 6000.0,
+     "lo": 6000.0,
+     "hi": 6000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 820.0,
+     "lo": 820.0,
+     "hi": 820.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0065",
+   "name": "Recology Hay Road",
+   "country": "US",
+   "region": "Solano County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1964,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 38.314,
+   "lon": -121.836,
+   "coord": "locality",
+   "samples": 6,
+   "values": 138,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-03-26",
+   "last": "2020-03-26",
+   "state": "active",
+   "first_waste": {
+    "min": 56,
+    "max": 56,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 6,
+     "med": 271.0,
+     "lo": 58.4,
+     "hi": 1180.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 6,
+     "med": 1590.0,
+     "lo": 599.0,
+     "hi": 3420.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 6,
+     "med": 2240.0,
+     "lo": 1380.0,
+     "hi": 5860.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 6,
+     "med": 201.5,
+     "lo": 73.1,
+     "hi": 596.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0066",
+   "name": "Red Bluff (Tehama County)",
+   "country": "US",
+   "region": "Tehama County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1974,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 40.196,
+   "lon": -122.296,
+   "coord": "locality",
+   "samples": 1,
+   "values": 27,
+   "flagged": 6,
+   "tier_c": false,
+   "first": "2020-03-25",
+   "last": "2020-03-25",
+   "state": "active",
+   "first_waste": {
+    "min": 46,
+    "max": 46,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 51.0,
+     "lo": 51.0,
+     "hi": 51.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 220.0,
+     "lo": 220.0,
+     "hi": 220.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 130.0,
+     "lo": 130.0,
+     "hi": 130.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 11.0,
+     "lo": 11.0,
+     "hi": 11.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0067",
+   "name": "Rock Creek",
+   "country": "US",
+   "region": "Calaveras County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1990,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 38.035,
+   "lon": -120.842,
+   "coord": "locality",
+   "samples": 2,
+   "values": 46,
+   "flagged": 5,
+   "tier_c": false,
+   "first": "2019-12-17",
+   "last": "2019-12-17",
+   "state": "active",
+   "first_waste": {
+    "min": 29,
+    "max": 29,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 27.0,
+     "lo": 27.0,
+     "hi": 27.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 1400.0,
+     "lo": 1400.0,
+     "hi": 1400.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 3300.0,
+     "lo": 3300.0,
+     "hi": 3300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 540.0,
+     "lo": 540.0,
+     "hi": 540.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0068",
+   "name": "Santa Clara All Purpose",
+   "country": "US",
+   "region": "Santa Clara County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1962,
+   "closed": 1993,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.411,
+   "lon": -121.97,
+   "coord": "locality",
+   "samples": 3,
+   "values": 69,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-11-15",
+   "last": "2019-11-15",
+   "state": "inactive",
+   "first_waste": {
+    "min": 57,
+    "max": 57,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 26,
+    "max": 26
+   },
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 3,
+     "med": 160.0,
+     "lo": 35.0,
+     "hi": 370.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 3,
+     "med": 530.0,
+     "lo": 240.0,
+     "hi": 1300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 3,
+     "med": 1100.0,
+     "lo": 180.0,
+     "hi": 1200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 3,
+     "med": 86.0,
+     "lo": 74.0,
+     "hi": 91.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0069",
+   "name": "Santa Cruz",
+   "country": "US",
+   "region": "Santa Cruz County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1960,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 36.977,
+   "lon": -122.106,
+   "coord": "locality",
+   "samples": 5,
+   "values": 128,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-09-17",
+   "last": "2026-06-24",
+   "state": "active",
+   "first_waste": {
+    "min": 59,
+    "max": 66,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 5,
+     "med": 91.9,
+     "lo": 29.4,
+     "hi": 130.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 5,
+     "med": 394.0,
+     "lo": 307.0,
+     "hi": 529.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 720.0,
+     "lo": 720.0,
+     "hi": 720.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 5,
+     "med": 89.0,
+     "lo": 53.0,
+     "hi": 232.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 2,
+     "med": 5015.0,
+     "lo": 1100.0,
+     "hi": 8930.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0070",
+   "name": "Santa Maria",
+   "country": "US",
+   "region": "Santa Barbara County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1955,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 34.948,
+   "lon": -120.38,
+   "coord": "locality",
+   "samples": 1,
+   "values": 23,
+   "flagged": 4,
+   "tier_c": false,
+   "first": "2019-12-04",
+   "last": "2019-12-04",
+   "state": "active",
+   "first_waste": {
+    "min": 64,
+    "max": 64,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 93.0,
+     "lo": 93.0,
+     "hi": 93.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 1000.0,
+     "lo": 1000.0,
+     "hi": 1000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 4200.0,
+     "lo": 4200.0,
+     "hi": 4200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 200.0,
+     "lo": 200.0,
+     "hi": 200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0071",
+   "name": "Shafter-Wasco",
+   "country": "US",
+   "region": "Kern County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1972,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 35.511,
+   "lon": -119.407,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2019-12-17",
+   "last": "2019-12-17",
+   "state": "active",
+   "first_waste": {
+    "min": 47,
+    "max": 47,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfoa": {
+     "n": 1,
+     "med": 490.0,
+     "lo": 490.0,
+     "hi": 490.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 2800.0,
+     "lo": 2800.0,
+     "hi": 2800.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 30.0,
+     "lo": 30.0,
+     "hi": 30.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0072",
+   "name": "Sierra Point, Brisbane",
+   "country": "US",
+   "region": "San Mateo County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.674,
+   "lon": -122.388,
+   "coord": "locality",
+   "samples": 1,
+   "values": 35,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2025-10-20",
+   "last": "2025-10-20",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 79.0,
+     "lo": 79.0,
+     "hi": 79.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 130.0,
+     "lo": 130.0,
+     "hi": 130.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 430.0,
+     "lo": 430.0,
+     "hi": 430.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 53.0,
+     "lo": 53.0,
+     "hi": 53.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 1,
+     "med": 84.0,
+     "lo": 84.0,
+     "hi": 84.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0073",
+   "name": "Simi Valley",
+   "country": "US",
+   "region": "Ventura County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1970,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 34.295,
+   "lon": -118.797,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-03-06",
+   "last": "2020-03-06",
+   "state": "active",
+   "first_waste": {
+    "min": 50,
+    "max": 50,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 130.0,
+     "lo": 130.0,
+     "hi": 130.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 1800.0,
+     "lo": 1800.0,
+     "hi": 1800.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 6100.0,
+     "lo": 6100.0,
+     "hi": 6100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 3400.0,
+     "lo": 3400.0,
+     "hi": 3400.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0074",
+   "name": "Singleton Road, San Jose",
+   "country": "US",
+   "region": "Santa Clara County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.294,
+   "lon": -121.823,
+   "coord": "locality",
+   "samples": 3,
+   "values": 78,
+   "flagged": 0,
+   "tier_c": true,
+   "first": "2026-10-06",
+   "last": "2026-10-07",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 4.4,
+     "lo": 4.4,
+     "hi": 4.4,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 4.05,
+     "lo": 3.9,
+     "hi": 4.2,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0075",
+   "name": "Solano (old class III landfill beside Potrero Hills)",
+   "country": "US",
+   "region": "Solano County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 38.226,
+   "lon": -121.978,
+   "coord": "locality",
+   "samples": 3,
+   "values": 98,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-11-12",
+   "last": "2024-01-05",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 31.0,
+     "lo": 31.0,
+     "hi": 31.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 350.0,
+     "lo": 350.0,
+     "hi": 350.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1300.0,
+     "lo": 1300.0,
+     "hi": 1300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 38.0,
+     "lo": 38.0,
+     "hi": 38.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0076",
+   "name": "Sonoma Central",
+   "country": "US",
+   "region": "Sonoma County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1971,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 38.296,
+   "lon": -122.751,
+   "coord": "locality",
+   "samples": 3,
+   "values": 72,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-12-17",
+   "last": "2019-12-17",
+   "state": "active",
+   "first_waste": {
+    "min": 48,
+    "max": 48,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 2,
+     "med": 165.0,
+     "lo": 110.0,
+     "hi": 220.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 755.0,
+     "lo": 410.0,
+     "hi": 1100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 2,
+     "med": 1450.0,
+     "lo": 1000.0,
+     "hi": 1900.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 129.5,
+     "lo": 69.0,
+     "hi": 190.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0077",
+   "name": "Spadra",
+   "country": "US",
+   "region": "Los Angeles County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1957,
+   "closed": 2000,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 34.046,
+   "lon": -117.834,
+   "coord": "locality",
+   "samples": 1,
+   "values": 23,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-11-04",
+   "last": "2019-11-04",
+   "state": "inactive",
+   "first_waste": {
+    "min": 62,
+    "max": 62,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 19,
+    "max": 19
+   },
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 94.0,
+     "lo": 94.0,
+     "hi": 94.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 710.0,
+     "lo": 710.0,
+     "hi": 710.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 2900.0,
+     "lo": 2900.0,
+     "hi": 2900.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 130.0,
+     "lo": 130.0,
+     "hi": 130.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0078",
+   "name": "Story Road, San Jose",
+   "country": "US",
+   "region": "Santa Clara County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": 1970,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.331,
+   "lon": -121.864,
+   "coord": "locality",
+   "samples": 3,
+   "values": 72,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-08-28",
+   "last": "2019-08-28",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": {
+    "min": 49,
+    "max": 49
+   },
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 3,
+     "med": 90.0,
+     "lo": 62.0,
+     "hi": 91.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 3,
+     "med": 56.0,
+     "lo": 46.0,
+     "hi": 75.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 3,
+     "med": 25.0,
+     "lo": 25.0,
+     "hi": 39.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 3,
+     "med": 17.0,
+     "lo": 13.0,
+     "hi": 32.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0079",
+   "name": "Sunnyvale",
+   "country": "US",
+   "region": "Santa Clara County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1920,
+   "closed": 1993,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.417,
+   "lon": -122.014,
+   "coord": "locality",
+   "samples": 5,
+   "values": 130,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2026-03-16",
+   "last": "2026-03-18",
+   "state": "inactive",
+   "first_waste": {
+    "min": 106,
+    "max": 106,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 33,
+    "max": 33
+   },
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 5,
+     "med": 118.0,
+     "lo": 14.5,
+     "hi": 542.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 5,
+     "med": 615.0,
+     "lo": 28.5,
+     "hi": 2570.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 5,
+     "med": 39.3,
+     "lo": 5.7,
+     "hi": 95.5,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 2,
+     "med": 437.0,
+     "lo": 172.0,
+     "hi": 702.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0080",
+   "name": "Sunshine Canyon",
+   "country": "US",
+   "region": "Los Angeles County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1955,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 34.326,
+   "lon": -118.511,
+   "coord": "locality",
+   "samples": 2,
+   "values": 48,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-11-26",
+   "last": "2019-11-26",
+   "state": "active",
+   "first_waste": {
+    "min": 64,
+    "max": 64,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 2,
+     "med": 92.0,
+     "lo": 64.0,
+     "hi": 120.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 770.0,
+     "lo": 560.0,
+     "hi": 980.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 2,
+     "med": 2100.0,
+     "lo": 1900.0,
+     "hi": 2300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 3096.0,
+     "lo": 93.0,
+     "hi": 6100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0081",
+   "name": "Sycamore Canyon",
+   "country": "US",
+   "region": "San Diego County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1962,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 32.858,
+   "lon": -117.029,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-12-06",
+   "last": "2019-12-06",
+   "state": "active",
+   "first_waste": {
+    "min": 57,
+    "max": 57,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfoa": {
+     "n": 1,
+     "med": 2500.0,
+     "lo": 2500.0,
+     "hi": 2500.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 25000.0,
+     "lo": 25000.0,
+     "hi": 25000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0082",
+   "name": "Tajiguas",
+   "country": "US",
+   "region": "Santa Barbara County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1967,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 34.478,
+   "lon": -120.129,
+   "coord": "locality",
+   "samples": 8,
+   "values": 267,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-09-19",
+   "last": "2026-05-14",
+   "state": "active",
+   "first_waste": {
+    "min": 52,
+    "max": 59,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 8,
+     "med": 67.0,
+     "lo": 13.0,
+     "hi": 260.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 8,
+     "med": 1250.0,
+     "lo": 840.0,
+     "hi": 1700.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 8,
+     "med": 2400.0,
+     "lo": 1900.0,
+     "hi": 4500.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 8,
+     "med": 615.0,
+     "lo": 41.0,
+     "hi": 1500.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 5,
+     "med": 4500.0,
+     "lo": 2700.0,
+     "hi": 5900.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0083",
+   "name": "Third Avenue, San Mateo",
+   "country": "US",
+   "region": "San Mateo County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.575,
+   "lon": -122.301,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2019-09-05",
+   "last": "2019-09-05",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 61.0,
+     "lo": 61.0,
+     "hi": 61.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 150.0,
+     "lo": 150.0,
+     "hi": 150.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 230.0,
+     "lo": 230.0,
+     "hi": 230.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 51.0,
+     "lo": 51.0,
+     "hi": 51.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0084",
+   "name": "Toland Road",
+   "country": "US",
+   "region": "Ventura County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1970,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 34.404,
+   "lon": -118.995,
+   "coord": "locality",
+   "samples": 3,
+   "values": 84,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2019-09-04",
+   "last": "2024-10-01",
+   "state": "active",
+   "first_waste": {
+    "min": 49,
+    "max": 54,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 3,
+     "med": 320.0,
+     "lo": 180.0,
+     "hi": 330.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 3,
+     "med": 2800.0,
+     "lo": 1600.0,
+     "hi": 2800.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 2,
+     "med": 6300.0,
+     "lo": 5000.0,
+     "hi": 7600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 3,
+     "med": 7700.0,
+     "lo": 4300.0,
+     "hi": 8400.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0085",
+   "name": "Tri-Cities, Fremont",
+   "country": "US",
+   "region": "Alameda County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1967,
+   "closed": 2012,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.491,
+   "lon": -121.99,
+   "coord": "locality",
+   "samples": 2,
+   "values": 68,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2026-02-18",
+   "last": "2026-03-24",
+   "state": "inactive",
+   "first_waste": {
+    "min": 59,
+    "max": 59,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 14,
+    "max": 14
+   },
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 34.0,
+     "lo": 34.0,
+     "hi": 34.0,
+     "u": "ng/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 192.0,
+     "lo": 84.0,
+     "hi": 300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 2,
+     "med": 213.0,
+     "lo": 86.0,
+     "hi": 340.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 28.5,
+     "lo": 13.0,
+     "hi": 44.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0086",
+   "name": "Vasco Road",
+   "country": "US",
+   "region": "Alameda County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1962,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.755,
+   "lon": -121.725,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-01-28",
+   "last": "2020-01-28",
+   "state": "active",
+   "first_waste": {
+    "min": 58,
+    "max": 58,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 290.0,
+     "lo": 290.0,
+     "hi": 290.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 660.0,
+     "lo": 660.0,
+     "hi": 660.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 2000.0,
+     "lo": 2000.0,
+     "hi": 2000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 140.0,
+     "lo": 140.0,
+     "hi": 140.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0087",
+   "name": "Victorville",
+   "country": "US",
+   "region": "San Bernardino County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1975,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 34.595,
+   "lon": -117.273,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-01-09",
+   "last": "2020-01-09",
+   "state": "active",
+   "first_waste": {
+    "min": 45,
+    "max": 45,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 2.7,
+     "lo": 2.7,
+     "hi": 2.7,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 160.0,
+     "lo": 160.0,
+     "hi": 160.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1500.0,
+     "lo": 1500.0,
+     "hi": 1500.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 4.6,
+     "lo": 4.6,
+     "hi": 4.6,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0088",
+   "name": "Visalia",
+   "country": "US",
+   "region": "Tulare County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1971,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 36.393,
+   "lon": -119.385,
+   "coord": "locality",
+   "samples": 1,
+   "values": 27,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2019-10-29",
+   "last": "2019-10-29",
+   "state": "active",
+   "first_waste": {
+    "min": 48,
+    "max": 48,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfoa": {
+     "n": 1,
+     "med": 97.0,
+     "lo": 97.0,
+     "hi": 97.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 16.0,
+     "lo": 16.0,
+     "hi": 16.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0089",
+   "name": "Watsonville",
+   "country": "US",
+   "region": "Santa Cruz County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1963,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 36.915,
+   "lon": -121.82,
+   "coord": "locality",
+   "samples": 12,
+   "values": 340,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-09-16",
+   "last": "2026-03-10",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 12,
+     "med": 285.0,
+     "lo": 150.0,
+     "hi": 480.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 12,
+     "med": 1700.0,
+     "lo": 690.0,
+     "hi": 4100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 12,
+     "med": 2750.0,
+     "lo": 1200.0,
+     "hi": 5400.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 11,
+     "med": 1100.0,
+     "lo": 31.0,
+     "hi": 5200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0090",
+   "name": "West Central",
+   "country": "US",
+   "region": "Shasta County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1982,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 40.482,
+   "lon": -122.535,
+   "coord": "locality",
+   "samples": 1,
+   "values": 20,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-12-18",
+   "last": "2019-12-18",
+   "state": "active",
+   "first_waste": {
+    "min": 37,
+    "max": 37,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 73.0,
+     "lo": 73.0,
+     "hi": 73.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 710.0,
+     "lo": 710.0,
+     "hi": 710.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 2100.0,
+     "lo": 2100.0,
+     "hi": 2100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 57.0,
+     "lo": 57.0,
+     "hi": 57.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0091",
+   "name": "West Contra Costa",
+   "country": "US",
+   "region": "Contra Costa County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1953,
+   "closed": 2006,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.968,
+   "lon": -122.388,
+   "coord": "locality",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-02-05",
+   "last": "2020-02-05",
+   "state": "inactive",
+   "first_waste": {
+    "min": 67,
+    "max": 67,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 14,
+    "max": 14
+   },
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 250.0,
+     "lo": 250.0,
+     "hi": 250.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 950.0,
+     "lo": 950.0,
+     "hi": 950.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1300.0,
+     "lo": 1300.0,
+     "hi": 1300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 160.0,
+     "lo": 160.0,
+     "hi": 160.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0092",
+   "name": "West Miramar",
+   "country": "US",
+   "region": "San Diego County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1983,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 32.851,
+   "lon": -117.171,
+   "coord": "locality",
+   "samples": 1,
+   "values": 23,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-10-16",
+   "last": "2019-10-16",
+   "state": "active",
+   "first_waste": {
+    "min": 36,
+    "max": 36,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 59.0,
+     "lo": 59.0,
+     "hi": 59.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 950.0,
+     "lo": 950.0,
+     "hi": 950.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 3100.0,
+     "lo": 3100.0,
+     "hi": 3100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 450.0,
+     "lo": 450.0,
+     "hi": 450.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0093",
+   "name": "West Winton, Hayward",
+   "country": "US",
+   "region": "Alameda County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.644,
+   "lon": -122.151,
+   "coord": "locality",
+   "samples": 3,
+   "values": 72,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-02-18",
+   "last": "2020-02-18",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 3,
+     "med": 250.0,
+     "lo": 61.0,
+     "hi": 330.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 3,
+     "med": 460.0,
+     "lo": 420.0,
+     "hi": 600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 3,
+     "med": 840.0,
+     "lo": 800.0,
+     "hi": 1200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 3,
+     "med": 83.0,
+     "lo": 81.0,
+     "hi": 91.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0094",
+   "name": "Western Regional",
+   "country": "US",
+   "region": "Placer County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1979,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 38.839,
+   "lon": -121.349,
+   "coord": "locality",
+   "samples": 4,
+   "values": 96,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "2019-10-25",
+   "last": "2019-10-25",
+   "state": "active",
+   "first_waste": {
+    "min": 40,
+    "max": 40,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 4,
+     "med": 135.0,
+     "lo": 95.0,
+     "hi": 430.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 4,
+     "med": 1550.0,
+     "lo": 520.0,
+     "hi": 3300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 4,
+     "med": 3200.0,
+     "lo": 1000.0,
+     "hi": 7100.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 4,
+     "med": 120.0,
+     "lo": 77.0,
+     "hi": 200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0095",
+   "name": "Westport (Parkwood 101), Redwood City",
+   "country": "US",
+   "region": "San Mateo County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.491,
+   "lon": -122.238,
+   "coord": "locality",
+   "samples": 1,
+   "values": 26,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2025-07-10",
+   "last": "2025-07-10",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 526.0,
+     "lo": 526.0,
+     "hi": 526.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 708.0,
+     "lo": 708.0,
+     "hi": 708.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 464.0,
+     "lo": 464.0,
+     "hi": 464.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 1,
+     "med": 599.0,
+     "lo": 599.0,
+     "hi": 599.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0096",
+   "name": "Yolo County Central",
+   "country": "US",
+   "region": "Yolo County, California",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1975,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 38.597,
+   "lon": -121.685,
+   "coord": "locality",
+   "samples": 6,
+   "values": 138,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-10-16",
+   "last": "2019-10-16",
+   "state": "active",
+   "first_waste": {
+    "min": 44,
+    "max": 44,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 6,
+     "med": 185.0,
+     "lo": 140.0,
+     "hi": 580.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 6,
+     "med": 2000.0,
+     "lo": 1200.0,
+     "hi": 2600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 6,
+     "med": 3850.0,
+     "lo": 1900.0,
+     "hi": 6300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 5,
+     "med": 790.0,
+     "lo": 87.0,
+     "hi": 2300.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0097",
+   "name": "Zanker Road (Nine Par), San Jose",
+   "country": "US",
+   "region": "Santa Clara County, California",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1956,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 37.438,
+   "lon": -121.95,
+   "coord": "locality",
+   "samples": 1,
+   "values": 23,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-09-17",
+   "last": "2019-09-17",
+   "state": "inactive",
+   "first_waste": {
+    "min": 63,
+    "max": 63,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0476"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 700.0,
+     "lo": 700.0,
+     "hi": 700.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 2000.0,
+     "lo": 2000.0,
+     "hi": 2000.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 4600.0,
+     "lo": 4600.0,
+     "hi": 4600.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 280.0,
+     "lo": 280.0,
+     "hi": 280.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-VT-0001",
+   "name": "Chittenden Solid Waste District, Williston",
+   "country": "US",
+   "region": "Chittenden County, Vermont",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": 1995,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 44.476,
+   "lon": -73.076,
+   "coord": "locality",
+   "samples": 8,
+   "values": 192,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-08-22",
+   "last": "2019-10-29",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": {
+    "min": 24,
+    "max": 24
+   },
+   "sources": [
+    "S0477"
+   ],
+   "key": {
+    "pfos": {
+     "n": 8,
+     "med": 22.8,
+     "lo": 14.9,
+     "hi": 28.7,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 8,
+     "med": 500.0,
+     "lo": 459.0,
+     "hi": 591.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 8,
+     "med": 504.0,
+     "lo": 375.0,
+     "hi": 580.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 8,
+     "med": 29.95,
+     "lo": 15.4,
+     "hi": 45.6,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-VT-0002",
+   "name": "Rathe Cell IV, Colchester",
+   "country": "US",
+   "region": "Chittenden County, Vermont",
+   "type": "lined landfill",
+   "status": "inactive",
+   "opened": 1967,
+   "closed": 1992,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 44.517,
+   "lon": -73.191,
+   "coord": "paper",
+   "samples": 8,
+   "values": 192,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-08-22",
+   "last": "2019-10-29",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": {
+    "min": 27,
+    "max": 27
+   },
+   "sources": [
+    "S0477"
+   ],
+   "key": {
+    "pfos": {
+     "n": 7,
+     "med": 9.24,
+     "lo": 5.07,
+     "hi": 18.9,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 8,
+     "med": 241.0,
+     "lo": 190.0,
+     "hi": 302.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 8,
+     "med": 531.0,
+     "lo": 514.0,
+     "hi": 643.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 8,
+     "med": 31.05,
+     "lo": 25.2,
+     "hi": 35.5,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-VT-0003",
+   "name": "NEWSVT, Coventry",
+   "country": "US",
+   "region": "Orleans County, Vermont",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1970,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "lined phases, and older unlined areas closed in the early 1990s",
+   "lat": 44.908,
+   "lon": -72.228,
+   "coord": "paper",
+   "samples": 8,
+   "values": 192,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-08-21",
+   "last": "2019-10-28",
+   "state": "active",
+   "first_waste": {
+    "min": 49,
+    "max": 49,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0477"
+   ],
+   "key": {
+    "pfos": {
+     "n": 8,
+     "med": 163.5,
+     "lo": 52.8,
+     "hi": 244.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 8,
+     "med": 1665.0,
+     "lo": 1030.0,
+     "hi": 1950.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 8,
+     "med": 2970.0,
+     "lo": 2600.0,
+     "hi": 3210.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 8,
+     "med": 3005.0,
+     "lo": 2700.0,
+     "hi": 3130.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-VT-0004",
+   "name": "Randolph, Vermont",
+   "country": "US",
+   "region": "Orange County, Vermont",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 43.895,
+   "lon": -72.647,
+   "coord": "paper",
+   "samples": 8,
+   "values": 192,
+   "flagged": 3,
+   "tier_c": false,
+   "first": "2019-08-27",
+   "last": "2019-11-06",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0477"
+   ],
+   "key": {
+    "pfos": {
+     "n": 8,
+     "med": 37.95,
+     "lo": 23.6,
+     "hi": 53.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 8,
+     "med": 3165.0,
+     "lo": 1580.0,
+     "hi": 3800.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 7,
+     "med": 1210.0,
+     "lo": 777.0,
+     "hi": 1310.0,
+     "u": "ng/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 7,
+     "med": 35.1,
+     "lo": 27.0,
+     "hi": 53.4,
+     "u": "ng/L",
+     "left_out": 1,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "IE-XX-0049",
+   "name": "Tramore",
+   "country": "IE",
+   "region": "County Waterford",
+   "type": "unlined landfill",
+   "status": "inactive",
+   "opened": 1939,
+   "closed": 2005,
+   "waste": "municipal",
+   "operation": "no liner; capped; leachate wells, gas flare",
+   "lat": 52.165,
+   "lon": -7.125,
+   "coord": "locality",
+   "samples": 7,
+   "values": 81,
+   "flagged": 8,
+   "tier_c": false,
+   "first": "2017-03-09",
+   "last": "2017-11-09",
+   "state": "inactive",
+   "first_waste": {
+    "min": 78,
+    "max": 78,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 12,
+    "max": 12
+   },
+   "sources": [
+    "S0478"
+   ],
+   "key": {
+    "ph": {
+     "n": 6,
+     "med": 7.2,
+     "lo": 6.9,
+     "hi": 7.6,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 7,
+     "med": 1600.0,
+     "lo": 350.0,
+     "hi": 2260.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 7,
+     "med": 69.0,
+     "lo": 16.0,
+     "hi": 146.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 7,
+     "med": 1470.0,
+     "lo": 242.0,
+     "hi": 1620.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 7,
+     "med": 2720.0,
+     "lo": 548.0,
+     "hi": 2760.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 6,
+     "med": 14240.0,
+     "lo": 5640.0,
+     "hi": 23100.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 449.0,
+     "lo": 449.0,
+     "hi": 449.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 180.0,
+     "lo": 180.0,
+     "hi": 180.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 208.0,
+     "lo": 208.0,
+     "hi": 208.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 1,
+     "med": 96.0,
+     "lo": 96.0,
+     "hi": 96.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 5.33,
+     "lo": 5.33,
+     "hi": 5.33,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 0.731,
+     "lo": 0.731,
+     "hi": 0.731,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 1,
+     "med": 2070.0,
+     "lo": 2070.0,
+     "hi": 2070.0,
+     "u": "ug/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 4.17,
+     "lo": 4.17,
+     "hi": 4.17,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 6.28,
+     "lo": 6.28,
+     "hi": 6.28,
+     "u": "ug/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 6.23,
+     "lo": 6.23,
+     "hi": 6.23,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-ME-0012",
+   "name": "Androscoggin (Pixelle), Jay",
+   "country": "US",
+   "region": "Franklin County, Maine",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "pulp and paper mill waste",
+   "operation": "the leachate drains also collect groundwater; to the wastewater plant of the mill",
+   "lat": 44.504,
+   "lon": -70.217,
+   "coord": "locality",
+   "samples": 1,
+   "values": 22,
+   "flagged": 0,
+   "tier_c": true,
+   "first": "2020",
+   "last": "2022",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0479"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.39,
+     "lo": 7.39,
+     "hi": 7.39,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 18.0,
+     "lo": 18.0,
+     "hi": 18.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 168.0,
+     "lo": 168.0,
+     "hi": 168.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 3350.0,
+     "lo": 3350.0,
+     "hi": 3350.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 1900.0,
+     "lo": 1900.0,
+     "hi": 1900.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 300.0,
+     "lo": 300.0,
+     "hi": 300.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 820.0,
+     "lo": 820.0,
+     "hi": 820.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 220.0,
+     "lo": 220.0,
+     "hi": 220.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 100.0,
+     "lo": 100.0,
+     "hi": 100.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 1,
+     "med": 40.0,
+     "lo": 40.0,
+     "hi": 40.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 10.0,
+     "lo": 10.0,
+     "hi": 10.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 3.0,
+     "lo": 3.0,
+     "hi": 3.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 25.0,
+     "lo": 25.0,
+     "hi": 25.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 1,
+     "med": 3200.0,
+     "lo": 3200.0,
+     "hi": 3200.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 140.0,
+     "lo": 140.0,
+     "hi": 140.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 20.0,
+     "lo": 20.0,
+     "hi": 20.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "as": {
+     "n": 1,
+     "med": 20.0,
+     "lo": 20.0,
+     "hi": 20.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-ME-0013",
+   "name": "Sanford Sewerage District",
+   "country": "US",
+   "region": "York County, Maine",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": 2022,
+   "waste": "sewage sludge",
+   "operation": "",
+   "lat": 43.439,
+   "lon": -70.774,
+   "coord": "locality",
+   "samples": 1,
+   "values": 7,
+   "flagged": 0,
+   "tier_c": true,
+   "first": "2023-05-10",
+   "last": "2023-05-10",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": {
+    "min": 1,
+    "max": 1
+   },
+   "sources": [
+    "S0479"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 50.0,
+     "lo": 50.0,
+     "hi": 50.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 48.0,
+     "lo": 48.0,
+     "hi": 48.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 890.0,
+     "lo": 890.0,
+     "hi": 890.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 130.0,
+     "lo": 130.0,
+     "hi": 130.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 17.0,
+     "lo": 17.0,
+     "hi": 17.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false

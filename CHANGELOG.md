@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.0.70 (2026-12-28)
+
+Data
+
+- The atlas passes 1,000 landfills.
+- California, from the statewide PFAS export of the State Water Resources Control Board: 97 landfills by name, 249 leachate samples of 2016 to 2026 and more than 6,600 values. Every value was compared again with the export after entry.
+- Vermont: the four landfills of the state study of 2019, eight dates each, with 24 PFAS. Ten values follow the laboratory pages of the report, because the summary table differs from them.
+- Tramore, Ireland: two leachate wells in an unlined landfill on the shore, over the four quarters of 2017.
+- Maine: the Androscoggin paper mill landfill and the sludge landfill of Sanford, both kept out of the medians, and ranges for Juniper Ridge.
+- Left out of the California export: gas condensate sampled on its own, blanks, duplicates, lysimeters, hazardous waste units and oil-field soil.
+- Kept out of the medians: 11 California samples whose point may not be raw leachate, by its name or its near lack of PFAS.
+- Flagged: 89 values of California, mostly compounds that the laboratory also found in its own blank or codes that contradict their value, and seven results that look like PFHxA filed as PFHxDA; three values of Randolph, Vermont; and the metals of one well at Tramore, which are too low for its conductivity.
+
 ## 0.0.69 (2026-12-28)
 
 Data

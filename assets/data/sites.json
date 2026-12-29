@@ -1,5 +1,5 @@
 {
- "version": "0.0.75",
+ "version": "0.0.76",
  "generated": "2026-12-29",
  "counts": {
   "checked": 0,
@@ -112125,7 +112125,7 @@
    "country": "NG",
    "region": "Itu, Akwa Ibom State",
    "type": "dumpsite",
-   "status": "not stated",
+   "status": "active",
    "opened": null,
    "closed": null,
    "waste": "municipal",
@@ -112137,9 +112137,9 @@
    "values": 24,
    "flagged": 0,
    "tier_c": true,
-   "first": "not stated",
-   "last": "not stated",
-   "state": "not stated",
+   "first": "2026-06",
+   "last": "2026-11",
+   "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [

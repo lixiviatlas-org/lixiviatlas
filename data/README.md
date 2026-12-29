@@ -1,7 +1,7 @@
 # The data
 
 <!-- version -->
-Version 0.0.75 (2026-12-29).
+Version 0.0.76 (2026-12-29).
 <!-- end version -->
 Linked CSV tables, UTF-8, comma separated, one header row. `datapackage.json` at the top of the repository describes every column (Frictionless Data Package standard), so tools such as `frictionless validate datapackage.json` can check the files.
 

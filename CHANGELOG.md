@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.0.76 (2026-12-29)
+
+Data, from the answer of an author
+
+- Ntak-Inyang Itam, Nigeria: Dr. U. J. Jimmy confirmed that the ammonium of Table 4.8 is ammonium nitrogen, that the site was receiving waste, and that leachate was collected on 22 June and 3 November 2026. No value changes. The four samples stay out of the medians until it is known which of the two dates the printed results belong to, because one set came from running water on the flooded site.
+
 ## 0.0.75 (2026-12-29)
 
 Data

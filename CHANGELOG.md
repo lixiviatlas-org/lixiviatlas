@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.0.71 (2026-12-28)
+
+Data
+
+- Ireland, from the yearly reports that landfills file with the Irish EPA: Drehid, Arthurstown, Ballynagran, Knockharley and Kerdiffstown now have ammonia, chloride, COD and more beside their PFAS, and Tramore gains the years 2016, 2023 and early 2024.
+- Maine, from the state study of January 2023: 28 PFAS for each sampling point of 20 landfills, nine of them new, many of them paper mill or sewage sludge landfills, and the chemistry of Dolby and Juniper Ridge. The atlas had only sums for this state. The sums of every row were worked out again and agree with the printed ones.
+- Greece: the raw leachate of eight landfills in June 2018, five of them new.
+- Tianjin, three landfills with the shortest PFAS, TFA and PFPrA; Anhui, three landfills; Shanghai, four closed cells; and Riga, the mature and the young cells of Getlini.
+- The Ligurian landfill of the PROMISCES project gains ammonia, phosphorus and nitrate.
+- Kept out of the medians: Dolby and Androscoggin, whose drains also collect groundwater, and one mixed point at Knockharley.
+- Left out: the Estonian landfill of the COHIBA project, sampled after treatment, and the leachate tank of Dungarvan, which also takes water from a waste transfer station.
+- Flagged: 40 values, among them the calcium, magnesium and potassium of three points at Ballynagran, four fluoride results at Knockharley, and PFOS printed as not detected at two landfills of Maine where another column of the same table shows that it was found.
+- The flagged metals of Tramore in July 2017 now have a second witness: the same well gave about ten times as much in 2023.
+
 ## 0.0.70 (2026-12-28)
 
 Data

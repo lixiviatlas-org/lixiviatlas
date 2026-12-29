@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.0.69 (2026-12-28)
+
+Data
+
+- Montenegro, a new country: Livade, the landfill of Podgorica, with the raw influent of its treatment plant over three years, 2023 to 2026.
+- New landfills: Rybne, Ivano-Frankivsk, Ukraine; a closed landfill in northern Italy that its authors do not name, with 14 PFAS; and Ntak-Inyang Itam, Nigeria.
+- More for landfills already in the atlas: Repi, Addis Ababa, in August 2024, and Sisdole, Nepal, in October 2019.
+- Kept out of the medians: Ntak-Inyang Itam, because the paper gives neither the sampling date nor the points and says that the status of the site still had to be verified.
+- Flagged: the nitrate of Repi, printed as 138.66 mg/L in the table and as 38.7 mg/L in the text.
+
 ## 0.0.68 (2026-12-28)
 
 Data

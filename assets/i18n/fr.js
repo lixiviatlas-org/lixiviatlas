@@ -683,6 +683,7 @@ window.L10N = {
 "ML": "Mali",
 "MG": "Madagascar",
 "LV": "Lettonie",
+"ME": "Monténégro",
 "BR": "Brésil",
 "NG": "Nigeria",
 "GH": "Ghana",

@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.0.72 (2026-12-29)
+
+Data, from the answers of the authors
+
+- Florida: the 88 leachates of Chen et al. 2023 now stand under their own landfills, with their dates, thanks to the sampling log that Prof. Helena Solo-Gabriele sent. They were waiting under three pooled entries, which are gone. The 15 landfills of Chen et al. 2022 are matched with the facility numbers of the 2023 paper, so that none is counted twice, and 21 landfills are new. All stay unnamed, as in the papers.
+- The opening and closing years, waste and leachate handling of these 36 landfills come from the supplement of the 2023 paper. For most samples the age printed there fits the sampling date and an opening year of the same landfill.
+- Kept out of the medians in Florida: five samples taken below the first liner, two of waste transfer stations and one mixed with them, and one of an open canal.
+- Florida F13 no longer counts as active or closed: one table of the supplement says that waste stopped in 1998, another calls its leachate active.
+- Ano Liosia, Athens: Prof. Despo Fatta-Kassinos confirmed that the metal names of Tables 2 and 3 of the 1998 paper stand in the wrong order. The 56 values are put right, and the single results of 18 dates at three points, May 1995 to November 1996, are entered from the pages of the thesis that she sent.
+- Repi, Addis Ababa: nitrate, calcium and magnesium corrected and ammonia added by Demamu Tagele Haligamo, before the article is printed. The sample came from a pond, so it stays out of the medians.
+- Rybne, Ivano-Frankivsk: five results of 2012 to 2023, from a paper of 2024 that Dr. Andriy Slyuzar pointed to.
+- Flagged: the zinc of trench 1 at Ano Liosia, which repeats the iron of the same samples, and one value with a digit too many.
+
 ## 0.0.71 (2026-12-28)
 
 Data

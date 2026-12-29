@@ -1,14 +1,14 @@
 {
- "version": "0.0.71",
- "generated": "2026-12-28",
+ "version": "0.0.72",
+ "generated": "2026-12-29",
  "counts": {
   "checked": 0,
-  "sources": 493,
-  "sites": 1042,
-  "samples": 3145,
-  "measurements": 71256,
+  "sources": 495,
+  "sites": 1060,
+  "samples": 3204,
+  "measurements": 72528,
   "parameters": 153,
-  "screening_log": 675
+  "screening_log": 677
  },
  "countries": [
   {
@@ -266,7 +266,7 @@
    "iso_n3": "840",
    "name": "United States",
    "continent": "North America",
-   "sites": 295,
+   "sites": 313,
    "values": 20975,
    "regs": 0,
    "results": 0
@@ -307,7 +307,7 @@
    "name": "Greece",
    "continent": "Europe",
    "sites": 9,
-   "values": 577,
+   "values": 1819,
    "regs": 0,
    "results": 0
   },
@@ -377,7 +377,7 @@
    "name": "Ukraine",
    "continent": "Europe",
    "sites": 3,
-   "values": 35,
+   "values": 63,
    "regs": 0,
    "results": 0
   },
@@ -407,7 +407,7 @@
    "name": "Ethiopia",
    "continent": "Africa",
    "sites": 2,
-   "values": 92,
+   "values": 94,
    "regs": 0,
    "results": 0
   },
@@ -4353,23 +4353,37 @@
    "doi": "10.3390/w15193349",
    "url": "https://doi.org/10.3390/w15193349",
    "year": 2023
+  },
+  "S0495": {
+   "short": "Fatta, doctoral thesis",
+   "citation": "Fatta, doctoral thesis (in Greek), chapter IV, Tables 4.1 to 4.3, pages 228 to 233: the single results behind Fatta et al. 1998 (pages sent by the author, D. Fatta-Kassinos, on 29 December 2026)",
+   "doi": "",
+   "url": "https://doi.org/10.1080/10934529809376760",
+   "year": null
+  },
+  "S0496": {
+   "short": "Chelyadyn et al. 2024",
+   "citation": "Chelyadyn, Khomyn, Slyuzar, Chelyadyn & Shymanskyi 2024, Journal of Ecological Engineering 25(3):132-142",
+   "doi": "10.12911/22998993/177927",
+   "url": "https://doi.org/10.12911/22998993/177927",
+   "year": 2024
   }
  },
  "typical": {
   "zn": {
    "unit": "ug/L",
    "all": [
-    377,
+    378,
     14,
-    1927.0,
-    292.0,
+    1923.0,
+    294.5,
     false
    ],
    "active": [
-    197,
+    198,
     8,
-    2689.0,
-    488.0,
+    2679.0,
+    494.0,
     false
    ],
    "inactive": [
@@ -4383,17 +4397,17 @@
   "cu": {
    "unit": "ug/L",
    "all": [
-    341,
+    342,
     23,
-    539.2,
-    54.5,
+    538.2,
+    54.75,
     false
    ],
    "active": [
-    190,
+    191,
     11,
-    675.7,
-    102.8,
+    673.2,
+    105.5,
     false
    ],
    "inactive": [
@@ -4407,17 +4421,17 @@
   "ni": {
    "unit": "ug/L",
    "all": [
-    311,
+    312,
     17,
-    488.0,
-    159.0,
+    488.5,
+    159.5,
     false
    ],
    "active": [
-    170,
+    171,
     9,
-    598.4,
-    212.2,
+    598.6,
+    214.5,
     false
    ],
    "inactive": [
@@ -4455,17 +4469,17 @@
   "cd": {
    "unit": "ug/L",
    "all": [
-    283,
+    284,
     78,
-    79.16,
-    3.0,
+    78.99,
+    3.127,
     false
    ],
    "active": [
-    147,
+    148,
     33,
-    96.41,
-    8.6,
+    95.96,
+    8.8,
     false
    ],
    "inactive": [
@@ -4529,7 +4543,7 @@
    "all": [
     547,
     3,
-    913.7,
+    913.8,
     557.5,
     false
    ],
@@ -4561,7 +4575,7 @@
     267,
     4,
     2522.0,
-    672.0,
+    666.0,
     false
    ],
    "inactive": [
@@ -4599,120 +4613,120 @@
   "pfos": {
    "unit": "ng/L",
    "all": [
-    446,
+    467,
     34,
-    245.8,
-    97.34,
+    255.0,
+    103.0,
     false
    ],
    "active": [
-    222,
+    234,
     21,
-    259.3,
-    130.0,
+    264.6,
+    135.0,
     false
    ],
    "inactive": [
-    118,
+    136,
     3,
-    254.5,
-    90.25,
+    281.3,
+    94.1,
     false
    ]
   },
   "pfoa": {
    "unit": "ng/L",
    "all": [
-    450,
+    471,
     0,
-    1569.0,
-    606.0,
+    1541.0,
+    603.5,
     false
    ],
    "active": [
-    224,
+    236,
     0,
-    2118.0,
+    2064.0,
     770.0,
     false
    ],
    "inactive": [
-    118,
+    136,
     0,
-    926.4,
-    355.0,
+    935.0,
+    360.0,
     false
    ]
   },
   "pfhxa": {
    "unit": "ng/L",
    "all": [
-    379,
+    400,
     2,
-    1774.0,
-    1100.0,
+    1752.0,
+    1067.0,
     false
    ],
    "active": [
-    193,
+    205,
     1,
-    2216.0,
-    1700.0,
+    2187.0,
+    1695.0,
     false
    ],
    "inactive": [
-    78,
+    96,
     0,
-    1146.0,
-    472.5,
+    1131.0,
+    540.5,
     false
    ]
   },
   "pfbs": {
    "unit": "ng/L",
    "all": [
-    398,
+    419,
     26,
-    2194.0,
-    239.8,
+    2121.0,
+    238.5,
     false
    ],
    "active": [
-    176,
+    188,
     10,
-    1818.0,
-    450.0,
+    1782.0,
+    452.4,
     false
    ],
    "inactive": [
-    111,
+    129,
     8,
-    1043.0,
-    80.5,
+    978.5,
+    94.63,
     false
    ]
   },
   "ftca53": {
    "unit": "ng/L",
    "all": [
-    98,
-    5,
-    6117.0,
-    2396.0,
+    119,
+    7,
+    5328.0,
+    1890.0,
     false
    ],
    "active": [
-    26,
+    38,
     2,
-    9833.0,
-    3841.0,
+    7403.0,
+    2599.0,
     false
    ],
    "inactive": [
-    19,
-    3,
-    5227.0,
-    259.1,
+    37,
+    6,
+    3546.0,
+    275.9,
     false
    ]
   },
@@ -4896,7 +4910,7 @@
    "active": [
     378,
     0,
-    7.73,
+    7.731,
     7.8,
     false
    ],
@@ -30584,56 +30598,57 @@
   },
   {
    "id": "US-FL-0001",
-   "name": "Florida landfill T1 (Chen et al., anonymous)",
+   "name": "Florida landfill F01 (T1) (Chen et al., not named)",
    "country": "US",
    "region": "Florida",
-   "type": "landfill",
+   "type": "lined landfill",
    "status": "active",
-   "opened": null,
+   "opened": 1979,
    "closed": null,
-   "waste": "municipal",
-   "operation": "leachate treated on site",
+   "waste": "municipal and demolition debris; most of the waste received is burned",
+   "operation": "leachate treated in a sequencing batch reactor, then in a city plant",
    "lat": 28.1,
    "lon": -81.6,
    "coord": "area",
-   "samples": 2,
-   "values": 52,
+   "samples": 4,
+   "values": 104,
    "flagged": 0,
    "tier_c": false,
-   "first": "not stated",
-   "last": "not stated",
+   "first": "2018-10-18",
+   "last": "2021-01-12",
    "state": "active",
    "first_waste": {
-    "min": 39,
-    "max": 39,
+    "min": 15,
+    "max": 41,
     "gt": false
    },
    "last_waste": null,
    "sources": [
-    "S0161"
+    "S0161",
+    "S0382"
    ],
    "key": {
     "pfos": {
-     "n": 2,
-     "med": 726.2,
-     "lo": 703.3,
+     "n": 4,
+     "med": 586.4,
+     "lo": 341.2,
      "hi": 749.2,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "pfoa": {
-     "n": 2,
-     "med": 3060.0,
-     "lo": 2319.0,
+     "n": 4,
+     "med": 2514.0,
+     "lo": 1678.0,
      "hi": 3800.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "pfhxa": {
-     "n": 2,
-     "med": 3026.0,
+     "n": 4,
+     "med": 4278.0,
      "lo": 725.5,
      "hi": 5326.0,
      "u": "ng/L",
@@ -30641,18 +30656,18 @@
      "flagged_only": false
     },
     "pfbs": {
-     "n": 2,
-     "med": 1659.0,
+     "n": 4,
+     "med": 2576.0,
      "lo": 336.4,
-     "hi": 2981.0,
+     "hi": 3218.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ftca53": {
-     "n": 2,
-     "med": 3980.0,
-     "lo": 2199.0,
+     "n": 4,
+     "med": 1950.0,
+     "lo": 1148.0,
      "hi": 5761.0,
      "u": "ng/L",
      "left_out": 0,
@@ -30662,72 +30677,77 @@
   },
   {
    "id": "US-FL-0002",
-   "name": "Florida landfill T2 (Chen et al., anonymous)",
+   "name": "Florida landfill F04 (T2) (Chen et al., not named)",
    "country": "US",
    "region": "Florida",
-   "type": "landfill",
-   "status": "not stated",
-   "opened": null,
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 2002,
    "closed": null,
-   "waste": "municipal",
-   "operation": "leachate treated on site",
+   "waste": "municipal, ash from burning municipal waste, and demolition debris in separate cells",
+   "operation": "leachate mixed with storm water in a pond, then injected in a deep well",
    "lat": 28.1,
    "lon": -81.6,
    "coord": "area",
-   "samples": 1,
-   "values": 26,
+   "samples": 5,
+   "values": 130,
    "flagged": 0,
    "tier_c": false,
-   "first": "not stated",
-   "last": "not stated",
-   "state": "not stated",
-   "first_waste": null,
+   "first": "2018-11-19",
+   "last": "2018-11-19",
+   "state": "active",
+   "first_waste": {
+    "min": 3,
+    "max": 16,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
-    "S0161"
+    "S0161",
+    "S0382"
    ],
    "key": {
     "pfos": {
-     "n": 1,
+     "n": 5,
      "med": 125.2,
-     "lo": 125.2,
-     "hi": 125.2,
+     "lo": 31.13,
+     "hi": 242.8,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "pfoa": {
-     "n": 1,
+     "n": 5,
      "med": 659.6,
-     "lo": 659.6,
-     "hi": 659.6,
+     "lo": 231.9,
+     "hi": 1115.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "pfhxa": {
-     "n": 1,
-     "med": 1590.0,
-     "lo": 1590.0,
-     "hi": 1590.0,
+     "n": 5,
+     "med": 1695.0,
+     "lo": 1084.0,
+     "hi": 3662.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "pfbs": {
-     "n": 1,
+     "n": 5,
      "med": 1226.0,
-     "lo": 1226.0,
-     "hi": 1226.0,
+     "lo": 662.3,
+     "hi": 4229.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ftca53": {
-     "n": 1,
-     "med": 373.2,
-     "lo": 373.2,
-     "hi": 373.2,
+     "n": 5,
+     "med": 90.45,
+     "lo": 24.19,
+     "hi": 1968.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
@@ -30736,76 +30756,77 @@
   },
   {
    "id": "US-FL-0003",
-   "name": "Florida landfill T3 (Chen et al., anonymous)",
+   "name": "Florida landfill F10 (T3) (Chen et al., not named)",
    "country": "US",
    "region": "Florida",
    "type": "landfill",
    "status": "active",
-   "opened": null,
+   "opened": 1968,
    "closed": null,
-   "waste": "municipal",
-   "operation": "leachate treated on site",
+   "waste": "municipal, with some demolition debris",
+   "operation": "leachate aerated, then sent to a city plant",
    "lat": 28.1,
    "lon": -81.6,
    "coord": "area",
-   "samples": 2,
-   "values": 52,
+   "samples": 3,
+   "values": 78,
    "flagged": 0,
    "tier_c": false,
-   "first": "2019-02",
-   "last": "2020-07",
+   "first": "2019-02-26",
+   "last": "2020-07-29",
    "state": "active",
    "first_waste": {
     "min": 51,
-    "max": 51,
+    "max": 52,
     "gt": false
    },
    "last_waste": null,
    "sources": [
-    "S0161"
+    "S0161",
+    "S0382"
    ],
    "key": {
     "pfos": {
-     "n": 2,
-     "med": 224.7,
+     "n": 3,
+     "med": 255.0,
      "lo": 194.4,
-     "hi": 255.0,
+     "hi": 286.6,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "pfoa": {
-     "n": 2,
-     "med": 714.3,
+     "n": 3,
+     "med": 745.4,
      "lo": 683.2,
-     "hi": 745.4,
+     "hi": 1185.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "pfhxa": {
-     "n": 2,
-     "med": 891.5,
+     "n": 3,
+     "med": 927.0,
      "lo": 856.1,
-     "hi": 927.0,
+     "hi": 2062.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "pfbs": {
-     "n": 2,
-     "med": 392.1,
+     "n": 3,
+     "med": 433.8,
      "lo": 350.5,
-     "hi": 433.8,
+     "hi": 1627.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ftca53": {
-     "n": 2,
-     "med": 1474.0,
+     "n": 3,
+     "med": 2044.0,
      "lo": 905.0,
-     "hi": 2044.0,
+     "hi": 6623.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
@@ -30814,76 +30835,77 @@
   },
   {
    "id": "US-FL-0004",
-   "name": "Florida landfill T4 (Chen et al., anonymous)",
+   "name": "Florida landfill F11 (T4) (Chen et al., not named)",
    "country": "US",
    "region": "Florida",
-   "type": "landfill",
+   "type": "lined landfill",
    "status": "active",
-   "opened": null,
+   "opened": 1996,
    "closed": null,
-   "waste": "municipal",
-   "operation": "leachate treated on site",
+   "waste": "municipal, and demolition debris apart",
+   "operation": "leachate aerated and filtered through sand, then used for irrigation",
    "lat": 28.1,
    "lon": -81.6,
    "coord": "area",
-   "samples": 1,
-   "values": 26,
+   "samples": 4,
+   "values": 104,
    "flagged": 0,
    "tier_c": false,
-   "first": "not stated",
-   "last": "not stated",
+   "first": "2019-03-05",
+   "last": "2019-03-05",
    "state": "active",
    "first_waste": {
-    "min": 23,
+    "min": 16,
     "max": 23,
     "gt": false
    },
    "last_waste": null,
    "sources": [
-    "S0161"
+    "S0161",
+    "S0382"
    ],
    "key": {
     "pfos": {
-     "n": 1,
-     "med": 863.4,
-     "lo": 863.4,
+     "n": 4,
+     "med": 702.0,
+     "lo": 568.2,
      "hi": 863.4,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "pfoa": {
-     "n": 1,
-     "med": 1698.0,
+     "n": 4,
+     "med": 1754.0,
      "lo": 1698.0,
-     "hi": 1698.0,
+     "hi": 1899.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "pfhxa": {
-     "n": 1,
-     "med": 2889.0,
+     "n": 4,
+     "med": 3254.0,
      "lo": 2889.0,
-     "hi": 2889.0,
+     "hi": 4831.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "pfbs": {
-     "n": 1,
-     "med": 1292.0,
-     "lo": 1292.0,
-     "hi": 1292.0,
+     "n": 4,
+     "med": 1258.0,
+     "lo": 649.8,
+     "hi": 1822.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ftca53": {
-     "n": 1,
-     "med": 3932.0,
+     "n": 4,
+     "med": 5988.0,
      "lo": 3932.0,
-     "hi": 3932.0,
+     "hi": 11340.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
@@ -30892,15 +30914,15 @@
   },
   {
    "id": "US-FL-0005",
-   "name": "Florida landfill T5 (Chen et al., anonymous)",
+   "name": "Florida landfill F12 (T5) (Chen et al., not named)",
    "country": "US",
    "region": "Florida",
-   "type": "landfill",
+   "type": "lined landfill",
    "status": "active",
-   "opened": null,
+   "opened": 1992,
    "closed": null,
-   "waste": "municipal",
-   "operation": "leachate treated on site",
+   "waste": "municipal, with tires and white goods",
+   "operation": "leachate kept in aerated evaporation ponds, then sent to a city plant",
    "lat": 28.1,
    "lon": -81.6,
    "coord": "area",
@@ -30908,12 +30930,12 @@
    "values": 338,
    "flagged": 0,
    "tier_c": false,
-   "first": "not stated",
-   "last": "not stated",
+   "first": "2019-03-12",
+   "last": "2020-07-21",
    "state": "active",
    "first_waste": {
     "min": 7,
-    "max": 27,
+    "max": 28,
     "gt": false
    },
    "last_waste": null,
@@ -30970,15 +30992,15 @@
   },
   {
    "id": "US-FL-0006",
-   "name": "Florida landfill T6 (Chen et al., anonymous)",
+   "name": "Florida landfill F13 (T6) (Chen et al., not named)",
    "country": "US",
    "region": "Florida",
-   "type": "landfill",
-   "status": "active",
-   "opened": null,
+   "type": "lined landfill",
+   "status": "not stated",
+   "opened": 1973,
    "closed": null,
-   "waste": "municipal",
-   "operation": "leachate treated on site",
+   "waste": "municipal, and demolition debris apart",
+   "operation": "leachate treated by reverse osmosis; the concentrate goes back into the landfill",
    "lat": 28.1,
    "lon": -81.6,
    "coord": "area",
@@ -30986,9 +31008,9 @@
    "values": 78,
    "flagged": 0,
    "tier_c": false,
-   "first": "2019-03",
-   "last": "not stated",
-   "state": "active",
+   "first": "2019-03-13",
+   "last": "2019-03-26",
+   "state": "not stated",
    "first_waste": {
     "min": 31,
     "max": 31,
@@ -31049,24 +31071,24 @@
   },
   {
    "id": "US-FL-0007",
-   "name": "Florida landfill T7 (Chen et al., anonymous)",
+   "name": "Florida landfill F18 (T7) (Chen et al., not named)",
    "country": "US",
    "region": "Florida",
    "type": "landfill",
    "status": "active",
-   "opened": null,
+   "opened": 1975,
    "closed": null,
-   "waste": "municipal",
-   "operation": "leachate treated on site",
+   "waste": "municipal, with some demolition debris",
+   "operation": "leachate treated with powdered activated carbon, air and sand filters, then injected in a deep well",
    "lat": 28.1,
    "lon": -81.6,
    "coord": "area",
-   "samples": 1,
-   "values": 26,
+   "samples": 3,
+   "values": 78,
    "flagged": 0,
    "tier_c": false,
-   "first": "not stated",
-   "last": "not stated",
+   "first": "2019-04-23",
+   "last": "2019-04-23",
    "state": "active",
    "first_waste": {
     "min": 44,
@@ -31075,50 +31097,51 @@
    },
    "last_waste": null,
    "sources": [
-    "S0161"
+    "S0161",
+    "S0382"
    ],
    "key": {
     "pfos": {
-     "n": 1,
-     "med": 97.68,
+     "n": 3,
+     "med": 134.8,
      "lo": 97.68,
-     "hi": 97.68,
+     "hi": 5785.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "pfoa": {
-     "n": 1,
+     "n": 3,
      "med": 764.8,
-     "lo": 764.8,
-     "hi": 764.8,
+     "lo": 702.8,
+     "hi": 11790.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "pfhxa": {
-     "n": 1,
-     "med": 209.6,
+     "n": 3,
+     "med": 1053.0,
      "lo": 209.6,
-     "hi": 209.6,
+     "hi": 1264.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "pfbs": {
-     "n": 1,
+     "n": 3,
      "med": 592.0,
-     "lo": 592.0,
-     "hi": 592.0,
+     "lo": 539.5,
+     "hi": 735.5,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ftca53": {
-     "n": 1,
+     "n": 3,
      "med": 689.4,
-     "lo": 689.4,
-     "hi": 689.4,
+     "lo": 93.81,
+     "hi": 3253.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
@@ -31127,15 +31150,15 @@
   },
   {
    "id": "US-FL-0008",
-   "name": "Florida landfill T8 (Chen et al., anonymous)",
+   "name": "Florida landfill F21 (T8) (Chen et al., not named)",
    "country": "US",
    "region": "Florida",
    "type": "landfill",
    "status": "active",
-   "opened": null,
+   "opened": 1978,
    "closed": null,
-   "waste": "municipal",
-   "operation": "leachate treated on site",
+   "waste": "municipal, with some demolition debris",
+   "operation": "no treatment on site; leachate sent to a city plant",
    "lat": 28.1,
    "lon": -81.6,
    "coord": "area",
@@ -31143,15 +31166,18 @@
    "values": 78,
    "flagged": 0,
    "tier_c": false,
-   "first": "not stated",
-   "last": "not stated",
+   "first": "2019-05-14",
+   "last": "2019-05-14",
    "state": "mixed",
    "first_waste": {
     "min": 9,
     "max": 31,
     "gt": false
    },
-   "last_waste": null,
+   "last_waste": {
+    "min": 8,
+    "max": 8
+   },
    "sources": [
     "S0161"
    ],
@@ -31205,15 +31231,15 @@
   },
   {
    "id": "US-FL-0009",
-   "name": "Florida landfill T9 (Chen et al., anonymous)",
+   "name": "Florida landfill F22 (T9) (Chen et al., not named)",
    "country": "US",
    "region": "Florida",
-   "type": "landfill",
+   "type": "lined landfill",
    "status": "active",
-   "opened": null,
+   "opened": 1989,
    "closed": null,
    "waste": "municipal",
-   "operation": "leachate treated on site",
+   "operation": "leachate kept in an evaporation pond, then sent to a city plant",
    "lat": 28.1,
    "lon": -81.6,
    "coord": "area",
@@ -31221,8 +31247,8 @@
    "values": 52,
    "flagged": 0,
    "tier_c": false,
-   "first": "not stated",
-   "last": "not stated",
+   "first": "2019-05-21",
+   "last": "2019-05-21",
    "state": "active",
    "first_waste": {
     "min": 12,
@@ -31283,24 +31309,24 @@
   },
   {
    "id": "US-FL-0010",
-   "name": "Florida landfill T10 (Chen et al., anonymous)",
+   "name": "Florida landfill F24 (T10) (Chen et al., not named)",
    "country": "US",
    "region": "Florida",
    "type": "landfill",
    "status": "active",
-   "opened": null,
+   "opened": 1983,
    "closed": null,
-   "waste": "municipal",
-   "operation": "leachate treated on site",
+   "waste": "ash from burning municipal waste, municipal, and demolition debris",
+   "operation": "leachate treated on site with alum, filters and reverse osmosis",
    "lat": 28.1,
    "lon": -81.6,
    "coord": "area",
-   "samples": 1,
-   "values": 26,
+   "samples": 2,
+   "values": 52,
    "flagged": 0,
    "tier_c": false,
-   "first": "not stated",
-   "last": "not stated",
+   "first": "2019-06-11",
+   "last": "2019-06-11",
    "state": "active",
    "first_waste": {
     "min": 36,
@@ -31309,7 +31335,8 @@
    },
    "last_waste": null,
    "sources": [
-    "S0161"
+    "S0161",
+    "S0382"
    ],
    "key": {
     "pfos": {
@@ -31352,15 +31379,15 @@
   },
   {
    "id": "US-FL-0011",
-   "name": "Florida landfill T11 (Chen et al., anonymous)",
+   "name": "Florida landfill F27 (T11) (Chen et al., not named)",
    "country": "US",
    "region": "Florida",
-   "type": "landfill",
+   "type": "lined landfill",
    "status": "active",
-   "opened": null,
+   "opened": 1993,
    "closed": null,
-   "waste": "municipal",
-   "operation": "leachate treated on site",
+   "waste": "municipal, and demolition debris apart",
+   "operation": "leachate aerated in a lined pond, then sent to a city plant",
    "lat": 28.1,
    "lon": -81.6,
    "coord": "area",
@@ -31368,15 +31395,18 @@
    "values": 104,
    "flagged": 0,
    "tier_c": false,
-   "first": "not stated",
-   "last": "not stated",
+   "first": "2019-07-16",
+   "last": "2019-07-16",
    "state": "mixed",
    "first_waste": {
     "min": 5,
     "max": 27,
     "gt": false
    },
-   "last_waste": null,
+   "last_waste": {
+    "min": 6,
+    "max": 21
+   },
    "sources": [
     "S0161"
    ],
@@ -31430,15 +31460,15 @@
   },
   {
    "id": "US-FL-0012",
-   "name": "Florida landfill T12 (Chen et al., anonymous)",
+   "name": "Florida landfill F31 (T12) (Chen et al., not named)",
    "country": "US",
    "region": "Florida",
-   "type": "landfill",
+   "type": "lined landfill",
    "status": "active",
-   "opened": null,
+   "opened": 1992,
    "closed": null,
-   "waste": "municipal",
-   "operation": "leachate treated on site",
+   "waste": "municipal, and demolition debris apart",
+   "operation": "leachate recirculated from a pond on top of the cells; the overflow goes to a city plant",
    "lat": 28.1,
    "lon": -81.6,
    "coord": "area",
@@ -31446,8 +31476,8 @@
    "values": 104,
    "flagged": 0,
    "tier_c": false,
-   "first": "not stated",
-   "last": "not stated",
+   "first": "2020-01-16",
+   "last": "2020-01-16",
    "state": "active",
    "first_waste": {
     "min": 28,
@@ -31508,15 +31538,15 @@
   },
   {
    "id": "US-FL-0013",
-   "name": "Florida landfill T13 (Chen et al., anonymous)",
+   "name": "Florida landfill F32 (T13) (Chen et al., not named)",
    "country": "US",
    "region": "Florida",
-   "type": "landfill",
+   "type": "lined landfill",
    "status": "active",
-   "opened": null,
+   "opened": 1989,
    "closed": null,
-   "waste": "municipal",
-   "operation": "leachate treated on site",
+   "waste": "municipal and demolition debris",
+   "operation": "leachate sent to a city plant",
    "lat": 28.1,
    "lon": -81.6,
    "coord": "area",
@@ -31524,8 +31554,8 @@
    "values": 52,
    "flagged": 0,
    "tier_c": false,
-   "first": "not stated",
-   "last": "not stated",
+   "first": "2020-02-24",
+   "last": "2020-02-24",
    "state": "active",
    "first_waste": {
     "min": 31,
@@ -31586,15 +31616,15 @@
   },
   {
    "id": "US-FL-0014",
-   "name": "Florida landfill T14 (Chen et al., anonymous)",
+   "name": "Florida landfill F33 (T14) (Chen et al., not named)",
    "country": "US",
    "region": "Florida",
-   "type": "landfill",
+   "type": "lined landfill",
    "status": "active",
-   "opened": null,
+   "opened": 1978,
    "closed": null,
-   "waste": "municipal",
-   "operation": "leachate treated on site",
+   "waste": "municipal and demolition debris",
+   "operation": "most of the leachate is kept in a pond, then sent to a city plant",
    "lat": 28.1,
    "lon": -81.6,
    "coord": "area",
@@ -31602,8 +31632,8 @@
    "values": 78,
    "flagged": 0,
    "tier_c": false,
-   "first": "not stated",
-   "last": "not stated",
+   "first": "2019-12-17",
+   "last": "2019-12-17",
    "state": "mixed",
    "first_waste": {
     "min": 19,
@@ -31664,72 +31694,77 @@
   },
   {
    "id": "US-FL-0015",
-   "name": "Florida landfill T15 (Chen et al., anonymous)",
+   "name": "Florida landfill F09 (T15) (Chen et al., not named)",
    "country": "US",
    "region": "Florida",
    "type": "landfill",
-   "status": "not stated",
-   "opened": null,
+   "status": "active",
+   "opened": 1984,
    "closed": null,
-   "waste": "municipal",
-   "operation": "leachate treated on site",
+   "waste": "municipal and ash from burning municipal waste",
+   "operation": "leachate treated on site, but sent to a city plant while the treatment was down",
    "lat": 28.1,
    "lon": -81.6,
    "coord": "area",
-   "samples": 1,
-   "values": 26,
+   "samples": 5,
+   "values": 130,
    "flagged": 0,
    "tier_c": false,
-   "first": "not stated",
-   "last": "not stated",
-   "state": "not stated",
-   "first_waste": null,
+   "first": "2018-12-18",
+   "last": "2020-07-27",
+   "state": "active",
+   "first_waste": {
+    "min": 14,
+    "max": 36,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
-    "S0161"
+    "S0161",
+    "S0382"
    ],
    "key": {
     "pfos": {
-     "n": 1,
-     "med": 242.7,
-     "lo": 242.7,
-     "hi": 242.7,
+     "n": 5,
+     "med": 250.0,
+     "lo": 30.79,
+     "hi": 8958.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "pfoa": {
-     "n": 1,
-     "med": 818.4,
-     "lo": 818.4,
-     "hi": 818.4,
+     "n": 5,
+     "med": 896.5,
+     "lo": 245.9,
+     "hi": 2248.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "pfhxa": {
-     "n": 1,
-     "med": 1253.0,
-     "lo": 1253.0,
-     "hi": 1253.0,
+     "n": 5,
+     "med": 1594.0,
+     "lo": 633.2,
+     "hi": 1790.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "pfbs": {
-     "n": 1,
-     "med": 252.2,
+     "n": 5,
+     "med": 267.5,
      "lo": 252.2,
-     "hi": 252.2,
+     "hi": 309.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ftca53": {
-     "n": 1,
-     "med": 1457.0,
-     "lo": 1457.0,
-     "hi": 1457.0,
+     "n": 5,
+     "med": 1627.0,
+     "lo": 206.8,
+     "hi": 2411.0,
      "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
@@ -83900,8 +83935,8 @@
    "lon": 38.711,
    "coord": "locality",
    "samples": 3,
-   "values": 74,
-   "flagged": 6,
+   "values": 76,
+   "flagged": 4,
    "tier_c": false,
    "first": "2024-08",
    "last": "not stated",
@@ -83918,28 +83953,28 @@
    ],
    "key": {
     "ph": {
-     "n": 3,
-     "med": 7.85,
+     "n": 2,
+     "med": 7.83,
      "lo": 7.81,
-     "hi": 8.8,
+     "hi": 7.85,
      "u": "pH units",
      "left_out": 0,
      "flagged_only": false
     },
     "cod": {
-     "n": 3,
-     "med": 7845.0,
+     "n": 2,
+     "med": 7213.0,
      "lo": 6582.0,
-     "hi": 19570.0,
+     "hi": 7845.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "bod5": {
-     "n": 3,
-     "med": 720.0,
+     "n": 2,
+     "med": 702.4,
      "lo": 684.7,
-     "hi": 2000.0,
+     "hi": 720.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -83953,86 +83988,14 @@
      "left_out": 0,
      "flagged_only": false
     },
-    "cl": {
-     "n": 1,
-     "med": 595.0,
-     "lo": 595.0,
-     "hi": 595.0,
-     "u": "mg/L",
-     "left_out": 0,
-     "flagged_only": false
-    },
-    "ec": {
-     "n": 1,
-     "med": 26500.0,
-     "lo": 26500.0,
-     "hi": 26500.0,
-     "u": "uS/cm",
-     "left_out": 0,
-     "flagged_only": false
-    },
     "alk": {
-     "n": 1,
-     "med": 1580.0,
-     "lo": 1580.0,
-     "hi": 1580.0,
-     "u": "mg/L",
-     "left_out": 2,
-     "flagged_only": false
-    },
-    "so4": {
-     "n": 1,
-     "med": 500.3,
-     "lo": 500.3,
-     "hi": 500.3,
+     "n": 2,
+     "med": 87590.0,
+     "lo": 87130.0,
+     "hi": 88040.0,
      "u": "mg/L",
      "left_out": 0,
-     "flagged_only": false
-    },
-    "na": {
-     "n": 1,
-     "med": 229.7,
-     "lo": 229.7,
-     "hi": 229.7,
-     "u": "mg/L",
-     "left_out": 0,
-     "flagged_only": false
-    },
-    "k": {
-     "n": 1,
-     "med": 450.3,
-     "lo": 450.3,
-     "hi": 450.3,
-     "u": "mg/L",
-     "left_out": 0,
-     "flagged_only": false
-    },
-    "ca": {
-     "n": 1,
-     "med": 247.7,
-     "lo": 247.7,
-     "hi": 247.7,
-     "u": "mg/L",
-     "left_out": 0,
-     "flagged_only": false
-    },
-    "mg": {
-     "n": 1,
-     "med": 486.3,
-     "lo": 486.3,
-     "hi": 486.3,
-     "u": "mg/L",
-     "left_out": 0,
-     "flagged_only": false
-    },
-    "fe": {
-     "n": 1,
-     "med": 3.93,
-     "lo": 3.93,
-     "hi": 3.93,
-     "u": "mg/L",
-     "left_out": 0,
-     "flagged_only": false
+     "flagged_only": true
     },
     "tss": {
      "n": 2,
@@ -84044,9 +84007,9 @@
      "flagged_only": false
     },
     "tds": {
-     "n": 3,
-     "med": 19220.0,
-     "lo": 15900.0,
+     "n": 2,
+     "med": 20060.0,
+     "lo": 19220.0,
      "hi": 20910.0,
      "u": "mg/L",
      "left_out": 0,
@@ -89721,6 +89684,1665 @@
      "lo": 5290.0,
      "hi": 12400.0,
      "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0027",
+   "name": "Florida landfill F02 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "ash landfill",
+   "status": "active",
+   "opened": 1979,
+   "closed": null,
+   "waste": "ash from burning municipal waste",
+   "operation": "leachate sent untreated to a city plant",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 3,
+   "values": 78,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2018-11-07",
+   "last": "2018-11-07",
+   "state": "mixed",
+   "first_waste": {
+    "min": 24,
+    "max": 39,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 3,
+     "med": 102.1,
+     "lo": 79.78,
+     "hi": 260.4,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 3,
+     "med": 331.7,
+     "lo": 312.1,
+     "hi": 382.1,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 3,
+     "med": 680.8,
+     "lo": 589.0,
+     "hi": 684.4,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 3,
+     "med": 776.9,
+     "lo": 733.5,
+     "hi": 797.5,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 3,
+     "med": 5.06,
+     "lo": 5.04,
+     "hi": 24.32,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0028",
+   "name": "Florida landfill F03 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1952,
+   "closed": 1995,
+   "waste": "municipal, with some demolition debris",
+   "operation": "little leachate, pumped out and hauled away",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 1,
+   "values": 26,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2018-11-07",
+   "last": "2018-11-07",
+   "state": "inactive",
+   "first_waste": {
+    "min": 41,
+    "max": 41,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 23,
+    "max": 23
+   },
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 641.9,
+     "lo": 641.9,
+     "hi": 641.9,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 282.0,
+     "lo": 282.0,
+     "hi": 282.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 175.6,
+     "lo": 175.6,
+     "hi": 175.6,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 24.95,
+     "lo": 24.95,
+     "hi": 24.95,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0029",
+   "name": "Florida landfill F05 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1989,
+   "closed": null,
+   "waste": "ash from burning municipal waste, and demolition debris in separate cells",
+   "operation": "leachate injected in a deep well",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 7,
+   "values": 182,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2018-11-20",
+   "last": "2018-11-20",
+   "state": "mixed",
+   "first_waste": {
+    "min": 5,
+    "max": 29,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 11,
+    "max": 11
+   },
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 7,
+     "med": 525.2,
+     "lo": 224.2,
+     "hi": 1754.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 7,
+     "med": 1097.0,
+     "lo": 451.2,
+     "hi": 2616.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 7,
+     "med": 2210.0,
+     "lo": 750.6,
+     "hi": 3463.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 7,
+     "med": 2597.0,
+     "lo": 794.4,
+     "hi": 8328.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 7,
+     "med": 3923.0,
+     "lo": 231.9,
+     "hi": 5885.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0030",
+   "name": "Florida landfill F06 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "lined landfill",
+   "status": "inactive",
+   "opened": 1968,
+   "closed": 1996,
+   "waste": "municipal, and demolition debris apart",
+   "operation": "leachate injected in a deep well",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 1,
+   "values": 26,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2018-11-20",
+   "last": "2018-11-20",
+   "state": "inactive",
+   "first_waste": {
+    "min": 50,
+    "max": 50,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 22,
+    "max": 22
+   },
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 1145.0,
+     "lo": 1145.0,
+     "hi": 1145.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 2013.0,
+     "lo": 2013.0,
+     "hi": 2013.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1032.0,
+     "lo": 1032.0,
+     "hi": 1032.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 96.71,
+     "lo": 96.71,
+     "hi": 96.71,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 1,
+     "med": 108.8,
+     "lo": 108.8,
+     "hi": 108.8,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0031",
+   "name": "Florida landfill F07 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1972,
+   "closed": 2016,
+   "waste": "municipal and ash from burning municipal waste, some demolition debris",
+   "operation": "leachate hauled to a plant off site",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 4,
+   "values": 104,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2018-12-17",
+   "last": "2018-12-17",
+   "state": "inactive",
+   "first_waste": {
+    "min": 7,
+    "max": 27,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 2,
+    "max": 5
+   },
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 4,
+     "med": 41.78,
+     "lo": 13.3,
+     "hi": 109.5,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 4,
+     "med": 421.5,
+     "lo": 43.96,
+     "hi": 564.2,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 4,
+     "med": 1234.0,
+     "lo": 240.3,
+     "hi": 2373.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 4,
+     "med": 264.4,
+     "lo": 113.6,
+     "hi": 388.9,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 4,
+     "med": 275.9,
+     "lo": 7.48,
+     "hi": 557.3,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0032",
+   "name": "Florida landfill F08 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1990,
+   "closed": null,
+   "waste": "municipal, ash from burning municipal waste, and demolition debris in separate cells",
+   "operation": "leachate sent untreated to city plants",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 13,
+   "values": 338,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2018-12-17",
+   "last": "2018-12-18",
+   "state": "mixed",
+   "first_waste": {
+    "min": 7,
+    "max": 28,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 8,
+     "med": 11.7,
+     "lo": 2.14,
+     "hi": 288.6,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 8,
+     "med": 16.62,
+     "lo": 5.46,
+     "hi": 687.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 8,
+     "med": 72.45,
+     "lo": 9.97,
+     "hi": 905.5,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 8,
+     "med": 35.78,
+     "lo": 12.01,
+     "hi": 57.44,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 5,
+     "med": 54.41,
+     "lo": 0.94,
+     "hi": 154.1,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0033",
+   "name": "Florida landfill F14 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "unlined landfill",
+   "status": "inactive",
+   "opened": 1975,
+   "closed": 1995,
+   "waste": "municipal",
+   "operation": "leachate runs to the city sewer",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 1,
+   "values": 26,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-03-26",
+   "last": "2019-03-26",
+   "state": "inactive",
+   "first_waste": {
+    "min": 44,
+    "max": 44,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 24,
+    "max": 24
+   },
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 340.9,
+     "lo": 340.9,
+     "hi": 340.9,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 848.2,
+     "lo": 848.2,
+     "hi": 848.2,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 1002.0,
+     "lo": 1002.0,
+     "hi": 1002.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 94.63,
+     "lo": 94.63,
+     "hi": 94.63,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 1,
+     "med": 457.2,
+     "lo": 457.2,
+     "hi": 457.2,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0034",
+   "name": "Florida landfill F15 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1998,
+   "closed": null,
+   "waste": "municipal, with some demolition debris",
+   "operation": "leachate sent to a plant next door",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 6,
+   "values": 156,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-04-02",
+   "last": "2019-04-02",
+   "state": "mixed",
+   "first_waste": {
+    "min": 9,
+    "max": 21,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 8,
+    "max": 8
+   },
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 6,
+     "med": 212.8,
+     "lo": 37.63,
+     "hi": 614.9,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 6,
+     "med": 1298.0,
+     "lo": 60.8,
+     "hi": 2512.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 6,
+     "med": 2487.0,
+     "lo": 32.04,
+     "hi": 5079.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 6,
+     "med": 1662.0,
+     "lo": 3.74,
+     "hi": 3647.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 6,
+     "med": 8992.0,
+     "lo": 6.97,
+     "hi": 25980.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0035",
+   "name": "Florida landfill F16 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1955,
+   "closed": null,
+   "waste": "demolition debris and yard waste since 1983, municipal before",
+   "operation": "leachate sent untreated to a city plant",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 1,
+   "values": 26,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-04-09",
+   "last": "2019-04-09",
+   "state": "inactive",
+   "first_waste": {
+    "min": 64,
+    "max": 64,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 908.3,
+     "lo": 908.3,
+     "hi": 908.3,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 1817.0,
+     "lo": 1817.0,
+     "hi": 1817.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 2369.0,
+     "lo": 2369.0,
+     "hi": 2369.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 1410.0,
+     "lo": 1410.0,
+     "hi": 1410.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 1,
+     "med": 2533.0,
+     "lo": 2533.0,
+     "hi": 2533.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0036",
+   "name": "Florida landfill F17 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1988,
+   "closed": null,
+   "waste": "demolition debris; cell 1 also took municipal waste until 1991",
+   "operation": "leachate kept in two tanks, then sent to a city plant",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 5,
+   "values": 130,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-04-16",
+   "last": "2019-04-16",
+   "state": "active",
+   "first_waste": {
+    "min": 28,
+    "max": 31,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 5,
+     "med": 484.4,
+     "lo": 357.1,
+     "hi": 629.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 5,
+     "med": 1451.0,
+     "lo": 303.7,
+     "hi": 1959.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 5,
+     "med": 993.0,
+     "lo": 288.4,
+     "hi": 1208.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 5,
+     "med": 510.4,
+     "lo": 178.2,
+     "hi": 922.4,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 5,
+     "med": 38.01,
+     "lo": 23.55,
+     "hi": 47.98,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0037",
+   "name": "Florida landfill F20 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1978,
+   "closed": null,
+   "waste": "municipal and demolition debris",
+   "operation": "leachate sent to a city plant",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 2,
+   "values": 52,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-04-30",
+   "last": "2019-04-30",
+   "state": "mixed",
+   "first_waste": {
+    "min": 30,
+    "max": 30,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 2,
+     "med": 705.5,
+     "lo": 653.7,
+     "hi": 757.3,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 2,
+     "med": 3585.0,
+     "lo": 3369.0,
+     "hi": 3801.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 2,
+     "med": 3060.0,
+     "lo": 2532.0,
+     "hi": 3589.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 2,
+     "med": 2415.0,
+     "lo": 2266.0,
+     "hi": 2564.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 2,
+     "med": 5106.0,
+     "lo": 4060.0,
+     "hi": 6152.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0038",
+   "name": "Florida landfill F23 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1973,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "no treatment on site; leachate sent to a city plant",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 4,
+   "values": 104,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-06-04",
+   "last": "2019-06-04",
+   "state": "mixed",
+   "first_waste": {
+    "min": 3,
+    "max": 47,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 18,
+    "max": 18
+   },
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 4,
+     "med": 118.7,
+     "lo": 6.59,
+     "hi": 200.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 4,
+     "med": 472.1,
+     "lo": 15.01,
+     "hi": 712.2,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 4,
+     "med": 691.8,
+     "lo": 22.22,
+     "hi": 949.4,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 4,
+     "med": 57.38,
+     "lo": 17.58,
+     "hi": 132.2,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 3,
+     "med": 31.09,
+     "lo": 6.16,
+     "hi": 46.79,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0039",
+   "name": "Florida landfill F25 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1961,
+   "closed": 1983,
+   "waste": "municipal",
+   "operation": "no treatment on site; leachate sent to a city plant",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 1,
+   "values": 26,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-06-11",
+   "last": "2019-06-11",
+   "state": "inactive",
+   "first_waste": {
+    "min": 58,
+    "max": 58,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 36,
+    "max": 36
+   },
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 2279.0,
+     "lo": 2279.0,
+     "hi": 2279.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 275.0,
+     "lo": 275.0,
+     "hi": 275.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 47.63,
+     "lo": 47.63,
+     "hi": 47.63,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 38.98,
+     "lo": 38.98,
+     "hi": 38.98,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0040",
+   "name": "Florida landfill F26 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1992,
+   "closed": null,
+   "waste": "municipal, with some demolition debris and ash",
+   "operation": "leachate kept in six tanks, then sent to a city plant",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 3,
+   "values": 78,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-06-25",
+   "last": "2019-06-25",
+   "state": "active",
+   "first_waste": {
+    "min": 27,
+    "max": 27,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 3,
+     "med": 666.5,
+     "lo": 80.36,
+     "hi": 1802.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 3,
+     "med": 2222.0,
+     "lo": 302.7,
+     "hi": 2693.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 3,
+     "med": 3765.0,
+     "lo": 210.3,
+     "hi": 4097.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 3,
+     "med": 1928.0,
+     "lo": 119.0,
+     "hi": 1976.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 3,
+     "med": 518.1,
+     "lo": 108.3,
+     "hi": 3738.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0041",
+   "name": "Florida landfill F28 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": 2003,
+   "waste": "municipal, and demolition debris apart",
+   "operation": "leachate sent to a city plant",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 4,
+   "values": 104,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-11-04",
+   "last": "2019-11-04",
+   "state": "mixed",
+   "first_waste": {
+    "min": 24,
+    "max": 30,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 22,
+    "max": 22
+   },
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 77.12,
+     "lo": 77.12,
+     "hi": 77.12,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 265.2,
+     "lo": 265.2,
+     "hi": 265.2,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 555.2,
+     "lo": 555.2,
+     "hi": 555.2,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 50.21,
+     "lo": 50.21,
+     "hi": 50.21,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 1,
+     "med": 174.6,
+     "lo": 174.6,
+     "hi": 174.6,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0042",
+   "name": "Florida landfill F29 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": 2009,
+   "waste": "municipal",
+   "operation": "leachate kept in three tanks, then sent to a city plant",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 1,
+   "values": 26,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-10-08",
+   "last": "2019-10-08",
+   "state": "inactive",
+   "first_waste": {
+    "min": 49,
+    "max": 49,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 10,
+    "max": 10
+   },
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 40.14,
+     "lo": 40.14,
+     "hi": 40.14,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 158.0,
+     "lo": 158.0,
+     "hi": 158.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 331.6,
+     "lo": 331.6,
+     "hi": 331.6,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 99.9,
+     "lo": 99.9,
+     "hi": 99.9,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 1,
+     "med": 178.0,
+     "lo": 178.0,
+     "hi": 178.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0043",
+   "name": "Florida landfill F34 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1987,
+   "closed": null,
+   "waste": "ash from burning municipal waste, municipal, and demolition debris",
+   "operation": "leachate kept in a pond, then sent to a city plant",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 4,
+   "values": 104,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2019-12-18",
+   "last": "2019-12-18",
+   "state": "active",
+   "first_waste": {
+    "min": 24,
+    "max": 32,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 4,
+     "med": 951.5,
+     "lo": 147.4,
+     "hi": 1421.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 4,
+     "med": 1112.0,
+     "lo": 85.75,
+     "hi": 1715.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 4,
+     "med": 2246.0,
+     "lo": 255.6,
+     "hi": 2638.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 4,
+     "med": 1940.0,
+     "lo": 374.0,
+     "hi": 2329.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 4,
+     "med": 1394.0,
+     "lo": 26.74,
+     "hi": 2868.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0044",
+   "name": "Florida landfill F36 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1971,
+   "closed": null,
+   "waste": "municipal and demolition debris",
+   "operation": "leachate and wastewater of the site meet in one pump station, then go to a city plant",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 3,
+   "values": 78,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-02-03",
+   "last": "2020-02-03",
+   "state": "mixed",
+   "first_waste": {
+    "min": 15,
+    "max": 29,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 3,
+     "med": 222.8,
+     "lo": 221.0,
+     "hi": 911.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 3,
+     "med": 371.6,
+     "lo": 270.9,
+     "hi": 1482.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 3,
+     "med": 447.6,
+     "lo": 386.3,
+     "hi": 902.7,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 3,
+     "med": 280.4,
+     "lo": 278.6,
+     "hi": 298.4,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 3,
+     "med": 1898.0,
+     "lo": 1475.0,
+     "hi": 2140.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0045",
+   "name": "Florida landfill F37 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1977,
+   "closed": null,
+   "waste": "municipal, with a little ash; demolition debris apart until 2004",
+   "operation": "leachate kept in tanks, then sent to a city plant",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 4,
+   "values": 104,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-02-27",
+   "last": "2020-02-27",
+   "state": "mixed",
+   "first_waste": {
+    "min": 13,
+    "max": 31,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 12,
+    "max": 20
+   },
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 4,
+     "med": 161.2,
+     "lo": 77.89,
+     "hi": 229.9,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 4,
+     "med": 1617.0,
+     "lo": 762.1,
+     "hi": 2926.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 4,
+     "med": 1121.0,
+     "lo": 586.2,
+     "hi": 1464.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 4,
+     "med": 212.2,
+     "lo": 63.57,
+     "hi": 350.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 4,
+     "med": 6530.0,
+     "lo": 3956.0,
+     "hi": 10390.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0046",
+   "name": "Florida landfill F38 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1980,
+   "closed": 1996,
+   "waste": "municipal",
+   "operation": "leachate kept in a tank, then sent to a city plant",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 1,
+   "values": 26,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-09-28",
+   "last": "2020-09-28",
+   "state": "inactive",
+   "first_waste": {
+    "min": 31,
+    "max": 31,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 24,
+    "max": 24
+   },
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 26.1,
+     "lo": 26.1,
+     "hi": 26.1,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 272.0,
+     "lo": 272.0,
+     "hi": 272.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 571.0,
+     "lo": 571.0,
+     "hi": 571.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 65.7,
+     "lo": 65.7,
+     "hi": 65.7,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 1,
+     "med": 1160.0,
+     "lo": 1160.0,
+     "hi": 1160.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0047",
+   "name": "Florida landfill F39 (Chen et al., not named)",
+   "country": "US",
+   "region": "Florida",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": 2008,
+   "waste": "municipal",
+   "operation": "leachate sent to a city plant",
+   "lat": 28.1,
+   "lon": -81.6,
+   "coord": "area",
+   "samples": 1,
+   "values": 26,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2020-09-28",
+   "last": "2020-09-28",
+   "state": "inactive",
+   "first_waste": {
+    "min": 32,
+    "max": 32,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 12,
+    "max": 12
+   },
+   "sources": [
+    "S0382"
+   ],
+   "key": {
+    "pfos": {
+     "n": 1,
+     "med": 40.4,
+     "lo": 40.4,
+     "hi": 40.4,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 360.0,
+     "lo": 360.0,
+     "hi": 360.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfhxa": {
+     "n": 1,
+     "med": 329.0,
+     "lo": 329.0,
+     "hi": 329.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfbs": {
+     "n": 1,
+     "med": 171.0,
+     "lo": 171.0,
+     "hi": 171.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ftca53": {
+     "n": 1,
+     "med": 713.0,
+     "lo": 713.0,
+     "hi": 713.0,
+     "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     }
@@ -97362,240 +98984,6 @@
      "lo": 648.7,
      "hi": 1397.0,
      "u": "ug/L",
-     "left_out": 0,
-     "flagged_only": false
-    }
-   }
-  },
-  {
-   "id": "US-FL-0024",
-   "name": "Florida landfills, municipal (Chen et al., not told apart)",
-   "country": "US",
-   "region": "Florida",
-   "type": "landfill",
-   "status": "not stated",
-   "opened": null,
-   "closed": null,
-   "waste": "municipal, some with ash",
-   "operation": "",
-   "lat": 28.1,
-   "lon": -81.6,
-   "coord": "area",
-   "samples": 46,
-   "values": 1196,
-   "flagged": 0,
-   "tier_c": true,
-   "first": "not stated",
-   "last": "not stated",
-   "state": "mixed",
-   "first_waste": {
-    "min": 3,
-    "max": 58,
-    "gt": false
-   },
-   "last_waste": null,
-   "sources": [
-    "S0382"
-   ],
-   "key": {
-    "pfos": {
-     "n": 46,
-     "med": 226.4,
-     "lo": 6.59,
-     "hi": 5785.0,
-     "u": "ng/L",
-     "left_out": 0,
-     "flagged_only": false
-    },
-    "pfoa": {
-     "n": 46,
-     "med": 915.6,
-     "lo": 15.01,
-     "hi": 11790.0,
-     "u": "ng/L",
-     "left_out": 0,
-     "flagged_only": false
-    },
-    "pfhxa": {
-     "n": 46,
-     "med": 997.5,
-     "lo": 22.22,
-     "hi": 5079.0,
-     "u": "ng/L",
-     "left_out": 0,
-     "flagged_only": false
-    },
-    "pfbs": {
-     "n": 46,
-     "med": 279.5,
-     "lo": 6.71,
-     "hi": 4229.0,
-     "u": "ng/L",
-     "left_out": 0,
-     "flagged_only": false
-    },
-    "ftca53": {
-     "n": 43,
-     "med": 1475.0,
-     "lo": 6.16,
-     "hi": 25980.0,
-     "u": "ng/L",
-     "left_out": 0,
-     "flagged_only": false
-    }
-   }
-  },
-  {
-   "id": "US-FL-0025",
-   "name": "Florida landfills, demolition debris (Chen et al., not told apart)",
-   "country": "US",
-   "region": "Florida",
-   "type": "landfill",
-   "status": "not stated",
-   "opened": null,
-   "closed": null,
-   "waste": "construction and demolition debris",
-   "operation": "",
-   "lat": 28.1,
-   "lon": -81.6,
-   "coord": "area",
-   "samples": 13,
-   "values": 338,
-   "flagged": 0,
-   "tier_c": true,
-   "first": "not stated",
-   "last": "not stated",
-   "state": "mixed",
-   "first_waste": {
-    "min": 9,
-    "max": 64,
-    "gt": false
-   },
-   "last_waste": null,
-   "sources": [
-    "S0382"
-   ],
-   "key": {
-    "pfos": {
-     "n": 13,
-     "med": 357.1,
-     "lo": 10.67,
-     "hi": 1754.0,
-     "u": "ng/L",
-     "left_out": 0,
-     "flagged_only": false
-    },
-    "pfoa": {
-     "n": 13,
-     "med": 735.3,
-     "lo": 10.15,
-     "hi": 2616.0,
-     "u": "ng/L",
-     "left_out": 0,
-     "flagged_only": false
-    },
-    "pfhxa": {
-     "n": 13,
-     "med": 704.5,
-     "lo": 32.04,
-     "hi": 3463.0,
-     "u": "ng/L",
-     "left_out": 0,
-     "flagged_only": false
-    },
-    "pfbs": {
-     "n": 13,
-     "med": 233.8,
-     "lo": 3.74,
-     "hi": 1410.0,
-     "u": "ng/L",
-     "left_out": 0,
-     "flagged_only": false
-    },
-    "ftca53": {
-     "n": 13,
-     "med": 38.01,
-     "lo": 2.13,
-     "hi": 5554.0,
-     "u": "ng/L",
-     "left_out": 0,
-     "flagged_only": false
-    }
-   }
-  },
-  {
-   "id": "US-FL-0026",
-   "name": "Florida landfills, ash (Chen et al., not told apart)",
-   "country": "US",
-   "region": "Florida",
-   "type": "landfill",
-   "status": "not stated",
-   "opened": null,
-   "closed": null,
-   "waste": "ash from burning municipal waste",
-   "operation": "",
-   "lat": 28.1,
-   "lon": -81.6,
-   "coord": "area",
-   "samples": 28,
-   "values": 728,
-   "flagged": 0,
-   "tier_c": true,
-   "first": "not stated",
-   "last": "not stated",
-   "state": "mixed",
-   "first_waste": {
-    "min": 3,
-    "max": 39,
-    "gt": false
-   },
-   "last_waste": null,
-   "sources": [
-    "S0382"
-   ],
-   "key": {
-    "pfos": {
-     "n": 28,
-     "med": 90.94,
-     "lo": 2.14,
-     "hi": 8958.0,
-     "u": "ng/L",
-     "left_out": 0,
-     "flagged_only": false
-    },
-    "pfoa": {
-     "n": 28,
-     "med": 356.9,
-     "lo": 2.72,
-     "hi": 2248.0,
-     "u": "ng/L",
-     "left_out": 0,
-     "flagged_only": false
-    },
-    "pfhxa": {
-     "n": 28,
-     "med": 897.3,
-     "lo": 3.39,
-     "hi": 2638.0,
-     "u": "ng/L",
-     "left_out": 0,
-     "flagged_only": false
-    },
-    "pfbs": {
-     "n": 28,
-     "med": 341.5,
-     "lo": 7.01,
-     "hi": 8328.0,
-     "u": "ng/L",
-     "left_out": 0,
-     "flagged_only": false
-    },
-    "ftca53": {
-     "n": 22,
-     "med": 275.9,
-     "lo": 0.94,
-     "hi": 5885.0,
-     "u": "ng/L",
      "left_out": 0,
      "flagged_only": false
     }
@@ -110285,22 +111673,27 @@
    "lat": 38.08,
    "lon": 23.68,
    "coord": "area",
-   "samples": 3,
-   "values": 276,
-   "flagged": 56,
+   "samples": 57,
+   "values": 1518,
+   "flagged": 23,
    "tier_c": false,
-   "first": "1991-03",
-   "last": "1996-11",
+   "first": "1995-05-26",
+   "last": "1996-11-08",
    "state": "active",
-   "first_waste": null,
+   "first_waste": {
+    "min": 22,
+    "max": 23,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
-    "S0467"
+    "S0467",
+    "S0495"
    ],
    "key": {
     "ph": {
-     "n": 2,
-     "med": 8.41,
+     "n": 38,
+     "med": 8.42,
      "lo": 8.07,
      "hi": 8.63,
      "u": "pH units",
@@ -110308,8 +111701,8 @@
      "flagged_only": false
     },
     "cod": {
-     "n": 2,
-     "med": 5335.0,
+     "n": 38,
+     "med": 5324.0,
      "lo": 3812.0,
      "hi": 6489.0,
      "u": "mg/L",
@@ -110317,8 +111710,8 @@
      "flagged_only": false
     },
     "bod5": {
-     "n": 2,
-     "med": 673.4,
+     "n": 38,
+     "med": 635.0,
      "lo": 520.0,
      "hi": 1196.0,
      "u": "mg/L",
@@ -110326,7 +111719,7 @@
      "flagged_only": false
     },
     "nh3n": {
-     "n": 2,
+     "n": 38,
      "med": 1168.0,
      "lo": 1000.0,
      "hi": 1350.0,
@@ -110335,8 +111728,8 @@
      "flagged_only": false
     },
     "cl": {
-     "n": 2,
-     "med": 3979.0,
+     "n": 38,
+     "med": 3860.0,
      "lo": 3030.0,
      "hi": 5375.0,
      "u": "mg/L",
@@ -110344,7 +111737,7 @@
      "flagged_only": false
     },
     "ec": {
-     "n": 2,
+     "n": 38,
      "med": 24050.0,
      "lo": 22200.0,
      "hi": 26900.0,
@@ -110353,8 +111746,8 @@
      "flagged_only": false
     },
     "alk": {
-     "n": 2,
-     "med": 2691.0,
+     "n": 38,
+     "med": 2678.0,
      "lo": 2130.0,
      "hi": 3255.0,
      "u": "mg/L",
@@ -110362,8 +111755,8 @@
      "flagged_only": false
     },
     "so4": {
-     "n": 2,
-     "med": 326.5,
+     "n": 38,
+     "med": 295.0,
      "lo": 185.0,
      "hi": 758.0,
      "u": "mg/L",
@@ -110371,8 +111764,8 @@
      "flagged_only": false
     },
     "na": {
-     "n": 2,
-     "med": 1966.0,
+     "n": 38,
+     "med": 1762.0,
      "lo": 1438.0,
      "hi": 3322.0,
      "u": "mg/L",
@@ -110380,8 +111773,8 @@
      "flagged_only": false
     },
     "k": {
-     "n": 2,
-     "med": 1670.0,
+     "n": 38,
+     "med": 1565.0,
      "lo": 1287.0,
      "hi": 2927.0,
      "u": "mg/L",
@@ -110389,8 +111782,8 @@
      "flagged_only": false
     },
     "ca": {
-     "n": 2,
-     "med": 53.24,
+     "n": 38,
+     "med": 53.0,
      "lo": 42.8,
      "hi": 70.1,
      "u": "mg/L",
@@ -110398,17 +111791,17 @@
      "flagged_only": false
     },
     "fe": {
-     "n": 2,
-     "med": 0.03,
-     "lo": 0.02,
-     "hi": 0.04,
+     "n": 38,
+     "med": 6.56,
+     "lo": 5.17,
+     "hi": 8.27,
      "u": "mg/L",
      "left_out": 0,
-     "flagged_only": true
+     "flagged_only": false
     },
     "tss": {
-     "n": 2,
-     "med": 290.3,
+     "n": 38,
+     "med": 245.0,
      "lo": 110.0,
      "hi": 660.0,
      "u": "mg/L",
@@ -110416,67 +111809,67 @@
      "flagged_only": false
     },
     "tds": {
-     "n": 2,
-     "med": 11900.0,
+     "n": 37,
+     "med": 11680.0,
      "lo": 7934.0,
      "hi": 16340.0,
      "u": "mg/L",
-     "left_out": 0,
+     "left_out": 1,
      "flagged_only": false
     },
     "zn": {
-     "n": 2,
-     "med": 1470.0,
-     "lo": 800.0,
-     "hi": 2440.0,
+     "n": 19,
+     "med": 640.0,
+     "lo": 500.0,
+     "hi": 1080.0,
      "u": "ug/L",
-     "left_out": 0,
-     "flagged_only": true
+     "left_out": 19,
+     "flagged_only": false
     },
     "ni": {
-     "n": 2,
-     "med": 3700.0,
-     "lo": 500.0,
-     "hi": 7190.0,
-     "u": "ug/L",
-     "left_out": 0,
-     "flagged_only": true
-    },
-    "cu": {
-     "n": 2,
-     "med": 405.0,
-     "lo": 240.0,
-     "hi": 570.0,
-     "u": "ug/L",
-     "left_out": 0,
-     "flagged_only": true
-    },
-    "pb": {
-     "n": 2,
-     "med": 205.0,
-     "lo": 160.0,
-     "hi": 310.0,
-     "u": "ug/L",
-     "left_out": 0,
-     "flagged_only": true
-    },
-    "cr": {
-     "n": 2,
-     "med": 6600.0,
-     "lo": 5170.0,
-     "hi": 8270.0,
-     "u": "ug/L",
-     "left_out": 0,
-     "flagged_only": true
-    },
-    "cd": {
-     "n": 2,
-     "med": 640.0,
+     "n": 38,
+     "med": 630.0,
      "lo": 240.0,
      "hi": 970.0,
      "u": "ug/L",
      "left_out": 0,
-     "flagged_only": true
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 38,
+     "med": 210.0,
+     "lo": 160.0,
+     "hi": 310.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 38,
+     "med": 415.0,
+     "lo": 240.0,
+     "hi": 570.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 38,
+     "med": 1485.0,
+     "lo": 800.0,
+     "hi": 2440.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 38,
+     "med": 30.0,
+     "lo": 20.0,
+     "hi": 40.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
     }
    }
   },
@@ -111046,51 +112439,52 @@
    "lat": 48.95,
    "lon": 24.58,
    "coord": "locality",
-   "samples": 3,
-   "values": 18,
+   "samples": 8,
+   "values": 46,
    "flagged": 0,
    "tier_c": false,
-   "first": "not stated",
+   "first": "2012",
    "last": "not stated",
    "state": "active",
    "first_waste": null,
    "last_waste": null,
    "sources": [
-    "S0475"
+    "S0475",
+    "S0496"
    ],
    "key": {
     "ph": {
-     "n": 1,
-     "med": 8.1,
-     "lo": 8.1,
-     "hi": 8.1,
+     "n": 6,
+     "med": 8.25,
+     "lo": 7.17,
+     "hi": 8.9,
      "u": "pH units",
      "left_out": 0,
      "flagged_only": false
     },
     "cod": {
-     "n": 2,
-     "med": 5367.0,
-     "lo": 4800.0,
-     "hi": 5934.0,
+     "n": 7,
+     "med": 5934.0,
+     "lo": 4610.0,
+     "hi": 6980.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "nh3n": {
-     "n": 2,
-     "med": 943.0,
-     "lo": 936.0,
-     "hi": 950.0,
+     "n": 7,
+     "med": 950.0,
+     "lo": 233.7,
+     "hi": 990.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "cl": {
-     "n": 2,
-     "med": 2111.0,
-     "lo": 1850.0,
-     "hi": 2373.0,
+     "n": 7,
+     "med": 1747.0,
+     "lo": 1447.0,
+     "hi": 2977.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -111100,6 +112494,15 @@
      "med": 808.6,
      "lo": 808.6,
      "hi": 808.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 5,
+     "med": 45.0,
+     "lo": 20.4,
+     "hi": 94.4,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false

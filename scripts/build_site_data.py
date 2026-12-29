@@ -6,7 +6,7 @@ scripts/import_regulators.py) and the release details in atlas.json, then writes
 files the web pages load:
 
     assets/data/meta.json          sources, sites, samples and countries
-    assets/data/measurements.json  every reported value
+    assets/data/values.json  every reported value, one sample per line, packed so that the page stays quick
     assets/data/sites.json         one summary per site, for the globe
     assets/data/regulators.json    one summary per regulator landfill, for the globe and the compare page
 
@@ -318,6 +318,35 @@ def regulators(cfg):
             "params": {k: list(v[:2]) for k, v in KEYS.items()} | {k: [n, "ng/L"] for n, k in PFAS_CODE.items()}, "landfills": fills}
 
 
+def packed(t):
+    """Every reported value for the explorer, one line per sample. A text that comes back often (a unit, a table number, a
+    note) stands once in a list, and the lines point to it by its place. A column that says the same for the whole sample is
+    one value and not a list; what few rows have (a limit, a flag, a note) is {row: value}. explore.js unpacks it."""
+    lists = {k: {} for k in ("kinds", "stats", "units", "places", "how", "notes")}
+    at = lambda k, v: lists[k].setdefault(v, len(lists[k]))
+    own = {s["sample_id"]: s["source_id"] for s in t["samples"]}
+    by = {}
+    for m in t["measurements"]:
+        by.setdefault(m["sample_id"], []).append(m)
+    out = []
+    for sid, rows in by.items():
+        ids = [int(m["measurement_id"][1:]) for m in rows]
+        col = {"k": [at("kinds", (m["parameter"], m["unit_std"], m["basis"])) for m in rows], "t": [at("stats", m["statistic"]) for m in rows],
+               "r": [m["value_reported"] for m in rows], "u": [at("units", m["unit_reported"]) for m in rows], "v": [m["value_std"] for m in rows],
+               "l": [at("places", m["location"]) for m in rows], "x": [at("how", m["extraction"]) for m in rows]}
+        line = {"s": sid, "i": ids[0] if ids == list(range(ids[0], ids[0] + len(ids))) else ids}
+        line.update({k: v[0] if k in "tulx" and len(set(v)) == 1 else v for k, v in col.items()})
+        few = {"c": {i: m["censored"] for i, m in enumerate(rows) if m["censored"]}, "d": {i: m["dl_std"] for i, m in enumerate(rows) if m["dl_std"] is not None},
+               "f": [i for i, m in enumerate(rows) if m["qa"] == "flagged"], "n": {i: at("notes", m["note"]) for i, m in enumerate(rows) if m["note"]},
+               "o": {i: m["source_id"] for i, m in enumerate(rows) if m["source_id"] != own[sid]}}
+        odd = {m["qa"] for m in rows} - {"unverified", "flagged"}
+        if odd:
+            few["q"] = {i: m["qa"] for i, m in enumerate(rows) if m["qa"] in odd}
+        line.update({k: v for k, v in few.items() if v})
+        out.append(line)
+    return dict({k: list(v) for k, v in lists.items()}, rows=len(t["measurements"]), samples=out)
+
+
 def build(t, cfg):
     stamp = {"version": cfg["version"], "generated": cfg["released"]}
     countries = [dict(c) for c in t["countries"]]
@@ -339,7 +368,7 @@ def build(t, cfg):
                  sources={s["source_id"]: {k: s[k] for k in ("short", "citation", "doi", "url", "year")}
                           for s in t["sources"]},
                  typical=typical(t), sites=sites)
-    files = {"meta.json": meta, "measurements.json": t["measurements"], "sites.json": globe}
+    files = {"meta.json": meta, "values.json": dict(stamp, **packed(t)), "sites.json": globe}
     if reg:
         files["regulators.json"] = reg
     return files
@@ -395,8 +424,12 @@ def text(obj, name):
     if name == "regulators.json":   # one landfill per line
         head = json.dumps({k: v for k, v in obj.items() if k != "landfills"}, ensure_ascii=False)
         return head[:-1] + ',\n"landfills": [\n' + ",\n".join(json.dumps(f, ensure_ascii=False, separators=(",", ":"), allow_nan=False) for f in obj["landfills"]) + "\n]}\n"
-    if name == "measurements.json":   # one record per line, so a change shows as a changed line
-        return "[\n" + ",\n".join(json.dumps(m, ensure_ascii=False) for m in obj) + "\n]\n"
+    tight = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+    if name == "values.json":   # one sample per line, so a change shows as a changed line
+        head = json.dumps({k: v for k, v in obj.items() if k != "samples"}, ensure_ascii=False, separators=(",", ":"))
+        return head[:-1] + ',\n"samples":[\n' + ",\n".join(map(tight, obj["samples"])) + "\n]}\n"
+    if name == "meta.json":   # one record per line
+        return "{\n" + ",\n".join(f'"{k}":' + ("[\n" + ",\n".join(map(tight, v)) + "\n]" if isinstance(v, list) else tight(v)) for k, v in obj.items()) + "\n}\n"
     return json.dumps(obj, ensure_ascii=False, indent=1, allow_nan=False) + "\n"
 
 

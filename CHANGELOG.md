@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.0.73 (2026-12-29)
+
+Website
+
+- The Explore page opens in about half a second on a laptop, where it had grown to almost a minute, and a change of parameter takes a tenth of a second instead of 17 seconds. It looked through all 72,528 values again for every point; now it finds each one at once.
+- The values travel in a packed file, `assets/data/values.json`, of 2.3 MB instead of 32 MB. It takes the place of `assets/data/measurements.json`. Every value was compared with the old file: none differs.
+- Results of zero are no longer drawn at a wrong place on the log scale; the line above the chart says how many there are.
+
+The data are the same as in 0.0.72.
+
 ## 0.0.72 (2026-12-29)
 
 Data, from the answers of the authors

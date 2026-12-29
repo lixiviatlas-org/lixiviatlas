@@ -12,7 +12,7 @@ const ORDER = Object.keys(P), STAT = ['median','mean','single','not stated','min
 const CONT = ['Europe','Asia','South America','Africa','North America','Oceania'], CCOL = {'Europe':'var(--c-eu)','Asia':'var(--c-as)','South America':'var(--c-sa)','Africa':'var(--c-af)','North America':'var(--c-na)','Oceania':'var(--c-oc)'};
 // North America is a square and Oceania a diamond, so colour never stands alone where two hues come close
 const mark = (cont, x, y, attrs, z = 1) => cont === 'Oceania' ? `<path d="M${x} ${y - 7 * z}L${x + 7 * z} ${y}L${x} ${y + 7 * z}L${x - 7 * z} ${y}Z" stroke-linejoin="round" ${attrs}/>` : cont === 'North America' ? `<rect x="${x - 5 * z}" y="${y - 5 * z}" width="${10 * z}" height="${10 * z}" rx="1" ${attrs}/>` : `<circle cx="${x}" cy="${y}" r="${5.5 * z}" ${attrs}/>`;
-let M = [], META = null, SITE = {}, SMP = {}, SRC = {}, CTY = {}, page = 0;
+let M = [], META = null, SITE = {}, SMP = {}, SRC = {}, CTY = {}, page = 0, OF = {};   // OF: the samples of each landfill
 const short = n => String(n).replace(/\s*\(.*\)$/, '');
 const hasAge = s => s.age_y != null && s.age_y !== '';
 const ageTxt = s => !hasAge(s) ? tr('age not reported') : s.age_qual === '>' ? tr('over {a} years', {a: nf(s.age_y)}) : tr('{a} years', {a: nf(+(+s.age_y).toFixed(1))});
@@ -25,9 +25,29 @@ const unitOf = (p, m) => (P[p] && P[p][1]) || unitTxt(m && m.unit_std) || '';
 const isLin = p => !!(P[p] && P[p][2]);
 const valTxt = m => m.censored === '<' || m.censored === '>' ? m.censored + fmt(m.dl_std) : m.censored === 'ND' ? 'ND' : fmt(m.value_std);
 
-function central(sid, p) { for (const st of CENTRAL) { const m = M.find(x => x.sample_id === sid && x.parameter === p && x.statistic === st && x.value_std != null); if (m) return m; } return null; }
-const atLimit = (sid, p) => { const m = M.find(x => x.sample_id === sid && x.parameter === p && x.censored === '<' && x.value_std == null && x.dl_std != null && x.qa !== 'flagged' && CENTRAL.includes(x.statistic)); return m ? m.dl_std : null; };
-function stat(sid, p, st) { const m = M.find(x => x.sample_id === sid && x.parameter === p && x.statistic === st); return m ? m.value_std : null; }
+// values.json holds one line per sample, with the texts that repeat in lists: here each value becomes one row again.
+// AT finds a value by parameter, sample and statistic at once. Looking through every row for each point froze the page.
+const AT = {};
+function unpack(d) {
+ const out = [];
+ for (const g of d.samples) {
+  const one = (k, i) => Array.isArray(g[k]) ? g[k][i] : g[k], few = (k, i) => g[k] ? g[k][i] : undefined, bad = new Set(g.f || []);
+  for (let i = 0; i < g.k.length; i++) {
+   const [parameter, unit_std, basis] = d.kinds[g.k[i]], n = few('n', i);
+   out.push({measurement_id: 'M' + String(Array.isArray(g.i) ? g.i[i] : g.i + i).padStart(5, '0'), sample_id: g.s, source_id: few('o', i) || SMP[g.s].source_id, parameter, statistic: d.stats[one('t', i)], value_reported: g.r[i], unit_reported: d.units[one('u', i)], value_std: g.v[i], unit_std, basis,
+    censored: few('c', i) || '', dl_std: few('d', i) ?? null, location: d.places[one('l', i)], extraction: d.how[one('x', i)], qa: bad.has(i) ? 'flagged' : few('q', i) || 'unverified', note: n == null ? '' : d.notes[n]});
+  }
+ }
+ for (const m of out) { const k = (AT[m.parameter] ||= new Map()), o = k.get(m.sample_id) || {}; o[m.statistic] ??= m; k.set(m.sample_id, o); }
+ // the order of the table, set once: landfill, sample, parameter, statistic
+ const rank = L => new Map(L.sort((a, b) => a.localeCompare(b)).map((k, i) => [k, i])), rs = rank(META.sites.map(x => x.site_id)), rm = rank(Object.keys(SMP)), rp = new Map(ORDER.map((k, i) => [k, i + 1])), rt = new Map(STAT.map((k, i) => [k, i + 1]));
+ const key = new Map(out.map(m => [m, ((rs.get(SMP[m.sample_id].site_id) * 1e5 + rm.get(m.sample_id)) * 1e3 + (rp.get(m.parameter) || 0)) * 10 + (rt.get(m.statistic) || 0)]));
+ return out.sort((a, b) => key.get(a) - key.get(b));
+}
+const cell = (sid, p) => (AT[p] && AT[p].get(sid)) || {};
+function central(sid, p) { const o = cell(sid, p); for (const st of CENTRAL) if (o[st] && o[st].value_std != null) return o[st]; return null; }
+const atLimit = (sid, p) => { const o = cell(sid, p); for (const st of CENTRAL) { const m = o[st]; if (m && m.censored === '<' && m.value_std == null && m.dl_std != null && m.qa !== 'flagged') return m.dl_std; } return null; };
+const stat = (sid, p, st) => { const m = cell(sid, p)[st]; return m ? m.value_std : null; };
 let noAge = 0;
 const isLast = () => $('#clk').value === 'last', lastY = s => +(+s.last_waste_y).toFixed(1);
 const lastTxt = s => s.waste_status === 'active' ? tr('active') : s.waste_status === 'inactive' ? (s.last_waste_y == null ? tr('inactive') : +s.last_waste_y < 1 ? tr('inactive under a year') : trn(lastY(s), 'inactive {n} year', 'inactive {n} years')) : '';
@@ -80,7 +100,7 @@ function draw() {
  $('#lgt').hidden = last || !pts.some(d => d.s.age_qual === '>');
  CONT.forEach((c, i) => { const el = $('#n-c' + i); if (el) el.textContent = '(' + pts.filter(d => (CTY[d.site.country] || {}).continent === c).length + ')'; });
  const ageNote = noAge ? ' · ' + (last ? trn(noAge, '{n} sample not plotted, operating status not reported', '{n} samples not plotted, operating status not reported') : trn(noAge, '{n} sample not plotted, opening date not reported', '{n} samples not plotted, opening date not reported')) : '';
- if (!pts.length) { svg.innerHTML = `<text x="${W / 2}" y="${H / 2}" text-anchor="middle" class="ax">${hidden ? tr('No plottable values for this parameter (all flagged)') : tr('No plottable values for this parameter')}</text>`; $('#readout').textContent = ageNote.replace(/^ · /, ''); screen = []; return; }
+ if (!pts.some(d => lin || d.v > 0)) { svg.innerHTML = `<text x="${W / 2}" y="${H / 2}" text-anchor="middle" class="ax">${hidden ? tr('No plottable values for this parameter (all flagged)') : tr('No plottable values for this parameter')}</text>`; $('#readout').textContent = ageNote.replace(/^ · /, ''); screen = []; return; }
  if (W < 160) return;   // not laid out yet, or the page is going away
  const narrow = W < 520, mg = {l: narrow ? 50 : 72, r: narrow ? 14 : 28, t: 18, b: 50};
  const iw = W - mg.l - mg.r, ih = H - mg.t - mg.b;
@@ -91,7 +111,7 @@ function draw() {
  const band = last ? Math.round(iw * (narrow ? .5 : .46)) : 0, gap = last ? (narrow ? 16 : 26) : 0, bx = mg.l + band + gap;
  const nodate = last ? [...new Set(pts.filter(d => undated(d.s)).map(d => d.s.site_id))] : [], strip = nodate.length ? (narrow ? 46 : 84) : 0, bw = iw - band - gap - (strip ? strip + gap : 0);
  const X = a => bx + a / xmax * bw;
- const cols = last ? [...new Map(pts.filter(isActive).map(d => [d.s.site_id, Math.max(...META.samples.filter(s => s.site_id === d.s.site_id && hasAge(s)).map(s => +s.age_y), -1)]).concat(rp.filter(d => d.active).map(d => [d.f.id, d.f.fy ?? -1]))).entries()].sort((a, b) => a[1] - b[1] || (a[0] < b[0] ? -1 : 1)).map(c => c[0]) : [];
+ const cols = last ? [...new Map(pts.filter(isActive).map(d => [d.s.site_id, Math.max(...OF[d.s.site_id].filter(hasAge).map(s => +s.age_y), -1)]).concat(rp.filter(d => d.active).map(d => [d.f.id, d.f.fy ?? -1]))).entries()].sort((a, b) => a[1] - b[1] || (a[0] < b[0] ? -1 : 1)).map(c => c[0]) : [];
  const colX = id => mg.l + 7 + (cols.indexOf(id) + .5) / cols.length * (band - 14);
  const sx = W - mg.r - strip, px = d => last && isActive(d) ? colX(d.s.site_id) : last && undated(d.s) ? sx + 6 + (nodate.indexOf(d.s.site_id) + .5) / nodate.length * (strip - 12) : X(yearsOf(d)), rx = d => last && d.active ? colX(d.f.id) : X(d.a);
  const vals = pts.flatMap(d => [d.v, d.lo, d.hi]).concat(rp.map(d => d.v)).filter(v => v != null && (lin || v > 0));
@@ -132,6 +152,7 @@ function draw() {
  const long = d => per[d.site.site_id] > 20;
  const sorted = [...pts].sort((a, b) => long(b) - long(a) || a.flag - b.flag);
  for (const d of sorted) {
+  if (!lin && !(d.v > 0)) continue;   // a zero has no place on a log scale
   const x = px(d), y = Y(d.v), c = ccol(d.site.country), z = long(d) ? .52 : 1;
   if (d.lo != null && d.hi != null && (lin || d.lo > 0)) g += `<path d="M${x} ${Y(d.lo)}V${Y(d.hi)}M${x - 4} ${Y(d.lo)}H${x + 4}M${x - 4} ${Y(d.hi)}H${x + 4}" stroke="${c}" stroke-width="1.5" opacity=".8" fill="none"/>`;
   if (!last && d.s.age_qual === '>') g += `<path d="M${x + 8} ${y}H${x + 22}M${x + 18} ${y - 4}L${x + 23} ${y}L${x + 18} ${y + 4}" stroke="var(--mute)" stroke-width="1.5" fill="none"/>`;
@@ -147,7 +168,7 @@ function draw() {
   const v = Object.values(by).map(mid).concat(rp.filter(d => d.active === active && d.f.waste !== 'special (hazardous)').map(d => d.v)); return {n: v.length, m: v.length ? mid(v) : null}; };
  const mo = last ? side(true) : null, mc = last ? side(false) : null;
  if (last) for (const [q, x0, x1] of [[mo, mg.l, mg.l + band], [mc, bx, W - mg.r]]) if (q.n > 2 && (lin || q.m > 0)) g += `<line x1="${x0}" x2="${x1}" y1="${Y(q.m)}" y2="${Y(q.m)}" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="5 4"/><path d="M${x0 + 8} ${mg.t + 11}h18" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="5 4"/><text class="lab" x="${x0 + 32}" y="${mg.t + 15}">${tr('median')} ${esc(fmt(q.m))}</text>`;
- const firm = pts.some(d => !d.flag) ? pts.filter(d => !d.flag) : pts, hiP = firm.reduce((a, b) => b.v > a.v ? b : a), loP = firm.reduce((a, b) => b.v < a.v ? b : a);
+ const drawn = lin ? pts : pts.filter(d => d.v > 0), zeros = pts.length - drawn.length, firm = drawn.some(d => !d.flag) ? drawn.filter(d => !d.flag) : drawn, hiP = firm.reduce((a, b) => b.v > a.v ? b : a, firm[0]), loP = firm.reduce((a, b) => b.v < a.v ? b : a, firm[0]);
  for (const d of hiP === loP ? [hiP] : [hiP, loP]) {
   const x = px(d), y = Y(d.v), right = x > W - 150 || (last && x < mg.l + band && x > mg.l + band - 200);
   if (narrow && last && y < mg.t + 32) continue;   // no room beside the median's own label
@@ -157,7 +178,7 @@ function draw() {
  svg.innerHTML = g;
  const sites = new Set(pts.map(d => d.s.site_id)).size, ctys = new Set(pts.map(d => d.site.country)).size, u = U ? ' ' + U : '';
  const from = tr('{s} from {l} in {c}', {s: trn(pts.length, '{n} sample', '{n} samples'), l: trn(sites, '{n} landfill', '{n} landfills'), c: trn(ctys, '{n} country', '{n} countries')}) + (rp.length ? tr(', plus {n} from government monitoring', {n: nf(rp.length)}) : '');
- const kept = (hidden ? ' · ' + trn(hidden, '{n} flagged value hidden', '{n} flagged values hidden') : '') + ageNote, one = d => `${short(d.site.name)}, ${fmt(d.v)}${u} ${whenTxt(d.s)}`;
+ const kept = (hidden ? ' · ' + trn(hidden, '{n} flagged value hidden', '{n} flagged values hidden') : '') + (zeros ? ' · ' + trn(zeros, '{n} zero not drawn on the log scale', '{n} zeros not drawn on the log scale') : '') + ageNote, one = d => `${short(d.site.name)}, ${fmt(d.v)}${u} ${whenTxt(d.s)}`;
  $('#readout').textContent = last && mo.n > 2 && mc.n > 2 ? tr('Median landfill: {a} when active ({na} landfills), {b} when inactive ({nb})', {a: fmt(mo.m) + u, na: nf(mo.n), b: fmt(mc.m) + u, nb: nf(mc.n)}) + ` · ${from}${kept}`
   : `${from} · ${tr('highest:')} ${one(hiP)} · ${tr('lowest:')} ${one(loP)}${kept}`;
 }
@@ -183,8 +204,7 @@ function place(best, t) {
 
 function rows() {
  const fp = $('#fpar').value, fc = $('#fcty').value, fq = $('#fqa').value, fs = $('#fsite').value;
- return M.filter(m => (!fp || m.parameter === fp) && (!fc || SITE[SMP[m.sample_id].site_id].country === fc) && (!fs || SMP[m.sample_id].site_id === fs) && (!fq || m.qa === fq))
-  .sort((a, b) => { const sa = SITE[SMP[a.sample_id].site_id], sb = SITE[SMP[b.sample_id].site_id]; return sa.site_id.localeCompare(sb.site_id) || a.sample_id.localeCompare(b.sample_id) || ORDER.indexOf(a.parameter) - ORDER.indexOf(b.parameter) || STAT.indexOf(a.statistic) - STAT.indexOf(b.statistic); });
+ return M.filter(m => (!fp || m.parameter === fp) && (!fc || SITE[SMP[m.sample_id].site_id].country === fc) && (!fs || SMP[m.sample_id].site_id === fs) && (!fq || m.qa === fq));
 }
 function renderRecords() {
  const R = rows(), per = window.innerWidth < 600 ? 15 : 40, pages = Math.max(1, Math.ceil(R.length / per));
@@ -200,7 +220,7 @@ function renderRecords() {
 let spage = 0, SROWS = null;
 const plain = v => String(v).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 function renderSites() {
- SROWS ||= META.sites.map(s => { const smps = META.samples.filter(x => x.site_id === s.site_id), srcs = [...new Set(smps.map(x => x.source_id))]; return {s, smp: smps[0], srcs, text: plain([s.site_id, s.name, s.region, cname(s.country), (CTY[s.country] || {}).en, s.site_type, s.status, tr(s.site_type), tr(s.status), ...srcs.map(srcShort)].join(' '))}; });
+ SROWS ||= META.sites.map(s => { const smps = OF[s.site_id] || [], srcs = [...new Set(smps.map(x => x.source_id))]; return {s, smp: smps[0], srcs, text: plain([s.site_id, s.name, s.region, cname(s.country), (CTY[s.country] || {}).en, s.site_type, s.status, tr(s.site_type), tr(s.status), ...srcs.map(srcShort)].join(' '))}; });
  const want = plain($('#sfind').value).split(/\s+/).filter(Boolean), L = SROWS.filter(r => want.every(w => r.text.includes(w))), per = window.innerWidth <= 600 ? 6 : 20, pages = Math.max(1, Math.ceil(L.length / per));
  spage = Math.max(0, Math.min(spage, pages - 1));
  $('#sinfo').textContent = L.length ? tr('Landfills {a} to {b} of {n}', {a: nf(spage * per + 1), b: nf(Math.min(L.length, spage * per + per)), n: nf(L.length)}) : tr('No matching landfill found. Try a country or a town.');
@@ -295,10 +315,11 @@ function regCsv() {
  return toCsv(head, grows().map(r => { const f = GF[r.landfill_id]; return Object.assign({}, r, {name: f.name, program: f.program === 'ECCC' ? 'Canada, federal' : f.program === 'BC' ? 'British Columbia' : 'England', waste: f.waste, waste_status: f.state}); }));
 }
 
-function init([meta, ms, cfg]) {
- META = meta; M = ms;
+function init([meta, packed, cfg]) {
+ META = meta;
  for (const s of meta.sites) SITE[s.site_id] = s;
- for (const s of meta.samples) SMP[s.sample_id] = s;
+ for (const s of meta.samples) { SMP[s.sample_id] = s; (OF[s.site_id] ||= []).push(s); }
+ const ms = M = unpack(packed);
  for (const s of meta.sources) SRC[s.source_id] = s;
  for (const c of meta.countries || []) { c.en = c.name; c.name = countryTxt(c); CTY[c.code] = c; }
  $('#k-src').textContent = meta.sources.length; $('#k-site').textContent = meta.sites.length; $('#k-smp').textContent = nf(meta.samples.length);
@@ -360,7 +381,7 @@ $('#totable').addEventListener('click', () => { const p = $('#par').value; $('#f
 $('#cpm').addEventListener('click', () => META && copy(measCsv(), tr('Values')));
 $('#cps').addEventListener('click', () => META && copy(sitesCsv(), tr('Landfills')));
 $('#cpt').addEventListener('click', () => copy(templateCsv(), tr('Template'), '#cptmsg', '#copybox2'));
-Promise.all([fetch(ROOT + 'assets/data/meta.json', {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error('meta ' + r.status); return r.json(); }), fetch(ROOT + 'assets/data/measurements.json', {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error('measurements ' + r.status); return r.json(); }), fetch(ROOT + 'atlas.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))])
+Promise.all([fetch(ROOT + 'assets/data/meta.json', {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error('meta ' + r.status); return r.json(); }), fetch(ROOT + 'assets/data/values.json', {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error('values ' + r.status); return r.json(); }), fetch(ROOT + 'atlas.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))])
  .then(init)
- .catch(e => { $('#readout').textContent = tr('Could not load the data files ({e}). The page needs assets/data/meta.json and assets/data/measurements.json.', {e: e.message}); });
+ .catch(e => { $('#readout').textContent = tr('Could not load the data files ({e}). The page needs assets/data/meta.json and assets/data/values.json.', {e: e.message}); });
 }

@@ -1,14 +1,14 @@
 {
- "version": "0.0.74",
+ "version": "0.0.75",
  "generated": "2026-12-29",
  "counts": {
   "checked": 0,
-  "sources": 496,
-  "sites": 1066,
-  "samples": 3231,
-  "measurements": 72960,
+  "sources": 497,
+  "sites": 1067,
+  "samples": 3234,
+  "measurements": 73034,
   "parameters": 153,
-  "screening_log": 678
+  "screening_log": 680
  },
  "countries": [
   {
@@ -256,8 +256,8 @@
    "iso_n3": "124",
    "name": "Canada",
    "continent": "North America",
-   "sites": 86,
-   "values": 18552,
+   "sites": 87,
+   "values": 18626,
    "regs": 25,
    "results": 69893
   },
@@ -4374,23 +4374,30 @@
    "doi": "",
    "url": "https://openaccess.marmara.edu.tr/entities/publication/98680134-cf35-4520-b2fc-6ae520514793",
    "year": 2011
+  },
+  "S0498": {
+   "short": "Kennedy & Lentz 2000",
+   "citation": "Kennedy & Lentz 2000, Treatment of landfill leachate using sequencing batch and continuous flow upflow anaerobic sludge blanket (UASB) reactors, Water Research 34(14):3640-3656",
+   "doi": "10.1016/S0043-1354(00)00114-7",
+   "url": "https://doi.org/10.1016/S0043-1354(00)00114-7",
+   "year": 2000
   }
  },
  "typical": {
   "zn": {
    "unit": "ug/L",
    "all": [
-    378,
+    379,
     14,
-    1923.0,
-    294.5,
+    1919.0,
+    297.0,
     false
    ],
    "active": [
-    198,
+    199,
     8,
-    2679.0,
-    494.0,
+    2667.0,
+    488.0,
     false
    ],
    "inactive": [
@@ -7099,9 +7106,9 @@
    "closed": 2006,
    "waste": "municipal",
    "operation": "controlled landfill; the site is now an ecological park",
-   "lat": -22.82,
-   "lon": -45.19,
-   "coord": "locality",
+   "lat": -22.8046,
+   "lon": -45.2277,
+   "coord": "paper",
    "samples": 1,
    "values": 110,
    "flagged": 25,
@@ -122244,6 +122251,62 @@
      "lo": 2941.0,
      "hi": 5340.0,
      "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CA-ON-0040",
+   "name": "Trail Road, Ottawa",
+   "country": "CA",
+   "region": "Ontario",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1980,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "stages 1 and 2 have no liner and no leachate collection; stage 3, opened in 1991, is lined and drained; leachate was pumped back onto the waste in the 1990s",
+   "lat": 45.23,
+   "lon": -75.75,
+   "coord": "locality",
+   "samples": 3,
+   "values": 74,
+   "flagged": 6,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0498"
+   ],
+   "key": {
+    "cl": {
+     "n": 2,
+     "med": 2407.0,
+     "lo": 1779.0,
+     "hi": 3035.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 123.5,
+     "lo": 82.0,
+     "hi": 165.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 350.0,
+     "lo": 300.0,
+     "hi": 400.0,
+     "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     }

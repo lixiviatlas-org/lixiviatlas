@@ -752,116 +752,116 @@ M00750,NG-RI-0003-S0005,S0005,ni,max,0.001,mg/L,1.0,ug/L,,,,Table 4 (highest of 
 M00751,NG-RI-0003-S0005,S0005,cd,mean,0.004,mg/L,4.0,ug/L,,,,Table 4,"LLM-assisted (web fetch), single extraction",unverified,
 M00752,NG-RI-0003-S0005,S0005,cd,min,0.003,mg/L,3.0,ug/L,,,,Table 4 (lowest of three printed replicates),"LLM-assisted (web fetch), single extraction",unverified,
 M00753,NG-RI-0003-S0005,S0005,cd,max,0.005,mg/L,5.0,ug/L,,,,Table 4 (highest of three printed replicates),"LLM-assisted (web fetch), single extraction",unverified,
-M00754,BR-SP-0001-S0006,S0006,as,mean,<10.0,ug/L,,ug/L,,<,10.0,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=2 analytical replicates
-M00755,BR-SP-0001-S0006,S0006,ba,mean,6.68,mg/L,6680.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=2 analytical replicates
-M00756,BR-SP-0001-S0006,S0006,ba,min,4.88,mg/L,4880.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00757,BR-SP-0001-S0006,S0006,ba,max,8.48,mg/L,8480.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00758,BR-SP-0001-S0006,S0006,ba,SD,2.55,mg/L,2550.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
-M00759,BR-SP-0001-S0006,S0006,b,mean,0.03,mg/L,30.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=2 analytical replicates
-M00760,BR-SP-0001-S0006,S0006,b,min,0.03,mg/L,30.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00761,BR-SP-0001-S0006,S0006,b,max,0.03,mg/L,30.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00762,BR-SP-0001-S0006,S0006,b,SD,0.01,mg/L,10.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
-M00763,BR-SP-0001-S0006,S0006,cd,mean,6.26,ug/L,6.26,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=4 analytical replicates; spike recovery 119.9%
-M00764,BR-SP-0001-S0006,S0006,cd,min,4.03,ug/L,4.03,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00765,BR-SP-0001-S0006,S0006,cd,max,11.71,ug/L,11.71,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00766,BR-SP-0001-S0006,S0006,cd,SD,3.66,ug/L,3.66,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
-M00767,BR-SP-0001-S0006,S0006,pb,mean,9.51,ug/L,9.51,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=3 analytical replicates
-M00768,BR-SP-0001-S0006,S0006,pb,min,7.51,ug/L,7.51,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00769,BR-SP-0001-S0006,S0006,pb,max,12.82,ug/L,12.82,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00770,BR-SP-0001-S0006,S0006,pb,SD,2.89,ug/L,2.89,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
-M00771,BR-SP-0001-S0006,S0006,cu,mean,0.14,mg/L,140.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=7 analytical replicates
-M00772,BR-SP-0001-S0006,S0006,cu,min,0.08,mg/L,80.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00773,BR-SP-0001-S0006,S0006,cu,max,0.21,mg/L,210.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00774,BR-SP-0001-S0006,S0006,cu,SD,0.05,mg/L,50.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
-M00775,BR-SP-0001-S0006,S0006,cr,mean,85.73,ug/L,85.73,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,"N=1 analytical replicates; N printed as 1, but the minimum, maximum and Sp match N=2; check replicate count"
-M00776,BR-SP-0001-S0006,S0006,cr,min,78.00,ug/L,78.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,"N printed as 1, but the minimum, maximum and Sp match N=2; check replicate count"
-M00777,BR-SP-0001-S0006,S0006,cr,max,93.46,ug/L,93.46,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,"N printed as 1, but the minimum, maximum and Sp match N=2; check replicate count"
-M00778,BR-SP-0001-S0006,S0006,cr,SD,10.93,ug/L,10.93,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,"labelled Sp in the paper and not defined; equals the sample SD in every N=2 row; N printed as 1, but the minimum, maximum and Sp match N=2; check replicate count"
-M00779,BR-SP-0001-S0006,S0006,sn,mean,<1.0,mg/L,,ug/L,,<,1000.0,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=2 analytical replicates
-M00780,BR-SP-0001-S0006,S0006,fe,mean,6.84,mg/L,6.84,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=7 analytical replicates
-M00781,BR-SP-0001-S0006,S0006,fe,min,3.71,mg/L,3.71,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00782,BR-SP-0001-S0006,S0006,fe,max,10.88,mg/L,10.88,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00783,BR-SP-0001-S0006,S0006,fe,SD,2.38,mg/L,2.38,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
-M00784,BR-SP-0001-S0006,S0006,fe2,mean,1.09,mg/L,1.09,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=6 analytical replicates
-M00785,BR-SP-0001-S0006,S0006,fe2,min,0.98,mg/L,0.98,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00786,BR-SP-0001-S0006,S0006,fe2,max,1.21,mg/L,1.21,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00787,BR-SP-0001-S0006,S0006,fe2,SD,0.10,mg/L,0.1,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
-M00788,BR-SP-0001-S0006,S0006,f,mean,0.17,mg/L,0.17,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N not printed
-M00789,BR-SP-0001-S0006,S0006,f,min,0.17,mg/L,0.17,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00790,BR-SP-0001-S0006,S0006,f,max,0.17,mg/L,0.17,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00791,BR-SP-0001-S0006,S0006,f,SD,0.01,mg/L,0.01,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
-M00792,BR-SP-0001-S0006,S0006,mn,mean,0.42,mg/L,0.42,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=7 analytical replicates
-M00793,BR-SP-0001-S0006,S0006,mn,min,0.36,mg/L,0.36,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00794,BR-SP-0001-S0006,S0006,mn,max,0.54,mg/L,0.54,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00795,BR-SP-0001-S0006,S0006,mn,SD,0.06,mg/L,0.06,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
-M00796,BR-SP-0001-S0006,S0006,hg,mean,< 11.0,ug/L,,ug/L,,<,11.0,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=2 analytical replicates
-M00797,BR-SP-0001-S0006,S0006,ni,mean,4.03,mg/L,4030.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=5 analytical replicates
-M00798,BR-SP-0001-S0006,S0006,ni,min,2.72,mg/L,2720.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00799,BR-SP-0001-S0006,S0006,ni,max,5.06,mg/L,5060.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00800,BR-SP-0001-S0006,S0006,ni,SD,0.84,mg/L,840.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
-M00801,BR-SP-0001-S0006,S0006,nh3n,mean,398.02,mg/L,398.02,mg/L,as N,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=8 analytical replicates
-M00802,BR-SP-0001-S0006,S0006,nh3n,min,273.31,mg/L,273.31,mg/L,as N,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00803,BR-SP-0001-S0006,S0006,nh3n,max,544.04,mg/L,544.04,mg/L,as N,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00804,BR-SP-0001-S0006,S0006,nh3n,SD,121.45,mg/L,121.45,mg/L,as N,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
-M00805,BR-SP-0001-S0006,S0006,orgn,mean,28.80,mg/L,28.8,mg/L,as N,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=4 analytical replicates
-M00806,BR-SP-0001-S0006,S0006,orgn,min,2.50,mg/L,2.5,mg/L,as N,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00807,BR-SP-0001-S0006,S0006,orgn,max,49.57,mg/L,49.57,mg/L,as N,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00808,BR-SP-0001-S0006,S0006,orgn,SD,21.64,mg/L,21.64,mg/L,as N,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
-M00809,BR-SP-0001-S0006,S0006,ag,mean,68.22,ug/L,68.22,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=3 analytical replicates
-M00810,BR-SP-0001-S0006,S0006,ag,min,4.67,ug/L,4.67,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00811,BR-SP-0001-S0006,S0006,ag,max,110.00,ug/L,110.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00812,BR-SP-0001-S0006,S0006,ag,SD,55.94,ug/L,55.94,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
-M00813,BR-SP-0001-S0006,S0006,s2,mean,< 0.002,ug/L,,ug/L,,<,0.002,Table 2,"LLM-assisted (web fetch), single extraction",flagged,N=2 analytical replicates; a detection limit of 0.002 ug/L is implausible for sulfide; unit likely misprinted
-M00814,BR-SP-0001-S0006,S0006,zn,mean,0.45,mg/L,450.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=8 analytical replicates
-M00815,BR-SP-0001-S0006,S0006,zn,min,0.04,mg/L,40.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00816,BR-SP-0001-S0006,S0006,zn,max,1.10,mg/L,1100.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00817,BR-SP-0001-S0006,S0006,zn,SD,0.34,mg/L,340.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
-M00818,BR-SP-0001-S0006,S0006,oilgrease,mean,< 5.0,mg/L,,mg/L,,<,5.0,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=2 analytical replicates; hexane-extractable material; spike recovery 132.70%
-M00819,BR-SP-0001-S0006,S0006,phenols,mean,0.42,mg/L,0.42,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=2 analytical replicates
-M00820,BR-SP-0001-S0006,S0006,phenols,min,0.41,mg/L,0.41,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00821,BR-SP-0001-S0006,S0006,phenols,max,0.42,mg/L,0.42,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00822,BR-SP-0001-S0006,S0006,phenols,SD,0.01,mg/L,0.01,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
-M00823,BR-SP-0001-S0006,S0006,p,mean,8.69,mg/L,8.69,mg/L,form not stated,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=2 analytical replicates
-M00824,BR-SP-0001-S0006,S0006,p,min,8.69,mg/L,8.69,mg/L,form not stated,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00825,BR-SP-0001-S0006,S0006,p,max,8.69,mg/L,8.69,mg/L,form not stated,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00826,BR-SP-0001-S0006,S0006,p,SD,0.01,mg/L,0.01,mg/L,form not stated,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
-M00827,BR-SP-0001-S0006,S0006,ph,mean,8.05,-,8.05,pH units,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=2 analytical replicates
-M00828,BR-SP-0001-S0006,S0006,ph,min,7.90,-,7.9,pH units,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00829,BR-SP-0001-S0006,S0006,ph,max,8.20,-,8.2,pH units,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00830,BR-SP-0001-S0006,S0006,ph,SD,0.21,-,0.21,pH units,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
-M00831,BR-SP-0001-S0006,S0006,ec,mean,7.074,mS/cm,7074.0,uS/cm,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=2 analytical replicates
-M00832,BR-SP-0001-S0006,S0006,ec,min,6.683,mS/cm,6683.0,uS/cm,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00833,BR-SP-0001-S0006,S0006,ec,max,7.464,mS/cm,7464.0,uS/cm,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00834,BR-SP-0001-S0006,S0006,ec,SD,0.552,mS/cm,552.0,uS/cm,,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
-M00835,BR-SP-0001-S0006,S0006,cod,mean,1013,mg/L,1013.0,mg/L,as O2,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=12 analytical replicates
-M00836,BR-SP-0001-S0006,S0006,cod,min,939,mg/L,939.0,mg/L,as O2,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00837,BR-SP-0001-S0006,S0006,cod,max,1105,mg/L,1105.0,mg/L,as O2,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00838,BR-SP-0001-S0006,S0006,cod,SD,51,mg/L,51.0,mg/L,as O2,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
-M00839,BR-SP-0001-S0006,S0006,bod5,mean,ND,mg/L,,mg/L,as O2,ND,5.0,Table 2,"LLM-assisted (web fetch), single extraction",unverified,"N=6 analytical replicates; Table 2 gives ND, the text calls BOD negligible (below 5.0 mg/L)"
-M00840,BR-SP-0001-S0006,S0006,toc,mean,286,mg/L,286.0,mg/L,as C,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,N=3 analytical replicates
-M00841,BR-SP-0001-S0006,S0006,toc,min,267,mg/L,267.0,mg/L,as C,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00842,BR-SP-0001-S0006,S0006,toc,max,317,mg/L,317.0,mg/L,as C,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,
-M00843,BR-SP-0001-S0006,S0006,toc,SD,27,mg/L,27.0,mg/L,as C,,,Table 2,"LLM-assisted (web fetch), single extraction",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
-M00844,BR-SP-0001-S0006,S0006,tfs,mean,3.669.50,mg/L,3669.5,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,"N=2 analytical replicates; unit not printed in the row; mg/L assumed; printed with '.' as thousands separator, read as 3669.50"
-M00845,BR-SP-0001-S0006,S0006,tfs,min,3.653.00,mg/L,3653.0,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,"unit not printed in the row; mg/L assumed; printed with '.' as thousands separator, read as 3653.00"
-M00846,BR-SP-0001-S0006,S0006,tfs,max,3.686.00,mg/L,3686.0,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,"unit not printed in the row; mg/L assumed; printed with '.' as thousands separator, read as 3686.00"
-M00847,BR-SP-0001-S0006,S0006,tfs,SD,23.33,mg/L,23.33,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row; unit not printed in the row; mg/L assumed
-M00848,BR-SP-0001-S0006,S0006,tvs,mean,1.032.50,mg/L,1032.5,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,"N=2 analytical replicates; unit not printed in the row; mg/L assumed; printed with '.' as thousands separator, read as 1032.50"
-M00849,BR-SP-0001-S0006,S0006,tvs,min,1.008.00,mg/L,1008.0,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,"unit not printed in the row; mg/L assumed; printed with '.' as thousands separator, read as 1008.00"
-M00850,BR-SP-0001-S0006,S0006,tvs,max,1.057.00,mg/L,1057.0,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,"unit not printed in the row; mg/L assumed; printed with '.' as thousands separator, read as 1057.00"
-M00851,BR-SP-0001-S0006,S0006,tvs,SD,34.65,mg/L,34.65,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row; unit not printed in the row; mg/L assumed
-M00852,BR-SP-0001-S0006,S0006,fss,mean,22.33,mg/L,22.33,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,N=3 analytical replicates; unit not printed in the row; mg/L assumed
-M00853,BR-SP-0001-S0006,S0006,fss,min,10.00,mg/L,10.0,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,unit not printed in the row; mg/L assumed
-M00854,BR-SP-0001-S0006,S0006,fss,max,37.00,mg/L,37.0,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,unit not printed in the row; mg/L assumed
-M00855,BR-SP-0001-S0006,S0006,fss,SD,13.65,mg/L,13.65,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row; unit not printed in the row; mg/L assumed
-M00856,BR-SP-0001-S0006,S0006,vss,mean,13.17,mg/L,13.17,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,N=3 analytical replicates; unit not printed in the row; mg/L assumed
-M00857,BR-SP-0001-S0006,S0006,vss,min,4.50,mg/L,4.5,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,unit not printed in the row; mg/L assumed
-M00858,BR-SP-0001-S0006,S0006,vss,max,25.00,mg/L,25.0,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,unit not printed in the row; mg/L assumed
-M00859,BR-SP-0001-S0006,S0006,vss,SD,10.61,mg/L,10.61,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row; unit not printed in the row; mg/L assumed
-M00860,BR-SP-0001-S0006,S0006,tss,mean,38.75,mg/L,38.75,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,N=2 analytical replicates; unit not printed in the row; mg/L assumed
-M00861,BR-SP-0001-S0006,S0006,tss,min,36.00,mg/L,36.0,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,unit not printed in the row; mg/L assumed
-M00862,BR-SP-0001-S0006,S0006,tss,max,41.50,mg/L,41.5,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,unit not printed in the row; mg/L assumed
-M00863,BR-SP-0001-S0006,S0006,tss,SD,3.89,mg/L,3.89,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction",flagged,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row; unit not printed in the row; mg/L assumed
+M00754,BR-SP-0001-S0006,S0006,as,mean,<10.0,ug/L,,ug/L,,<,10.0,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=2 analytical replicates
+M00755,BR-SP-0001-S0006,S0006,ba,mean,6.68,mg/L,6680.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=2 analytical replicates
+M00756,BR-SP-0001-S0006,S0006,ba,min,4.88,mg/L,4880.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00757,BR-SP-0001-S0006,S0006,ba,max,8.48,mg/L,8480.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00758,BR-SP-0001-S0006,S0006,ba,SD,2.55,mg/L,2550.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
+M00759,BR-SP-0001-S0006,S0006,b,mean,0.03,mg/L,30.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=2 analytical replicates
+M00760,BR-SP-0001-S0006,S0006,b,min,0.03,mg/L,30.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00761,BR-SP-0001-S0006,S0006,b,max,0.03,mg/L,30.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00762,BR-SP-0001-S0006,S0006,b,SD,0.01,mg/L,10.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
+M00763,BR-SP-0001-S0006,S0006,cd,mean,6.26,ug/L,6.26,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=4 analytical replicates; spike recovery 119.9%
+M00764,BR-SP-0001-S0006,S0006,cd,min,4.03,ug/L,4.03,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00765,BR-SP-0001-S0006,S0006,cd,max,11.71,ug/L,11.71,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00766,BR-SP-0001-S0006,S0006,cd,SD,3.66,ug/L,3.66,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
+M00767,BR-SP-0001-S0006,S0006,pb,mean,9.51,ug/L,9.51,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=3 analytical replicates
+M00768,BR-SP-0001-S0006,S0006,pb,min,7.51,ug/L,7.51,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00769,BR-SP-0001-S0006,S0006,pb,max,12.82,ug/L,12.82,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00770,BR-SP-0001-S0006,S0006,pb,SD,2.89,ug/L,2.89,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
+M00771,BR-SP-0001-S0006,S0006,cu,mean,0.14,mg/L,140.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=7 analytical replicates
+M00772,BR-SP-0001-S0006,S0006,cu,min,0.08,mg/L,80.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00773,BR-SP-0001-S0006,S0006,cu,max,0.21,mg/L,210.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00774,BR-SP-0001-S0006,S0006,cu,SD,0.05,mg/L,50.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
+M00775,BR-SP-0001-S0006,S0006,cr,mean,85.73,ug/L,85.73,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,"N=1 analytical replicates; N printed as 1, but the minimum, maximum and Sp match N=2; check replicate count"
+M00776,BR-SP-0001-S0006,S0006,cr,min,78.00,ug/L,78.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,"N printed as 1, but the minimum, maximum and Sp match N=2; check replicate count"
+M00777,BR-SP-0001-S0006,S0006,cr,max,93.46,ug/L,93.46,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,"N printed as 1, but the minimum, maximum and Sp match N=2; check replicate count"
+M00778,BR-SP-0001-S0006,S0006,cr,SD,10.93,ug/L,10.93,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,"labelled Sp in the paper and not defined; equals the sample SD in every N=2 row; N printed as 1, but the minimum, maximum and Sp match N=2; check replicate count"
+M00779,BR-SP-0001-S0006,S0006,sn,mean,<1.0,mg/L,,ug/L,,<,1000.0,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=2 analytical replicates
+M00780,BR-SP-0001-S0006,S0006,fe,mean,6.84,mg/L,6.84,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=7 analytical replicates
+M00781,BR-SP-0001-S0006,S0006,fe,min,3.71,mg/L,3.71,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00782,BR-SP-0001-S0006,S0006,fe,max,10.88,mg/L,10.88,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00783,BR-SP-0001-S0006,S0006,fe,SD,2.38,mg/L,2.38,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
+M00784,BR-SP-0001-S0006,S0006,fe2,mean,1.09,mg/L,1.09,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=6 analytical replicates
+M00785,BR-SP-0001-S0006,S0006,fe2,min,0.98,mg/L,0.98,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00786,BR-SP-0001-S0006,S0006,fe2,max,1.21,mg/L,1.21,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00787,BR-SP-0001-S0006,S0006,fe2,SD,0.10,mg/L,0.1,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
+M00788,BR-SP-0001-S0006,S0006,f,mean,0.17,mg/L,0.17,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N not printed
+M00789,BR-SP-0001-S0006,S0006,f,min,0.17,mg/L,0.17,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00790,BR-SP-0001-S0006,S0006,f,max,0.17,mg/L,0.17,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00791,BR-SP-0001-S0006,S0006,f,SD,0.01,mg/L,0.01,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
+M00792,BR-SP-0001-S0006,S0006,mn,mean,0.42,mg/L,0.42,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=7 analytical replicates
+M00793,BR-SP-0001-S0006,S0006,mn,min,0.36,mg/L,0.36,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00794,BR-SP-0001-S0006,S0006,mn,max,0.54,mg/L,0.54,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00795,BR-SP-0001-S0006,S0006,mn,SD,0.06,mg/L,0.06,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
+M00796,BR-SP-0001-S0006,S0006,hg,mean,< 11.0,ug/L,,ug/L,,<,11.0,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=2 analytical replicates
+M00797,BR-SP-0001-S0006,S0006,ni,mean,4.03,mg/L,4030.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=5 analytical replicates
+M00798,BR-SP-0001-S0006,S0006,ni,min,2.72,mg/L,2720.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00799,BR-SP-0001-S0006,S0006,ni,max,5.06,mg/L,5060.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00800,BR-SP-0001-S0006,S0006,ni,SD,0.84,mg/L,840.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
+M00801,BR-SP-0001-S0006,S0006,nh3n,mean,398.02,mg/L,398.02,mg/L,as N,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=8 analytical replicates
+M00802,BR-SP-0001-S0006,S0006,nh3n,min,273.31,mg/L,273.31,mg/L,as N,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00803,BR-SP-0001-S0006,S0006,nh3n,max,544.04,mg/L,544.04,mg/L,as N,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00804,BR-SP-0001-S0006,S0006,nh3n,SD,121.45,mg/L,121.45,mg/L,as N,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
+M00805,BR-SP-0001-S0006,S0006,orgn,mean,28.80,mg/L,28.8,mg/L,as N,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=4 analytical replicates
+M00806,BR-SP-0001-S0006,S0006,orgn,min,2.50,mg/L,2.5,mg/L,as N,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00807,BR-SP-0001-S0006,S0006,orgn,max,49.57,mg/L,49.57,mg/L,as N,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00808,BR-SP-0001-S0006,S0006,orgn,SD,21.64,mg/L,21.64,mg/L,as N,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
+M00809,BR-SP-0001-S0006,S0006,ag,mean,68.22,ug/L,68.22,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=3 analytical replicates
+M00810,BR-SP-0001-S0006,S0006,ag,min,4.67,ug/L,4.67,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00811,BR-SP-0001-S0006,S0006,ag,max,110.00,ug/L,110.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00812,BR-SP-0001-S0006,S0006,ag,SD,55.94,ug/L,55.94,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
+M00813,BR-SP-0001-S0006,S0006,s2,mean,< 0.002,ug/L,,ug/L,,<,0.002,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,N=2 analytical replicates; a detection limit of 0.002 ug/L is implausible for sulfide; unit likely misprinted
+M00814,BR-SP-0001-S0006,S0006,zn,mean,0.45,mg/L,450.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=8 analytical replicates
+M00815,BR-SP-0001-S0006,S0006,zn,min,0.04,mg/L,40.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00816,BR-SP-0001-S0006,S0006,zn,max,1.10,mg/L,1100.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00817,BR-SP-0001-S0006,S0006,zn,SD,0.34,mg/L,340.0,ug/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
+M00818,BR-SP-0001-S0006,S0006,oilgrease,mean,< 5.0,mg/L,,mg/L,,<,5.0,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=2 analytical replicates; hexane-extractable material; spike recovery 132.70%
+M00819,BR-SP-0001-S0006,S0006,phenols,mean,0.42,mg/L,0.42,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=2 analytical replicates
+M00820,BR-SP-0001-S0006,S0006,phenols,min,0.41,mg/L,0.41,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00821,BR-SP-0001-S0006,S0006,phenols,max,0.42,mg/L,0.42,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00822,BR-SP-0001-S0006,S0006,phenols,SD,0.01,mg/L,0.01,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
+M00823,BR-SP-0001-S0006,S0006,p,mean,8.69,mg/L,8.69,mg/L,form not stated,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=2 analytical replicates
+M00824,BR-SP-0001-S0006,S0006,p,min,8.69,mg/L,8.69,mg/L,form not stated,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00825,BR-SP-0001-S0006,S0006,p,max,8.69,mg/L,8.69,mg/L,form not stated,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00826,BR-SP-0001-S0006,S0006,p,SD,0.01,mg/L,0.01,mg/L,form not stated,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
+M00827,BR-SP-0001-S0006,S0006,ph,mean,8.05,-,8.05,pH units,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=2 analytical replicates
+M00828,BR-SP-0001-S0006,S0006,ph,min,7.90,-,7.9,pH units,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00829,BR-SP-0001-S0006,S0006,ph,max,8.20,-,8.2,pH units,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00830,BR-SP-0001-S0006,S0006,ph,SD,0.21,-,0.21,pH units,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
+M00831,BR-SP-0001-S0006,S0006,ec,mean,7.074,mS/cm,7074.0,uS/cm,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=2 analytical replicates
+M00832,BR-SP-0001-S0006,S0006,ec,min,6.683,mS/cm,6683.0,uS/cm,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00833,BR-SP-0001-S0006,S0006,ec,max,7.464,mS/cm,7464.0,uS/cm,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00834,BR-SP-0001-S0006,S0006,ec,SD,0.552,mS/cm,552.0,uS/cm,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
+M00835,BR-SP-0001-S0006,S0006,cod,mean,1013,mg/L,1013.0,mg/L,as O2,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=12 analytical replicates
+M00836,BR-SP-0001-S0006,S0006,cod,min,939,mg/L,939.0,mg/L,as O2,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00837,BR-SP-0001-S0006,S0006,cod,max,1105,mg/L,1105.0,mg/L,as O2,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00838,BR-SP-0001-S0006,S0006,cod,SD,51,mg/L,51.0,mg/L,as O2,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
+M00839,BR-SP-0001-S0006,S0006,bod5,mean,ND,mg/L,,mg/L,as O2,ND,5.0,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,"N=6 analytical replicates; Table 2 gives ND, the text calls BOD negligible (below 5.0 mg/L)"
+M00840,BR-SP-0001-S0006,S0006,toc,mean,286,mg/L,286.0,mg/L,as C,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,N=3 analytical replicates
+M00841,BR-SP-0001-S0006,S0006,toc,min,267,mg/L,267.0,mg/L,as C,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00842,BR-SP-0001-S0006,S0006,toc,max,317,mg/L,317.0,mg/L,as C,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,
+M00843,BR-SP-0001-S0006,S0006,toc,SD,27,mg/L,27.0,mg/L,as C,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",unverified,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row
+M00844,BR-SP-0001-S0006,S0006,tfs,mean,3.669.50,mg/L,3669.5,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,"N=2 analytical replicates; unit not printed in the row; mg/L assumed; printed with '.' as thousands separator, read as 3669.50"
+M00845,BR-SP-0001-S0006,S0006,tfs,min,3.653.00,mg/L,3653.0,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,"unit not printed in the row; mg/L assumed; printed with '.' as thousands separator, read as 3653.00"
+M00846,BR-SP-0001-S0006,S0006,tfs,max,3.686.00,mg/L,3686.0,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,"unit not printed in the row; mg/L assumed; printed with '.' as thousands separator, read as 3686.00"
+M00847,BR-SP-0001-S0006,S0006,tfs,SD,23.33,mg/L,23.33,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row; unit not printed in the row; mg/L assumed
+M00848,BR-SP-0001-S0006,S0006,tvs,mean,1.032.50,mg/L,1032.5,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,"N=2 analytical replicates; unit not printed in the row; mg/L assumed; printed with '.' as thousands separator, read as 1032.50"
+M00849,BR-SP-0001-S0006,S0006,tvs,min,1.008.00,mg/L,1008.0,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,"unit not printed in the row; mg/L assumed; printed with '.' as thousands separator, read as 1008.00"
+M00850,BR-SP-0001-S0006,S0006,tvs,max,1.057.00,mg/L,1057.0,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,"unit not printed in the row; mg/L assumed; printed with '.' as thousands separator, read as 1057.00"
+M00851,BR-SP-0001-S0006,S0006,tvs,SD,34.65,mg/L,34.65,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row; unit not printed in the row; mg/L assumed
+M00852,BR-SP-0001-S0006,S0006,fss,mean,22.33,mg/L,22.33,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,N=3 analytical replicates; unit not printed in the row; mg/L assumed
+M00853,BR-SP-0001-S0006,S0006,fss,min,10.00,mg/L,10.0,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,unit not printed in the row; mg/L assumed
+M00854,BR-SP-0001-S0006,S0006,fss,max,37.00,mg/L,37.0,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,unit not printed in the row; mg/L assumed
+M00855,BR-SP-0001-S0006,S0006,fss,SD,13.65,mg/L,13.65,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row; unit not printed in the row; mg/L assumed
+M00856,BR-SP-0001-S0006,S0006,vss,mean,13.17,mg/L,13.17,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,N=3 analytical replicates; unit not printed in the row; mg/L assumed
+M00857,BR-SP-0001-S0006,S0006,vss,min,4.50,mg/L,4.5,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,unit not printed in the row; mg/L assumed
+M00858,BR-SP-0001-S0006,S0006,vss,max,25.00,mg/L,25.0,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,unit not printed in the row; mg/L assumed
+M00859,BR-SP-0001-S0006,S0006,vss,SD,10.61,mg/L,10.61,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row; unit not printed in the row; mg/L assumed
+M00860,BR-SP-0001-S0006,S0006,tss,mean,38.75,mg/L,38.75,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,N=2 analytical replicates; unit not printed in the row; mg/L assumed
+M00861,BR-SP-0001-S0006,S0006,tss,min,36.00,mg/L,36.0,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,unit not printed in the row; mg/L assumed
+M00862,BR-SP-0001-S0006,S0006,tss,max,41.50,mg/L,41.5,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,unit not printed in the row; mg/L assumed
+M00863,BR-SP-0001-S0006,S0006,tss,SD,3.89,mg/L,3.89,mg/L,,,,Table 2,"LLM-assisted (web fetch), single extraction; checked against Table 2 of the PDF",flagged,labelled Sp in the paper and not defined; equals the sample SD in every N=2 row; unit not printed in the row; mg/L assumed
 M00864,GH-XX-0001-S0007,S0007,bod5,not stated,424,mg/L,424.0,mg/L,as O2,,,Table 1,"LLM-assisted (web fetch), single extraction",flagged,"Table 1 gives 424 mg/L, the text gives 432.98 mg/L"
 M00865,GH-XX-0001-S0007,S0007,cod,not stated,850,mg/L,850.0,mg/L,as O2,,,Table 1,"LLM-assisted (web fetch), single extraction",unverified,
 M00866,GH-XX-0001-S0007,S0007,tcoli,not stated,1.5 × 10³,not stated,1500.0,not stated,,,,Table 1,"LLM-assisted (web fetch), single extraction",flagged,unit not printed
@@ -72959,3 +72959,77 @@ M72959,TR-55-0002-S0497-2010-01,S0497,nh3n,single,1630,mg/L,1630.0,mg/L,as N,,,T
 M72960,TR-55-0002-S0497-2010-01,S0497,color,single,13500,CU,13500.0,CU,"apparent colour, platinum-cobalt units",,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,the paper does not say whether the sample was filtered
 M72961,TR-55-0002-S0497-2010-01,S0497,cl,single,2600,mg/L,2600.0,mg/L,,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
 M72962,TR-55-0002-S0497-2010-01,S0497,p,single,21.5,mg/L,21.5,mg/L,form not stated,,,Table 2,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,total phosphorus
+M72963,CA-ON-0040-S0498,S0498,ec,min,1.7,mS/cm,1700.0,uS/cm,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",flagged,"printed as umho/cm, read as mS/cm: the chloride alone needs a thousand times more"
+M72964,CA-ON-0040-S0498,S0498,ec,max,13.5,mS/cm,13500.0,uS/cm,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",flagged,"printed as umho/cm, read as mS/cm: the chloride alone needs a thousand times more"
+M72965,CA-ON-0040-S0498,S0498,ph,min,6.9,-,6.9,pH units,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72966,CA-ON-0040-S0498,S0498,ph,max,9.0,-,9.0,pH units,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72967,CA-ON-0040-S0498,S0498,cod,min,3210,mg/L,3210.0,mg/L,as O2,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,Table 3 prints the same range as soluble COD
+M72968,CA-ON-0040-S0498,S0498,cod,max,9190,mg/L,9190.0,mg/L,as O2,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,Table 3 prints the same range as soluble COD
+M72969,CA-ON-0040-S0498,S0498,al,min,<0.02,mg/L,,ug/L,,<,20.0,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72970,CA-ON-0040-S0498,S0498,al,max,0.92,mg/L,920.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72971,CA-ON-0040-S0498,S0498,b,min,1.82,mg/L,1820.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72972,CA-ON-0040-S0498,S0498,b,max,9.63,mg/L,9630.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72973,CA-ON-0040-S0498,S0498,ba,min,0.006,mg/L,6.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72974,CA-ON-0040-S0498,S0498,ba,max,0.164,mg/L,164.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72975,CA-ON-0040-S0498,S0498,ca,min,2.15,mg/L,2.15,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72976,CA-ON-0040-S0498,S0498,ca,max,113.90,mg/L,113.9,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72977,CA-ON-0040-S0498,S0498,fe,min,1.28,mg/L,1.28,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72978,CA-ON-0040-S0498,S0498,fe,max,4.90,mg/L,4.9,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72979,CA-ON-0040-S0498,S0498,k,min,161.9,mg/L,161.9,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72980,CA-ON-0040-S0498,S0498,k,max,1993.8,mg/L,1993.8,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72981,CA-ON-0040-S0498,S0498,li,min,0.017,mg/L,17.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72982,CA-ON-0040-S0498,S0498,li,max,0.171,mg/L,171.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72983,CA-ON-0040-S0498,S0498,mg,min,181.40,mg/L,181.4,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72984,CA-ON-0040-S0498,S0498,mg,max,627.48,mg/L,627.48,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72985,CA-ON-0040-S0498,S0498,mn,min,0.028,mg/L,0.028,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72986,CA-ON-0040-S0498,S0498,mn,max,1.541,mg/L,1.541,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72987,CA-ON-0040-S0498,S0498,na,min,672.40,mg/L,672.4,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72988,CA-ON-0040-S0498,S0498,na,max,1748.46,mg/L,1748.46,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72989,CA-ON-0040-S0498,S0498,p,min,<0.5,mg/L,,mg/L,form not stated,<,0.5,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72990,CA-ON-0040-S0498,S0498,p,max,27.0,mg/L,27.0,mg/L,form not stated,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72991,CA-ON-0040-S0498,S0498,sr,min,0.137,mg/L,137.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72992,CA-ON-0040-S0498,S0498,sr,max,5.005,mg/L,5005.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72993,CA-ON-0040-S0498,S0498,cd,min,<0.008,mg/L,,ug/L,,<,8.0,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72994,CA-ON-0040-S0498,S0498,cd,max,0.012,mg/L,12.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72995,CA-ON-0040-S0498,S0498,co,min,<0.008,mg/L,,ug/L,,<,8.0,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72996,CA-ON-0040-S0498,S0498,co,max,0.011,mg/L,11.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72997,CA-ON-0040-S0498,S0498,cr,min,<0.015,mg/L,,ug/L,,<,15.0,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72998,CA-ON-0040-S0498,S0498,cr,max,0.092,mg/L,92.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M72999,CA-ON-0040-S0498,S0498,cu,min,0.008,mg/L,8.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73000,CA-ON-0040-S0498,S0498,cu,max,0.061,mg/L,61.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73001,CA-ON-0040-S0498,S0498,mo,min,0.004,mg/L,4.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73002,CA-ON-0040-S0498,S0498,mo,max,<0.015,mg/L,,ug/L,,<,15.0,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73003,CA-ON-0040-S0498,S0498,ni,min,0.02,mg/L,20.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73004,CA-ON-0040-S0498,S0498,ni,max,0.27,mg/L,270.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73005,CA-ON-0040-S0498,S0498,pb,min,<0.04,mg/L,,ug/L,,<,40.0,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73006,CA-ON-0040-S0498,S0498,pb,max,<0.06,mg/L,,ug/L,,<,60.0,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73007,CA-ON-0040-S0498,S0498,zn,min,0.035,mg/L,35.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73008,CA-ON-0040-S0498,S0498,zn,max,0.429,mg/L,429.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73009,CA-ON-0040-S0498,S0498,v,min,0.31,mg/L,310.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73010,CA-ON-0040-S0498,S0498,v,max,0.32,mg/L,320.0,ug/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73011,CA-ON-0040-S0498,S0498,so4,min,<20,mg/L,,mg/L,as SO4,<,20.0,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73012,CA-ON-0040-S0498,S0498,so4,max,165,mg/L,165.0,mg/L,as SO4,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73013,CA-ON-0040-S0498,S0498,cl,min,755.91,mg/L,755.91,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73014,CA-ON-0040-S0498,S0498,cl,max,3035,mg/L,3035.0,mg/L,,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73015,CA-ON-0040-S0498,S0498,s_tot,min,7.44,mg/L,7.44,mg/L,as S,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",flagged,"doubtful: Fig. 13 calls it sulphide measured as elemental sulphur, but the methods name only an ICP scan, and the sulfate holds more sulfur than this"
+M73016,CA-ON-0040-S0498,S0498,s_tot,max,36.22,mg/L,36.22,mg/L,as S,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",flagged,"doubtful: Fig. 13 calls it sulphide measured as elemental sulphur, but the methods name only an ICP scan, and the sulfate holds more sulfur than this"
+M73017,CA-ON-0040-S0498,S0498,f,max,<1,mg/L,,mg/L,,<,1.0,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,printed as a single limit
+M73018,CA-ON-0040-S0498,S0498,po4,max,<10,mg/L,,mg/L,as reported (PO4 or P not stated),<,10.0,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,"printed as HPO4, a single limit"
+M73019,CA-ON-0040-S0498,S0498,no3n,min,<2,mg/L,,mg/L,as N (converted from NO3- x 0.2259),<,0.4518,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,printed as NO3
+M73020,CA-ON-0040-S0498,S0498,no3n,max,11,mg/L,2.4849,mg/L,as N (converted from NO3- x 0.2259),,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,printed as NO3
+M73021,CA-ON-0040-S0498-SBR,S0498,cl,mean,1779,mg/L,1779.0,mg/L,,,,Table 7,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73022,CA-ON-0040-S0498-SBR,S0498,so4,mean,82,mg/L,82.0,mg/L,as SO4,,,Table 7,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73023,CA-ON-0040-S0498-SBR,S0498,p,mean,6,mg/L,6.0,mg/L,form not stated,,,Table 7,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73024,CA-ON-0040-S0498-SBR,S0498,zn,mean,0.3,mg/L,300.0,ug/L,,,,Table 7,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73025,CA-ON-0040-S0498-SBR,S0498,s2,mean,21,mg/L,21000.0,ug/L,,,,Table 7,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",flagged,"doubtful: Fig. 13 calls it sulphide measured as elemental sulphur, but the methods name only an ICP scan, and the sulfate holds more sulfur than this"
+M73026,CA-ON-0040-S0498-SBR,S0498,vfa,min,1100,mg/L,1100.0,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,"sum of acetic, butyric and propionic acid; range of the averages of the runs"
+M73027,CA-ON-0040-S0498-SBR,S0498,vfa,max,2200,mg/L,2200.0,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,"sum of acetic, butyric and propionic acid; range of the averages of the runs"
+M73028,CA-ON-0040-S0498-UASB,S0498,cl,mean,3035,mg/L,3035.0,mg/L,,,,Table 7,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73029,CA-ON-0040-S0498-UASB,S0498,so4,mean,165,mg/L,165.0,mg/L,as SO4,,,Table 7,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73030,CA-ON-0040-S0498-UASB,S0498,p,mean,2,mg/L,2.0,mg/L,form not stated,,,Table 7,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73031,CA-ON-0040-S0498-UASB,S0498,zn,mean,0.4,mg/L,400.0,ug/L,,,,Table 7,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,
+M73032,CA-ON-0040-S0498-UASB,S0498,s2,mean,35,mg/L,35000.0,ug/L,,,,Table 7,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",flagged,"doubtful: Fig. 13 calls it sulphide measured as elemental sulphur, but the methods name only an ICP scan, and the sulfate holds more sulfur than this"
+M73033,CA-ON-0040-S0498-UASB,S0498,cod,min,4800,mg/L,4800.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,soluble COD; range of the averages of the runs
+M73034,CA-ON-0040-S0498-UASB,S0498,cod,max,9840,mg/L,9840.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,soluble COD; range of the averages of the runs
+M73035,CA-ON-0040-S0498-UASB,S0498,vfa,min,1002,mg/L,1002.0,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,"sum of acetic, butyric and propionic acid; range of the averages of the runs"
+M73036,CA-ON-0040-S0498-UASB,S0498,vfa,max,1990,mg/L,1990.0,mg/L,,,,Table 3,"LLM-assisted (PDF supplied by the project lead, table read from text and checked on the page image), single extraction",unverified,"sum of acetic, butyric and propionic acid; range of the averages of the runs"

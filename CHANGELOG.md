@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.0.75 (2026-12-29)
+
+Data
+
+- Canada: the Trail Road landfill in Ottawa is new, from Kennedy & Lentz 2000. It has the range of 29 parameters in the undiluted leachate, and the means of chloride, sulfate, phosphorus, zinc and sulfide in the feed of two kinds of reactor. The paper does not say in which years it was sampled.
+- Flagged there: the conductivity, whose printed unit is a thousand times too small, and the sulfur and sulfide, which are lower than the sulfur held in the sulfate.
+- Brazil: all 110 values of Guaratinguetá (Peixoto et al. 2018), first read from the web page, were compared with the PDF and agree. The landfill moves to the coordinates printed in the paper.
+- The atlas was compared with the table of a doctoral thesis that compiles 206 papers (Ergene Şentürk 2022). For the 44 papers in both, 649 of 861 values agree within 5%. No value was taken from the thesis.
+
 ## 0.0.74 (2026-12-29)
 
 Data

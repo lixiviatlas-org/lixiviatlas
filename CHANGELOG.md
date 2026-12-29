@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.0.74 (2026-12-29)
+
+Data
+
+- Türkiye: seven landfills with 27 samples of 2009 and 2010, 16 parameters each, from Akgul, Mertoglu & Yuzer 2011. Antalya, Hamitler (Bursa), Gaziantep, Trabzon, Şereflikoçhisar (Ankara) and the Samsun landfill of 2008 are new. Istanbul Kemerburgaz is Odayeri, which was already here and gains its opening year, 1995.
+- The BOD5/COD ratio printed for each sample was worked out again: all 27 agree with the values entered.
+- Kept out of the medians: Şereflikoçhisar, whose authors say that careless sampling may explain its weak leachate.
+- Flagged: the dissolved solids of Gaziantep in February 2010, which exceed the total solids, and the total solids of Hamitler in June 2009, which are below the dissolved solids.
+
 ## 0.0.73 (2026-12-29)
 
 Website

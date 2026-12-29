@@ -1,14 +1,14 @@
 {
- "version": "0.0.73",
+ "version": "0.0.74",
  "generated": "2026-12-29",
  "counts": {
   "checked": 0,
-  "sources": 495,
-  "sites": 1060,
-  "samples": 3204,
-  "measurements": 72528,
+  "sources": 496,
+  "sites": 1066,
+  "samples": 3231,
+  "measurements": 72960,
   "parameters": 153,
-  "screening_log": 677
+  "screening_log": 678
  },
  "countries": [
   {
@@ -176,8 +176,8 @@
    "iso_n3": "792",
    "name": "Türkiye",
    "continent": "Asia",
-   "sites": 8,
-   "values": 254,
+   "sites": 14,
+   "values": 686,
    "regs": 0,
    "results": 0
   },
@@ -4367,6 +4367,13 @@
    "doi": "10.12911/22998993/177927",
    "url": "https://doi.org/10.12911/22998993/177927",
    "year": 2024
+  },
+  "S0497": {
+   "short": "Akgul et al. 2011",
+   "citation": "Akgul, Mertoglu & Yuzer 2011, Characterization of landfill leachates in Turkey, Fresenius Environmental Bulletin 20(10):2638-2642",
+   "doi": "",
+   "url": "https://openaccess.marmara.edu.tr/entities/publication/98680134-cf35-4520-b2fc-6ae520514793",
+   "year": 2011
   }
  },
  "typical": {
@@ -4517,17 +4524,17 @@
   "tkn": {
    "unit": "mg/L",
    "all": [
-    104,
+    109,
     0,
-    1497.0,
-    978.0,
+    1535.0,
+    997.0,
     false
    ],
    "active": [
-    63,
+    68,
     0,
-    1708.0,
-    1210.0,
+    1752.0,
+    1382.0,
     false
    ],
    "inactive": [
@@ -4541,17 +4548,17 @@
   "nh3n": {
    "unit": "mg/L",
    "all": [
-    547,
+    552,
     3,
-    913.8,
-    557.5,
+    922.2,
+    563.6,
     false
    ],
    "active": [
-    279,
+    284,
     0,
-    1060.0,
-    768.7,
+    1074.0,
+    826.0,
     false
    ],
    "inactive": [
@@ -4565,17 +4572,17 @@
   "bod5": {
    "unit": "mg/L",
    "all": [
-    485,
+    490,
     21,
-    1799.0,
-    305.5,
+    1904.0,
+    313.5,
     false
    ],
    "active": [
-    267,
+    272,
     4,
-    2522.0,
-    666.0,
+    2698.0,
+    692.5,
     false
    ],
    "inactive": [
@@ -4589,17 +4596,17 @@
   "cod": {
    "unit": "mg/L",
    "all": [
-    583,
+    588,
     1,
-    6056.0,
-    2400.0,
+    6186.0,
+    2444.0,
     false
    ],
    "active": [
-    317,
+    322,
     0,
-    7836.0,
-    3945.0,
+    8045.0,
+    3986.0,
     false
    ],
    "inactive": [
@@ -4901,16 +4908,16 @@
   "ph": {
    "unit": "pH units",
    "all": [
-    702,
+    707,
     0,
-    7.694,
-    7.768,
+    7.693,
+    7.765,
     false
    ],
    "active": [
-    378,
+    383,
     0,
-    7.731,
+    7.728,
     7.8,
     false
    ],
@@ -16305,77 +16312,91 @@
    "region": "Istanbul",
    "type": "sanitary landfill",
    "status": "active",
-   "opened": null,
+   "opened": 1995,
    "closed": null,
    "waste": "municipal",
-   "operation": "European side of Istanbul",
+   "operation": "European side of Istanbul; leachate treatment plant on site",
    "lat": 41.23,
    "lon": 28.86,
    "coord": "locality",
-   "samples": 1,
-   "values": 10,
+   "samples": 4,
+   "values": 58,
    "flagged": 0,
    "tier_c": false,
-   "first": "not stated",
+   "first": "2009-07",
    "last": "not stated",
    "state": "active",
-   "first_waste": null,
+   "first_waste": {
+    "min": 14,
+    "max": 15,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
-    "S0076"
+    "S0076",
+    "S0497"
    ],
    "key": {
     "ph": {
-     "n": 1,
-     "med": 7.8,
-     "lo": 7.8,
+     "n": 4,
+     "med": 7.35,
+     "lo": 7.0,
      "hi": 7.8,
      "u": "pH units",
      "left_out": 0,
      "flagged_only": false
     },
     "cod": {
-     "n": 1,
-     "med": 22000.0,
+     "n": 4,
+     "med": 41740.0,
      "lo": 22000.0,
-     "hi": 22000.0,
+     "hi": 48460.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "bod5": {
-     "n": 1,
-     "med": 13000.0,
+     "n": 4,
+     "med": 26580.0,
      "lo": 13000.0,
-     "hi": 13000.0,
+     "hi": 29360.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "nh3n": {
-     "n": 1,
-     "med": 2500.0,
-     "lo": 2500.0,
-     "hi": 2500.0,
+     "n": 4,
+     "med": 2138.0,
+     "lo": 1440.0,
+     "hi": 2740.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "cl": {
-     "n": 1,
-     "med": 4400.0,
-     "lo": 4400.0,
+     "n": 4,
+     "med": 4300.0,
+     "lo": 3750.0,
      "hi": 4400.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ec": {
-     "n": 1,
-     "med": 33000.0,
-     "lo": 33000.0,
-     "hi": 33000.0,
+     "n": 4,
+     "med": 31600.0,
+     "lo": 24800.0,
+     "hi": 34200.0,
      "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 3,
+     "med": 12850.0,
+     "lo": 8500.0,
+     "hi": 13950.0,
+     "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
@@ -16388,11 +16409,29 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "tss": {
+     "n": 3,
+     "med": 2800.0,
+     "lo": 2265.0,
+     "hi": 2840.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 3,
+     "med": 18150.0,
+     "lo": 14610.0,
+     "hi": 20840.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "toc": {
-     "n": 1,
-     "med": 6200.0,
+     "n": 4,
+     "med": 10460.0,
      "lo": 6200.0,
-     "hi": 6200.0,
+     "hi": 13610.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -121467,6 +121506,744 @@
      "lo": 748.0,
      "hi": 748.0,
      "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "TR-06-0001",
+   "name": "Şereflikoçhisar, Ankara",
+   "country": "TR",
+   "region": "Ankara",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2006,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "leachate pumped back into the waste; no treatment plant",
+   "lat": 38.94,
+   "lon": 33.54,
+   "coord": "locality",
+   "samples": 4,
+   "values": 64,
+   "flagged": 0,
+   "tier_c": true,
+   "first": "2009-05",
+   "last": "2010-02",
+   "state": "active",
+   "first_waste": {
+    "min": 3,
+    "max": 4,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0497"
+   ],
+   "key": {
+    "ph": {
+     "n": 4,
+     "med": 7.9,
+     "lo": 7.4,
+     "hi": 8.6,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 4,
+     "med": 921.5,
+     "lo": 555.0,
+     "hi": 1480.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 4,
+     "med": 131.0,
+     "lo": 73.0,
+     "hi": 150.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 4,
+     "med": 289.5,
+     "lo": 29.0,
+     "hi": 820.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 4,
+     "med": 5915.0,
+     "lo": 1600.0,
+     "hi": 8750.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 4,
+     "med": 17820.0,
+     "lo": 5160.0,
+     "hi": 23900.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 4,
+     "med": 2375.0,
+     "lo": 925.0,
+     "hi": 5200.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 4,
+     "med": 187.5,
+     "lo": 52.0,
+     "hi": 633.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 4,
+     "med": 10220.0,
+     "lo": 2590.0,
+     "hi": 14030.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 4,
+     "med": 295.5,
+     "lo": 125.0,
+     "hi": 623.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "TR-07-0001",
+   "name": "Antalya",
+   "country": "TR",
+   "region": "Antalya",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2004,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "leachate treatment plant on site",
+   "lat": 36.89,
+   "lon": 30.71,
+   "coord": "area",
+   "samples": 4,
+   "values": 64,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2009-05",
+   "last": "2009-12",
+   "state": "active",
+   "first_waste": {
+    "min": 5,
+    "max": 5,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0497"
+   ],
+   "key": {
+    "ph": {
+     "n": 4,
+     "med": 7.05,
+     "lo": 6.1,
+     "hi": 7.9,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 4,
+     "med": 42530.0,
+     "lo": 14230.0,
+     "hi": 71150.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 4,
+     "med": 23720.0,
+     "lo": 9281.0,
+     "hi": 40000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 4,
+     "med": 2880.0,
+     "lo": 2188.0,
+     "hi": 3650.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 4,
+     "med": 3625.0,
+     "lo": 2250.0,
+     "hi": 4300.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 4,
+     "med": 30700.0,
+     "lo": 25800.0,
+     "hi": 33900.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 4,
+     "med": 12680.0,
+     "lo": 9750.0,
+     "hi": 14000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 4,
+     "med": 2965.0,
+     "lo": 920.0,
+     "hi": 5450.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 4,
+     "med": 18470.0,
+     "lo": 12940.0,
+     "hi": 20550.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 4,
+     "med": 17080.0,
+     "lo": 4472.0,
+     "hi": 26610.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "TR-16-0001",
+   "name": "Hamitler, Bursa",
+   "country": "TR",
+   "region": "Bursa",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1995,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "leachate treatment plant on site",
+   "lat": 40.24,
+   "lon": 29.0,
+   "coord": "locality",
+   "samples": 4,
+   "values": 64,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2009-06",
+   "last": "2010-02",
+   "state": "active",
+   "first_waste": {
+    "min": 14,
+    "max": 15,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0497"
+   ],
+   "key": {
+    "ph": {
+     "n": 4,
+     "med": 7.7,
+     "lo": 7.6,
+     "hi": 7.9,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 4,
+     "med": 5962.0,
+     "lo": 4048.0,
+     "hi": 23450.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 4,
+     "med": 3754.0,
+     "lo": 1380.0,
+     "hi": 13480.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 4,
+     "med": 1425.0,
+     "lo": 710.0,
+     "hi": 2280.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 4,
+     "med": 2875.0,
+     "lo": 1100.0,
+     "hi": 5000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 4,
+     "med": 22080.0,
+     "lo": 11640.0,
+     "hi": 30600.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 4,
+     "med": 8300.0,
+     "lo": 4500.0,
+     "hi": 12400.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 4,
+     "med": 665.0,
+     "lo": 138.0,
+     "hi": 1617.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 4,
+     "med": 13080.0,
+     "lo": 6400.0,
+     "hi": 18570.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 4,
+     "med": 2295.0,
+     "lo": 1120.0,
+     "hi": 5761.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "TR-27-0001",
+   "name": "Gaziantep",
+   "country": "TR",
+   "region": "Gaziantep",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1996,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "leachate pumped back into the waste; no treatment plant",
+   "lat": 37.07,
+   "lon": 37.38,
+   "coord": "area",
+   "samples": 4,
+   "values": 64,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2009-03",
+   "last": "2010-02",
+   "state": "active",
+   "first_waste": {
+    "min": 13,
+    "max": 14,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0497"
+   ],
+   "key": {
+    "ph": {
+     "n": 4,
+     "med": 8.2,
+     "lo": 8.1,
+     "hi": 8.4,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 4,
+     "med": 18880.0,
+     "lo": 9135.0,
+     "hi": 23160.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 4,
+     "med": 8332.0,
+     "lo": 5150.0,
+     "hi": 11210.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 4,
+     "med": 2515.0,
+     "lo": 1575.0,
+     "hi": 3550.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 4,
+     "med": 7000.0,
+     "lo": 3750.0,
+     "hi": 8250.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 4,
+     "med": 35900.0,
+     "lo": 15850.0,
+     "hi": 44400.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 4,
+     "med": 13980.0,
+     "lo": 9500.0,
+     "hi": 15500.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 4,
+     "med": 1535.0,
+     "lo": 467.0,
+     "hi": 1810.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 3,
+     "med": 23700.0,
+     "lo": 16700.0,
+     "hi": 27500.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 4,
+     "med": 7748.0,
+     "lo": 3276.0,
+     "hi": 8678.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "TR-55-0002",
+   "name": "Samsun, landfill opened in 2008",
+   "country": "TR",
+   "region": "Samsun",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2008,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "leachate treatment plant on site",
+   "lat": 41.29,
+   "lon": 36.33,
+   "coord": "area",
+   "samples": 4,
+   "values": 64,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2009-06",
+   "last": "2010-01",
+   "state": "active",
+   "first_waste": {
+    "min": 1,
+    "max": 2,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0497"
+   ],
+   "key": {
+    "ph": {
+     "n": 4,
+     "med": 7.65,
+     "lo": 7.4,
+     "hi": 8.0,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 4,
+     "med": 11500.0,
+     "lo": 3960.0,
+     "hi": 28550.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 4,
+     "med": 7044.0,
+     "lo": 2110.0,
+     "hi": 15610.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 4,
+     "med": 1815.0,
+     "lo": 810.0,
+     "hi": 2400.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 4,
+     "med": 2862.0,
+     "lo": 2600.0,
+     "hi": 4600.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 4,
+     "med": 20100.0,
+     "lo": 12010.0,
+     "hi": 32600.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 4,
+     "med": 9700.0,
+     "lo": 4000.0,
+     "hi": 11600.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 4,
+     "med": 1125.0,
+     "lo": 760.0,
+     "hi": 2120.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 4,
+     "med": 14770.0,
+     "lo": 6620.0,
+     "hi": 16550.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 4,
+     "med": 4260.0,
+     "lo": 1300.0,
+     "hi": 8466.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "TR-61-0001",
+   "name": "Trabzon",
+   "country": "TR",
+   "region": "Trabzon",
+   "type": "landfill",
+   "status": "active",
+   "opened": 2007,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "leachate treatment plant on site",
+   "lat": 41.0,
+   "lon": 39.72,
+   "coord": "area",
+   "samples": 4,
+   "values": 64,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2009-03",
+   "last": "2009-12",
+   "state": "active",
+   "first_waste": {
+    "min": 2,
+    "max": 2,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0497"
+   ],
+   "key": {
+    "ph": {
+     "n": 4,
+     "med": 7.6,
+     "lo": 7.5,
+     "hi": 7.6,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 4,
+     "med": 7926.0,
+     "lo": 6665.0,
+     "hi": 17540.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 4,
+     "med": 3993.0,
+     "lo": 3415.0,
+     "hi": 11280.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 4,
+     "med": 960.0,
+     "lo": 553.0,
+     "hi": 1660.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 4,
+     "med": 1650.0,
+     "lo": 1000.0,
+     "hi": 2100.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 4,
+     "med": 12790.0,
+     "lo": 12330.0,
+     "hi": 20680.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 4,
+     "med": 5300.0,
+     "lo": 4200.0,
+     "hi": 7800.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 4,
+     "med": 945.0,
+     "lo": 317.0,
+     "hi": 1435.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 4,
+     "med": 6745.0,
+     "lo": 6140.0,
+     "hi": 11950.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 4,
+     "med": 3360.0,
+     "lo": 2941.0,
+     "hi": 5340.0,
+     "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     }

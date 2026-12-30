@@ -1,14 +1,14 @@
 {
- "version": "0.0.78",
+ "version": "0.0.79",
  "generated": "2026-12-29",
  "counts": {
   "checked": 0,
-  "sources": 503,
+  "sources": 507,
   "sites": 1074,
-  "samples": 3250,
-  "measurements": 73528,
+  "samples": 3287,
+  "measurements": 74034,
   "parameters": 153,
-  "screening_log": 689
+  "screening_log": 694
  },
  "countries": [
   {
@@ -257,7 +257,7 @@
    "name": "Canada",
    "continent": "North America",
    "sites": 87,
-   "values": 18626,
+   "values": 19132,
    "regs": 25,
    "results": 69893
   },
@@ -4423,6 +4423,34 @@
    "doi": "10.1007/s10661-026-16219-8",
    "url": "https://doi.org/10.1007/s10661-026-16219-8",
    "year": 2026
+  },
+  "S0505": {
+   "short": "Mohammadzadeh 2007",
+   "citation": "Mohammadzadeh 2007, Evolution and degradation pathways of landfill leachate DOC and detection of groundwater landfill-leachate contamination using compound-specific isotope analysis, doctoral thesis, University of Ottawa",
+   "doi": "",
+   "url": "https://ruor.uottawa.ca/bitstreams/d13906a4-ea10-4601-b276-a3441aca0e2e/download",
+   "year": 2007
+  },
+  "S0506": {
+   "short": "Hurd 1999",
+   "citation": "Hurd 1999, Low-pressure reverse osmosis membrane treatment of landfill leachate, master thesis, University of Ottawa",
+   "doi": "",
+   "url": "https://ruor.uottawa.ca/bitstreams/59630a1c-27c5-458c-8b63-e3bd0862f359/download",
+   "year": 1999
+  },
+  "S0507": {
+   "short": "Champagne & Khalekuzzaman 2006",
+   "citation": "Champagne & Khalekuzzaman 2006, A sequential aerated peat biofilter system for the treatment of landfill leachate, WIT Transactions on Ecology and the Environment 89:125-134",
+   "doi": "10.2495/GEO060131",
+   "url": "https://doi.org/10.2495/GEO060131",
+   "year": 2006
+  },
+  "S0508": {
+   "short": "Warith 2002",
+   "citation": "Warith 2002, Bioreactor landfills: experimental and field results, Waste Management 22(1):7-17",
+   "doi": "10.1016/S0956-053X(01)00014-9",
+   "url": "https://doi.org/10.1016/S0956-053X(01)00014-9",
+   "year": 2002
   }
  },
  "typical": {
@@ -4597,17 +4625,17 @@
   "nh3n": {
    "unit": "mg/L",
    "all": [
-    557,
+    558,
     3,
-    922.0,
-    564.3,
+    920.7,
+    563.6,
     false
    ],
    "active": [
-    287,
+    288,
     0,
-    1068.0,
-    796.0,
+    1064.0,
+    782.4,
     false
    ],
    "inactive": [
@@ -4621,17 +4649,17 @@
   "bod5": {
    "unit": "mg/L",
    "all": [
-    495,
+    496,
     21,
-    1899.0,
-    312.0,
+    1896.0,
+    313.5,
     false
    ],
    "active": [
-    275,
+    276,
     4,
-    2692.0,
-    690.0,
+    2684.0,
+    681.0,
     false
    ],
    "inactive": [
@@ -4645,17 +4673,17 @@
   "cod": {
    "unit": "mg/L",
    "all": [
-    593,
+    594,
     1,
-    6185.0,
-    2458.0,
+    6177.0,
+    2444.0,
     false
    ],
    "active": [
-    325,
+    326,
     0,
-    8044.0,
-    4010.0,
+    8022.0,
+    3986.0,
     false
    ],
    "inactive": [
@@ -4957,16 +4985,16 @@
   "ph": {
    "unit": "pH units",
    "all": [
-    712,
+    713,
     0,
-    7.694,
+    7.693,
     7.765,
     false
    ],
    "active": [
-    386,
+    387,
     0,
-    7.728,
+    7.725,
     7.8,
     false
    ],
@@ -122419,38 +122447,175 @@
    "opened": 1980,
    "closed": null,
    "waste": "municipal",
-   "operation": "stages 1 and 2 have no liner and no leachate collection; stage 3, opened in 1991, is lined and drained; leachate was pumped back onto the waste in the 1990s",
+   "operation": "stage 1 (1980 to 1987) and stage 2 (1988 to 1991) have no liner and no leachate collection; stage 3 (opened in 1991, filled until about 2000) and stage 4 (from 1999) are lined and drained; leachate was pumped back onto the waste in the 1990s",
    "lat": 45.23,
    "lon": -75.75,
    "coord": "locality",
-   "samples": 3,
-   "values": 74,
-   "flagged": 6,
+   "samples": 40,
+   "values": 580,
+   "flagged": 7,
    "tier_c": false,
-   "first": "not stated",
+   "first": "1991",
    "last": "not stated",
-   "state": "active",
-   "first_waste": null,
-   "last_waste": null,
+   "state": "mixed",
+   "first_waste": {
+    "min": 5,
+    "max": 25,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 16,
+    "max": 18
+   },
    "sources": [
-    "S0498"
+    "S0498",
+    "S0505",
+    "S0506",
+    "S0507",
+    "S0508"
    ],
    "key": {
-    "cl": {
+    "ph": {
+     "n": 12,
+     "med": 6.735,
+     "lo": 6.4,
+     "hi": 7.1,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
      "n": 2,
-     "med": 2407.0,
-     "lo": 1779.0,
+     "med": 975.5,
+     "lo": 899.0,
+     "hi": 1052.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 2,
+     "med": 437.0,
+     "lo": 340.0,
+     "hi": 534.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 13,
+     "med": 184.8,
+     "lo": 61.34,
+     "hi": 511.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 25,
+     "med": 680.0,
+     "lo": 154.0,
      "hi": 3035.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
-    "so4": {
+    "ec": {
      "n": 2,
-     "med": 123.5,
-     "lo": 82.0,
-     "hi": 165.0,
+     "med": 5605.0,
+     "lo": 5120.0,
+     "hi": 6090.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 23,
+     "med": 26.0,
+     "lo": 2.0,
+     "hi": 701.0,
      "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 22,
+     "med": 507.5,
+     "lo": 173.0,
+     "hi": 1200.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 22,
+     "med": 219.0,
+     "lo": 92.0,
+     "hi": 538.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 22,
+     "med": 157.5,
+     "lo": 12.0,
+     "hi": 363.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 22,
+     "med": 72.0,
+     "lo": 33.0,
+     "hi": 137.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 21,
+     "med": 0.9,
+     "lo": 0.1,
+     "hi": 12.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 20,
+     "med": 0.45,
+     "lo": 0.1,
+     "hi": 1.2,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 2,
+     "med": 93.0,
+     "lo": 51.0,
+     "hi": 135.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 1,
+     "med": 3080.0,
+     "lo": 3080.0,
+     "hi": 3080.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 22,
+     "med": 4100.0,
+     "lo": 1000.0,
+     "hi": 10400.0,
+     "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     },

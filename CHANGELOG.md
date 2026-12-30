@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.0.79 (2026-12-29)
+
+Data
+
+- Trail Road landfill, Ottawa: four more sources, 506 values. Mohammadzadeh 2007 gives dated results at the leachate pumping station (2002 to 2005), in the pipes under stage 4 and in a well under stage 1. Hurd 1999 gives the ranges of 1993 to 1994. Champagne & Khalekuzzaman 2006 gives the means of two runs. Warith 2002 gives the mean chloride of 1991 to 1999.
+- Kept out of the medians there: the well under stage 1, which may also take in groundwater; the pond on top of the waste, mostly rain and snow; and the leachate of Hurd's own tests, part of which was diluted.
+- Flagged there: the highest calcium of 1993 to 1994 (12,700 mg/L).
+- The leachate of Kennedy & Lentz 2000 can now be dated to 1996 at the latest.
+- Not entered: Rahman 2009, because its results are groundwater around the landfill.
+
 ## 0.0.78 (2026-12-29)
 
 Data

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.0.87 (2026-12-29)
+
+Data
+
+- Three landfills in Ontario, Canada, all new: Oakville Ninth Line, closed about 1963, with two leachate wells sampled in 1999 and 2018 (WSP 2019); Limerick, closed in 2018, with one leachate well on nine dates from 2019 to 2023 (WSP 2024); and St. Marys, still open, with the lowest and highest results of two manholes since the 1990s (B. M. Ross 2025). The St. Marys ranges do not enter the medians.
+- Flagged: one conductivity at Oakville that is far too low for its dissolved solids, and the COD and dissolved organic carbon of the older part of St. Marys, which are printed with the same range.
+
 ## 0.0.86 (2026-12-29)
 
 Data

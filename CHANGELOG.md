@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.0.84 (2026-12-29)
+
+Data
+
+- Bursa, Türkiye: 32 monthly means of the whole Hamitler landfill, January 2007 to August 2009 (Kaşıkçı 2010). They continue the monthly record of 1997 to 2004 (Akyol 2005).
+- Flagged there: chloride before February 2008. It rises tenfold in one month while ammonia and total nitrogen do not move, so the earlier values look ten times too low.
+- Istanbul, Türkiye: mean, range and SD of three years of weekly samples at Kömürcüoda, 1998 to 2001 (Calli et al. 2005). The mean and highest cadmium are flagged; the printed SDs of the metals are in the wrong rows and are not entered.
+- Brazil: the Rio das Ostras landfill, two samples (Lacerda et al. 2014).
+
 ## 0.0.83 (2026-12-29)
 
 Data

@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.0.82 (2026-12-29)
+
+Data
+
+- Bursa, Türkiye: 137 monthly results from two separate parts of the Hamitler landfill (Akyol 2005). The T Valley took waste from November 1996 to October 2000 and was followed until August 2004, so the same place is seen before and after closure. The Main Valley opened in October 2000. The values were checked against the means and medians printed in the thesis.
+- Flagged there: chromium, copper and, in the Main Valley, fluoride before October 2003, because all fall about tenfold in one month, which points to a change of method; lead of 1 mg/L and more; and 30 single values.
+- Türkiye: 12 dated samples of 2009 and 2010 from a ministry report, with Kocaeli and Erzurum as new landfills.
+- Two samples of Akgul et al. 2011 (Odayeri in May 2010, Bursa in February 2010) leave the medians: the ministry report prints the same results for Trabzon and Antalya.
+- Britain: Hempsted, Trecatti, Buckden South, Gairloch, Fiskerton, Summerston and Deep Moor (Robinson & Barr 1999); Seamer Carr and two landfills without a name (Robinson & Maris 1985).
+- Pennsylvania, USA: the GROWS landfill, yearly means from 1975 to 1978 (US EPA 1979).
+- South Africa: La Mercy, near Durban (Ntsele et al. 2000).
+
 ## 0.0.81 (2026-12-29)
 
 Data

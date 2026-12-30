@@ -1,14 +1,14 @@
 {
- "version": "0.0.77",
+ "version": "0.0.78",
  "generated": "2026-12-29",
  "counts": {
   "checked": 0,
-  "sources": 501,
-  "sites": 1073,
-  "samples": 3243,
-  "measurements": 73301,
+  "sources": 503,
+  "sites": 1074,
+  "samples": 3250,
+  "measurements": 73528,
   "parameters": 153,
-  "screening_log": 687
+  "screening_log": 689
  },
  "countries": [
   {
@@ -177,7 +177,7 @@
    "name": "Türkiye",
    "continent": "Asia",
    "sites": 14,
-   "values": 686,
+   "values": 708,
    "regs": 0,
    "results": 0
   },
@@ -296,8 +296,8 @@
    "iso_n3": "504",
    "name": "Morocco",
    "continent": "Africa",
-   "sites": 15,
-   "values": 532,
+   "sites": 16,
+   "values": 737,
    "regs": 0,
    "results": 0
   },
@@ -4409,23 +4409,37 @@
    "doi": "10.1016/j.wasman.2023.12.027",
    "url": "https://doi.org/10.1016/j.wasman.2023.12.027",
    "year": 2024
+  },
+  "S0503": {
+   "short": "Boumalkha et al. 2026",
+   "citation": "Boumalkha, Hosney, Hachi, Skounti & Abba 2026, Euro-Mediterranean Journal for Environmental Integration 11:394",
+   "doi": "10.1007/s41207-026-01367-7",
+   "url": "https://doi.org/10.1007/s41207-026-01367-7",
+   "year": 2026
+  },
+  "S0504": {
+   "short": "Özel Gürbüz et al. 2026",
+   "citation": "Özel Gürbüz, Gürbüz & Gök 2026, Environmental Monitoring and Assessment 198:1360",
+   "doi": "10.1007/s10661-026-16219-8",
+   "url": "https://doi.org/10.1007/s10661-026-16219-8",
+   "year": 2026
   }
  },
  "typical": {
   "zn": {
    "unit": "ug/L",
    "all": [
-    381,
+    382,
     14,
-    1910.0,
-    297.0,
+    1907.0,
+    298.5,
     false
    ],
    "active": [
-    199,
+    200,
     8,
-    2667.0,
-    488.0,
+    2658.0,
+    494.0,
     false
    ],
    "inactive": [
@@ -4439,17 +4453,17 @@
   "cu": {
    "unit": "ug/L",
    "all": [
-    344,
+    345,
     24,
-    535.1,
-    54.25,
+    534.2,
+    54.5,
     false
    ],
    "active": [
-    191,
+    192,
     11,
-    673.2,
-    105.5,
+    670.9,
+    107.8,
     false
    ],
    "inactive": [
@@ -4463,17 +4477,17 @@
   "ni": {
    "unit": "ug/L",
    "all": [
-    314,
+    315,
     17,
-    488.9,
-    159.5,
+    489.5,
+    160.0,
     false
    ],
    "active": [
-    171,
+    172,
     9,
-    598.6,
-    214.5,
+    598.9,
+    215.2,
     false
    ],
    "inactive": [
@@ -4511,17 +4525,17 @@
   "cd": {
    "unit": "ug/L",
    "all": [
-    286,
-    79,
-    78.44,
+    287,
+    80,
+    78.2,
     3.0,
     false
    ],
    "active": [
-    148,
-    33,
-    95.96,
-    8.8,
+    149,
+    34,
+    95.38,
+    9.0,
     false
    ],
    "inactive": [
@@ -4537,14 +4551,14 @@
    "all": [
     155,
     10,
-    163.9,
+    164.7,
     18.4,
     false
    ],
    "active": [
     70,
     3,
-    220.6,
+    222.3,
     50.15,
     false
    ],
@@ -4559,17 +4573,17 @@
   "tkn": {
    "unit": "mg/L",
    "all": [
-    111,
+    112,
     0,
-    1534.0,
-    997.0,
+    1529.0,
+    994.0,
     false
    ],
    "active": [
-    68,
+    69,
     0,
-    1752.0,
-    1382.0,
+    1741.0,
+    1350.0,
     false
    ],
    "inactive": [
@@ -4583,17 +4597,17 @@
   "nh3n": {
    "unit": "mg/L",
    "all": [
-    556,
+    557,
     3,
-    922.4,
-    563.6,
+    922.0,
+    564.3,
     false
    ],
    "active": [
-    286,
+    287,
     0,
-    1069.0,
-    803.5,
+    1068.0,
+    796.0,
     false
    ],
    "inactive": [
@@ -4607,17 +4621,17 @@
   "bod5": {
    "unit": "mg/L",
    "all": [
-    494,
+    495,
     21,
-    1891.0,
-    309.4,
+    1899.0,
+    312.0,
     false
    ],
    "active": [
-    274,
+    275,
     4,
-    2681.0,
-    681.0,
+    2692.0,
+    690.0,
     false
    ],
    "inactive": [
@@ -4631,17 +4645,17 @@
   "cod": {
    "unit": "mg/L",
    "all": [
-    592,
+    593,
     1,
-    6167.0,
-    2444.0,
+    6185.0,
+    2458.0,
     false
    ],
    "active": [
-    324,
+    325,
     0,
-    8016.0,
-    3986.0,
+    8044.0,
+    4010.0,
     false
    ],
    "inactive": [
@@ -4943,14 +4957,14 @@
   "ph": {
    "unit": "pH units",
    "all": [
-    711,
+    712,
     0,
     7.694,
     7.765,
     false
    ],
    "active": [
-    385,
+    386,
     0,
     7.728,
     7.8,
@@ -16478,30 +16492,31 @@
    "name": "Nigde",
    "country": "TR",
    "region": "Nigde",
-   "type": "landfill",
+   "type": "sanitary landfill",
    "status": "active",
-   "opened": null,
+   "opened": 2014,
    "closed": null,
-   "waste": "municipal",
-   "operation": "controlled landfill with leachate collection to a pond",
+   "waste": "municipal, with medical waste, wastewater sludge and slaughterhouse waste in earlier records",
+   "operation": "part of the leachate is pumped back into the waste; the rest goes to a pond of 800 m3",
    "lat": 37.97,
    "lon": 34.68,
    "coord": "locality",
    "samples": 1,
-   "values": 32,
-   "flagged": 0,
+   "values": 54,
+   "flagged": 25,
    "tier_c": false,
    "first": "2022-11",
    "last": "2023-10",
    "state": "active",
    "first_waste": {
-    "min": 10,
-    "max": 10,
-    "gt": true
+    "min": 9,
+    "max": 9,
+    "gt": false
    },
    "last_waste": null,
    "sources": [
-    "S0077"
+    "S0077",
+    "S0504"
    ],
    "key": {
     "ph": {
@@ -16515,7 +16530,7 @@
     },
     "cod": {
      "n": 1,
-     "med": 17430.0,
+     "med": 16640.0,
      "lo": 4356.0,
      "hi": 42690.0,
      "u": "mg/L",
@@ -16531,9 +16546,36 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "mn": {
+     "n": 1,
+     "med": 0.006,
+     "lo": 0.0001,
+     "hi": 0.2822,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "cu": {
+     "n": 1,
+     "med": 5.1,
+     "lo": 3.6,
+     "hi": 4582.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "cr": {
+     "n": 1,
+     "med": 3.5,
+     "lo": 0.3,
+     "hi": 869.9,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
     "cd": {
      "n": 1,
-     "med": 0.5,
+     "med": 0.4,
      "lo": 0.2,
      "hi": 1.0,
      "u": "ug/L",
@@ -16542,12 +16584,12 @@
     },
     "as": {
      "n": 1,
-     "med": 230.1,
+     "med": 7.2,
      "lo": 1.5,
      "hi": 1108.0,
      "u": "ug/L",
      "left_out": 0,
-     "flagged_only": false
+     "flagged_only": true
     }
    }
   },
@@ -123207,6 +123249,219 @@
      "lo": 75.0,
      "hi": 75.0,
      "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "MA-05-0001",
+   "name": "Khenifra",
+   "country": "MA",
+   "region": "Beni Mellal-Khenifra",
+   "type": "controlled landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "sorting on site; leachate goes to a collection basin and an evaporation basin",
+   "lat": 32.9053,
+   "lon": -5.6591,
+   "coord": "paper",
+   "samples": 7,
+   "values": 205,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "2025-01",
+   "last": "2026-04",
+   "state": "active",
+   "first_waste": {
+    "min": 8,
+    "max": 9,
+    "gt": true
+   },
+   "last_waste": null,
+   "sources": [
+    "S0503"
+   ],
+   "key": {
+    "ph": {
+     "n": 6,
+     "med": 7.785,
+     "lo": 6.07,
+     "hi": 8.87,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 6,
+     "med": 17910.0,
+     "lo": 15120.0,
+     "hi": 61500.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 6,
+     "med": 5900.0,
+     "lo": 2250.0,
+     "hi": 24910.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 6,
+     "med": 701.6,
+     "lo": 426.3,
+     "hi": 1289.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 6,
+     "med": 5151.0,
+     "lo": 2162.0,
+     "hi": 12760.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 6,
+     "med": 26650.0,
+     "lo": 10660.0,
+     "hi": 55200.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 5,
+     "med": 348.0,
+     "lo": 195.0,
+     "hi": 673.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 6,
+     "med": 178.1,
+     "lo": 87.8,
+     "hi": 342.4,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 6,
+     "med": 20.06,
+     "lo": 5.14,
+     "hi": 140.9,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 6,
+     "med": 1.32,
+     "lo": 0.21,
+     "hi": 7.79,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 6,
+     "med": 715.0,
+     "lo": 30.0,
+     "hi": 5560.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 6,
+     "med": 15840.0,
+     "lo": 7340.0,
+     "hi": 34300.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 2,
+     "med": 1305.0,
+     "lo": 890.0,
+     "hi": 1720.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 6,
+     "med": 870.0,
+     "lo": 180.0,
+     "hi": 3130.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 6,
+     "med": 665.0,
+     "lo": 20.0,
+     "hi": 1390.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 6,
+     "med": 215.0,
+     "lo": 50.0,
+     "hi": 1470.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 6,
+     "med": 42.5,
+     "lo": 33.0,
+     "hi": 210.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 6,
+     "med": 815.0,
+     "lo": 230.0,
+     "hi": 1750.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 2,
+     "med": 15.0,
+     "lo": 10.0,
+     "hi": 20.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "as": {
+     "n": 6,
+     "med": 345.0,
+     "lo": 20.0,
+     "hi": 1100.0,
+     "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     }

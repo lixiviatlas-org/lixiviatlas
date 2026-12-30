@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.0.78 (2026-12-29)
+
+Data
+
+- Morocco: the Khenifra landfill is new, from Boumalkha et al. 2026, with 205 values. It has the fresh leachate at the inlet, the collection basin on five dates from January 2025 to April 2026, and the evaporation basin, which stays out of the medians. The 136 correlations printed in the paper were worked out again from the values entered, and all agree.
+- The ammonium of Khenifra is printed as NH4+ and is converted to nitrogen. Flagged there: the mercury of February 2026.
+- Niğde, Türkiye: a second paper on the same 52 weekly samples (Özel Gürbüz et al. 2026) adds the medians and the chromium, copper and manganese. No new sample is counted. The landfill gains its opening year, 2014.
+- Flagged at Niğde, in both papers: arsenic, cobalt, chromium, copper and manganese, which jump together in summer while the conductivity hardly moves.
+
 ## 0.0.77 (2026-12-29)
 
 Data

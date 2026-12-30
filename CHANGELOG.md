@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.0.83 (2026-12-29)
+
+Data
+
+- Uruguay is new, with the landfill of Montevideo (Borzacconi et al. 1999).
+- Sweden: Fläskebo, Högbytorp, Filborna, Spillepeng and Löt (Modin 2012); Sofielund, Sala and Köping (Yu 2007). The ash landfill that Paxeus calls only landfill A is taken as Tagene, from its place, waste and first year.
+- France: 14 cells at four landfills without a name, from 1 to 20 years after filling began (Modin 2012).
+- Slovenia: the Ljubljana landfill, with its old part closed in 1987 and its new part (Derco et al. 2010).
+- Canada: Halifax in the 1980s (Kennedy et al. 1988) and Brady Road, Winnipeg (Sadri et al. 2008).
+- Not entered: Renou et al. 2008, which prints the same averages as Renou et al. 2009.
+
 ## 0.0.82 (2026-12-29)
 
 Data

@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.0.85 (2026-12-29)
+
+Data
+
+- Lithuania: Lapės near Kaunas and Kairiai near Šiauliai (Gelaziene 1999).
+- Palestine: Al-Menya near Bethlehem (Abuayyash et al. 2018). Conductivity, dissolved solids and the main salts are flagged because they contradict each other. Cadmium, chromium and nickel are flagged because they do not drop through reverse osmosis in the same paper. Ammonia is flagged because the table prints two very different results.
+- Indonesia: Sarimukti near Bandung (Septiariva et al. 2019). Suspended and dissolved solids are flagged, since the unit looks misprinted.
+- Mexico: the sanitary landfill of Mérida (Méndez-Novelo et al. 2019), entered apart from the older landfill sampled from 1994 to 1997. The main table stays out of the medians: many of its values are those of a paper of 2002 on the same landfill.
+- Poland: a closed landfill in Podlasie without a name, and the Hryniewicze landfill, 2016 to 2017 (Kapelewska et al. 2019).
+- Lebanon: mean and SD of the leachate used in a treatment test (Rizkallah et al. 2013). The paper names the landfill, so "Bekaa valley landfill" is now "Zahle, Bekaa valley".
+
 ## 0.0.84 (2026-12-29)
 
 Data

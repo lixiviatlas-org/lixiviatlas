@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.0.80 (2026-12-29)
+
+Data
+
+- Robinson 2005, a review of very large landfills: the analyses that the author made or reported himself, 555 values. New landfills: Llanddulas, Winterton and three British landfills that are not named; Bisasar Road and Mariannhill in Durban; Vissershok in Cape Town; Mare Chicose, the first landfill of Mauritius here. Arpley and three Hong Kong landfills gain results.
+- Korea: 13 landfills, one of them in Daejeon, with the means of 18 samples each (Park et al. 2005).
+- Palermo, Italy: the Bellolampo landfill, with ranges of 68 samples from 2006 to 2013 (Indelicato et al. 2018).
+- Florida: four landfills with incinerator ash (Liu et al. 2022) and leachate from gas wells at two landfills (Smallwood et al. 2023), from the supplements.
+- Flagged in the Korean paper: 11 of the 13 organic carbon results, higher than the COD allows; seven fluoride results, higher than the calcium allows; one nitrate; and 13 results of site F that repeat those of site A.
+- Not entered: Zhang et al. 2023 (39 Florida landfills), because article and supplement pool the landfills; Slomczynska & Slomczynski 2004, a review whose main table is already here from the original paper; and what Robinson 2005 takes from other authors.
+
 ## 0.0.79 (2026-12-29)
 
 Data

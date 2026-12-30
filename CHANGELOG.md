@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.0.86 (2026-12-29)
+
+Data
+
+- Türkiye: the doctoral thesis behind Akgul et al. 2011 (Akgül 2012), with 72 dated samples from eight landfills, 2009 to 2011. At Odayeri it has the active part and a closed part about eight years old, sampled on the same days.
+- Correction: the ministry report of 2010 (S0523) prints ten samples under the wrong landfill. The thesis, where they come from, shows the right one, and they have been moved. Two samples of Akgul et al. 2011 that had been in doubt are confirmed.
+- The samples of Akgul et al. 2011 and those ten of the ministry report now stay out of the medians, because the thesis holds the same results.
+- Flagged in the thesis: lead at Antalya in the last two samples (the line repeats the ammonia values), nickel and copper at Trabzon on two dates with identical columns, and four other single values.
+- Ontario, Canada: 128 dated samples from Twin Creeks, 2004 to 2022, from the old landfill and the expansion (RWDI 2026). Values printed in italics are half of a reporting limit and are entered as below that limit. Total metals are flagged where the sample held 5,000 mg/L of suspended solids or more.
+- Brazil: Gramacho, Rio de Janeiro (Bila et al. 2005). Mercury is flagged.
+- Mexico: Mérida in 2002 and 2008 (Méndez Novelo et al.). Correction: the table of Méndez-Novelo et al. 2019 is the average of these two older sets, so it stays out of the medians.
+- Türkiye: three dated samples of Harmandalı, İzmir (Pala & Erden 2004).
+- Spain: Meruelo (Cabeza et al. 2007). Italy and Portugal: one landfill each without a name (Di Iaconi et al. 2010; T. F. C. V. Silva et al. 2013).
+- Not entered: Ozkaya et al. 2006, two test cells at Odayeri, because the results are only in graphs.
+
 ## 0.0.85 (2026-12-29)
 
 Data

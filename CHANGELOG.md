@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.0.77 (2026-12-29)
+
+Data
+
+- Svalbard: a second paper for the northernmost landfill of the atlas (Ali et al. 2021) gives its name, Adventdalen at Longyearbyen. It was Landfill X of Knutsen et al. 2019; the two papers sampled it in the same month and agree well.
+- New landfills: two Australian landfills that are not named (Mikhael et al. 2025); three Florida landfills with 39 PFAS each (Lin et al. 2024) and a Florida ash landfill (Zhang et al. 2024).
+- Florida landfill F01 gains its usual chemistry, as means of six monthly visits (Zhang et al. 2024).
+- Flagged: PFAS of the two Australian leachates that stand at 0.05, 0.06 or 0.12 ug/L in both, probably reporting limits printed without their sign; and three conductivities whose unit is misprinted.
+- Not entered: Chen et al. 2024 (Waste Management 175:348-359), because its two landfills are F09 and F10, already in the atlas.
+
 ## 0.0.76 (2026-12-29)
 
 Data, from the answer of an author

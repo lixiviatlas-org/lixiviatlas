@@ -1,14 +1,14 @@
 {
- "version": "0.0.80",
+ "version": "0.0.81",
  "generated": "2026-12-29",
  "counts": {
   "checked": 0,
-  "sources": 512,
-  "sites": 1103,
-  "samples": 3343,
-  "measurements": 75146,
+  "sources": 517,
+  "sites": 1169,
+  "samples": 3619,
+  "measurements": 79524,
   "parameters": 153,
-  "screening_log": 699
+  "screening_log": 705
  },
  "countries": [
   {
@@ -36,8 +36,8 @@
    "iso_n3": "458",
    "name": "Malaysia",
    "continent": "Asia",
-   "sites": 25,
-   "values": 1743,
+   "sites": 26,
+   "values": 1755,
    "regs": 0,
    "results": 0
   },
@@ -106,8 +106,8 @@
    "iso_n3": "764",
    "name": "Thailand",
    "continent": "Asia",
-   "sites": 1,
-   "values": 96,
+   "sites": 8,
+   "values": 646,
    "regs": 0,
    "results": 0
   },
@@ -177,7 +177,7 @@
    "name": "Türkiye",
    "continent": "Asia",
    "sites": 14,
-   "values": 708,
+   "values": 1909,
    "regs": 0,
    "results": 0
   },
@@ -266,8 +266,8 @@
    "iso_n3": "840",
    "name": "United States",
    "continent": "North America",
-   "sites": 323,
-   "values": 21457,
+   "sites": 361,
+   "values": 22738,
    "regs": 0,
    "results": 0
   },
@@ -326,8 +326,8 @@
    "iso_n3": "360",
    "name": "Indonesia",
    "continent": "Asia",
-   "sites": 5,
-   "values": 475,
+   "sites": 7,
+   "values": 649,
    "regs": 0,
    "results": 0
   },
@@ -396,8 +396,8 @@
    "iso_n3": "484",
    "name": "Mexico",
    "continent": "North America",
-   "sites": 3,
-   "values": 295,
+   "sites": 5,
+   "values": 696,
    "regs": 0,
    "results": 0
   },
@@ -447,7 +447,7 @@
    "name": "Jordan",
    "continent": "Asia",
    "sites": 3,
-   "values": 120,
+   "values": 379,
    "regs": 0,
    "results": 0
   },
@@ -526,8 +526,8 @@
    "iso_n3": "554",
    "name": "New Zealand",
    "continent": "Oceania",
-   "sites": 2,
-   "values": 380,
+   "sites": 10,
+   "values": 670,
    "regs": 0,
    "results": 0
   },
@@ -596,8 +596,8 @@
    "iso_n3": "208",
    "name": "Denmark",
    "continent": "Europe",
-   "sites": 13,
-   "values": 336,
+   "sites": 21,
+   "values": 546,
    "regs": 0,
    "results": 0
   },
@@ -4496,71 +4496,106 @@
    "doi": "10.1016/j.jhazmat.2023.130926",
    "url": "https://doi.org/10.1016/j.jhazmat.2023.130926",
    "year": 2023
+  },
+  "S0514": {
+   "short": "Stuart & Klinck 1998",
+   "citation": "Stuart & Klinck 1998, A catalogue of leachate quality for selected landfills from newly industrialised countries, British Geological Survey Technical Report WC/98/49",
+   "doi": "",
+   "url": "",
+   "year": 1998
+  },
+  "S0515": {
+   "short": "Kromann et al. 1998",
+   "citation": "Kromann, Ludvigsen, Albrechtsen, Christensen, Ejlertsson & Svensson 1998, Degradability of chlorinated aliphatic compounds in methanogenic leachates sampled at eight landfills in Denmark, Waste Management & Research 16(1):54-62",
+   "doi": "10.1177/0734242x9801600107",
+   "url": "https://doi.org/10.1177/0734242x9801600107",
+   "year": 1998
+  },
+  "S0516": {
+   "short": "CAE 2000 (New Zealand)",
+   "citation": "Centre for Advanced Engineering 2000, Landfill Guidelines, University of Canterbury, Christchurch, New Zealand",
+   "doi": "",
+   "url": "",
+   "year": 2000
+  },
+  "S0517": {
+   "short": "Tüylüoğlu 2001",
+   "citation": "Tüylüoğlu 2001, Evsel katı atık sızıntı sularının havasız çamur yataklı reaktörle arıtımı (Treatment of municipal landfill leachate in an anaerobic sludge blanket reactor), doctoral thesis, Istanbul Technical University, no. 112234",
+   "doi": "",
+   "url": "https://tez.yok.gov.tr/UlusalTezMerkezi/",
+   "year": 2001
+  },
+  "S0518": {
+   "short": "Reinhart & Grosh 1998",
+   "citation": "Reinhart & Grosh 1998, Analysis of Florida MSW landfill leachate quality, Report 97-3, Florida Center for Solid and Hazardous Waste Management, Gainesville",
+   "doi": "",
+   "url": "https://www.hinkleycenter.org/pdfs/1996-07_Reinhart.pdf",
+   "year": 1998
   }
  },
  "typical": {
   "zn": {
    "unit": "ug/L",
    "all": [
-    396,
-    18,
-    1861.0,
-    290.0,
+    452,
+    19,
+    1779.0,
+    247.0,
     false
    ],
    "active": [
-    213,
-    12,
-    2529.0,
-    450.0,
+    259,
+    13,
+    2334.0,
+    394.5,
     false
    ],
    "inactive": [
-    70,
+    72,
     4,
-    738.9,
-    162.5,
+    720.2,
+    155.0,
     false
    ]
   },
   "cu": {
    "unit": "ug/L",
    "all": [
-    355,
-    28,
-    520.1,
+    377,
+    36,
+    486.6,
     50.0,
     true
    ],
    "active": [
-    202,
-    15,
-    639.3,
-    89.5,
+    223,
+    21,
+    575.5,
+    79.0,
     false
    ],
    "inactive": [
-    56,
-    6,
-    230.6,
-    43.5,
+    58,
+    8,
+    224.4,
+    45.0,
     false
    ]
   },
   "ni": {
    "unit": "ug/L",
    "all": [
-    325,
-    17,
-    488.6,
-    160.0,
+    344,
+    21,
+    474.3,
+    159.5,
     false
    ],
    "active": [
-    182,
-    9,
-    591.2,
-    215.2,
+    201,
+    13,
+    562.5,
+    210.0,
     false
    ],
    "inactive": [
@@ -4574,17 +4609,17 @@
   "hg": {
    "unit": "ug/L",
    "all": [
-    104,
+    105,
     22,
-    9.072,
-    0.058,
+    9.985,
+    0.06,
     false
    ],
    "active": [
-    45,
+    46,
     4,
-    17.56,
-    0.498,
+    19.46,
+    0.519,
     false
    ],
    "inactive": [
@@ -4598,17 +4633,17 @@
   "cd": {
    "unit": "ug/L",
    "all": [
-    297,
-    88,
-    75.82,
-    3.255,
+    284,
+    75,
+    77.4,
+    3.0,
     false
    ],
    "active": [
-    159,
-    42,
-    89.85,
-    9.0,
+    151,
+    33,
+    94.0,
+    5.7,
     false
    ],
    "inactive": [
@@ -4622,16 +4657,16 @@
   "as": {
    "unit": "ug/L",
    "all": [
-    165,
+    168,
     10,
-    161.0,
-    17.6,
+    160.2,
+    18.02,
     false
    ],
    "active": [
-    80,
+    82,
     3,
-    207.5,
+    204.4,
     43.5,
     false
    ],
@@ -4646,17 +4681,17 @@
   "tkn": {
    "unit": "mg/L",
    "all": [
-    112,
+    114,
     0,
-    1529.0,
-    994.0,
+    1536.0,
+    1013.0,
     false
    ],
    "active": [
-    69,
+    71,
     0,
-    1741.0,
-    1350.0,
+    1746.0,
+    1413.0,
     false
    ],
    "inactive": [
@@ -4670,41 +4705,41 @@
   "nh3n": {
    "unit": "mg/L",
    "all": [
-    585,
+    646,
     3,
-    927.3,
-    580.0,
+    876.0,
+    533.0,
     false
    ],
    "active": [
-    314,
+    364,
     0,
-    1064.0,
-    841.3,
+    974.8,
+    677.2,
     false
    ],
    "inactive": [
-    110,
+    112,
     0,
-    741.1,
-    412.0,
+    729.4,
+    390.0,
     false
    ]
   },
   "bod5": {
    "unit": "mg/L",
    "all": [
-    523,
+    558,
     21,
-    1821.0,
-    316.0,
+    1772.0,
+    289.2,
     false
    ],
    "active": [
-    302,
+    331,
     4,
-    2493.0,
-    612.8,
+    2381.0,
+    530.0,
     false
    ],
    "inactive": [
@@ -4718,24 +4753,24 @@
   "cod": {
    "unit": "mg/L",
    "all": [
-    617,
+    652,
     1,
-    6040.0,
-    2458.0,
+    6144.0,
+    2266.0,
     false
    ],
    "active": [
-    348,
+    378,
     0,
-    7678.0,
-    3835.0,
+    7805.0,
+    3557.0,
     false
    ],
    "inactive": [
-    142,
+    144,
     1,
-    2659.0,
-    861.4,
+    2629.0,
+    847.6,
     false
    ]
   },
@@ -5030,24 +5065,24 @@
   "ph": {
    "unit": "pH units",
    "all": [
-    736,
+    795,
     0,
-    7.698,
-    7.765,
+    7.66,
+    7.7,
     false
    ],
    "active": [
-    409,
+    458,
     0,
-    7.733,
-    7.8,
+    7.674,
+    7.763,
     false
    ],
    "inactive": [
-    164,
+    166,
     0,
-    7.696,
-    7.825,
+    7.706,
+    7.855,
     false
    ]
   }
@@ -16441,110 +16476,120 @@
    "lat": 41.23,
    "lon": 28.86,
    "coord": "locality",
-   "samples": 4,
-   "values": 58,
-   "flagged": 0,
+   "samples": 36,
+   "values": 265,
+   "flagged": 1,
    "tier_c": false,
-   "first": "2009-07",
+   "first": "1995-03-28",
    "last": "not stated",
    "state": "active",
    "first_waste": {
-    "min": 14,
+    "min": 0,
     "max": 15,
     "gt": false
    },
    "last_waste": null,
    "sources": [
     "S0076",
-    "S0497"
+    "S0497",
+    "S0517"
    ],
    "key": {
     "ph": {
-     "n": 4,
-     "med": 7.35,
-     "lo": 7.0,
+     "n": 20,
+     "med": 7.1,
+     "lo": 5.8,
      "hi": 7.8,
      "u": "pH units",
      "left_out": 0,
      "flagged_only": false
     },
     "cod": {
-     "n": 4,
-     "med": 41740.0,
-     "lo": 22000.0,
-     "hi": 48460.0,
+     "n": 36,
+     "med": 23000.0,
+     "lo": 8365.0,
+     "hi": 70000.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "bod5": {
-     "n": 4,
-     "med": 26580.0,
-     "lo": 13000.0,
-     "hi": 29360.0,
+     "n": 16,
+     "med": 20500.0,
+     "lo": 5500.0,
+     "hi": 31200.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "nh3n": {
-     "n": 4,
-     "med": 2138.0,
-     "lo": 1440.0,
+     "n": 18,
+     "med": 1562.0,
+     "lo": 350.0,
      "hi": 2740.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "cl": {
-     "n": 4,
+     "n": 6,
      "med": 4300.0,
-     "lo": 3750.0,
-     "hi": 4400.0,
+     "lo": 3020.0,
+     "hi": 5300.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ec": {
-     "n": 4,
-     "med": 31600.0,
-     "lo": 24800.0,
+     "n": 13,
+     "med": 32000.0,
+     "lo": 24500.0,
      "hi": 34200.0,
      "u": "uS/cm",
      "left_out": 0,
      "flagged_only": false
     },
     "alk": {
-     "n": 3,
-     "med": 12850.0,
-     "lo": 8500.0,
-     "hi": 13950.0,
+     "n": 6,
+     "med": 13400.0,
+     "lo": 6800.0,
+     "hi": 18900.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "so4": {
-     "n": 1,
+     "n": 4,
      "med": 500.0,
-     "lo": 500.0,
-     "hi": 500.0,
+     "lo": 450.0,
+     "hi": 2900.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 9,
+     "med": 45.0,
+     "lo": 2.5,
+     "hi": 115.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "tss": {
-     "n": 3,
-     "med": 2800.0,
-     "lo": 2265.0,
-     "hi": 2840.0,
+     "n": 17,
+     "med": 890.0,
+     "lo": 210.0,
+     "hi": 3920.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "tds": {
-     "n": 3,
+     "n": 13,
      "med": 18150.0,
      "lo": 14610.0,
-     "hi": 20840.0,
+     "hi": 35700.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -16555,6 +16600,60 @@
      "lo": 6200.0,
      "hi": 13610.0,
      "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 10,
+     "med": 795.0,
+     "lo": 10.0,
+     "hi": 1850.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 2,
+     "med": 450.0,
+     "lo": 150.0,
+     "hi": 750.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 3,
+     "med": 500.0,
+     "lo": 200.0,
+     "hi": 500.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 7,
+     "med": 600.0,
+     "lo": 80.0,
+     "hi": 800.0,
+     "u": "ug/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 7,
+     "med": 850.0,
+     "lo": 500.0,
+     "hi": 4500.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 5,
+     "med": 100.0,
+     "lo": 80.0,
+     "hi": 300.0,
+     "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     }
@@ -18888,7 +18987,7 @@
   },
   {
    "id": "MX-MEX-0001",
-   "name": "Bordo Poniente (section used 1991 to 1994), Mexico City",
+   "name": "Bordo Poniente, Mexico City",
    "country": "MX",
    "region": "State of Mexico",
    "type": "sanitary landfill",
@@ -18900,24 +18999,25 @@
    "lat": 19.43,
    "lon": -99.0,
    "coord": "paper",
-   "samples": 1,
-   "values": 5,
-   "flagged": 0,
+   "samples": 5,
+   "values": 113,
+   "flagged": 1,
    "tier_c": false,
    "first": "not stated",
    "last": "not stated",
-   "state": "inactive",
+   "state": "mixed",
    "first_waste": null,
    "last_waste": null,
    "sources": [
-    "S0101"
+    "S0101",
+    "S0514"
    ],
    "key": {
     "ph": {
-     "n": 1,
-     "med": 8.9,
-     "lo": 8.9,
-     "hi": 8.9,
+     "n": 4,
+     "med": 8.715,
+     "lo": 8.24,
+     "hi": 8.91,
      "u": "pH units",
      "left_out": 0,
      "flagged_only": false
@@ -18937,6 +19037,150 @@
      "lo": 34.8,
      "hi": 34.8,
      "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 3,
+     "med": 644.0,
+     "lo": 65.7,
+     "hi": 901.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 3,
+     "med": 3630.0,
+     "lo": 2240.0,
+     "hi": 5590.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 3,
+     "med": 6652.0,
+     "lo": 6086.0,
+     "hi": 7160.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 3,
+     "med": 131.0,
+     "lo": 11.8,
+     "hi": 538.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 3,
+     "med": 3210.0,
+     "lo": 1720.0,
+     "hi": 4040.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 3,
+     "med": 1270.0,
+     "lo": 1140.0,
+     "hi": 2200.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 3,
+     "med": 41.0,
+     "lo": 22.6,
+     "hi": 90.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 3,
+     "med": 146.0,
+     "lo": 123.0,
+     "hi": 227.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 3,
+     "med": 1.4,
+     "lo": 1.4,
+     "hi": 3.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 3,
+     "med": 0.43,
+     "lo": 0.04,
+     "hi": 0.83,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 3,
+     "med": 1030.0,
+     "lo": 697.0,
+     "hi": 1070.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 3,
+     "med": 14900.0,
+     "lo": 13200.0,
+     "hi": 22600.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 3,
+     "med": 100.0,
+     "lo": 90.0,
+     "hi": 150.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 410.0,
+     "lo": 410.0,
+     "hi": 410.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 2,
+     "med": 20.0,
+     "lo": 20.0,
+     "hi": 20.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 3,
+     "med": 430.0,
+     "lo": 230.0,
+     "hi": 520.0,
+     "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     }
@@ -20243,13 +20487,13 @@
    "lat": 32.02,
    "lon": 36.04,
    "coord": "locality",
-   "samples": 1,
-   "values": 40,
-   "flagged": 0,
+   "samples": 6,
+   "values": 202,
+   "flagged": 2,
    "tier_c": false,
-   "first": "not stated",
+   "first": "1996-06-17",
    "last": "not stated",
-   "state": "inactive",
+   "state": "mixed",
    "first_waste": {
     "min": 24,
     "max": 24,
@@ -20260,84 +20504,184 @@
     "max": 8
    },
    "sources": [
-    "S0110"
+    "S0110",
+    "S0514"
    ],
    "key": {
     "ph": {
-     "n": 1,
-     "med": 8.52,
-     "lo": 8.01,
+     "n": 5,
+     "med": 6.89,
+     "lo": 4.5,
      "hi": 8.79,
      "u": "pH units",
      "left_out": 0,
      "flagged_only": false
     },
     "cod": {
-     "n": 1,
-     "med": 4000.0,
+     "n": 3,
+     "med": 229900.0,
      "lo": 3000.0,
-     "hi": 5000.0,
+     "hi": 233200.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 5,
+     "med": 2787.0,
+     "lo": 189.0,
+     "hi": 6075.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 5,
+     "med": 15790.0,
+     "lo": 1454.0,
+     "hi": 19900.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ec": {
-     "n": 1,
-     "med": 35000.0,
-     "lo": 30000.0,
-     "hi": 39000.0,
+     "n": 6,
+     "med": 100000.0,
+     "lo": 7500.0,
+     "hi": 200000.0,
      "u": "uS/cm",
      "left_out": 0,
      "flagged_only": false
     },
+    "alk": {
+     "n": 5,
+     "med": 11770.0,
+     "lo": 1538.0,
+     "hi": 76550.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 5,
+     "med": 2220.0,
+     "lo": 149.0,
+     "hi": 3830.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 5,
+     "med": 10090.0,
+     "lo": 795.0,
+     "hi": 13930.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 5,
+     "med": 6042.0,
+     "lo": 336.0,
+     "hi": 7392.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 5,
+     "med": 3532.0,
+     "lo": 257.0,
+     "hi": 21960.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 5,
+     "med": 1229.0,
+     "lo": 117.0,
+     "hi": 2283.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 5,
+     "med": 122.0,
+     "lo": 2.11,
+     "hi": 1217.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "mn": {
-     "n": 1,
-     "med": 0.36,
+     "n": 6,
+     "med": 17.09,
      "lo": 0.0,
-     "hi": 0.41,
+     "hi": 62.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "toc": {
-     "n": 1,
-     "med": 959.0,
+     "n": 4,
+     "med": 4950.0,
      "lo": 500.0,
-     "hi": 2000.0,
+     "hi": 29040.0,
      "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 5,
+     "med": 10500.0,
+     "lo": 880.0,
+     "hi": 18400.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 4,
+     "med": 53200.0,
+     "lo": 140.0,
+     "hi": 128000.0,
+     "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ni": {
-     "n": 1,
-     "med": 240.0,
+     "n": 5,
+     "med": 3680.0,
      "lo": 0.0,
-     "hi": 1060.0,
+     "hi": 7270.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     },
     "cu": {
-     "n": 1,
-     "med": 500.0,
-     "lo": 200.0,
+     "n": 4,
+     "med": 125.0,
+     "lo": 10.0,
      "hi": 1400.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     },
     "cr": {
-     "n": 1,
+     "n": 5,
      "med": 1270.0,
      "lo": 660.0,
-     "hi": 2040.0,
+     "hi": 5910.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     },
     "cd": {
-     "n": 1,
-     "med": 400.0,
+     "n": 2,
+     "med": 240.0,
      "lo": 0.0,
      "hi": 480.0,
      "u": "ug/L",
@@ -20369,11 +20713,11 @@
    "lat": 32.51,
    "lon": 36.12,
    "coord": "locality",
-   "samples": 1,
-   "values": 40,
+   "samples": 4,
+   "values": 137,
    "flagged": 12,
    "tier_c": false,
-   "first": "not stated",
+   "first": "1996-06-19",
    "last": "not stated",
    "state": "active",
    "first_waste": {
@@ -20383,7 +20727,8 @@
    },
    "last_waste": null,
    "sources": [
-    "S0110"
+    "S0110",
+    "S0514"
    ],
    "key": {
     "ph": {
@@ -62999,60 +63344,61 @@
    "lat": 26.78,
    "lon": -80.12,
    "coord": "locality",
-   "samples": 1,
-   "values": 143,
+   "samples": 3,
+   "values": 202,
    "flagged": 0,
    "tier_c": false,
    "first": "1988-12",
-   "last": "2001-05",
+   "last": "not stated",
    "state": "inactive",
    "first_waste": null,
    "last_waste": null,
    "sources": [
-    "S0202"
+    "S0202",
+    "S0518"
    ],
    "key": {
     "ph": {
-     "n": 1,
-     "med": 7.03,
-     "lo": 6.56,
+     "n": 3,
+     "med": 7.06,
+     "lo": 6.23,
      "hi": 8.01,
      "u": "pH units",
      "left_out": 0,
      "flagged_only": false
     },
     "cod": {
-     "n": 1,
-     "med": 754.0,
-     "lo": 222.0,
-     "hi": 2000.0,
+     "n": 3,
+     "med": 990.0,
+     "lo": 14.9,
+     "hi": 9240.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "bod5": {
-     "n": 1,
-     "med": 35.5,
-     "lo": 35.5,
-     "hi": 184.0,
+     "n": 3,
+     "med": 107.0,
+     "lo": 7.4,
+     "hi": 3120.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "nh3n": {
-     "n": 1,
-     "med": 457.0,
-     "lo": 5.6,
-     "hi": 1350.0,
+     "n": 3,
+     "med": 420.0,
+     "lo": 0.59,
+     "hi": 5020.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "cl": {
-     "n": 1,
+     "n": 3,
      "med": 792.0,
-     "lo": 63.0,
-     "hi": 1580.0,
+     "lo": 17.0,
+     "hi": 2270.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -63076,10 +63422,10 @@
      "flagged_only": false
     },
     "so4": {
-     "n": 1,
-     "med": 6.0,
-     "lo": 6.0,
-     "hi": 118.2,
+     "n": 3,
+     "med": 90.4,
+     "lo": 1.2,
+     "hi": 1000.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -63121,10 +63467,10 @@
      "flagged_only": false
     },
     "mn": {
-     "n": 1,
-     "med": 0.202,
-     "lo": 0.075,
-     "hi": 0.28,
+     "n": 3,
+     "med": 0.133,
+     "lo": 0.062,
+     "hi": 0.6,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -63152,6 +63498,15 @@
      "med": 3120.0,
      "lo": 2610.0,
      "hi": 3950.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 419.0,
+     "lo": 28.0,
+     "hi": 3020.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
@@ -86114,56 +86469,120 @@
    "lat": 38.53,
    "lon": 27.09,
    "coord": "locality",
-   "samples": 2,
-   "values": 27,
-   "flagged": 0,
+   "samples": 80,
+   "values": 612,
+   "flagged": 4,
    "tier_c": false,
-   "first": "not stated",
+   "first": "1993-11-10",
    "last": "not stated",
    "state": "active",
    "first_waste": {
-    "min": 3.5,
+    "min": 0,
     "max": 3.5,
     "gt": false
    },
    "last_waste": null,
    "sources": [
     "S0285",
-    "S0288"
+    "S0288",
+    "S0517"
    ],
    "key": {
     "ph": {
-     "n": 1,
-     "med": 8.6,
-     "lo": 8.6,
+     "n": 5,
+     "med": 7.8,
+     "lo": 7.3,
      "hi": 8.6,
      "u": "pH units",
      "left_out": 0,
      "flagged_only": false
     },
     "cod": {
-     "n": 1,
-     "med": 10000.0,
+     "n": 5,
+     "med": 16170.0,
      "lo": 10000.0,
-     "hi": 10000.0,
+     "hi": 19980.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 4,
+     "med": 10860.0,
+     "lo": 6900.0,
+     "hi": 11000.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "nh3n": {
-     "n": 1,
-     "med": 1590.0,
-     "lo": 1590.0,
-     "hi": 1590.0,
+     "n": 4,
+     "med": 1530.0,
+     "lo": 1120.0,
+     "hi": 2524.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 5975.0,
+     "lo": 5620.0,
+     "hi": 6330.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 4,
+     "med": 9690.0,
+     "lo": 7040.0,
+     "hi": 13050.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "so4": {
-     "n": 1,
+     "n": 3,
      "med": 350.0,
-     "lo": 350.0,
-     "hi": 350.0,
+     "lo": 142.0,
+     "hi": 352.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 2,
+     "med": 442.5,
+     "lo": 97.0,
+     "hi": 788.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 2,
+     "med": 502.0,
+     "lo": 364.0,
+     "hi": 640.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 2,
+     "med": 29.1,
+     "lo": 14.2,
+     "hi": 44.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 2,
+     "med": 2.705,
+     "lo": 0.11,
+     "hi": 5.3,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -86174,6 +86593,60 @@
      "lo": 1600.0,
      "hi": 1600.0,
      "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tds": {
+     "n": 3,
+     "med": 22080.0,
+     "lo": 15590.0,
+     "hi": 22570.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 4,
+     "med": 5440.0,
+     "lo": 4550.0,
+     "hi": 6000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 720.0,
+     "lo": 380.0,
+     "hi": 1060.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 2,
+     "med": 385.0,
+     "lo": 320.0,
+     "hi": 450.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 2,
+     "med": 75.0,
+     "lo": 20.0,
+     "hi": 130.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 780.0,
+     "lo": 780.0,
+     "hi": 780.0,
+     "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     }
@@ -99942,52 +100415,84 @@
    "lat": 41.1447,
    "lon": 29.3725,
    "coord": "paper",
-   "samples": 1,
-   "values": 90,
-   "flagged": 0,
+   "samples": 23,
+   "values": 430,
+   "flagged": 2,
    "tier_c": false,
-   "first": "not stated",
+   "first": "1998-08",
    "last": "not stated",
    "state": "active",
-   "first_waste": null,
+   "first_waste": {
+    "min": 3,
+    "max": 4,
+    "gt": false
+   },
    "last_waste": null,
    "sources": [
-    "S0387"
+    "S0387",
+    "S0517"
    ],
    "key": {
     "ph": {
-     "n": 1,
-     "med": 8.2,
-     "lo": 8.2,
+     "n": 21,
+     "med": 7.7,
+     "lo": 6.8,
      "hi": 8.2,
      "u": "pH units",
      "left_out": 0,
      "flagged_only": false
     },
     "cod": {
-     "n": 1,
-     "med": 18660.0,
-     "lo": 18660.0,
-     "hi": 18660.0,
+     "n": 22,
+     "med": 18830.0,
+     "lo": 12100.0,
+     "hi": 43700.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 21,
+     "med": 11200.0,
+     "lo": 7100.0,
+     "hi": 28580.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "nh3n": {
-     "n": 1,
-     "med": 2541.0,
-     "lo": 2541.0,
-     "hi": 2541.0,
+     "n": 22,
+     "med": 2090.0,
+     "lo": 950.0,
+     "hi": 2680.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 8,
+     "med": 3854.0,
+     "lo": 1550.0,
+     "hi": 4900.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ec": {
-     "n": 1,
-     "med": 31000.0,
-     "lo": 31000.0,
-     "hi": 31000.0,
+     "n": 11,
+     "med": 33000.0,
+     "lo": 19500.0,
+     "hi": 43500.0,
      "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 11,
+     "med": 10010.0,
+     "lo": 7225.0,
+     "hi": 11100.0,
+     "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
@@ -100018,65 +100523,92 @@
      "left_out": 0,
      "flagged_only": false
     },
+    "fe": {
+     "n": 19,
+     "med": 40.0,
+     "lo": 4.9,
+     "hi": 193.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 10,
+     "med": 1.1,
+     "lo": 0.82,
+     "hi": 8.48,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "tss": {
-     "n": 1,
-     "med": 4175.0,
-     "lo": 4175.0,
+     "n": 21,
+     "med": 1470.0,
+     "lo": 410.0,
      "hi": 4175.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "tds": {
-     "n": 1,
-     "med": 12720.0,
-     "lo": 12720.0,
-     "hi": 12720.0,
+     "n": 10,
+     "med": 17200.0,
+     "lo": 11000.0,
+     "hi": 34120.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
+    "zn": {
+     "n": 13,
+     "med": 880.0,
+     "lo": 680.0,
+     "hi": 2040.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
     "ni": {
-     "n": 1,
-     "med": 2200.0,
-     "lo": 2200.0,
+     "n": 10,
+     "med": 725.0,
+     "lo": 390.0,
      "hi": 7300.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     },
     "cu": {
-     "n": 1,
-     "med": 4200.0,
-     "lo": 4200.0,
+     "n": 10,
+     "med": 180.0,
+     "lo": 100.0,
      "hi": 15800.0,
      "u": "ug/L",
-     "left_out": 0,
+     "left_out": 1,
      "flagged_only": false
     },
     "pb": {
-     "n": 1,
-     "med": 570.0,
-     "lo": 570.0,
+     "n": 18,
+     "med": 585.0,
+     "lo": 100.0,
      "hi": 2140.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     },
     "cr": {
-     "n": 1,
-     "med": 1000.0,
-     "lo": 100.0,
+     "n": 14,
+     "med": 385.0,
+     "lo": 30.0,
      "hi": 2800.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
     },
     "cd": {
-     "n": 1,
-     "med": 0.1,
+     "n": 13,
+     "med": 80.0,
      "lo": 0.1,
-     "hi": 0.5,
+     "hi": 800.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false
@@ -122152,11 +122684,11 @@
    "lat": 40.24,
    "lon": 29.0,
    "coord": "locality",
-   "samples": 4,
-   "values": 64,
+   "samples": 27,
+   "values": 133,
    "flagged": 1,
    "tier_c": false,
-   "first": "2009-06",
+   "first": "1998-01-03",
    "last": "2010-02",
    "state": "active",
    "first_waste": {
@@ -122166,32 +122698,33 @@
    },
    "last_waste": null,
    "sources": [
-    "S0497"
+    "S0497",
+    "S0517"
    ],
    "key": {
     "ph": {
-     "n": 4,
-     "med": 7.7,
-     "lo": 7.6,
+     "n": 27,
+     "med": 7.2,
+     "lo": 6.4,
      "hi": 7.9,
      "u": "pH units",
      "left_out": 0,
      "flagged_only": false
     },
     "cod": {
-     "n": 4,
-     "med": 5962.0,
+     "n": 27,
+     "med": 27000.0,
      "lo": 4048.0,
-     "hi": 23450.0,
+     "hi": 56000.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "bod5": {
-     "n": 4,
-     "med": 3754.0,
+     "n": 27,
+     "med": 18000.0,
      "lo": 1380.0,
-     "hi": 13480.0,
+     "hi": 43000.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -128250,6 +128783,7378 @@
      "med": 551.4,
      "lo": 437.8,
      "hi": 665.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "MX-GUA-0001",
+   "name": "León",
+   "country": "MX",
+   "region": "Guanajuato",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1986,
+   "closed": null,
+   "waste": "municipal, medical and commercial, with much tannery waste",
+   "operation": "three layers of waste, 8 m thick, covered with silty sand; leachate ran untreated into the valley",
+   "lat": 21.12,
+   "lon": -101.68,
+   "coord": "locality",
+   "samples": 3,
+   "values": 78,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0514"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.26,
+     "lo": 8.26,
+     "hi": 8.26,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 792.0,
+     "lo": 792.0,
+     "hi": 792.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 3680.0,
+     "lo": 3680.0,
+     "hi": 3680.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 4347.0,
+     "lo": 4347.0,
+     "hi": 4347.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 52.6,
+     "lo": 52.6,
+     "hi": 52.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 1800.0,
+     "lo": 1800.0,
+     "hi": 1800.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 809.0,
+     "lo": 809.0,
+     "hi": 809.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 127.0,
+     "lo": 127.0,
+     "hi": 127.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 1,
+     "med": 121.0,
+     "lo": 121.0,
+     "hi": 121.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 5.0,
+     "lo": 5.0,
+     "hi": 5.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 0.46,
+     "lo": 0.46,
+     "hi": 0.46,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 1620.0,
+     "lo": 1620.0,
+     "hi": 1620.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 1,
+     "med": 3070.0,
+     "lo": 3070.0,
+     "hi": 3070.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 652.0,
+     "lo": 652.0,
+     "hi": 652.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 310.0,
+     "lo": 310.0,
+     "hi": 310.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 43.0,
+     "lo": 43.0,
+     "hi": 43.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 5430.0,
+     "lo": 5430.0,
+     "hi": 5430.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "MX-YUC-0001",
+   "name": "Mérida",
+   "country": "MX",
+   "region": "Yucatán",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal, medical and industrial, solid and liquid",
+   "operation": "layers of waste covered with fine material from the waste; leachate ponds on each layer",
+   "lat": 20.97,
+   "lon": -89.62,
+   "coord": "locality",
+   "samples": 7,
+   "values": 215,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1994-08",
+   "last": "1997-11",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0514"
+   ],
+   "key": {
+    "ph": {
+     "n": 7,
+     "med": 7.96,
+     "lo": 7.78,
+     "hi": 8.24,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 4635.0,
+     "lo": 1120.0,
+     "hi": 8150.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 7,
+     "med": 610.0,
+     "lo": 15.1,
+     "hi": 1008.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 7,
+     "med": 4489.0,
+     "lo": 2176.0,
+     "hi": 8752.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 6,
+     "med": 20280.0,
+     "lo": 12400.0,
+     "hi": 33750.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 7,
+     "med": 4363.0,
+     "lo": 670.1,
+     "hi": 7349.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 6,
+     "med": 228.0,
+     "lo": 7.44,
+     "hi": 610.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 7,
+     "med": 2941.0,
+     "lo": 1453.0,
+     "hi": 5670.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 7,
+     "med": 2016.0,
+     "lo": 1480.0,
+     "hi": 3610.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 7,
+     "med": 118.0,
+     "lo": 84.6,
+     "hi": 138.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 7,
+     "med": 66.7,
+     "lo": 35.1,
+     "hi": 146.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 7,
+     "med": 26.1,
+     "lo": 1.68,
+     "hi": 36.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 7,
+     "med": 0.26,
+     "lo": 0.12,
+     "hi": 0.49,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 7,
+     "med": 1340.0,
+     "lo": 191.0,
+     "hi": 3298.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 7,
+     "med": 7240.0,
+     "lo": 4670.0,
+     "hi": 9510.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 6,
+     "med": 680.0,
+     "lo": 390.0,
+     "hi": 2520.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 3,
+     "med": 420.0,
+     "lo": 380.0,
+     "hi": 840.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 6,
+     "med": 1135.0,
+     "lo": 140.0,
+     "hi": 4340.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 5,
+     "med": 620.0,
+     "lo": 200.0,
+     "hi": 850.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 30.0,
+     "lo": 30.0,
+     "hi": 30.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "TH-10-0001",
+   "name": "Lat Krabang, Bangkok",
+   "country": "TH",
+   "region": "Bangkok",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "waste in layers with clay between them, in an old clay pit",
+   "lat": 13.72,
+   "lon": 100.78,
+   "coord": "locality",
+   "samples": 3,
+   "values": 95,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "1996-11-01",
+   "last": "1997-11-17",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0514"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 6.715,
+     "lo": 5.86,
+     "hi": 7.57,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 2700.0,
+     "lo": 2700.0,
+     "hi": 2700.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 3,
+     "med": 2415.0,
+     "lo": 1174.0,
+     "hi": 3032.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 3,
+     "med": 3274.0,
+     "lo": 3235.0,
+     "hi": 3802.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 2,
+     "med": 32400.0,
+     "lo": 28100.0,
+     "hi": 36700.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 3,
+     "med": 10510.0,
+     "lo": 9689.0,
+     "hi": 11960.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 3,
+     "med": 158.0,
+     "lo": 14.9,
+     "hi": 1526.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 3,
+     "med": 2336.0,
+     "lo": 2264.0,
+     "hi": 2453.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 3,
+     "med": 1891.0,
+     "lo": 1253.0,
+     "hi": 1932.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 3,
+     "med": 60.3,
+     "lo": 54.6,
+     "hi": 2767.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 3,
+     "med": 129.0,
+     "lo": 121.0,
+     "hi": 472.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 3,
+     "med": 2.77,
+     "lo": 1.9,
+     "hi": 192.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 3,
+     "med": 0.24,
+     "lo": 0.24,
+     "hi": 17.3,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 3,
+     "med": 1353.0,
+     "lo": 392.0,
+     "hi": 18000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 3,
+     "med": 6200.0,
+     "lo": 5020.0,
+     "hi": 7570.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 3,
+     "med": 170.0,
+     "lo": 150.0,
+     "hi": 910.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 1310.0,
+     "lo": 1310.0,
+     "hi": 1310.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 3,
+     "med": 780.0,
+     "lo": 690.0,
+     "hi": 1430.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "TH-73-0001",
+   "name": "Kamphaeng Saen",
+   "country": "TH",
+   "region": "Nakhon Pathom",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal, from Bangkok",
+   "operation": "waste in layers with clay between them",
+   "lat": 13.98,
+   "lon": 99.99,
+   "coord": "locality",
+   "samples": 3,
+   "values": 99,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1997-12-01",
+   "last": "1997-12-01",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0514"
+   ],
+   "key": {
+    "ph": {
+     "n": 3,
+     "med": 7.58,
+     "lo": 7.19,
+     "hi": 8.26,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 3,
+     "med": 1560.0,
+     "lo": 524.0,
+     "hi": 12900.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 3,
+     "med": 1424.0,
+     "lo": 40.6,
+     "hi": 5300.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 3,
+     "med": 2498.0,
+     "lo": 1894.0,
+     "hi": 6249.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 3,
+     "med": 14000.0,
+     "lo": 8000.0,
+     "hi": 42000.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 3,
+     "med": 6254.0,
+     "lo": 1151.0,
+     "hi": 19960.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 61.69,
+     "lo": 6.38,
+     "hi": 117.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 3,
+     "med": 1460.0,
+     "lo": 1120.0,
+     "hi": 3070.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 3,
+     "med": 1010.0,
+     "lo": 515.0,
+     "hi": 2600.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 3,
+     "med": 62.5,
+     "lo": 35.4,
+     "hi": 126.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 3,
+     "med": 132.0,
+     "lo": 59.9,
+     "hi": 146.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 3,
+     "med": 1.57,
+     "lo": 0.06,
+     "hi": 18.8,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 3,
+     "med": 0.48,
+     "lo": 0.35,
+     "hi": 0.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 3,
+     "med": 566.0,
+     "lo": 125.0,
+     "hi": 4139.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 3,
+     "med": 2110.0,
+     "lo": 1240.0,
+     "hi": 5590.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 3,
+     "med": 610.0,
+     "lo": 220.0,
+     "hi": 1400.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 200.0,
+     "lo": 200.0,
+     "hi": 200.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 2420.0,
+     "lo": 2420.0,
+     "hi": 2420.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "TH-71-0001",
+   "name": "Kanchanaburi",
+   "country": "TH",
+   "region": "Kanchanaburi",
+   "type": "dumpsite",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "small open dump, no cover",
+   "lat": 14.02,
+   "lon": 99.53,
+   "coord": "locality",
+   "samples": 2,
+   "values": 61,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1996-11-01",
+   "last": "1996-11-01",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0514"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 6.7,
+     "lo": 6.31,
+     "hi": 7.09,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 82.71,
+     "lo": 0.42,
+     "hi": 165.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 1466.0,
+     "lo": 1191.0,
+     "hi": 1742.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 2,
+     "med": 12370.0,
+     "lo": 5540.0,
+     "hi": 19200.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 2,
+     "med": 3287.0,
+     "lo": 394.5,
+     "hi": 6179.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 30.05,
+     "lo": 22.3,
+     "hi": 37.8,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 2,
+     "med": 427.0,
+     "lo": 421.0,
+     "hi": 433.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 2,
+     "med": 299.5,
+     "lo": 7.98,
+     "hi": 591.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 2,
+     "med": 543.0,
+     "lo": 319.0,
+     "hi": 767.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 2,
+     "med": 58.95,
+     "lo": 21.9,
+     "hi": 96.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 2,
+     "med": 1.485,
+     "lo": 0.77,
+     "hi": 2.2,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 2,
+     "med": 7.885,
+     "lo": 2.37,
+     "hi": 13.4,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 2,
+     "med": 550.5,
+     "lo": 112.0,
+     "hi": 989.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 1,
+     "med": 760.0,
+     "lo": 760.0,
+     "hi": 760.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 260.0,
+     "lo": 220.0,
+     "hi": 300.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "TH-71-0002",
+   "name": "Tha Muang",
+   "country": "TH",
+   "region": "Kanchanaburi",
+   "type": "dumpsite",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "small dump inside a wall, no cover; waste burned from time to time",
+   "lat": 13.96,
+   "lon": 99.64,
+   "coord": "locality",
+   "samples": 3,
+   "values": 97,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1996-11-01",
+   "last": "1997-11-19",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0514"
+   ],
+   "key": {
+    "ph": {
+     "n": 3,
+     "med": 7.63,
+     "lo": 7.14,
+     "hi": 7.64,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 171.0,
+     "lo": 171.0,
+     "hi": 171.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 3,
+     "med": 22.3,
+     "lo": 0.49,
+     "hi": 40.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 3,
+     "med": 928.0,
+     "lo": 527.0,
+     "hi": 4736.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 3,
+     "med": 4820.0,
+     "lo": 3010.0,
+     "hi": 18480.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 3,
+     "med": 730.8,
+     "lo": 169.8,
+     "hi": 950.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 3,
+     "med": 117.0,
+     "lo": 56.5,
+     "hi": 3000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 3,
+     "med": 438.0,
+     "lo": 259.0,
+     "hi": 1941.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 3,
+     "med": 457.0,
+     "lo": 3.2,
+     "hi": 1809.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 3,
+     "med": 146.0,
+     "lo": 117.0,
+     "hi": 681.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 3,
+     "med": 79.4,
+     "lo": 52.2,
+     "hi": 404.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 2,
+     "med": 0.41,
+     "lo": 0.4,
+     "hi": 0.42,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 3,
+     "med": 0.57,
+     "lo": 0.08,
+     "hi": 0.63,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 3,
+     "med": 63.5,
+     "lo": 36.2,
+     "hi": 73.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 3,
+     "med": 470.0,
+     "lo": 340.0,
+     "hi": 670.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 3,
+     "med": 310.0,
+     "lo": 80.0,
+     "hi": 320.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "TH-50-0001",
+   "name": "Mae Hia, Chiang Mai",
+   "country": "TH",
+   "region": "Chiang Mai",
+   "type": "dumpsite",
+   "status": "inactive",
+   "opened": 1958,
+   "closed": 1989,
+   "waste": "municipal",
+   "operation": "partly covered with soil, partly open dump; covered with soil after closure",
+   "lat": 18.73,
+   "lon": 98.96,
+   "coord": "locality",
+   "samples": 2,
+   "values": 66,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1997-05-01",
+   "last": "1997-11-23",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0514"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 8.235,
+     "lo": 7.05,
+     "hi": 9.42,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 691.5,
+     "lo": 528.0,
+     "hi": 855.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 103.4,
+     "lo": 6.85,
+     "hi": 200.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 1697.0,
+     "lo": 1079.0,
+     "hi": 2315.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 2,
+     "med": 9340.0,
+     "lo": 7600.0,
+     "hi": 11080.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 2,
+     "med": 2101.0,
+     "lo": 2041.0,
+     "hi": 2161.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 266.5,
+     "lo": 201.0,
+     "hi": 332.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 2,
+     "med": 888.5,
+     "lo": 567.0,
+     "hi": 1210.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 2,
+     "med": 1583.0,
+     "lo": 1088.0,
+     "hi": 2078.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 2,
+     "med": 85.7,
+     "lo": 22.4,
+     "hi": 149.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 2,
+     "med": 112.5,
+     "lo": 106.0,
+     "hi": 119.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 2,
+     "med": 0.145,
+     "lo": 0.04,
+     "hi": 0.25,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 2,
+     "med": 0.525,
+     "lo": 0.1,
+     "hi": 0.95,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 2,
+     "med": 290.0,
+     "lo": 188.0,
+     "hi": 392.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 2,
+     "med": 1370.0,
+     "lo": 1050.0,
+     "hi": 1690.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 35.0,
+     "lo": 20.0,
+     "hi": 50.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "TH-50-0002",
+   "name": "San Sai, Chiang Mai",
+   "country": "TH",
+   "region": "Chiang Mai",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "waste dumped without cover in a lined pit; leachate treatment built but not in use when sampled",
+   "lat": 18.85,
+   "lon": 99.04,
+   "coord": "locality",
+   "samples": 2,
+   "values": 66,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1997-05-01",
+   "last": "1997-11-22",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0514"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 6.875,
+     "lo": 6.77,
+     "hi": 6.98,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 4390.0,
+     "lo": 1980.0,
+     "hi": 6800.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 817.0,
+     "lo": 284.0,
+     "hi": 1350.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 3359.0,
+     "lo": 3068.0,
+     "hi": 3650.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 2,
+     "med": 20500.0,
+     "lo": 12700.0,
+     "hi": 28300.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 2,
+     "med": 4745.0,
+     "lo": 1501.0,
+     "hi": 7989.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 180.3,
+     "lo": 1.58,
+     "hi": 359.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 2,
+     "med": 1930.0,
+     "lo": 1680.0,
+     "hi": 2179.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 2,
+     "med": 1159.0,
+     "lo": 499.0,
+     "hi": 1819.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 2,
+     "med": 407.5,
+     "lo": 199.0,
+     "hi": 616.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 2,
+     "med": 209.5,
+     "lo": 182.0,
+     "hi": 237.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 2,
+     "med": 8.84,
+     "lo": 3.08,
+     "hi": 14.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 2,
+     "med": 6.375,
+     "lo": 1.65,
+     "hi": 11.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 2,
+     "med": 1694.0,
+     "lo": 990.0,
+     "hi": 2398.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 1,
+     "med": 1220.0,
+     "lo": 1220.0,
+     "hi": 1220.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 195.0,
+     "lo": 150.0,
+     "hi": 240.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 160.0,
+     "lo": 160.0,
+     "hi": 160.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "TH-51-0001",
+   "name": "Lamphun",
+   "country": "TH",
+   "region": "Lamphun",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "covered after closure",
+   "lat": 18.58,
+   "lon": 99.01,
+   "coord": "locality",
+   "samples": 2,
+   "values": 66,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "1997-05-01",
+   "last": "1997-11-22",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0514"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 8.82,
+     "lo": 7.96,
+     "hi": 9.68,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 344.0,
+     "lo": 344.0,
+     "hi": 344.0,
+     "u": "mg/L",
+     "left_out": 1,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 67.97,
+     "lo": 2.94,
+     "hi": 133.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 1354.0,
+     "lo": 979.0,
+     "hi": 1729.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 2,
+     "med": 5950.0,
+     "lo": 5160.0,
+     "hi": 6740.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 2,
+     "med": 817.3,
+     "lo": 680.8,
+     "hi": 953.9,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 36.41,
+     "lo": 2.02,
+     "hi": 70.8,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 2,
+     "med": 680.0,
+     "lo": 496.0,
+     "hi": 864.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 2,
+     "med": 702.5,
+     "lo": 523.0,
+     "hi": 882.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 2,
+     "med": 32.65,
+     "lo": 21.6,
+     "hi": 43.7,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 2,
+     "med": 62.4,
+     "lo": 47.0,
+     "hi": 77.8,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 2,
+     "med": 0.235,
+     "lo": 0.04,
+     "hi": 0.43,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 2,
+     "med": 0.555,
+     "lo": 0.04,
+     "hi": 1.07,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 2,
+     "med": 127.5,
+     "lo": 113.0,
+     "hi": 142.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 100.0,
+     "lo": 20.0,
+     "hi": 180.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "ID-JB-0001",
+   "name": "Leuwigajah, Bandung",
+   "country": "ID",
+   "region": "West Java",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1986,
+   "closed": null,
+   "waste": "municipal and industrial",
+   "operation": "waste filled into a valley, in an old quarry",
+   "lat": -6.92,
+   "lon": 107.51,
+   "coord": "locality",
+   "samples": 2,
+   "values": 58,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1990-02-23",
+   "last": "1990-02-23",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0514"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 8.01,
+     "lo": 7.61,
+     "hi": 8.41,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 1250.0,
+     "lo": 500.0,
+     "hi": 2000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 1990.0,
+     "lo": 1650.0,
+     "hi": 2330.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 2,
+     "med": 5963.0,
+     "lo": 3921.0,
+     "hi": 8005.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 159.0,
+     "lo": 159.0,
+     "hi": 159.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 2,
+     "med": 1011.0,
+     "lo": 892.0,
+     "hi": 1130.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 2,
+     "med": 1210.0,
+     "lo": 821.0,
+     "hi": 1600.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 2,
+     "med": 316.7,
+     "lo": 86.4,
+     "hi": 547.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 2,
+     "med": 102.6,
+     "lo": 56.2,
+     "hi": 149.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 2,
+     "med": 3.31,
+     "lo": 0.39,
+     "hi": 6.23,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 2,
+     "med": 4.572,
+     "lo": 0.473,
+     "hi": 8.67,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 2,
+     "med": 1679.0,
+     "lo": 968.0,
+     "hi": 2390.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 2,
+     "med": 2030.0,
+     "lo": 1680.0,
+     "hi": 2380.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 244.0,
+     "lo": 25.0,
+     "hi": 463.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 2,
+     "med": 375.0,
+     "lo": 370.0,
+     "hi": 380.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 2,
+     "med": 200.0,
+     "lo": 14.0,
+     "hi": 386.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 2,
+     "med": 170.0,
+     "lo": 90.0,
+     "hi": 250.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "ID-JB-0002",
+   "name": "Sukamiskin, Bandung",
+   "country": "ID",
+   "region": "West Java",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1987,
+   "closed": 1991,
+   "waste": "municipal",
+   "operation": "clay liner and a silty clay cover; oxidation ponds",
+   "lat": -6.92,
+   "lon": 107.68,
+   "coord": "locality",
+   "samples": 4,
+   "values": 116,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1990-02-23",
+   "last": "1990-02-23",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0514"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.62,
+     "lo": 7.62,
+     "hi": 7.62,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 24.9,
+     "lo": 24.9,
+     "hi": 24.9,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 189.0,
+     "lo": 189.0,
+     "hi": 189.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 538.1,
+     "lo": 538.1,
+     "hi": 538.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 91.8,
+     "lo": 91.8,
+     "hi": 91.8,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 76.5,
+     "lo": 76.5,
+     "hi": 76.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 102.0,
+     "lo": 102.0,
+     "hi": 102.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 1,
+     "med": 43.3,
+     "lo": 43.3,
+     "hi": 43.3,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 0.01,
+     "lo": 0.01,
+     "hi": 0.01,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 3.87,
+     "lo": 3.87,
+     "hi": 3.87,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 28.2,
+     "lo": 28.2,
+     "hi": 28.2,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 1,
+     "med": 80.0,
+     "lo": 80.0,
+     "hi": 80.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "MY-07-0003",
+   "name": "Landfill in Penang (Stuart & Klinck, not named)",
+   "country": "MY",
+   "region": "Penang",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "",
+   "operation": "",
+   "lat": 5.4,
+   "lon": 100.4,
+   "coord": "area",
+   "samples": 1,
+   "values": 12,
+   "flagged": 0,
+   "tier_c": true,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0514"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.6,
+     "lo": 7.6,
+     "hi": 7.6,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 8400.0,
+     "lo": 8400.0,
+     "hi": 8400.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 1200.0,
+     "lo": 1200.0,
+     "hi": 1200.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 1680.0,
+     "lo": 1680.0,
+     "hi": 1680.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 790.0,
+     "lo": 790.0,
+     "hi": 790.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 1.1,
+     "lo": 1.1,
+     "hi": 1.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 800.0,
+     "lo": 800.0,
+     "hi": 800.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 1040.0,
+     "lo": 1040.0,
+     "hi": 1040.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 90.0,
+     "lo": 90.0,
+     "hi": 90.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 320.0,
+     "lo": 320.0,
+     "hi": 320.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 400.0,
+     "lo": 400.0,
+     "hi": 400.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "DK-XX-0002",
+   "name": "Danish landfill I (Kromann et al., not named)",
+   "country": "DK",
+   "region": "",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "bottom liner and drains",
+   "lat": 56.0,
+   "lon": 9.5,
+   "coord": "area",
+   "samples": 2,
+   "values": 33,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1993-04",
+   "last": "1995-02",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0515"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 7.85,
+     "lo": 7.5,
+     "hi": 8.2,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 1910.0,
+     "lo": 1430.0,
+     "hi": 2390.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 2,
+     "med": 112.5,
+     "lo": 75.0,
+     "hi": 150.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 300.0,
+     "lo": 110.0,
+     "hi": 490.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 3025.0,
+     "lo": 2800.0,
+     "hi": 3250.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 2,
+     "med": 14000.0,
+     "lo": 12000.0,
+     "hi": 16000.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 15.73,
+     "lo": 2.397,
+     "hi": 29.06,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 2,
+     "med": 2740.0,
+     "lo": 1490.0,
+     "hi": 3990.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 2,
+     "med": 1442.0,
+     "lo": 715.0,
+     "hi": 2170.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 2,
+     "med": 225.0,
+     "lo": 120.0,
+     "hi": 330.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 2,
+     "med": 130.0,
+     "lo": 115.0,
+     "hi": 145.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 2,
+     "med": 6.05,
+     "lo": 3.0,
+     "hi": 9.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 2,
+     "med": 1.0,
+     "lo": 0.7,
+     "hi": 1.3,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 40.0,
+     "lo": 40.0,
+     "hi": 40.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 105.0,
+     "lo": 105.0,
+     "hi": 105.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 40.0,
+     "lo": 40.0,
+     "hi": 40.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "DK-XX-0003",
+   "name": "Danish landfill II (Kromann et al., not named)",
+   "country": "DK",
+   "region": "",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "bottom liner and drains",
+   "lat": 56.0,
+   "lon": 9.5,
+   "coord": "area",
+   "samples": 2,
+   "values": 33,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1993-04",
+   "last": "1995-02",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0515"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 7.05,
+     "lo": 7.0,
+     "hi": 7.1,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 1885.0,
+     "lo": 1460.0,
+     "hi": 2310.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 2,
+     "med": 607.5,
+     "lo": 425.0,
+     "hi": 790.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 530.0,
+     "lo": 530.0,
+     "hi": 530.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 3288.0,
+     "lo": 2015.0,
+     "hi": 4560.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 2,
+     "med": 14000.0,
+     "lo": 10000.0,
+     "hi": 18000.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 62.77,
+     "lo": 0.8988,
+     "hi": 124.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 2,
+     "med": 1485.0,
+     "lo": 1030.0,
+     "hi": 1940.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 2,
+     "med": 683.5,
+     "lo": 512.0,
+     "hi": 855.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 2,
+     "med": 282.5,
+     "lo": 165.0,
+     "hi": 400.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 2,
+     "med": 137.5,
+     "lo": 135.0,
+     "hi": 140.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 2,
+     "med": 8.5,
+     "lo": 0.3,
+     "hi": 16.7,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 2,
+     "med": 0.6,
+     "lo": 0.1,
+     "hi": 1.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 40.0,
+     "lo": 40.0,
+     "hi": 40.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 145.0,
+     "lo": 145.0,
+     "hi": 145.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 20.0,
+     "lo": 20.0,
+     "hi": 20.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "DK-XX-0004",
+   "name": "Danish landfill III (Kromann et al., not named)",
+   "country": "DK",
+   "region": "",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "bottom liner and drains",
+   "lat": 56.0,
+   "lon": 9.5,
+   "coord": "area",
+   "samples": 1,
+   "values": 19,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1993-04",
+   "last": "1993-04",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0515"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.2,
+     "lo": 7.2,
+     "hi": 7.2,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 820.0,
+     "lo": 820.0,
+     "hi": 820.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 70.0,
+     "lo": 70.0,
+     "hi": 70.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 1495.0,
+     "lo": 1495.0,
+     "hi": 1495.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 8290.0,
+     "lo": 8290.0,
+     "hi": 8290.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 25000.0,
+     "lo": 25000.0,
+     "hi": 25000.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 188.7,
+     "lo": 188.7,
+     "hi": 188.7,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 1090.0,
+     "lo": 1090.0,
+     "hi": 1090.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 1690.0,
+     "lo": 1690.0,
+     "hi": 1690.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 100.0,
+     "lo": 100.0,
+     "hi": 100.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 1,
+     "med": 700.0,
+     "lo": 700.0,
+     "hi": 700.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 8.5,
+     "lo": 8.5,
+     "hi": 8.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 0.5,
+     "lo": 0.5,
+     "hi": 0.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 60.0,
+     "lo": 60.0,
+     "hi": 60.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 140.0,
+     "lo": 140.0,
+     "hi": 140.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 25.0,
+     "lo": 25.0,
+     "hi": 25.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "DK-XX-0005",
+   "name": "Danish landfill IV (Kromann et al., not named)",
+   "country": "DK",
+   "region": "",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "bottom liner and drains",
+   "lat": 56.0,
+   "lon": 9.5,
+   "coord": "area",
+   "samples": 2,
+   "values": 34,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1993-04",
+   "last": "1995-02",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0515"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 6.95,
+     "lo": 6.9,
+     "hi": 7.0,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 1190.0,
+     "lo": 981.0,
+     "hi": 1400.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 2,
+     "med": 385.0,
+     "lo": 140.0,
+     "hi": 630.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 392.5,
+     "lo": 80.0,
+     "hi": 705.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 360.0,
+     "lo": 140.0,
+     "hi": 580.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 2,
+     "med": 4600.0,
+     "lo": 4200.0,
+     "hi": 5000.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 22.02,
+     "lo": 9.587,
+     "hi": 34.45,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 2,
+     "med": 300.0,
+     "lo": 70.0,
+     "hi": 530.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 2,
+     "med": 320.0,
+     "lo": 45.0,
+     "hi": 595.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 2,
+     "med": 195.0,
+     "lo": 195.0,
+     "hi": 195.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 2,
+     "med": 65.0,
+     "lo": 20.0,
+     "hi": 110.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 2,
+     "med": 8.0,
+     "lo": 6.9,
+     "hi": 9.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 2,
+     "med": 4.3,
+     "lo": 4.2,
+     "hi": 4.4,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 48.0,
+     "lo": 48.0,
+     "hi": 48.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 230.0,
+     "lo": 230.0,
+     "hi": 230.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 215.0,
+     "lo": 215.0,
+     "hi": 215.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "DK-XX-0006",
+   "name": "Danish landfill V (Kromann et al., not named)",
+   "country": "DK",
+   "region": "",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "bottom liner and drains",
+   "lat": 56.0,
+   "lon": 9.5,
+   "coord": "area",
+   "samples": 2,
+   "values": 34,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1993-04",
+   "last": "1995-02",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0515"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 7.2,
+     "lo": 7.2,
+     "hi": 7.2,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 895.0,
+     "lo": 860.0,
+     "hi": 930.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 2,
+     "med": 520.0,
+     "lo": 500.0,
+     "hi": 540.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 385.0,
+     "lo": 310.0,
+     "hi": 460.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 1000.0,
+     "lo": 315.0,
+     "hi": 1685.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 2,
+     "med": 9950.0,
+     "lo": 8900.0,
+     "hi": 11000.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 3.445,
+     "lo": 0.8988,
+     "hi": 5.992,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 2,
+     "med": 555.0,
+     "lo": 230.0,
+     "hi": 880.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 2,
+     "med": 250.0,
+     "lo": 180.0,
+     "hi": 320.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 2,
+     "med": 245.0,
+     "lo": 225.0,
+     "hi": 265.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 2,
+     "med": 92.5,
+     "lo": 75.0,
+     "hi": 110.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 2,
+     "med": 10.1,
+     "lo": 4.7,
+     "hi": 15.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 2,
+     "med": 1.3,
+     "lo": 0.9,
+     "hi": 1.7,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 25.0,
+     "lo": 25.0,
+     "hi": 25.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 70.0,
+     "lo": 70.0,
+     "hi": 70.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 30.0,
+     "lo": 30.0,
+     "hi": 30.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "DK-XX-0007",
+   "name": "Danish landfill VI (Kromann et al., not named)",
+   "country": "DK",
+   "region": "",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "bottom liner and drains",
+   "lat": 56.0,
+   "lon": 9.5,
+   "coord": "area",
+   "samples": 1,
+   "values": 19,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1993-04",
+   "last": "1993-04",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0515"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.7,
+     "lo": 6.7,
+     "hi": 6.7,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 300.0,
+     "lo": 300.0,
+     "hi": 300.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 50.0,
+     "lo": 50.0,
+     "hi": 50.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 80.0,
+     "lo": 80.0,
+     "hi": 80.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 615.0,
+     "lo": 615.0,
+     "hi": 615.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 3700.0,
+     "lo": 3700.0,
+     "hi": 3700.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 299.6,
+     "lo": 299.6,
+     "hi": 299.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 215.0,
+     "lo": 215.0,
+     "hi": 215.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 255.0,
+     "lo": 255.0,
+     "hi": 255.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 220.0,
+     "lo": 220.0,
+     "hi": 220.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 1,
+     "med": 90.0,
+     "lo": 90.0,
+     "hi": 90.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 30.1,
+     "lo": 30.1,
+     "hi": 30.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 6.4,
+     "lo": 6.4,
+     "hi": 6.4,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 55.0,
+     "lo": 55.0,
+     "hi": 55.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 85.0,
+     "lo": 85.0,
+     "hi": 85.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 55.0,
+     "lo": 55.0,
+     "hi": 55.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "DK-XX-0008",
+   "name": "Danish landfill VII (Kromann et al., not named)",
+   "country": "DK",
+   "region": "",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "bottom liner and drains",
+   "lat": 56.0,
+   "lon": 9.5,
+   "coord": "area",
+   "samples": 1,
+   "values": 19,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1993-04",
+   "last": "1993-04",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0515"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.0,
+     "lo": 7.0,
+     "hi": 7.0,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 615.0,
+     "lo": 615.0,
+     "hi": 615.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 27.0,
+     "lo": 27.0,
+     "hi": 27.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 840.0,
+     "lo": 840.0,
+     "hi": 840.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 1070.0,
+     "lo": 1070.0,
+     "hi": 1070.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 28400.0,
+     "lo": 28400.0,
+     "hi": 28400.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 44.94,
+     "lo": 44.94,
+     "hi": 44.94,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 2840.0,
+     "lo": 2840.0,
+     "hi": 2840.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 2645.0,
+     "lo": 2645.0,
+     "hi": 2645.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 200.0,
+     "lo": 200.0,
+     "hi": 200.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 1,
+     "med": 250.0,
+     "lo": 250.0,
+     "hi": 250.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 7.8,
+     "lo": 7.8,
+     "hi": 7.8,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 1.2,
+     "lo": 1.2,
+     "hi": 1.2,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 100.0,
+     "lo": 100.0,
+     "hi": 100.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 80.0,
+     "lo": 80.0,
+     "hi": 80.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 40.0,
+     "lo": 40.0,
+     "hi": 40.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "DK-XX-0009",
+   "name": "Danish landfill VIII (Kromann et al., not named)",
+   "country": "DK",
+   "region": "",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "bottom liner and drains",
+   "lat": 56.0,
+   "lon": 9.5,
+   "coord": "area",
+   "samples": 1,
+   "values": 19,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1993-04",
+   "last": "1993-04",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0515"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.8,
+     "lo": 7.8,
+     "hi": 7.8,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 1530.0,
+     "lo": 1530.0,
+     "hi": 1530.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 72.0,
+     "lo": 72.0,
+     "hi": 72.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 950.0,
+     "lo": 950.0,
+     "hi": 950.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 5145.0,
+     "lo": 5145.0,
+     "hi": 5145.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 18700.0,
+     "lo": 18700.0,
+     "hi": 18700.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 239.7,
+     "lo": 239.7,
+     "hi": 239.7,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 810.0,
+     "lo": 810.0,
+     "hi": 810.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 1675.0,
+     "lo": 1675.0,
+     "hi": 1675.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 120.0,
+     "lo": 120.0,
+     "hi": 120.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 1,
+     "med": 150.0,
+     "lo": 150.0,
+     "hi": 150.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 5.3,
+     "lo": 5.3,
+     "hi": 5.3,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 1.6,
+     "lo": 1.6,
+     "hi": 1.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 500.0,
+     "lo": 500.0,
+     "hi": 500.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 255.0,
+     "lo": 255.0,
+     "hi": 255.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 665.0,
+     "lo": 665.0,
+     "hi": 665.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NZ-WKO-0001",
+   "name": "Horotiu, Hamilton",
+   "country": "NZ",
+   "region": "Waikato",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "14 cells",
+   "lat": -37.7,
+   "lon": 175.2,
+   "coord": "locality",
+   "samples": 1,
+   "values": 54,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1999",
+   "last": "1999",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0516"
+   ],
+   "key": {}
+  },
+  {
+   "id": "NZ-AUK-0001",
+   "name": "Redvale",
+   "country": "NZ",
+   "region": "Auckland",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": -36.65,
+   "lon": 174.68,
+   "coord": "locality",
+   "samples": 1,
+   "values": 48,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "1999",
+   "last": "1999",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0516"
+   ],
+   "key": {}
+  },
+  {
+   "id": "NZ-CAN-0001",
+   "name": "Redruth, Timaru",
+   "country": "NZ",
+   "region": "Canterbury",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": -44.42,
+   "lon": 171.25,
+   "coord": "locality",
+   "samples": 1,
+   "values": 49,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "1999",
+   "last": "1999",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0516"
+   ],
+   "key": {}
+  },
+  {
+   "id": "NZ-NSN-0001",
+   "name": "York Valley, Nelson",
+   "country": "NZ",
+   "region": "Nelson",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": -41.31,
+   "lon": 173.24,
+   "coord": "locality",
+   "samples": 1,
+   "values": 18,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1998",
+   "last": "1998",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0516"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 1200.0,
+     "lo": 1200.0,
+     "hi": 1200.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 530.0,
+     "lo": 530.0,
+     "hi": 530.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 290.0,
+     "lo": 290.0,
+     "hi": 290.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 410.0,
+     "lo": 410.0,
+     "hi": 410.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 1860.0,
+     "lo": 1860.0,
+     "hi": 1860.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 32.0,
+     "lo": 32.0,
+     "hi": 32.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 290.0,
+     "lo": 290.0,
+     "hi": 290.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 150.0,
+     "lo": 150.0,
+     "hi": 150.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 178.0,
+     "lo": 178.0,
+     "hi": 178.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 4.6,
+     "lo": 4.6,
+     "hi": 4.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 1,
+     "med": 7200.0,
+     "lo": 7200.0,
+     "hi": 7200.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 1600.0,
+     "lo": 1600.0,
+     "hi": 1600.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 30.0,
+     "lo": 30.0,
+     "hi": 30.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 20.0,
+     "lo": 20.0,
+     "hi": 20.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 80.0,
+     "lo": 80.0,
+     "hi": 80.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 3.0,
+     "lo": 3.0,
+     "hi": 3.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "as": {
+     "n": 1,
+     "med": 140.0,
+     "lo": 140.0,
+     "hi": 140.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NZ-HKB-0001",
+   "name": "Omarunui, Hastings",
+   "country": "NZ",
+   "region": "Hawke's Bay",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": -39.58,
+   "lon": 176.78,
+   "coord": "locality",
+   "samples": 1,
+   "values": 26,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1998",
+   "last": "1998",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0516"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.5,
+     "lo": 8.5,
+     "hi": 8.5,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 1260.0,
+     "lo": 1260.0,
+     "hi": 1260.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 100.0,
+     "lo": 100.0,
+     "hi": 100.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 428.0,
+     "lo": 428.0,
+     "hi": 428.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 2584.0,
+     "lo": 2584.0,
+     "hi": 2584.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 11450.0,
+     "lo": 11450.0,
+     "hi": 11450.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 3500.0,
+     "lo": 3500.0,
+     "hi": 3500.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 23.0,
+     "lo": 23.0,
+     "hi": 23.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 1360.0,
+     "lo": 1360.0,
+     "hi": 1360.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 720.0,
+     "lo": 720.0,
+     "hi": 720.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 95.0,
+     "lo": 95.0,
+     "hi": 95.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 1,
+     "med": 140.0,
+     "lo": 140.0,
+     "hi": 140.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 2.0,
+     "lo": 2.0,
+     "hi": 2.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 0.55,
+     "lo": 0.55,
+     "hi": 0.55,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 378.0,
+     "lo": 378.0,
+     "hi": 378.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 1,
+     "med": 10000.0,
+     "lo": 10000.0,
+     "hi": 10000.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 600.0,
+     "lo": 600.0,
+     "hi": 600.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 350.0,
+     "lo": 350.0,
+     "hi": 350.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 100.0,
+     "lo": 100.0,
+     "hi": 100.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 0.8,
+     "lo": 0.8,
+     "hi": 0.8,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "as": {
+     "n": 1,
+     "med": 19.0,
+     "lo": 19.0,
+     "hi": 19.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NZ-WGN-0001",
+   "name": "Southern Landfill, Wellington",
+   "country": "NZ",
+   "region": "Wellington",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": -41.34,
+   "lon": 174.75,
+   "coord": "locality",
+   "samples": 1,
+   "values": 36,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "1998",
+   "last": "1999",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0516"
+   ],
+   "key": {}
+  },
+  {
+   "id": "NZ-AUK-0002",
+   "name": "Rosedale Road, North Shore",
+   "country": "NZ",
+   "region": "Auckland",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": -36.74,
+   "lon": 174.71,
+   "coord": "locality",
+   "samples": 1,
+   "values": 39,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1998",
+   "last": "1998",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0516"
+   ],
+   "key": {}
+  },
+  {
+   "id": "NZ-AUK-0003",
+   "name": "Greenmount",
+   "country": "NZ",
+   "region": "Auckland",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": -36.94,
+   "lon": 174.91,
+   "coord": "locality",
+   "samples": 1,
+   "values": 20,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1998",
+   "last": "1998",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0516"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.5,
+     "lo": 7.5,
+     "hi": 7.5,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 1040.0,
+     "lo": 1040.0,
+     "hi": 1040.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 230.0,
+     "lo": 230.0,
+     "hi": 230.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 684.0,
+     "lo": 684.0,
+     "hi": 684.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 867.0,
+     "lo": 867.0,
+     "hi": 867.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 9290.0,
+     "lo": 9290.0,
+     "hi": 9290.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 84.7,
+     "lo": 84.7,
+     "hi": 84.7,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 1,
+     "med": 780.0,
+     "lo": 780.0,
+     "hi": 780.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 1,
+     "med": 306.0,
+     "lo": 306.0,
+     "hi": 306.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ca": {
+     "n": 1,
+     "med": 92.5,
+     "lo": 92.5,
+     "hi": 92.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mg": {
+     "n": 1,
+     "med": 87.5,
+     "lo": 87.5,
+     "hi": 87.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 2.87,
+     "lo": 2.87,
+     "hi": 2.87,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 0.894,
+     "lo": 0.894,
+     "hi": 0.894,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 1,
+     "med": 8060.0,
+     "lo": 8060.0,
+     "hi": 8060.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 233.0,
+     "lo": 233.0,
+     "hi": 233.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ni": {
+     "n": 1,
+     "med": 124.0,
+     "lo": 124.0,
+     "hi": 124.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 90.0,
+     "lo": 90.0,
+     "hi": 90.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 130.0,
+     "lo": 130.0,
+     "hi": 130.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "as": {
+     "n": 1,
+     "med": 191.0,
+     "lo": 191.0,
+     "hi": 191.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0058",
+   "name": "Berman Road",
+   "country": "US",
+   "region": "Okeechobee County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1981,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 27.39,
+   "lon": -80.89,
+   "coord": "area",
+   "samples": 1,
+   "values": 26,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.91,
+     "lo": 5.25,
+     "hi": 7.7,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 621.0,
+     "lo": 621.0,
+     "hi": 621.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 27.7,
+     "lo": 27.7,
+     "hi": 27.7,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 498.0,
+     "lo": 90.7,
+     "hi": 736.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 983.0,
+     "lo": 550.0,
+     "hi": 1210.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 0.384,
+     "lo": 0.06,
+     "hi": 0.708,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 204.0,
+     "lo": 48.0,
+     "hi": 360.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0059",
+   "name": "Medley",
+   "country": "US",
+   "region": "Miami-Dade County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1988,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 25.86,
+   "lon": -80.35,
+   "coord": "area",
+   "samples": 2,
+   "values": 56,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 7.19,
+     "lo": 6.94,
+     "hi": 7.41,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 1160.0,
+     "lo": 777.0,
+     "hi": 1600.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 2,
+     "med": 133.8,
+     "lo": 10.8,
+     "hi": 507.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 495.0,
+     "lo": 395.0,
+     "hi": 620.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 790.5,
+     "lo": 11.0,
+     "hi": 1130.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 32.4,
+     "lo": 5.7,
+     "hi": 64.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 175.0,
+     "lo": 26.0,
+     "hi": 735.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0060",
+   "name": "Palm Beach County site 7 (resource recovery)",
+   "country": "US",
+   "region": "Palm Beach County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1989,
+   "closed": null,
+   "waste": "about half of the waste is ash from burning municipal waste",
+   "operation": "",
+   "lat": 26.77,
+   "lon": -80.14,
+   "coord": "area",
+   "samples": 2,
+   "values": 50,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 6.725,
+     "lo": 5.66,
+     "hi": 7.94,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 804.0,
+     "lo": 786.0,
+     "hi": 821.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 595.0,
+     "lo": 595.0,
+     "hi": 595.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 34.4,
+     "lo": 0.14,
+     "hi": 410.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 397.5,
+     "lo": 1.2,
+     "hi": 5350.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 147.6,
+     "lo": 1.4,
+     "hi": 1630.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 0.192,
+     "lo": 0.192,
+     "hi": 0.192,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 68.3,
+     "lo": 22.0,
+     "hi": 189.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0061",
+   "name": "South Dade",
+   "country": "US",
+   "region": "Miami-Dade County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1979,
+   "closed": null,
+   "waste": "municipal, shredded",
+   "operation": "",
+   "lat": 25.54,
+   "lon": -80.36,
+   "coord": "area",
+   "samples": 2,
+   "values": 40,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 7.605,
+     "lo": 6.5,
+     "hi": 8.46,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 6430.0,
+     "lo": 310.0,
+     "hi": 50000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 2,
+     "med": 629.5,
+     "lo": 12.0,
+     "hi": 4800.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 670.0,
+     "lo": 79.0,
+     "hi": 1700.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 1390.0,
+     "lo": 8.9,
+     "hi": 5000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 457.0,
+     "lo": 1.0,
+     "hi": 1162.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 158.0,
+     "lo": 9.0,
+     "hi": 490.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0062",
+   "name": "Bronson",
+   "country": "US",
+   "region": "Levy County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1988,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 29.45,
+   "lon": -82.64,
+   "coord": "area",
+   "samples": 2,
+   "values": 43,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 8.125,
+     "lo": 6.6,
+     "hi": 9.7,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 48.8,
+     "lo": 16.8,
+     "hi": 96.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 408.0,
+     "lo": 316.0,
+     "hi": 474.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 368.4,
+     "lo": 9.7,
+     "hi": 1260.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 3.515,
+     "lo": 1.3,
+     "hi": 6.3,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 2,
+     "med": 0.2625,
+     "lo": 0.019,
+     "hi": 1.13,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 45.2,
+     "lo": 6.0,
+     "hi": 218.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0063",
+   "name": "Citrus Central",
+   "country": "US",
+   "region": "Citrus County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1990,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 28.85,
+   "lon": -82.47,
+   "coord": "area",
+   "samples": 2,
+   "values": 41,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 7.355,
+     "lo": 6.8,
+     "hi": 8.52,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 323.5,
+     "lo": 34.0,
+     "hi": 1270.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 2,
+     "med": 80.6,
+     "lo": 2.0,
+     "hi": 1430.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 164.6,
+     "lo": 0.01,
+     "hi": 276.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 537.0,
+     "lo": 47.1,
+     "hi": 673.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 0.21,
+     "lo": 0.21,
+     "hi": 0.21,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 100.0,
+     "lo": 100.0,
+     "hi": 100.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0064",
+   "name": "Croom (High Corner Road)",
+   "country": "US",
+   "region": "Hernando County, Florida",
+   "type": "lined landfill",
+   "status": "inactive",
+   "opened": 1985,
+   "closed": 1990,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 28.55,
+   "lon": -82.47,
+   "coord": "area",
+   "samples": 1,
+   "values": 15,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.63,
+     "lo": 6.44,
+     "hi": 9.6,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 40.0,
+     "lo": 40.0,
+     "hi": 40.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 628.0,
+     "lo": 3.88,
+     "hi": 4110.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 316.0,
+     "lo": 5.3,
+     "hi": 1060.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0065",
+   "name": "East Pasco",
+   "country": "US",
+   "region": "Pasco County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1982,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 28.31,
+   "lon": -82.25,
+   "coord": "area",
+   "samples": 1,
+   "values": 12,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.7,
+     "lo": 6.44,
+     "hi": 7.16,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 225.0,
+     "lo": 63.8,
+     "hi": 386.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 644.0,
+     "lo": 110.0,
+     "hi": 1500.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0066",
+   "name": "Hernando County Northwest",
+   "country": "US",
+   "region": "Hernando County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1990,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 28.55,
+   "lon": -82.47,
+   "coord": "area",
+   "samples": 2,
+   "values": 30,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 6.87,
+     "lo": 6.24,
+     "hi": 7.7,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 6.0,
+     "lo": 6.0,
+     "hi": 6.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 88.6,
+     "lo": 10.3,
+     "hi": 205.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 194.5,
+     "lo": 98.4,
+     "hi": 302.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 18.0,
+     "lo": 18.0,
+     "hi": 18.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0067",
+   "name": "Hillsborough Heights",
+   "country": "US",
+   "region": "Hillsborough County, Florida",
+   "type": "lined landfill",
+   "status": "inactive",
+   "opened": 1982,
+   "closed": 1984,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 27.95,
+   "lon": -82.3,
+   "coord": "area",
+   "samples": 1,
+   "values": 20,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.83,
+     "lo": 3.83,
+     "hi": 8.0,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 1660.0,
+     "lo": 480.0,
+     "hi": 9020.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 422.0,
+     "lo": 4.0,
+     "hi": 4000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 281.0,
+     "lo": 3.63,
+     "hi": 478.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 988.0,
+     "lo": 1.9,
+     "hi": 1650.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0068",
+   "name": "North Polk Central (site 201)",
+   "country": "US",
+   "region": "Polk County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1989,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 27.95,
+   "lon": -81.7,
+   "coord": "area",
+   "samples": 1,
+   "values": 22,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.34,
+     "lo": 6.28,
+     "hi": 6.41,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 216.0,
+     "lo": 216.0,
+     "hi": 216.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 28.5,
+     "lo": 25.0,
+     "hi": 32.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 130.0,
+     "lo": 124.0,
+     "hi": 135.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 331.0,
+     "lo": 314.0,
+     "hi": 348.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 26.0,
+     "lo": 26.0,
+     "hi": 26.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0069",
+   "name": "Northeast Polk (site 204)",
+   "country": "US",
+   "region": "Polk County, Florida",
+   "type": "lined landfill",
+   "status": "inactive",
+   "opened": 1989,
+   "closed": 1995,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 28.15,
+   "lon": -81.7,
+   "coord": "area",
+   "samples": 1,
+   "values": 22,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.82,
+     "lo": 6.78,
+     "hi": 6.85,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 1040.0,
+     "lo": 1040.0,
+     "hi": 1040.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 102.0,
+     "lo": 85.5,
+     "hi": 120.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 440.0,
+     "lo": 426.0,
+     "hi": 454.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 815.0,
+     "lo": 792.0,
+     "hi": 838.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 95.0,
+     "lo": 95.0,
+     "hi": 95.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0070",
+   "name": "Southeast County (Picnic)",
+   "country": "US",
+   "region": "Hillsborough County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1984,
+   "closed": null,
+   "waste": "mostly ash from burning municipal waste",
+   "operation": "",
+   "lat": 27.77,
+   "lon": -82.15,
+   "coord": "area",
+   "samples": 1,
+   "values": 20,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.9,
+     "lo": 6.2,
+     "hi": 7.87,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 569.0,
+     "lo": 230.0,
+     "hi": 1160.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 42.9,
+     "lo": 5.0,
+     "hi": 465.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 122.0,
+     "lo": 62.4,
+     "hi": 160.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 985.0,
+     "lo": 16.0,
+     "hi": 2720.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0071",
+   "name": "Baker 2 (Baker West)",
+   "country": "US",
+   "region": "Okaloosa County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1988,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 30.79,
+   "lon": -86.68,
+   "coord": "area",
+   "samples": 1,
+   "values": 23,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.72,
+     "lo": 6.9,
+     "hi": 9.0,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 26.0,
+     "lo": 23.0,
+     "hi": 29.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 186.0,
+     "lo": 5.0,
+     "hi": 510.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 21.5,
+     "lo": 21.5,
+     "hi": 242.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 1.11,
+     "lo": 0.065,
+     "hi": 5.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0072",
+   "name": "Byrd",
+   "country": "US",
+   "region": "northwestern Florida",
+   "type": "lined landfill",
+   "status": "inactive",
+   "opened": 1990,
+   "closed": 1993,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 30.6,
+   "lon": -85.4,
+   "coord": "area",
+   "samples": 2,
+   "values": 40,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 7.05,
+     "lo": 4.2,
+     "hi": 9.38,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 1505.0,
+     "lo": 2.5,
+     "hi": 6200.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 99.7,
+     "lo": 48.4,
+     "hi": 1050.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 2,
+     "med": 0.7065,
+     "lo": 0.003,
+     "hi": 9.09,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 341.0,
+     "lo": 25.0,
+     "hi": 1400.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0073",
+   "name": "Franklin County",
+   "country": "US",
+   "region": "Franklin County, Florida",
+   "type": "lined landfill",
+   "status": "inactive",
+   "opened": 1990,
+   "closed": 1992,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 29.81,
+   "lon": -84.8,
+   "coord": "area",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.53,
+     "lo": 5.99,
+     "hi": 7.3,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 35.7,
+     "lo": 1.8,
+     "hi": 65.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 61.9,
+     "lo": 61.9,
+     "hi": 124.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 40.9,
+     "lo": 40.9,
+     "hi": 253.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 0.318,
+     "lo": 0.053,
+     "hi": 0.676,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 46.0,
+     "lo": 46.0,
+     "hi": 130.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0074",
+   "name": "Perdido",
+   "country": "US",
+   "region": "Escambia County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1989,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 30.64,
+   "lon": -87.34,
+   "coord": "area",
+   "samples": 1,
+   "values": 28,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.4,
+     "lo": 6.2,
+     "hi": 8.8,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 192.0,
+     "lo": 15.0,
+     "hi": 370.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 25.7,
+     "lo": 25.7,
+     "hi": 99.8,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 162.0,
+     "lo": 14.0,
+     "hi": 260.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 34.0,
+     "lo": 34.0,
+     "hi": 115.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 0.484,
+     "lo": 0.484,
+     "hi": 4.6,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 54.0,
+     "lo": 54.0,
+     "hi": 130.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0075",
+   "name": "Santa Rosa Holley",
+   "country": "US",
+   "region": "Santa Rosa County, Florida",
+   "type": "lined landfill",
+   "status": "inactive",
+   "opened": 1987,
+   "closed": 1993,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 30.45,
+   "lon": -86.9,
+   "coord": "area",
+   "samples": 1,
+   "values": 23,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.29,
+     "lo": 6.48,
+     "hi": 9.42,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 255.0,
+     "lo": 300.0,
+     "hi": 410.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 628.0,
+     "lo": 80.0,
+     "hi": 1100.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 9.32,
+     "lo": 9.32,
+     "hi": 33.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 2.8,
+     "lo": 0.01,
+     "hi": 11.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0076",
+   "name": "Springhill Regional",
+   "country": "US",
+   "region": "Jackson County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1988,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 30.95,
+   "lon": -85.4,
+   "coord": "area",
+   "samples": 2,
+   "values": 42,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 6.615,
+     "lo": 5.31,
+     "hi": 8.86,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 25.8,
+     "lo": 1.1,
+     "hi": 193.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 665.0,
+     "lo": 83.0,
+     "hi": 1080.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 520.1,
+     "lo": 2.3,
+     "hi": 1020.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 2,
+     "med": 17.77,
+     "lo": 0.001,
+     "hi": 93.9,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 12850.0,
+     "lo": 25.0,
+     "hi": 36300.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0077",
+   "name": "Steelfield Road",
+   "country": "US",
+   "region": "Bay County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1987,
+   "closed": null,
+   "waste": "mostly ash from burning municipal waste",
+   "operation": "",
+   "lat": 30.24,
+   "lon": -85.63,
+   "coord": "area",
+   "samples": 2,
+   "values": 44,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 8.055,
+     "lo": 5.3,
+     "hi": 10.3,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 39.1,
+     "lo": 0.72,
+     "hi": 122.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 2095.0,
+     "lo": 36.0,
+     "hi": 3700.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 285.5,
+     "lo": 17.0,
+     "hi": 750.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 2,
+     "med": 0.1415,
+     "lo": 0.03,
+     "hi": 0.52,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 8.5,
+     "lo": 2.0,
+     "hi": 77.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0078",
+   "name": "US 27 South, Tallahassee",
+   "country": "US",
+   "region": "Leon County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1988,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 30.46,
+   "lon": -84.28,
+   "coord": "area",
+   "samples": 1,
+   "values": 16,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.72,
+     "lo": 6.4,
+     "hi": 7.01,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 140.0,
+     "lo": 110.0,
+     "hi": 220.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 453.0,
+     "lo": 310.0,
+     "hi": 650.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 105.0,
+     "lo": 29.0,
+     "hi": 250.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0079",
+   "name": "Wright",
+   "country": "US",
+   "region": "Okaloosa County, Florida",
+   "type": "lined landfill",
+   "status": "inactive",
+   "opened": 1987,
+   "closed": 1990,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 30.46,
+   "lon": -86.64,
+   "coord": "area",
+   "samples": 2,
+   "values": 44,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 8.195,
+     "lo": 5.6,
+     "hi": 10.2,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 0.119,
+     "lo": 0.119,
+     "hi": 0.28,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 167.0,
+     "lo": 13.0,
+     "hi": 1200.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 43.4,
+     "lo": 6.0,
+     "hi": 100.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 2,
+     "med": 0.4985,
+     "lo": 0.019,
+     "hi": 2.7,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 52.0,
+     "lo": 13.0,
+     "hi": 181.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0080",
+   "name": "Astatula phase 2",
+   "country": "US",
+   "region": "Lake County, Florida",
+   "type": "ash landfill",
+   "status": "active",
+   "opened": 1990,
+   "closed": null,
+   "waste": "only ash from burning municipal waste",
+   "operation": "",
+   "lat": 28.71,
+   "lon": -81.73,
+   "coord": "area",
+   "samples": 1,
+   "values": 16,
+   "flagged": 4,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.31,
+     "lo": 6.22,
+     "hi": 6.47,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 34.7,
+     "lo": 2.84,
+     "hi": 53.2,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 35600.0,
+     "lo": 6310.0,
+     "hi": 772.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "mn": {
+     "n": 1,
+     "med": 0.168,
+     "lo": 0.037,
+     "hi": 0.34,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0081",
+   "name": "Baseline",
+   "country": "US",
+   "region": "Marion County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1979,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 29.21,
+   "lon": -82.06,
+   "coord": "area",
+   "samples": 1,
+   "values": 24,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.63,
+     "lo": 6.3,
+     "hi": 6.95,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 133.0,
+     "lo": 41.1,
+     "hi": 310.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 376.0,
+     "lo": 188.0,
+     "hi": 690.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 29.0,
+     "lo": 2.0,
+     "hi": 80.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 2.51,
+     "lo": 0.606,
+     "hi": 4.42,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 7.0,
+     "lo": 7.0,
+     "hi": 20.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0082",
+   "name": "Brevard County Central",
+   "country": "US",
+   "region": "Brevard County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1981,
+   "closed": null,
+   "waste": "municipal, shredded",
+   "operation": "",
+   "lat": 28.35,
+   "lon": -80.8,
+   "coord": "area",
+   "samples": 2,
+   "values": 60,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 7.445,
+     "lo": 6.66,
+     "hi": 731.0,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 164.5,
+     "lo": 95.0,
+     "hi": 229.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 2,
+     "med": 16.93,
+     "lo": 2.9,
+     "hi": 70.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 12.42,
+     "lo": 0.0467,
+     "hi": 47.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 443.5,
+     "lo": 262.0,
+     "hi": 724.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 186.5,
+     "lo": 73.0,
+     "hi": 280.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 2,
+     "med": 0.1275,
+     "lo": 0.032,
+     "hi": 0.188,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 169.5,
+     "lo": 17.0,
+     "hi": 322.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0083",
+   "name": "Indian River County",
+   "country": "US",
+   "region": "Indian River County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 27.7,
+   "lon": -80.57,
+   "coord": "area",
+   "samples": 1,
+   "values": 23,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.07,
+     "lo": 6.9,
+     "hi": 7.4,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 329.0,
+     "lo": 64.2,
+     "hi": 447.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 1000.0,
+     "lo": 815.0,
+     "hi": 1210.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 24.2,
+     "lo": 24.2,
+     "hi": 106.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 0.145,
+     "lo": 0.004,
+     "hi": 0.349,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0084",
+   "name": "Leesburg",
+   "country": "US",
+   "region": "Lake County, Florida",
+   "type": "lined landfill",
+   "status": "inactive",
+   "opened": 1980,
+   "closed": 1992,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 28.81,
+   "lon": -81.88,
+   "coord": "area",
+   "samples": 1,
+   "values": 28,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.7,
+     "lo": 6.0,
+     "hi": 7.3,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 32.6,
+     "lo": 4.0,
+     "hi": 192.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 27.9,
+     "lo": 9.3,
+     "hi": 54.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 69.9,
+     "lo": 2.6,
+     "hi": 109.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 101.0,
+     "lo": 76.0,
+     "hi": 149.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 0.121,
+     "lo": 0.121,
+     "hi": 0.18,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 59.0,
+     "lo": 59.0,
+     "hi": 160.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0085",
+   "name": "Osceola Road",
+   "country": "US",
+   "region": "Seminole County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1978,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 28.72,
+   "lon": -81.24,
+   "coord": "area",
+   "samples": 1,
+   "values": 13,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.6,
+     "lo": 6.6,
+     "hi": 6.6,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 7.43,
+     "lo": 2.3,
+     "hi": 10.2,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 19.0,
+     "lo": 19.0,
+     "hi": 19.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 25.0,
+     "lo": 25.0,
+     "hi": 25.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0086",
+   "name": "Tomoka Farms Road",
+   "country": "US",
+   "region": "Volusia County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1981,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 29.13,
+   "lon": -81.1,
+   "coord": "area",
+   "samples": 1,
+   "values": 27,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.32,
+     "lo": 6.45,
+     "hi": 9.2,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 66.3,
+     "lo": 7.0,
+     "hi": 108.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 6.71,
+     "lo": 3.0,
+     "hi": 13.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 8.14,
+     "lo": 0.1,
+     "hi": 22.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 142.0,
+     "lo": 7.3,
+     "hi": 220.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 71.6,
+     "lo": 37.0,
+     "hi": 110.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0087",
+   "name": "North Duval, Jacksonville",
+   "country": "US",
+   "region": "Duval County, Florida",
+   "type": "lined landfill",
+   "status": "inactive",
+   "opened": 1988,
+   "closed": 1992,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 30.33,
+   "lon": -81.66,
+   "coord": "area",
+   "samples": 2,
+   "values": 60,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 6.99,
+     "lo": 6.22,
+     "hi": 7.57,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 1760.0,
+     "lo": 26.5,
+     "hi": 5300.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 2,
+     "med": 138.1,
+     "lo": 10.3,
+     "hi": 443.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 202.5,
+     "lo": 0.533,
+     "hi": 456.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 871.0,
+     "lo": 8.5,
+     "hi": 2120.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 53.8,
+     "lo": 13.0,
+     "hi": 190.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 2,
+     "med": 0.4315,
+     "lo": 0.227,
+     "hi": 0.528,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 34.5,
+     "lo": 13.0,
+     "hi": 82.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0088",
+   "name": "Putnam County Central",
+   "country": "US",
+   "region": "Putnam County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1991,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 29.61,
+   "lon": -81.74,
+   "coord": "area",
+   "samples": 2,
+   "values": 58,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 7.055,
+     "lo": 6.2,
+     "hi": 9.3,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 477.0,
+     "lo": 196.0,
+     "hi": 758.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 2,
+     "med": 395.5,
+     "lo": 42.0,
+     "hi": 1270.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 199.0,
+     "lo": 1.56,
+     "hi": 645.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 610.8,
+     "lo": 91.5,
+     "hi": 1180.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 24.0,
+     "lo": 17.0,
+     "hi": 31.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 2,
+     "med": 0.6125,
+     "lo": 0.32,
+     "hi": 1.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 396.5,
+     "lo": 57.0,
+     "hi": 1100.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0089",
+   "name": "Southwest Alachua",
+   "country": "US",
+   "region": "Alachua County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1989,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 29.67,
+   "lon": -82.36,
+   "coord": "area",
+   "samples": 2,
+   "values": 51,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 7.28,
+     "lo": 6.59,
+     "hi": 7.9,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 715.5,
+     "lo": 20.0,
+     "hi": 9300.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 2,
+     "med": 186.4,
+     "lo": 12.0,
+     "hi": 4660.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 144.4,
+     "lo": 2.52,
+     "hi": 557.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 399.5,
+     "lo": 8.7,
+     "hi": 1060.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 6.97,
+     "lo": 1.14,
+     "hi": 24.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 200.0,
+     "lo": 200.0,
+     "hi": 200.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0090",
+   "name": "Trail Ridge, Jacksonville",
+   "country": "US",
+   "region": "Duval County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1992,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 30.33,
+   "lon": -81.66,
+   "coord": "area",
+   "samples": 1,
+   "values": 16,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.98,
+     "lo": 5.93,
+     "hi": 7.51,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 416.0,
+     "lo": 1.82,
+     "hi": 1590.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 692.0,
+     "lo": 30.2,
+     "hi": 1440.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 85.0,
+     "lo": 54.0,
+     "hi": 148.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0091",
+   "name": "Charlotte County",
+   "country": "US",
+   "region": "Charlotte County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1989,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 26.9,
+   "lon": -81.94,
+   "coord": "area",
+   "samples": 1,
+   "values": 32,
+   "flagged": 4,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.0,
+     "lo": 6.8,
+     "hi": 7.1,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 46.3,
+     "lo": 24.0,
+     "hi": 58.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 1.5,
+     "lo": 0.3,
+     "hi": 3.2,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 11.2,
+     "lo": 9.02,
+     "hi": 12.9,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 145.0,
+     "lo": 11.0,
+     "hi": 270.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 7.05,
+     "lo": 1.9,
+     "hi": 16.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 1.85,
+     "lo": 0.036,
+     "hi": 5.47,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 0.013,
+     "lo": 0.013,
+     "hi": 0.013,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": true
+    }
+   }
+  },
+  {
+   "id": "US-FL-0092",
+   "name": "DeSoto City",
+   "country": "US",
+   "region": "Highlands County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1992,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 27.45,
+   "lon": -81.41,
+   "coord": "area",
+   "samples": 1,
+   "values": 23,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.04,
+     "lo": 6.3,
+     "hi": 7.85,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 351.0,
+     "lo": 11.0,
+     "hi": 777.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 525.0,
+     "lo": 133.0,
+     "hi": 1540.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 124.0,
+     "lo": 124.0,
+     "hi": 124.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 0.803,
+     "lo": 0.03,
+     "hi": 2.15,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 119.0,
+     "lo": 109.0,
+     "hi": 130.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0093",
+   "name": "Gulf Coast",
+   "country": "US",
+   "region": "Lee County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1977,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 26.55,
+   "lon": -81.88,
+   "coord": "area",
+   "samples": 1,
+   "values": 32,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.02,
+     "lo": 5.75,
+     "hi": 8.63,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 826.0,
+     "lo": 142.0,
+     "hi": 1170.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 47.5,
+     "lo": 21.0,
+     "hi": 71.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 379.0,
+     "lo": 53.0,
+     "hi": 530.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 1130.0,
+     "lo": 177.0,
+     "hi": 2070.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 34.1,
+     "lo": 5.2,
+     "hi": 57.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 0.377,
+     "lo": 0.114,
+     "hi": 1.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 119.0,
+     "lo": 24.0,
+     "hi": 380.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0094",
+   "name": "Immokalee",
+   "country": "US",
+   "region": "Collier County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1989,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 26.42,
+   "lon": -81.42,
+   "coord": "area",
+   "samples": 1,
+   "values": 31,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.5,
+     "lo": 7.02,
+     "hi": 8.0,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 522.0,
+     "lo": 50.0,
+     "hi": 932.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "bod5": {
+     "n": 1,
+     "med": 182.0,
+     "lo": 8.0,
+     "hi": 1300.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 1,
+     "med": 0.1,
+     "lo": 0.1,
+     "hi": 0.1,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 1,
+     "med": 613.0,
+     "lo": 28.0,
+     "hi": 1070.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 40.0,
+     "lo": 33.0,
+     "hi": 53.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 1,
+     "med": 0.57,
+     "lo": 0.425,
+     "hi": 0.774,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 49.0,
+     "lo": 18.0,
+     "hi": 80.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-FL-0095",
+   "name": "Naples, south cell 6",
+   "country": "US",
+   "region": "Collier County, Florida",
+   "type": "lined landfill",
+   "status": "active",
+   "opened": 1991,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 26.14,
+   "lon": -81.79,
+   "coord": "area",
+   "samples": 2,
+   "values": 47,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0518"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 7.12,
+     "lo": 6.5,
+     "hi": 7.9,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 2,
+     "med": 151.5,
+     "lo": 4.85,
+     "hi": 440.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 2,
+     "med": 391.5,
+     "lo": 60.0,
+     "hi": 974.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 2,
+     "med": 125.7,
+     "lo": 1.4,
+     "hi": 390.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "mn": {
+     "n": 2,
+     "med": 0.2045,
+     "lo": 0.012,
+     "hi": 0.63,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 2,
+     "med": 107.0,
+     "lo": 50.0,
+     "hi": 240.0,
      "u": "ug/L",
      "left_out": 0,
      "flagged_only": false

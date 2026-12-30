@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.0.81 (2026-12-29)
+
+Data
+
+- Florida: mean, range and SD of eight substances at 39 named lined landfills, from state files (Reinhart & Grosh 1998). 38 landfills are new here; Dyer Boulevard was already in. Some may be the same places as the Florida landfills that newer papers leave unnamed.
+- British Geological Survey 1998: single samples of 15 landfills in Mexico, Jordan, Thailand, Indonesia and Malaysia, 12 of them new. Lagoons and ditches that take other water stay out of the medians.
+- Türkiye: dated samples from 1993 to 1999 at Odayeri and Kömürcüoda (Istanbul), Bursa and Harmandalı (Izmir), from Tüylüoğlu 2001. A special cell at Harmandalı, followed every week for 512 days, is entered but stays out of the medians, because it is one test cell.
+- New Zealand: eight landfills, from the Landfill Guidelines of 2000.
+- Denmark: eight landfills given only by number (Kromann et al. 1998).
+- Flagged: 29 values that do not fit the rest of their own table, each with the reason.
+- Bordo Poniente in Mexico City is now one landfill with samples of several cells.
+
 ## 0.0.80 (2026-12-29)
 
 Data

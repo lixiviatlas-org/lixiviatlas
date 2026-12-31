@@ -64,7 +64,7 @@
   </dl>
  </div>
 </header>
-<div class="navbar" style="padding:0 max(5vw,16px)"><nav class="wrap scroll nav" style="margin-top:0" aria-label="章节"><a href="#explore">浏览</a><a href="#records">记录</a><a href="#sites">填埋场</a><a href="#regulators">政府监测</a><a href="#schema">数据结构</a><a href="#contribute">参与</a><a href="#about">关于</a></nav></div>
+<div class="navbar" style="padding:0 max(5vw,16px)"><nav class="wrap scroll nav" style="margin-top:0" aria-label="章节"><a href="#explore">浏览</a><a href="#limit">设定限值</a><a href="#pair">任选两个参数</a><a href="#pfas">PFAS 指纹</a><a href="#years">历年变化</a><a href="#records">记录</a><a href="#sites">填埋场</a><a href="#regulators">政府监测</a><a href="#schema">数据结构</a><a href="#contribute">参与</a><a href="#about">关于</a></nav></div>
 
 <style>
 .ehead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px}
@@ -115,6 +115,69 @@
   <p class="note"><b>解读。</b>运行中填埋场的渗滤液可能类似老渗滤液，因为新垃圾下方的老垃圾会在渗滤液向下渗流时对其进行部分处理（<a href="https://doi.org/10.1177/0734242X8300100125">Stegmann 1983</a>）。末次填埋日期已知的停用填埋场很少，其中约三分之一是渗滤液较稀的英格兰小型填埋场，因此部分差异反映的是稀释而非年龄。未报告运行状态的样品列于表中，但不绘入图中。</p>
  </div>
 </section>
+
+<style>
+.vw{--h0:light-dark(#e3edf8,#17263b);--h1:light-dark(#08305e,#b9d9ff);--nd:light-dark(#d5d8dd,#3a404b)}
+.vw .lede{margin:10px 0 0}
+.vctl{display:flex;flex-wrap:wrap;gap:10px 16px;margin:18px 0 12px;align-items:center}
+.vctl label{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--mute);max-width:100%}
+.vctl select,.vctl input{min-height:44px;padding:6px 10px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);color:var(--ink);max-width:100%}
+.vchip{min-height:44px;padding:6px 13px;border:1px solid var(--rule);border-radius:999px;background:var(--bg);cursor:pointer;font-size:14px}
+.vchip[aria-pressed=true]{border-color:var(--ink);font-weight:600}
+.vseg{display:inline-flex;border:1px solid var(--mute);border-radius:6px;overflow:hidden;max-width:100%}
+.vseg button{min-height:44px;padding:6px 13px;border:0;border-left:1px solid var(--rule);background:var(--bg);cursor:pointer;font-size:15px}
+.vseg button:first-child{border-left:0}
+.vseg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.say{font-size:clamp(18px,1.8vw,21px);line-height:1.35;font-weight:600;max-width:52ch;min-height:1.35em;margin:14px 0 4px;text-wrap:pretty}
+.vsub{font-size:15px;color:var(--mute);max-width:80ch;min-height:1.6em;margin:0}
+.vw svg.plot,.vw canvas{display:block;width:100%;margin-top:8px}
+.vw svg.plot text{font-family:inherit;font-size:13px;fill:var(--mute)}
+.vw svg.plot .l{fill:var(--ink);paint-order:stroke;stroke:var(--ground,var(--bg));stroke-width:4px;stroke-linejoin:round}
+.pan{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px 28px;margin-top:16px;min-height:200px}
+@media(max-width:700px){.pan{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}}
+.pan>div{display:flex;flex-direction:column}
+.pan svg.plot{margin-top:auto;overflow:visible}
+.pan h3{font-size:16px}
+.pan p{font-size:14px;color:var(--mute);line-height:1.4;margin:2px 0 6px}
+#vtip{position:fixed;pointer-events:none}
+</style>
+<section id="limit" class="band vw" style="background:var(--panel);--ground:var(--panel)"><div class="wrap">
+ <h2>有多少填埋场超过您的限值？</h2>
+ <p class="lede">拖动竖线，或输入一个限值。每个点代表一个填埋场。</p>
+ <div class="vctl"><label for="lpar">参数 <select id="lpar"></select></label><label for="lval">限值 <input id="lval" type="number" min="0" step="any" style="width:7.5em"> <span id="lun"></span></label></div>
+ <p class="say" id="lsay">正在加载数据文件…</p><p class="vsub" id="lsub"></p>
+ <svg class="plot" id="lsvg" height="300" role="img" aria-label="对数坐标上每个填埋场一个点，竖线为限值" style="touch-action:pan-y;cursor:ew-resize"></svg>
+ <div class="legend" id="lkey"></div>
+ <p class="note">每个填埋场按其自身中位数计一次，论文数据与政府监测数据合并统计。已标记的数值和危险废物填埋场不计入。低于检出限的结果按检出限计。去除率指从原始渗滤液到排放之间需要去除的比例。</p>
+</div></section>
+
+<section id="pair" class="band vw"><div class="wrap">
+ <h2>任选两个参数作图</h2>
+ <div class="vctl" id="pchips"></div>
+ <div class="vctl" style="margin-top:0"><label for="px">横轴 <select id="px"></select></label><label for="py">纵轴 <select id="py"></select></label></div>
+ <p class="say" id="psay"></p><p class="vsub" id="psub"></p>
+ <svg class="plot" id="psvg" height="460" role="img" aria-label="两个参数的散点图，每个填埋场一个标记"></svg>
+ <div class="legend" id="pkey"></div>
+ <p class="note">每个标记是一个填埋场，位置取两个参数的中位数。除 pH 外，两轴均为对数坐标。点线连接相同比值。结果低于检出限的填埋场在此图中不显示。相关系数为 Spearman 秩相关系数。</p>
+</div></section>
+
+<section id="pfas" class="band vw" style="background:var(--panel);--ground:var(--panel)"><div class="wrap">
+ <h2>每个填埋场的 PFAS 指纹</h2>
+ <p class="lede" id="flede"></p>
+ <div class="vctl"><div class="vseg" id="fsort" role="group" aria-label="行的排序"><button type="button" data-v="sim" aria-pressed="true">相似者相邻</button><button type="button" data-v="sum" aria-pressed="false">总量由高到低</button><button type="button" data-v="land" aria-pressed="false">按国家和地区</button></div></div>
+ <p class="say" id="fsay"></p><p class="vsub" id="fsub" role="status"></p>
+ <canvas id="fcv" height="560" tabindex="0" role="img" aria-label="每行一个填埋场，每列一种 PFAS 化合物，颜色越深浓度越高。方向键可移动所选位置。" style="touch-action:pan-y;cursor:crosshair"></canvas>
+ <div class="legend"><span id="framp"></span><span><i style="width:12px;height:12px;background:var(--nd);display:inline-block"></i>低于检出限</span><span><i style="width:12px;height:12px;border:1px solid var(--mute);display:inline-block"></i>未检测</span></div>
+ <p class="note">每行一个填埋场，且至少测定了这 26 种化合物中的 10 种。上方的柱表示所选填埋场，短线表示各化合物的填埋场中位数。左侧色带表示所在大洲，颜色与上文相同。</p>
+</div></section>
+
+<section id="years" class="band vw"><div class="wrap">
+ <h2>查看一个填埋场的历年变化</h2>
+ <div class="vctl"><label for="ysel">填埋场 <select id="ysel"></select></label></div>
+ <p class="say" id="ysay"></p><p class="vsub" id="ysub"></p>
+ <div class="pan" id="ypan"></div>
+ <p class="note">高于检出限结果的年度中位数，对数坐标。列表包括至少有五个不同年份数据的填埋场。</p>
+</div></section>
 
 <style>
 .filters{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end;margin:16px 0 12px}
@@ -307,8 +370,9 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:now
 </section>
 <footer class="band foot"><div class="wrap"><p><b>LixiviATLAS</b> 原型 <span id="ver"></span> · 发布于 <span id="built"></span> · 项目负责人 Patrick D'Aoust · <a href="mailto:contact@lixiviatlas.org">contact@lixiviatlas.org</a></p><p>数值尚未核实，请勿引用 · 数据 CC BY 4.0（拟用） · 代码 MIT · 字体：IBM Plex Sans（SIL Open Font License）</p><p>本页由 AI 辅助从英文翻译，尚未经人工审校；如有疑义，以英文版为准。地名、备注和采样说明保留记录时的英文原文。发现错误？请写信至 <a href="mailto:contact@lixiviatlas.org">contact@lixiviatlas.org</a>。</p></div></footer>
 
-<script src="../assets/i18n/zh.js?v=fdd77e36"></script>
+<script src="../assets/i18n/zh.js?v=b7fe3748"></script>
 <script src="../assets/lang.js?v=7329be92"></script>
-<script src="../assets/explore.js?v=7e36c2a2"></script>
+<script src="../assets/explore.js?v=94d139e7"></script>
+<script src="../assets/views.js?v=2edf0196"></script>
 </body>
 </html>

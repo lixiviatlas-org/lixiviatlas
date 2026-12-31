@@ -64,7 +64,7 @@
   </dl>
  </div>
 </header>
-<div class="navbar" style="padding:0 max(5vw,16px)"><nav class="wrap scroll nav" style="margin-top:0" aria-label="Sections"><a href="#explore">Explorer</a><a href="#records">Données</a><a href="#sites">Sites</a><a href="#regulators">Suivi gouvernemental</a><a href="#schema">Schéma</a><a href="#contribute">Contribuer</a><a href="#about">À propos</a></nav></div>
+<div class="navbar" style="padding:0 max(5vw,16px)"><nav class="wrap scroll nav" style="margin-top:0" aria-label="Sections"><a href="#explore">Explorer</a><a href="#limit">Fixer une limite</a><a href="#pair">Deux paramètres au choix</a><a href="#pfas">Empreintes PFAS</a><a href="#years">Au fil des ans</a><a href="#records">Données</a><a href="#sites">Sites</a><a href="#regulators">Suivi gouvernemental</a><a href="#schema">Schéma</a><a href="#contribute">Contribuer</a><a href="#about">À propos</a></nav></div>
 
 <style>
 .ehead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px}
@@ -115,6 +115,69 @@
   <p class="note"><b>Interprétation.</b> Le lixiviat d'un lieu actif peut ressembler à un lixiviat ancien, car les vieux déchets sous les déchets récents traitent en partie le lixiviat qui percole vers le bas (<a href="https://doi.org/10.1177/0734242X8300100125">Stegmann 1983</a>). Peu de lieux inactifs ont une date connue pour les derniers déchets, et environ le tiers d'entre eux sont de petits lieux anglais au lixiviat dilué; une partie de l'écart reflète donc la dilution et non l'âge. Les échantillons sans état d'exploitation déclaré figurent dans le tableau, mais pas sur le graphique.</p>
  </div>
 </section>
+
+<style>
+.vw{--h0:light-dark(#e3edf8,#17263b);--h1:light-dark(#08305e,#b9d9ff);--nd:light-dark(#d5d8dd,#3a404b)}
+.vw .lede{margin:10px 0 0}
+.vctl{display:flex;flex-wrap:wrap;gap:10px 16px;margin:18px 0 12px;align-items:center}
+.vctl label{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--mute);max-width:100%}
+.vctl select,.vctl input{min-height:44px;padding:6px 10px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);color:var(--ink);max-width:100%}
+.vchip{min-height:44px;padding:6px 13px;border:1px solid var(--rule);border-radius:999px;background:var(--bg);cursor:pointer;font-size:14px}
+.vchip[aria-pressed=true]{border-color:var(--ink);font-weight:600}
+.vseg{display:inline-flex;border:1px solid var(--mute);border-radius:6px;overflow:hidden;max-width:100%}
+.vseg button{min-height:44px;padding:6px 13px;border:0;border-left:1px solid var(--rule);background:var(--bg);cursor:pointer;font-size:15px}
+.vseg button:first-child{border-left:0}
+.vseg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.say{font-size:clamp(18px,1.8vw,21px);line-height:1.35;font-weight:600;max-width:52ch;min-height:1.35em;margin:14px 0 4px;text-wrap:pretty}
+.vsub{font-size:15px;color:var(--mute);max-width:80ch;min-height:1.6em;margin:0}
+.vw svg.plot,.vw canvas{display:block;width:100%;margin-top:8px}
+.vw svg.plot text{font-family:inherit;font-size:13px;fill:var(--mute)}
+.vw svg.plot .l{fill:var(--ink);paint-order:stroke;stroke:var(--ground,var(--bg));stroke-width:4px;stroke-linejoin:round}
+.pan{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px 28px;margin-top:16px;min-height:200px}
+@media(max-width:700px){.pan{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}}
+.pan>div{display:flex;flex-direction:column}
+.pan svg.plot{margin-top:auto;overflow:visible}
+.pan h3{font-size:16px}
+.pan p{font-size:14px;color:var(--mute);line-height:1.4;margin:2px 0 6px}
+#vtip{position:fixed;pointer-events:none}
+</style>
+<section id="limit" class="band vw" style="background:var(--panel);--ground:var(--panel)"><div class="wrap">
+ <h2>Combien de lieux d'enfouissement dépassent votre limite?</h2>
+ <p class="lede">Glissez la ligne ou entrez une limite. Chaque point est un lieu d'enfouissement.</p>
+ <div class="vctl"><label for="lpar">Paramètre <select id="lpar"></select></label><label for="lval">Limite <input id="lval" type="number" min="0" step="any" style="width:7.5em"> <span id="lun"></span></label></div>
+ <p class="say" id="lsay">Chargement des fichiers de données…</p><p class="vsub" id="lsub"></p>
+ <svg class="plot" id="lsvg" height="300" role="img" aria-label="Un point par lieu d'enfouissement sur une échelle logarithmique, la limite étant une ligne" style="touch-action:pan-y;cursor:ew-resize"></svg>
+ <div class="legend" id="lkey"></div>
+ <p class="note">Chaque lieu d'enfouissement compte une fois, à sa propre médiane, articles et suivi gouvernemental réunis. Les valeurs signalées et les lieux de déchets dangereux sont exclus. Un résultat sous la limite de détection compte à cette limite. L'enlèvement est la part à retirer entre le lixiviat brut et le rejet.</p>
+</div></section>
+
+<section id="pair" class="band vw"><div class="wrap">
+ <h2>Comparer deux paramètres au choix</h2>
+ <div class="vctl" id="pchips"></div>
+ <div class="vctl" style="margin-top:0"><label for="px">Axe horizontal <select id="px"></select></label><label for="py">Axe vertical <select id="py"></select></label></div>
+ <p class="say" id="psay"></p><p class="vsub" id="psub"></p>
+ <svg class="plot" id="psvg" height="460" role="img" aria-label="Nuage de points de deux paramètres, une marque par lieu d'enfouissement"></svg>
+ <div class="legend" id="pkey"></div>
+ <p class="note">Chaque marque est un lieu d'enfouissement placé à ses deux médianes. Les deux échelles sont logarithmiques, sauf pour le pH. Les lignes pointillées relient les rapports égaux. Un lieu dont un résultat est sous la limite de détection est exclu ici. La corrélation est la corrélation de rang de Spearman.</p>
+</div></section>
+
+<section id="pfas" class="band vw" style="background:var(--panel);--ground:var(--panel)"><div class="wrap">
+ <h2>L'empreinte PFAS de chaque lieu d'enfouissement</h2>
+ <p class="lede" id="flede"></p>
+ <div class="vctl"><div class="vseg" id="fsort" role="group" aria-label="Ordre des lignes"><button type="button" data-v="sim" aria-pressed="true">Semblables ensemble</button><button type="button" data-v="sum" aria-pressed="false">Total le plus élevé d'abord</button><button type="button" data-v="land" aria-pressed="false">Par pays</button></div></div>
+ <p class="say" id="fsay"></p><p class="vsub" id="fsub" role="status"></p>
+ <canvas id="fcv" height="560" tabindex="0" role="img" aria-label="Une ligne par lieu d'enfouissement et une colonne par composé PFAS, plus foncée quand la concentration est plus élevée. Les flèches déplacent la sélection." style="touch-action:pan-y;cursor:crosshair"></canvas>
+ <div class="legend"><span id="framp"></span><span><i style="width:12px;height:12px;background:var(--nd);display:inline-block"></i>Sous la limite de détection</span><span><i style="width:12px;height:12px;border:1px solid var(--mute);display:inline-block"></i>Non mesuré</span></div>
+ <p class="note">Une ligne par lieu d'enfouissement ayant au moins 10 de ces 26 composés. Les barres du haut montrent le lieu choisi, et les petits traits le lieu médian pour chaque composé. La bande de gauche indique le continent, dans les couleurs utilisées plus haut.</p>
+</div></section>
+
+<section id="years" class="band vw"><div class="wrap">
+ <h2>Suivre un lieu d'enfouissement au fil des ans</h2>
+ <div class="vctl"><label for="ysel">Lieu d'enfouissement <select id="ysel"></select></label></div>
+ <p class="say" id="ysay"></p><p class="vsub" id="ysub"></p>
+ <div class="pan" id="ypan"></div>
+ <p class="note">Médianes annuelles des résultats au-dessus de la limite de détection, sur une échelle logarithmique. La liste comprend les lieux ayant des résultats d'au moins cinq années différentes.</p>
+</div></section>
 
 <style>
 .filters{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end;margin:16px 0 12px}
@@ -307,8 +370,9 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:now
 </section>
 <footer class="band foot"><div class="wrap"><p><b>LixiviATLAS</b> prototype <span id="ver"></span> · publié le <span id="built"></span> · responsable du projet : Patrick D'Aoust · <a href="mailto:contact@lixiviatlas.org">contact@lixiviatlas.org</a></p><p>Valeurs non encore vérifiées, prière de ne pas citer · données CC BY 4.0 (proposé) · code MIT · caractères : IBM Plex Sans (SIL Open Font License)</p><p>Cette page a été traduite de l'anglais avec l'aide de l'IA et n'a pas encore été révisée par une personne; en cas de doute, la version anglaise fait foi. Les noms de lieux, les notes et les détails d'échantillonnage restent en anglais, tels que consignés; « COD » y désigne la DCO. Une erreur? Écrivez à <a href="mailto:contact@lixiviatlas.org">contact@lixiviatlas.org</a>.</p></div></footer>
 
-<script src="../assets/i18n/fr.js?v=3599fb15"></script>
+<script src="../assets/i18n/fr.js?v=00f2f33b"></script>
 <script src="../assets/lang.js?v=7329be92"></script>
-<script src="../assets/explore.js?v=7e36c2a2"></script>
+<script src="../assets/explore.js?v=94d139e7"></script>
+<script src="../assets/views.js?v=2edf0196"></script>
 </body>
 </html>

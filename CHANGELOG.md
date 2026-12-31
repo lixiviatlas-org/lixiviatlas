@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.0.91 (2026-12-30)
+
+Website
+
+- The Explore page has four new views, in English, French, Spanish and Chinese: how many landfills are over a limit you set, any two parameters against each other, the PFAS fingerprint of each landfill, and one landfill through the years. Papers and government monitoring are shown together, and each landfill counts once.
+- The data of these views load only when they come near the screen, so the page opens as fast as before.
+
 ## 0.0.90 (2026-12-30)
 
 Data

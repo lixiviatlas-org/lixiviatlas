@@ -28,7 +28,7 @@ LANGUAGES = {"en": "English", "fr": "Français", "es": "Español", "zh": "简体
 TAGS = {"zh": "zh-Hans"}   # what search engines and browsers want to read, where it differs from the folder
 MENU = {"en": "Language", "fr": "Langue", "es": "Idioma", "zh": "语言"}
 PAGES = ("index.html", "explore.html", "compare.html")
-SCRIPTS = ("lang.js", "home.js", "explore.js", "compare.js")
+SCRIPTS = ("lang.js", "home.js", "explore.js", "views.js", "compare.js")
 
 SPLIT = re.compile(r"(<!--.*?-->|<style.*?</style>|<script.*?</script>|<svg.*?</svg>|<[^>]+>)", re.S)
 INLINE = {"a", "b", "i", "span", "code", "em", "strong", "svg", "img"}   # these stay inside a sentence; every other tag ends it

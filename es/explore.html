@@ -64,7 +64,7 @@
   </dl>
  </div>
 </header>
-<div class="navbar" style="padding:0 max(5vw,16px)"><nav class="wrap scroll nav" style="margin-top:0" aria-label="Secciones"><a href="#explore">Explorar</a><a href="#records">Registros</a><a href="#sites">Vertederos</a><a href="#regulators">Monitoreo gubernamental</a><a href="#schema">Esquema</a><a href="#contribute">Contribuir</a><a href="#about">Acerca de</a></nav></div>
+<div class="navbar" style="padding:0 max(5vw,16px)"><nav class="wrap scroll nav" style="margin-top:0" aria-label="Secciones"><a href="#explore">Explorar</a><a href="#limit">Fijar un límite</a><a href="#pair">Dos parámetros a elegir</a><a href="#pfas">Huellas de PFAS</a><a href="#years">A lo largo de los años</a><a href="#records">Registros</a><a href="#sites">Vertederos</a><a href="#regulators">Monitoreo gubernamental</a><a href="#schema">Esquema</a><a href="#contribute">Contribuir</a><a href="#about">Acerca de</a></nav></div>
 
 <style>
 .ehead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px}
@@ -115,6 +115,69 @@
   <p class="note"><b>Interpretación.</b> El lixiviado de un vertedero activo puede parecerse a un lixiviado viejo, porque los residuos antiguos situados bajo los nuevos tratan en parte el lixiviado que percola hacia abajo (<a href="https://doi.org/10.1177/0734242X8300100125">Stegmann 1983</a>). Pocos vertederos inactivos tienen una fecha conocida para los últimos residuos, y cerca de un tercio de ellos son pequeños vertederos ingleses con lixiviado diluido, de modo que parte de la diferencia refleja dilución y no edad. Las muestras sin estado de operación publicado aparecen en la tabla, pero no en el gráfico.</p>
  </div>
 </section>
+
+<style>
+.vw{--h0:light-dark(#e3edf8,#17263b);--h1:light-dark(#08305e,#b9d9ff);--nd:light-dark(#d5d8dd,#3a404b)}
+.vw .lede{margin:10px 0 0}
+.vctl{display:flex;flex-wrap:wrap;gap:10px 16px;margin:18px 0 12px;align-items:center}
+.vctl label{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--mute);max-width:100%}
+.vctl select,.vctl input{min-height:44px;padding:6px 10px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);color:var(--ink);max-width:100%}
+.vchip{min-height:44px;padding:6px 13px;border:1px solid var(--rule);border-radius:999px;background:var(--bg);cursor:pointer;font-size:14px}
+.vchip[aria-pressed=true]{border-color:var(--ink);font-weight:600}
+.vseg{display:inline-flex;border:1px solid var(--mute);border-radius:6px;overflow:hidden;max-width:100%}
+.vseg button{min-height:44px;padding:6px 13px;border:0;border-left:1px solid var(--rule);background:var(--bg);cursor:pointer;font-size:15px}
+.vseg button:first-child{border-left:0}
+.vseg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.say{font-size:clamp(18px,1.8vw,21px);line-height:1.35;font-weight:600;max-width:52ch;min-height:1.35em;margin:14px 0 4px;text-wrap:pretty}
+.vsub{font-size:15px;color:var(--mute);max-width:80ch;min-height:1.6em;margin:0}
+.vw svg.plot,.vw canvas{display:block;width:100%;margin-top:8px}
+.vw svg.plot text{font-family:inherit;font-size:13px;fill:var(--mute)}
+.vw svg.plot .l{fill:var(--ink);paint-order:stroke;stroke:var(--ground,var(--bg));stroke-width:4px;stroke-linejoin:round}
+.pan{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px 28px;margin-top:16px;min-height:200px}
+@media(max-width:700px){.pan{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}}
+.pan>div{display:flex;flex-direction:column}
+.pan svg.plot{margin-top:auto;overflow:visible}
+.pan h3{font-size:16px}
+.pan p{font-size:14px;color:var(--mute);line-height:1.4;margin:2px 0 6px}
+#vtip{position:fixed;pointer-events:none}
+</style>
+<section id="limit" class="band vw" style="background:var(--panel);--ground:var(--panel)"><div class="wrap">
+ <h2>¿Cuántos vertederos superan su límite?</h2>
+ <p class="lede">Arrastre la línea o escriba un límite. Cada punto es un vertedero.</p>
+ <div class="vctl"><label for="lpar">Parámetro <select id="lpar"></select></label><label for="lval">Límite <input id="lval" type="number" min="0" step="any" style="width:7.5em"> <span id="lun"></span></label></div>
+ <p class="say" id="lsay">Cargando los archivos de datos…</p><p class="vsub" id="lsub"></p>
+ <svg class="plot" id="lsvg" height="300" role="img" aria-label="Un punto por vertedero en una escala logarítmica, con el límite como línea" style="touch-action:pan-y;cursor:ew-resize"></svg>
+ <div class="legend" id="lkey"></div>
+ <p class="note">Cada vertedero cuenta una vez, con su propia mediana, uniendo los artículos y el monitoreo gubernamental. Se excluyen los valores marcados y los vertederos de residuos peligrosos. Un resultado por debajo del límite de detección cuenta con ese límite. La eliminación es la parte que hay que retirar entre el lixiviado crudo y el vertido.</p>
+</div></section>
+
+<section id="pair" class="band vw"><div class="wrap">
+ <h2>Compare dos parámetros cualesquiera</h2>
+ <div class="vctl" id="pchips"></div>
+ <div class="vctl" style="margin-top:0"><label for="px">Eje horizontal <select id="px"></select></label><label for="py">Eje vertical <select id="py"></select></label></div>
+ <p class="say" id="psay"></p><p class="vsub" id="psub"></p>
+ <svg class="plot" id="psvg" height="460" role="img" aria-label="Dispersión de dos parámetros, una marca por vertedero"></svg>
+ <div class="legend" id="pkey"></div>
+ <p class="note">Cada marca es un vertedero situado en sus dos medianas. Ambas escalas son logarítmicas, salvo la del pH. Las líneas de puntos unen razones iguales. Aquí se excluye un vertedero con un resultado por debajo del límite de detección. La correlación es la correlación de rangos de Spearman.</p>
+</div></section>
+
+<section id="pfas" class="band vw" style="background:var(--panel);--ground:var(--panel)"><div class="wrap">
+ <h2>La huella de PFAS de cada vertedero</h2>
+ <p class="lede" id="flede"></p>
+ <div class="vctl"><div class="vseg" id="fsort" role="group" aria-label="Orden de las filas"><button type="button" data-v="sim" aria-pressed="true">Similares juntos</button><button type="button" data-v="sum" aria-pressed="false">Mayor total primero</button><button type="button" data-v="land" aria-pressed="false">Por país</button></div></div>
+ <p class="say" id="fsay"></p><p class="vsub" id="fsub" role="status"></p>
+ <canvas id="fcv" height="560" tabindex="0" role="img" aria-label="Una fila por vertedero y una columna por compuesto PFAS, más oscura cuanto mayor es la concentración. Las flechas mueven la selección." style="touch-action:pan-y;cursor:crosshair"></canvas>
+ <div class="legend"><span id="framp"></span><span><i style="width:12px;height:12px;background:var(--nd);display:inline-block"></i>Por debajo del límite de detección</span><span><i style="width:12px;height:12px;border:1px solid var(--mute);display:inline-block"></i>No medido</span></div>
+ <p class="note">Una fila por vertedero con al menos 10 de estos 26 compuestos. Las barras superiores muestran el vertedero elegido, y los trazos cortos, el vertedero mediano para cada compuesto. La franja izquierda indica el continente, con los colores usados arriba.</p>
+</div></section>
+
+<section id="years" class="band vw"><div class="wrap">
+ <h2>Siga un vertedero a lo largo de los años</h2>
+ <div class="vctl"><label for="ysel">Vertedero <select id="ysel"></select></label></div>
+ <p class="say" id="ysay"></p><p class="vsub" id="ysub"></p>
+ <div class="pan" id="ypan"></div>
+ <p class="note">Medianas anuales de los resultados por encima del límite de detección, en escala logarítmica. Se incluyen los vertederos con resultados de al menos cinco años distintos.</p>
+</div></section>
 
 <style>
 .filters{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end;margin:16px 0 12px}
@@ -307,8 +370,9 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:now
 </section>
 <footer class="band foot"><div class="wrap"><p><b>LixiviATLAS</b> prototipo <span id="ver"></span> · publicado el <span id="built"></span> · director del proyecto: Patrick D'Aoust · <a href="mailto:contact@lixiviatlas.org">contact@lixiviatlas.org</a></p><p>Valores aún no verificados, por favor no los cite · datos CC BY 4.0 (propuesta) · código MIT · tipografía: IBM Plex Sans (SIL Open Font License)</p><p>Esta página se tradujo del inglés con ayuda de IA y aún no ha sido revisada por una persona; en caso de duda, prevalece la versión inglesa. Los nombres de lugares, las notas y los detalles del muestreo siguen en inglés, tal como se registraron; en ellos, «COD» es la DQO. ¿Un error? Escriba a <a href="mailto:contact@lixiviatlas.org">contact@lixiviatlas.org</a>.</p></div></footer>
 
-<script src="../assets/i18n/es.js?v=77f58f23"></script>
+<script src="../assets/i18n/es.js?v=77626acd"></script>
 <script src="../assets/lang.js?v=7329be92"></script>
-<script src="../assets/explore.js?v=7e36c2a2"></script>
+<script src="../assets/explore.js?v=94d139e7"></script>
+<script src="../assets/views.js?v=2edf0196"></script>
 </body>
 </html>

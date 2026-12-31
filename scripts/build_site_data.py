@@ -318,6 +318,70 @@ def regulators(cfg):
             "params": {k: list(v[:2]) for k, v in KEYS.items()} | {k: [n, "ng/L"] for n, k in PFAS_CODE.items()}, "landfills": fills}
 
 
+VIEW_MAIN = "bod5 cod toc nh3n tkn tn no3n cl so4 na k ca mg alk ec tds tss ph p fe mn zn cu ni cr pb cd as b".split()
+VIEW_PFAS = "pfba pfpea pfhxa pfhpa pfoa pfna pfda pfunda pfdoda pftrda pfteda pfbs pfpes pfhxs pfhps pfos pfns pfds fts42 fts62 fts82 ftca53 ftca73 fosa mefosaa etfosaa".split()
+VIEW_YEARS = "bod5 nh3n cod cl alk ec toc pfoa".split()
+
+
+def views(t, fills):
+    """What the four views under the chart on the Explore page draw, for papers and government records together.
+
+    medians: {parameter: [landfills, values, places of the values below detection]}: every landfill once, at the median of
+    its samples' central values, with a result below detection at its limit. years: {landfill: {parameter: [years, yearly
+    medians of the detected results]}} for landfills with results of at least five years. A landfill is a place in the list
+    `fills` of [id, name, country, 1 when the data are government records]. Left out: flagged values, samples that are not
+    raw leachate (tier C) and hazardous waste landfills."""
+    want = set(VIEW_MAIN + VIEW_PFAS)
+    site = {s["site_id"]: s for s in t["sites"]}
+    ok = {s["sample_id"]: s for s in t["samples"] if not s["tier"].startswith("C") and not site[s["site_id"]]["site_type"].startswith("hazardous")}
+    central = {}
+    for m in t["measurements"]:
+        if m["qa"] == "flagged" or m["statistic"] not in CENTRAL or m["parameter"] not in want or m["sample_id"] not in ok:
+            continue
+        below = m["value_std"] is None and m["censored"] == "<" and m["dl_std"] is not None
+        if m["value_std"] is None and not below:
+            continue
+        k, rank = (m["sample_id"], m["parameter"]), (below, CENTRAL.index(m["statistic"]))
+        if k not in central or rank < central[k][0]:
+            central[k] = (rank, m["dl_std"] if below else m["value_std"], below)
+    pool, yearly = {}, {}
+    for (sid, p), (_, v, below) in central.items():
+        s = ok[sid]
+        pool.setdefault((s["site_id"], p), []).append((v, below))
+        a, b = s["date_start"][:4], s["date_end"][:4]
+        if p in VIEW_YEARS and not below and v > 0 and re.fullmatch(r"\d{4}", a) and b in ("", a):
+            yearly.setdefault((s["site_id"], p), {}).setdefault(int(a), []).append(v)
+    mid = {}
+    for k, rows in pool.items():
+        rows.sort()
+        a, b = rows[(len(rows) - 1) // 2], rows[len(rows) // 2]
+        mid[k] = ((a[0] + b[0]) / 2, a[1] and b[1])
+    gov = {f["id"]: f for f in fills if f["waste"] != "special (hazardous)"}
+    for i, f in gov.items():
+        for p, v in f["v"].items():
+            if p in want:
+                mid[i, p] = (v[4], len(v) > 7)
+    for path in sorted((DATA / "regulators").glob("results_*.csv.gz")):
+        with gzip.open(path, "rt", encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                if r["parameter"] in VIEW_YEARS and r["landfill_id"] in gov and r["qa"] == "reported" and not r["qualifier"] and r["value_std"] and float(r["value_std"]) > 0:
+                    yearly.setdefault((r["landfill_id"], r["parameter"]), {}).setdefault(int(r["sampled"][:4]), []).append(float(r["value_std"]))
+    yearly = {k: v for k, v in yearly.items() if len(v) >= 5}
+    ids = sorted({f for f, _ in mid} | {f for f, _ in yearly})
+    at = {f: i for i, f in enumerate(ids)}
+    medians = {}
+    for p in VIEW_MAIN + VIEW_PFAS:
+        rows = sorted((at[f], *v) for (f, q), v in mid.items() if q == p)
+        medians[p] = [[r[0] for r in rows], [sig(r[1]) for r in rows], [i for i, r in enumerate(rows) if r[2]]]
+    years = {}
+    for (f, p), v in sorted(yearly.items(), key=lambda x: (x[0][0], VIEW_YEARS.index(x[0][1]))):
+        years.setdefault(str(at[f]), {})[p] = [sorted(v), [sig(statistics.median(v[y])) for y in sorted(v)]]
+    row = lambda i: [i, gov[i]["name"], gov[i]["country"], 1] if i in gov else [i, re.sub(r"\s*\(.*\)$", "", site[i]["name"]), site[i]["country"], 0]
+    land = {c["code"]: [c["name"], c["continent"]] for c in t["countries"]}
+    out = [row(i) for i in ids]
+    return {"main": VIEW_MAIN, "pfas": VIEW_PFAS, "countries": {c: land[c] for c in sorted({f[2] for f in out})}, "fills": out, "medians": medians, "years": years}
+
+
 def packed(t):
     """Every reported value for the explorer, one line per sample. A text that comes back often (a unit, a table number, a
     note) stands once in a list, and the lines point to it by its place. A column that says the same for the whole sample is
@@ -369,6 +433,7 @@ def build(t, cfg):
                           for s in t["sources"]},
                  typical=typical(t), sites=sites)
     files = {"meta.json": meta, "values.json": dict(stamp, **packed(t)), "sites.json": globe}
+    files["views.json"] = dict(stamp, **views(t, fills))
     if reg:
         files["regulators.json"] = reg
     return files
@@ -425,6 +490,8 @@ def text(obj, name):
         head = json.dumps({k: v for k, v in obj.items() if k != "landfills"}, ensure_ascii=False)
         return head[:-1] + ',\n"landfills": [\n' + ",\n".join(json.dumps(f, ensure_ascii=False, separators=(",", ":"), allow_nan=False) for f in obj["landfills"]) + "\n]}\n"
     tight = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+    if name == "views.json":
+        return "{\n" + ",\n".join(f'"{k}":{tight(v)}' for k, v in obj.items()) + "\n}\n"
     if name == "values.json":   # one sample per line, so a change shows as a changed line
         head = json.dumps({k: v for k, v in obj.items() if k != "samples"}, ensure_ascii=False, separators=(",", ":"))
         return head[:-1] + ',\n"samples":[\n' + ",\n".join(map(tight, obj["samples"])) + "\n]}\n"

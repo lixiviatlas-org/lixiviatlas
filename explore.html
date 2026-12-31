@@ -63,7 +63,7 @@
   </dl>
  </div>
 </header>
-<div class="navbar" style="padding:0 max(5vw,16px)"><nav class="wrap scroll nav" style="margin-top:0" aria-label="Sections"><a href="#explore">Explore</a><a href="#records">Records</a><a href="#sites">Landfills</a><a href="#regulators">Government monitoring</a><a href="#schema">Schema</a><a href="#contribute">Contribute</a><a href="#about">About</a></nav></div>
+<div class="navbar" style="padding:0 max(5vw,16px)"><nav class="wrap scroll nav" style="margin-top:0" aria-label="Sections"><a href="#explore">Explore</a><a href="#limit">Set a limit</a><a href="#pair">Any two parameters</a><a href="#pfas">PFAS fingerprints</a><a href="#years">Through the years</a><a href="#records">Records</a><a href="#sites">Landfills</a><a href="#regulators">Government monitoring</a><a href="#schema">Schema</a><a href="#contribute">Contribute</a><a href="#about">About</a></nav></div>
 
 <style>
 .ehead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px}
@@ -114,6 +114,69 @@
   <p class="note"><b>Interpretation.</b> Leachate from an active landfill can resemble old leachate, because older waste beneath new waste partially treats the leachate as it percolates downward (<a href="https://doi.org/10.1177/0734242X8300100125">Stegmann 1983</a>). Few inactive landfills have a known date for the last waste, and about one third of these are small English landfills with dilute leachate, so part of the difference reflects dilution and not age. Samples with no reported operating status are listed in the table but are not plotted.</p>
  </div>
 </section>
+
+<style>
+.vw{--h0:light-dark(#e3edf8,#17263b);--h1:light-dark(#08305e,#b9d9ff);--nd:light-dark(#d5d8dd,#3a404b)}
+.vw .lede{margin:10px 0 0}
+.vctl{display:flex;flex-wrap:wrap;gap:10px 16px;margin:18px 0 12px;align-items:center}
+.vctl label{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--mute);max-width:100%}
+.vctl select,.vctl input{min-height:44px;padding:6px 10px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);color:var(--ink);max-width:100%}
+.vchip{min-height:44px;padding:6px 13px;border:1px solid var(--rule);border-radius:999px;background:var(--bg);cursor:pointer;font-size:14px}
+.vchip[aria-pressed=true]{border-color:var(--ink);font-weight:600}
+.vseg{display:inline-flex;border:1px solid var(--mute);border-radius:6px;overflow:hidden;max-width:100%}
+.vseg button{min-height:44px;padding:6px 13px;border:0;border-left:1px solid var(--rule);background:var(--bg);cursor:pointer;font-size:15px}
+.vseg button:first-child{border-left:0}
+.vseg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.say{font-size:clamp(18px,1.8vw,21px);line-height:1.35;font-weight:600;max-width:52ch;min-height:1.35em;margin:14px 0 4px;text-wrap:pretty}
+.vsub{font-size:15px;color:var(--mute);max-width:80ch;min-height:1.6em;margin:0}
+.vw svg.plot,.vw canvas{display:block;width:100%;margin-top:8px}
+.vw svg.plot text{font-family:inherit;font-size:13px;fill:var(--mute)}
+.vw svg.plot .l{fill:var(--ink);paint-order:stroke;stroke:var(--ground,var(--bg));stroke-width:4px;stroke-linejoin:round}
+.pan{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px 28px;margin-top:16px;min-height:200px}
+@media(max-width:700px){.pan{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}}
+.pan>div{display:flex;flex-direction:column}
+.pan svg.plot{margin-top:auto;overflow:visible}
+.pan h3{font-size:16px}
+.pan p{font-size:14px;color:var(--mute);line-height:1.4;margin:2px 0 6px}
+#vtip{position:fixed;pointer-events:none}
+</style>
+<section id="limit" class="band vw" style="background:var(--panel);--ground:var(--panel)"><div class="wrap">
+ <h2>How many landfills are over your limit?</h2>
+ <p class="lede">Drag the line, or type a limit. Each dot is one landfill.</p>
+ <div class="vctl"><label for="lpar">Parameter <select id="lpar"></select></label><label for="lval">Limit <input id="lval" type="number" min="0" step="any" style="width:7.5em"> <span id="lun"></span></label></div>
+ <p class="say" id="lsay">Loading data files…</p><p class="vsub" id="lsub"></p>
+ <svg class="plot" id="lsvg" height="300" role="img" aria-label="One dot per landfill along a log scale, with the limit as a line" style="touch-action:pan-y;cursor:ew-resize"></svg>
+ <div class="legend" id="lkey"></div>
+ <p class="note">Each landfill counts once, at its own median, with papers and government monitoring together. Flagged values and hazardous waste landfills are left out. A result below detection counts at its detection limit. The removal is the share to take out between raw leachate and discharge.</p>
+</div></section>
+
+<section id="pair" class="band vw"><div class="wrap">
+ <h2>Plot any two parameters against each other</h2>
+ <div class="vctl" id="pchips"></div>
+ <div class="vctl" style="margin-top:0"><label for="px">Horizontal <select id="px"></select></label><label for="py">Vertical <select id="py"></select></label></div>
+ <p class="say" id="psay"></p><p class="vsub" id="psub"></p>
+ <svg class="plot" id="psvg" height="460" role="img" aria-label="Scatter of two parameters, one mark per landfill"></svg>
+ <div class="legend" id="pkey"></div>
+ <p class="note">Each mark is one landfill at its two medians. Both scales are logarithmic, except for pH. Dotted lines join equal ratios. A landfill with a result below detection is left out here. The correlation is Spearman's rank correlation.</p>
+</div></section>
+
+<section id="pfas" class="band vw" style="background:var(--panel);--ground:var(--panel)"><div class="wrap">
+ <h2>The PFAS fingerprint of each landfill</h2>
+ <p class="lede" id="flede"></p>
+ <div class="vctl"><div class="vseg" id="fsort" role="group" aria-label="Order of the rows"><button type="button" data-v="sim" aria-pressed="true">Similar together</button><button type="button" data-v="sum" aria-pressed="false">Highest total first</button><button type="button" data-v="land" aria-pressed="false">By country</button></div></div>
+ <p class="say" id="fsay"></p><p class="vsub" id="fsub" role="status"></p>
+ <canvas id="fcv" height="560" tabindex="0" role="img" aria-label="One row per landfill and one column per PFAS compound, darker where the concentration is higher. The arrow keys move the selection." style="touch-action:pan-y;cursor:crosshair"></canvas>
+ <div class="legend"><span id="framp"></span><span><i style="width:12px;height:12px;background:var(--nd);display:inline-block"></i>Below detection</span><span><i style="width:12px;height:12px;border:1px solid var(--mute);display:inline-block"></i>Not measured</span></div>
+ <p class="note">One row per landfill with at least 10 of these 26 compounds. The bars on top show the selected landfill, and the short lines show the median landfill for each compound. The strip on the left is the continent, in the colours used above.</p>
+</div></section>
+
+<section id="years" class="band vw"><div class="wrap">
+ <h2>Follow one landfill through the years</h2>
+ <div class="vctl"><label for="ysel">Landfill <select id="ysel"></select></label></div>
+ <p class="say" id="ysay"></p><p class="vsub" id="ysub"></p>
+ <div class="pan" id="ypan"></div>
+ <p class="note">Yearly medians of the results above detection, on a log scale. Landfills with results from at least five different years are listed.</p>
+</div></section>
 
 <style>
 .filters{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end;margin:16px 0 12px}
@@ -307,6 +370,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:now
 <footer class="band foot"><div class="wrap"><p><b>LixiviATLAS</b> prototype <span id="ver"></span> · released <span id="built"></span> · project lead Patrick D'Aoust · <a href="mailto:contact@lixiviatlas.org">contact@lixiviatlas.org</a></p><p>Values not yet verified, please do not cite · data CC BY 4.0 (proposed) · code MIT · type: IBM Plex Sans (SIL Open Font License)</p><!-- translation note --></div></footer>
 
 <script src="assets/lang.js?v=7329be92"></script>
-<script src="assets/explore.js?v=7e36c2a2"></script>
+<script src="assets/explore.js?v=94d139e7"></script>
+<script src="assets/views.js?v=2edf0196"></script>
 </body>
 </html>

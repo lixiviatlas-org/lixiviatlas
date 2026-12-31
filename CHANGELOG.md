@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.0.88 (2026-12-30)
+
+Data
+
+- Greece: the doctoral thesis behind the Ano Liosia record now has its full title, year and university, as given by the author (Fatta-Kassinos 1998).
+- Florida: landfill F13 now counts as closed, as Table S9 of the 2023 supplement says.
+
 ## 0.0.87 (2026-12-29)
 
 Data

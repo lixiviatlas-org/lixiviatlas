@@ -1,5 +1,5 @@
 {
- "version": "0.0.87",
+ "version": "0.0.88",
  "generated": "2026-12-29",
  "counts": {
   "checked": 0,
@@ -4375,11 +4375,11 @@
    "year": 2023
   },
   "S0495": {
-   "short": "Fatta, doctoral thesis",
-   "citation": "Fatta, doctoral thesis (in Greek), chapter IV, Tables 4.1 to 4.3, pages 228 to 233: the single results behind Fatta et al. 1998 (pages sent by the author, D. Fatta-Kassinos, on 29 December 2026)",
+   "short": "Fatta-Kassinos 1998",
+   "citation": "Fatta-Kassinos 1998, Development of a methodology for the estimation of the pollution level of the groundwater aquifers in the vicinity of waste disposal sites, doctoral thesis (in Greek), Department of Chemical Engineering, National Technical University of Athens; chapter IV, Tables 4.1 to 4.3, pages 228 to 233: the single results behind Fatta et al. 1998 (pages sent by the author on 29 December 2026)",
    "doi": "",
    "url": "https://doi.org/10.1080/10934529809376760",
-   "year": null
+   "year": 1998
   },
   "S0496": {
    "short": "Chelyadyn et al. 2024",
@@ -5032,10 +5032,10 @@
     false
    ],
    "inactive": [
-    137,
+    138,
     3,
-    281.4,
-    94.2,
+    280.9,
+    94.95,
     false
    ]
   },
@@ -5056,10 +5056,10 @@
     false
    ],
    "inactive": [
-    137,
+    138,
     0,
-    951.5,
-    360.0,
+    956.0,
+    377.5,
     false
    ]
   },
@@ -5080,10 +5080,10 @@
     false
    ],
    "inactive": [
-    97,
+    98,
     0,
-    1193.0,
-    550.0,
+    1213.0,
+    552.6,
     false
    ]
   },
@@ -5104,10 +5104,10 @@
     false
    ],
    "inactive": [
-    130,
+    131,
     8,
-    1009.0,
-    95.66,
+    1006.0,
+    96.7,
     false
    ]
   },
@@ -5128,10 +5128,10 @@
     false
    ],
    "inactive": [
-    38,
+    39,
     6,
-    4742.0,
-    345.5,
+    4725.0,
+    415.0,
     false
    ]
   },
@@ -32129,9 +32129,9 @@
    "country": "US",
    "region": "Florida",
    "type": "lined landfill",
-   "status": "not stated",
+   "status": "inactive",
    "opened": 1973,
-   "closed": null,
+   "closed": 1998,
    "waste": "municipal, and demolition debris apart",
    "operation": "leachate treated by reverse osmosis; the concentrate goes back into the landfill",
    "lat": 28.1,
@@ -32143,13 +32143,16 @@
    "tier_c": false,
    "first": "2019-03-13",
    "last": "2019-03-26",
-   "state": "not stated",
+   "state": "inactive",
    "first_waste": {
     "min": 31,
     "max": 31,
     "gt": false
    },
-   "last_waste": null,
+   "last_waste": {
+    "min": 21,
+    "max": 21
+   },
    "sources": [
     "S0161",
     "S0382"

@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Make the site in the other languages from the English pages.
 
-The English pages (index.html, explore.html, compare.html) and scripts are the originals. For each language in
+The English pages (index.html, explore.html, compare.html, submit.html) and scripts are the originals. For each language in
 LANGUAGES this writes
 
-    <language>/index.html, explore.html and compare.html    the page with its text translated
+    <language>/index.html and the other pages               the page with its text translated
     assets/i18n/<language>.js                               the text that the scripts write, and the country names
 
 from the translations in i18n/<language>.json, and it keeps the language menu, the links that tell search engines
@@ -27,8 +27,8 @@ SITE = "https://lixiviatlas.org/"
 LANGUAGES = {"en": "English", "fr": "Français", "es": "Español", "zh": "简体中文"}   # code: the name in its own language
 TAGS = {"zh": "zh-Hans"}   # what search engines and browsers want to read, where it differs from the folder
 MENU = {"en": "Language", "fr": "Langue", "es": "Idioma", "zh": "语言"}
-PAGES = ("index.html", "explore.html", "compare.html")
-SCRIPTS = ("lang.js", "home.js", "explore.js", "views.js", "compare.js")
+PAGES = ("index.html", "explore.html", "compare.html", "submit.html")
+SCRIPTS = ("lang.js", "home.js", "explore.js", "views.js", "compare.js", "submit.js")
 
 SPLIT = re.compile(r"(<!--.*?-->|<style.*?</style>|<script.*?</script>|<svg.*?</svg>|<[^>]+>)", re.S)
 INLINE = {"a", "b", "i", "span", "code", "em", "strong", "svg", "img"}   # these stay inside a sentence; every other tag ends it

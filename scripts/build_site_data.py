@@ -382,6 +382,22 @@ def views(t, fills):
     return {"main": VIEW_MAIN, "pfas": VIEW_PFAS, "countries": {c: land[c] for c in sorted({f[2] for f in out})}, "fills": out, "medians": medians, "years": years}
 
 
+def papers(t):
+    """The list on the Submit page where authors look up their own paper: [id, citation, link, values, flagged values,
+    [[landfill, name]]] for each source, newest first."""
+    of = {s["sample_id"]: s["site_id"] for s in t["samples"]}
+    name = {s["site_id"]: re.sub(r"\s*\(.*\)$", "", s["name"]) for s in t["sites"]}
+    n, bad, where = collections.Counter(), collections.Counter(), {}
+    for m in t["measurements"]:
+        k = m["source_id"]
+        n[k] += 1
+        bad[k] += m["qa"] == "flagged"
+        where.setdefault(k, {})[of[m["sample_id"]]] = None
+    rows = sorted((s for s in t["sources"] if n[s["source_id"]]), key=lambda s: (-(s["year"] or 0), s["citation"]))
+    return {"papers": [[s["source_id"], s["citation"], "https://doi.org/" + s["doi"] if s["doi"] else s["url"], n[s["source_id"]], bad[s["source_id"]],
+                        [[i, name[i]] for i in where[s["source_id"]]]] for s in rows]}
+
+
 def packed(t):
     """Every reported value for the explorer, one line per sample. A text that comes back often (a unit, a table number, a
     note) stands once in a list, and the lines point to it by its place. A column that says the same for the whole sample is
@@ -434,6 +450,7 @@ def build(t, cfg):
                  typical=typical(t), sites=sites)
     files = {"meta.json": meta, "values.json": dict(stamp, **packed(t)), "sites.json": globe}
     files["views.json"] = dict(stamp, **views(t, fills))
+    files["papers.json"] = dict(stamp, **papers(t))
     if reg:
         files["regulators.json"] = reg
     return files
@@ -482,7 +499,7 @@ def pages():
     def mark(m):
         body = (ROOT / m.group(2)).read_bytes().replace(b"\r\n", b"\n")   # the same code on Windows
         return f'{m.group(1)}="{m.group(2)}?v={hashlib.sha256(body).hexdigest()[:8]}"'
-    return {n: re.sub(r'(src|href)="(assets/[^"?]+\.(?:js|css))(?:\?v=[0-9a-f]*)?"', mark, (ROOT / n).read_text(encoding="utf-8")) for n in ("index.html", "explore.html", "compare.html")}
+    return {n: re.sub(r'(src|href)="(assets/[^"?]+\.(?:js|css))(?:\?v=[0-9a-f]*)?"', mark, (ROOT / n).read_text(encoding="utf-8")) for n in build_languages.PAGES}
 
 
 def text(obj, name):
@@ -490,6 +507,9 @@ def text(obj, name):
         head = json.dumps({k: v for k, v in obj.items() if k != "landfills"}, ensure_ascii=False)
         return head[:-1] + ',\n"landfills": [\n' + ",\n".join(json.dumps(f, ensure_ascii=False, separators=(",", ":"), allow_nan=False) for f in obj["landfills"]) + "\n]}\n"
     tight = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+    if name == "papers.json":   # one paper per line
+        head = json.dumps({k: v for k, v in obj.items() if k != "papers"}, ensure_ascii=False)
+        return head[:-1] + ',\n"papers": [\n' + ",\n".join(map(tight, obj["papers"])) + "\n]}\n"
     if name == "views.json":
         return "{\n" + ",\n".join(f'"{k}":{tight(v)}' for k, v in obj.items()) + "\n}\n"
     if name == "values.json":   # one sample per line, so a change shows as a changed line

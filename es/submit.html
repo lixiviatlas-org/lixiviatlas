@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<!-- Made by scripts/build_languages.py from ../submit.html and ../i18n/es.json: edit those, not this page. -->
+<html lang="es" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Envíe sus datos · LixiviATLAS</title>
+<meta name="description" content="Comparta resultados de lixiviados de vertedero con LixiviATLAS: envíe un artículo, sus propias mediciones o una corrección a un artículo que ya está en la base.">
+<link rel="canonical" href="https://lixiviatlas.org/es/submit.html">
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://lixiviatlas.org/submit.html">
+<link rel="alternate" hreflang="fr" href="https://lixiviatlas.org/fr/submit.html">
+<link rel="alternate" hreflang="es" href="https://lixiviatlas.org/es/submit.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://lixiviatlas.org/zh/submit.html">
+<link rel="alternate" hreflang="x-default" href="https://lixiviatlas.org/submit.html">
+<!-- end languages -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LixiviATLAS">
+<meta property="og:title" content="Envíe sus datos · LixiviATLAS">
+<meta property="og:description" content="Comparta resultados de lixiviados de vertedero con LixiviATLAS: envíe un artículo, sus propias mediciones o una corrección a un artículo que ya está en la base.">
+<meta property="og:url" content="https://lixiviatlas.org/es/submit.html">
+<meta property="og:image" content="https://lixiviatlas.org/assets/img/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="LixiviATLAS, el atlas abierto de lixiviados de vertederos, junto a una gota ámbar dibujada como un globo terráqueo">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/site.css?v=51a8a24d">
+<link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+</head>
+<body>
+<header class="top"><div class="wrap topin">
+ <a class="brand" href="index.html"><img src="../assets/img/icon.svg" width="26" height="26" alt="">LixiviATLAS</a>
+ <nav class="tnav scroll" aria-label="Sitio"><a href="index.html">Atlas</a><a href="explore.html">Explorar</a><a href="compare.html">Comparar</a><a href="submit.html" aria-current="page">Enviar datos</a><a href="index.html#data">Datos</a><a href="index.html#contribute">Contribuir</a><a href="index.html#about">Acerca de</a></nav>
+ <!-- language menu --><details class="lang"><summary aria-label="Idioma: Español"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M1.5 8h13M8 1.5c4 4 4 9 0 13M8 1.5c-4 4-4 9 0 13"/></svg><span>Español</span></summary><ul><li><a href="../submit.html" hreflang="en" lang="en">English</a></li><li><a href="../fr/submit.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../es/submit.html" hreflang="es" lang="es" aria-current="true">Español</a></li><li><a href="../zh/submit.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul></details><!-- end language menu -->
+ <span class="tag" id="tag">Prototipo</span>
+</div></header>
+<style>
+.sgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+@media(max-width:900px){.sgrid{grid-template-columns:minmax(0,1fr)}}
+.kinds{border:0;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13em),1fr));gap:10px}
+.kinds legend{padding:0;margin-bottom:10px;font-weight:600;font-size:18px}
+.kind{display:flex;gap:10px;padding:14px;border:1px solid var(--mute);border-radius:8px;cursor:pointer;background:var(--bg)}
+.kind:has(input:checked){border-color:var(--link);box-shadow:inset 0 0 0 1px var(--link)}
+.kind:has(input:focus-visible){outline:2px solid var(--link);outline-offset:2px}
+.kind input,.tick input{flex:none;width:20px;height:20px;margin:2px 0 0;accent-color:var(--link)}
+.kind b{display:block;line-height:1.3}
+.kind .sm{display:block;font-size:14px;color:var(--mute)}
+.part{margin-top:26px;display:grid;gap:16px}
+.part h2{font-size:22px}
+.fld{display:grid;gap:5px;font-size:15px}
+.fld small{color:var(--mute);font-size:14px}
+.fld input,.fld select,.fld textarea{width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit;font-size:16px}
+.fld textarea{min-height:96px;resize:vertical}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:16px}
+.tick{display:flex;gap:10px;font-size:15px;line-height:1.45;cursor:pointer;min-height:32px}
+.tmpl{border:1px solid var(--rule);border-radius:8px;padding:16px;background:var(--panel)}
+.tmpl p{margin:0 0 12px;font-size:15px}
+.found{list-style:none;margin:0;padding:0;border:1px solid var(--rule);border-radius:6px;max-height:300px;overflow:auto}
+.found li+li{border-top:1px solid var(--rule)}
+.found button{display:block;width:100%;min-height:44px;padding:10px 12px;border:0;background:var(--bg);text-align:left;font-size:15px;line-height:1.4;cursor:pointer}
+.found button:hover{background:var(--panel)}
+.picked{border-left:3px solid var(--link);padding:4px 0 4px 14px;font-size:15px}
+.picked p{margin:0 0 6px}
+.warn{color:var(--warn);font-weight:600;margin:0}
+.primary{background:var(--ink);color:var(--bg)}
+.primary:hover{background:var(--ink);opacity:.88}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#mail{width:100%;min-height:260px;padding:12px;border:1px solid var(--rule);border-radius:6px;background:var(--panel);color:var(--ink);font:14px/1.5 ui-monospace,Menlo,Consolas,monospace}
+.side h2{font-size:20px;margin-bottom:8px}
+.side section+section{margin-top:26px}
+.side ul,.side ol{margin:0;padding-left:20px;font-size:15px}
+.side li{margin-bottom:7px}
+</style>
+<section class="band"><div class="wrap">
+ <h1>Envíe sus datos</h1>
+ <p class="lede">¿Tiene resultados de lixiviados de un vertedero? Envíelos, publicados o no, y formarán parte de una base abierta que cualquiera puede usar. Los colaboradores se nombran en la versión publicada.</p>
+ <div class="sgrid" style="margin-top:28px">
+  <form id="form" novalidate>
+   <fieldset class="kinds"><legend>¿Qué desea enviar?</legend>
+    <label class="kind"><input type="radio" name="kind" value="paper" checked><span><b>Un artículo, una tesis o un informe</b><span class="sm">Suyo o de otra persona</span></span></label>
+    <label class="kind"><input type="radio" name="kind" value="data"><span><b>Mis propios resultados</b><span class="sm">Publicados o no</span></span></label>
+    <label class="kind"><input type="radio" name="kind" value="fix"><span><b>Una revisión de mi artículo</b><span class="sm">Vea lo que contiene el atlas y confirme o corrija</span></span></label>
+   </fieldset>
+
+   <div class="part" data-kind="paper">
+    <h2>El estudio</h2>
+    <label class="fld" for="link">DOI o enlace<input id="link" type="text" autocomplete="off" placeholder="10.1016/…"></label>
+    <label class="fld" for="pnote">¿Algo que debamos saber?<textarea id="pnote"></textarea><small>Por ejemplo, qué tabla contiene el lixiviado crudo.</small></label>
+   </div>
+
+   <div class="part" data-kind="data" hidden>
+    <h2>El vertedero y las muestras</h2>
+    <div class="tmpl"><p>Rellene una fila por muestra. También sirven los informes de laboratorio en su propio formato, si indican las unidades y las fechas de muestreo.</p><a class="btn" id="tmpl" href="../assets/files/LixiviATLAS_data_template.xlsx" download>Descargar la plantilla (Excel, en inglés)</a></div>
+    <div class="two">
+     <label class="fld" for="country">País<input id="country" type="text" autocomplete="country-name"></label>
+     <label class="fld" for="fill">Vertedero<input id="fill" type="text" autocomplete="off"></label>
+    </div>
+    <label class="tick" for="anon"><input id="anon" type="checkbox"><span>No nombrar el vertedero. Solo se publican el país y un código.</span></label>
+    <div class="two">
+     <label class="fld" for="open">¿Seguía recibiendo residuos al tomar las muestras?<select id="open"><option value="">Elegir</option><option value="yes">Sí</option><option value="no">No</option><option value="both">Ambos, a lo largo de los años</option><option value="unsure">No estoy seguro</option></select></label>
+     <label class="fld" for="when">Fechas de muestreo<input id="when" type="text" autocomplete="off" placeholder="2019 a 2024"></label>
+    </div>
+    <label class="fld" for="what">¿Qué se muestreó?<select id="what"><option value="raw">Lixiviado crudo</option><option value="mixed">Lixiviado mezclado con condensado de gas, escorrentía u otras aguas</option><option value="other">Otra cosa, o no estoy seguro</option></select></label>
+    <label class="fld" for="dnote">¿Algo que debamos saber?<textarea id="dnote"></textarea><small>Por ejemplo, el laboratorio, los métodos o un artículo donde aparecen los resultados.</small></label>
+    <label class="tick" for="may"><input id="may" type="checkbox"><span>Tengo permiso para compartir estos resultados.</span></label>
+    <label class="tick" for="lic"><input id="lic" type="checkbox"><span>Pueden publicarse con la licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, que permite a cualquiera reutilizarlos citando la fuente.</span></label>
+   </div>
+
+   <div class="part" data-kind="fix" hidden>
+    <h2>Su artículo en el atlas</h2>
+    <label class="fld" for="find">Búsquelo por autor, título, revista o año<input id="find" type="search" autocomplete="off"></label>
+    <ul class="found" id="found" hidden></ul>
+    <div class="picked" id="picked" hidden></div>
+    <label class="fld" for="verdict">Su respuesta<select id="verdict"><option value="">Elegir</option><option value="ok">Revisé los valores y son correctos</option><option value="wrong">Hay algo incorrecto o que falta</option><option value="more">Puedo compartir más datos de este artículo</option></select></label>
+    <label class="fld" for="fnote">Detalles<textarea id="fnote"></textarea><small>Para una corrección, indique el parámetro, el valor en el atlas y el valor correcto.</small></label>
+   </div>
+
+   <div class="part">
+    <h2>Usted</h2>
+    <div class="two">
+     <label class="fld" for="name">Nombre<input id="name" type="text" autocomplete="name"></label>
+     <label class="fld" for="org">Organización<input id="org" type="text" autocomplete="organization"></label>
+    </div>
+    <label class="tick" for="credit"><input id="credit" type="checkbox" checked><span>Nómbrenme como colaborador en la versión publicada.</span></label>
+    <p class="warn" id="warn" role="alert" hidden></p>
+    <div class="acts"><button class="btn primary" type="submit">Preparar el correo</button><span class="small mute">Desde esta página no se envía nada.</span></div>
+   </div>
+
+   <div class="part" id="ready" hidden>
+    <h2 tabindex="-1" id="readyh">Su correo está listo</h2>
+    <p id="attach" style="margin:0" hidden><b>Adjunte su archivo</b> antes de enviarlo.</p>
+    <textarea id="mail" readonly aria-label="Texto del correo"></textarea>
+    <div class="acts"><a class="btn primary" id="open-mail" href="mailto:papers@lixiviatlas.org">Abrir en mi aplicación de correo</a><button class="btn" id="copy" type="button">Copiar el texto</button><span id="copied" class="small mute" role="status"></span></div>
+    <p class="small mute" style="margin:0">Si no se abre ninguna aplicación de correo, copie el texto y envíelo a <a href="mailto:papers@lixiviatlas.org">papers@lixiviatlas.org</a>.</p>
+   </div>
+  </form>
+
+  <div class="side">
+   <section><h2>Lo que podemos usar</h2><ul>
+    <li>Lixiviado crudo, antes del tratamiento, de un vertedero o basural de cualquier país</li>
+    <li>Resultados con sus unidades y fechas de muestreo</li>
+    <li>Si el vertedero seguía recibiendo residuos en ese momento</li>
+    <li>Resultados por debajo del límite de detección, con ese límite, escritos como &lt;5</li>
+   </ul></section>
+   <section><h2>Qué ocurre después</h2><ol>
+    <li>Leemos su mensaje y preguntamos si algo no está claro.</li>
+    <li>Los valores se registran tal como los informó, junto a los mismos valores en unidades normalizadas.</li>
+    <li>Puede revisar sus datos antes de la publicación.</li>
+    <li>La versión publicada nombra a sus colaboradores.</li>
+   </ol></section>
+   <section><h2>Resultados nunca publicados</h2>
+    <p>Son bienvenidos, y la base los marca como enviados y no publicados. Asegúrese de que el propietario del vertedero esté de acuerdo. Cualquiera puede copiar una versión publicada, así que un resultado puede retirarse de las versiones siguientes, pero no de las copias ya hechas.</p></section>
+   <section><h2>Su información</h2>
+    <p>Esta página no guarda nada. Su propia aplicación de correo envía el mensaje, así que usted conserva una copia.</p></section>
+  </div>
+ </div>
+</div></section>
+
+<footer class="band foot"><div class="wrap"><p><b>LixiviATLAS</b> prototipo · los valores de los artículos aún no están verificados, no los cite · <a href="mailto:contact@lixiviatlas.org">contact@lixiviatlas.org</a></p><p>Esta página se tradujo del inglés con ayuda de IA y aún no ha sido revisada por una persona; en caso de duda, prevalece la versión inglesa. Los nombres de lugares, las notas y los detalles del muestreo siguen en inglés, tal como se registraron; en ellos, «COD» es la DQO. ¿Un error? Escriba a <a href="mailto:contact@lixiviatlas.org">contact@lixiviatlas.org</a>.</p></div></footer>
+
+<script src="../assets/i18n/es.js?v=636c859e"></script>
+<script src="../assets/lang.js?v=7329be92"></script>
+<script src="../assets/submit.js?v=12e54e8a"></script>
+</body>
+</html>

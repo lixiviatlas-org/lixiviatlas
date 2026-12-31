@@ -12,7 +12,7 @@ Linked CSV tables, UTF-8, comma separated, one header row. `datapackage.json` at
 | `data/sites.csv` | 1,240 | One landfill or dumpsite. One site keeps one ID across every source that reports it. |
 | `data/samples.csv` | 4,242 | One sampling event, or one summary of n sampling events as a source reports it. |
 | `data/measurements.csv` | 92,580 | One reported value. Long format: one row per value, never overwritten. |
-| `data/search_log.csv` | 32 | Every search run to find papers and reports: where, when, the exact words, and how many results. |
+| `data/search_log.csv` | 33 | Every search run to find papers and reports: where, when, the exact words, and how many results. |
 | `data/screening_log.csv` | 764 | Every candidate source screened, with the decision and the reason, included or not. |
 | `data/countries.csv` | 91 | Countries that have at least one landfill, from papers or regulators. |
 | `data/parameters.csv` | 153 | One parameter: its code, name, and the one unit the atlas keeps it in. |

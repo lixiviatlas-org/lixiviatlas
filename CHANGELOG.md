@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.0.90 (2026-12-30)
+
+Data
+
+- South Korea: Nanjido, the former landfill of Seoul (Kaur et al. 1996; Hur et al. 2001). COD of the 1996 paper is flagged, because it was measured with permanganate, and four conductivities are flagged, because their power of ten does not fit the rest of the sample.
+- Australia: four landfills around Adelaide that take electronic waste (Kiddee et al. 2014). The leachate of the open ponds stays out of the medians. Two parameters are flagged where the printed mean and median do not fit together.
+- China: Laogang, Shanghai, a cell in use and two older cells, March 2003 (Lou, Dong et al. 2009).
+- North Dakota, USA: the former landfill of Fargo, 1983 (Radi et al. 1987). Seven metals are flagged, because they cannot be in mg/L as printed.
+- Italy: a landfill in Apulia without a name (Del Moro et al. 2014), ranges only.
+
 ## 0.0.89 (2026-12-30)
 
 Data

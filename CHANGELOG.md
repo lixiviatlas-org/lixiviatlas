@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.0.96 (2026-12-31)
+
+Data
+
+- First landfills in Austria (nine, Vollprecht et al. 2019: pH and ammonium) and in Kosovo (Balaban, Dervišević et al. 2016).
+- Two more landfills in Estonia (Aardlapalu, Kängsepp et al. 2001; Väätsa, Sooäär 2003), and one more each in the Philippines (Pagalungan, Tamang & Lacang 2023) and Sri Lanka (Gohagoda, Wimalasuriya et al. 2011, highest values only).
+- Five papers were read and not entered: Dandora in Kenya (metals per kilogram of wet material), Hooge Maey in Belgium (metals after contact with polluted sediment), Gamodubu in Botswana (no concentration printed), a second paper on Gohagoda (no concentrations) and Rajbandh in Bangladesh (treated leachate).
+
+Method
+
+- The search log has two new searches by country, in OpenAlex for 216 countries and territories and in Google Scholar (started with Japan and Austria).
+
 ## 0.0.95 (2026-12-31)
 
 Data

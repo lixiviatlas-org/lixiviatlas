@@ -419,7 +419,7 @@ function setLook(k) {
 // ---------- drawing ----------
 function outlines(t, split = false) {
  const n3 = new Set(D.countries.map(c => c.iso_n3)), fc = topojson.feature(t, t.objects.countries);
- const o = {land: topojson.feature(t, t.objects.land), dataLand: {type: 'FeatureCollection', features: fc.features.filter(f => n3.has(f.id))}, borders: topojson.mesh(t, t.objects.countries, (a, b) => a !== b)};
+ const o = {land: topojson.feature(t, t.objects.land), dataLand: {type: 'FeatureCollection', features: fc.features.filter(f => f.id ? n3.has(f.id) : f.properties.name === 'Kosovo' && D.countries.some(c => c.code === 'XK'))}, borders: topojson.mesh(t, t.objects.countries, (a, b) => a !== b)};
  if (!split) return o;
  // the finer outlines come in pieces with their bounds, so a zoomed-in view draws only the pieces it shows
  const parts = g => g.type === 'FeatureCollection' ? g.features.flatMap(f => parts(f.geometry)) : g.type === 'GeometryCollection' ? g.geometries.flatMap(parts)

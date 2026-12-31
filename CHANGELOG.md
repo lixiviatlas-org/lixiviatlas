@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.0.93 (2026-12-31)
+
+Data
+
+- Ohio, USA: one landfill every year from 2005 to 2020, before and during a hot reaction in the waste (Krause et al. 2023, with its supplement). The six years since the reaction began stay out of the medians. Lead, arsenic, selenium and antimony of 2006 to 2013 are flagged where the unit is printed as ug/L, because the other years show that it is most likely mg/L.
+- Ohio, USA: 19 PFAS results for the normal and the hot leachate of the landfill of Collins et al. 2024, from the supplement.
+- Indonesia: Cipayung, Depok, a new landfill (Noerfitriyani et al. 2018; Widiastuti et al. 2018). The second paper shares its sampling point and two results with the first, so it stays out of the medians. Its COD of 70,556 mg/L is flagged.
+- China: metals in the cells of 2 to 12 years at Laogang, Shanghai (Lou et al. 2016), from the same samples as Lou et al. 2009.
+- Nigeria: rainy and dry season at Ikhueniro, Benin City (Egbon et al. 2024). Dissolved solids and alkalinity are flagged, because they do not fit each other or the conductivity.
+
 ## 0.0.92 (2026-12-30)
 
 Data

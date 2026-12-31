@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.0.89 (2026-12-30)
+
+Data
+
+- France: Étueffont, 1989 to 2010 (Grisey & Aleya 2016). The ranges of the old and the new part, and the first and last results of the new part: COD went from 12,787 mg/L in 2000 to 172 mg/L in 2010. The opening and closing years are now 1976 and 2002. The highest nitrate of both parts is flagged.
+- Argentina: Florencio Varela, a dump in the groundwater, sampled before, during and after it was covered with earth in 1992 (De Rosa et al. 1996).
+- Norway: Svartasmoget, Stord, yearly means from 1997 to 2008 (Øygard et al. 2011). Clean groundwater mixes with this leachate, so it stays out of the medians.
+- Florida: the 38 monthly samples behind the averages of Zhang et al. 2024 are now entered one by one, from the supplement, and the averages stay out of the medians. At the ash landfill, the two manholes that drain only closed cells now count as closed.
+- Georgia, USA: Griffin (Wang et al. 2023), with five PFAS. Three are flagged, because the printed value is exactly the sum of the two treated fractions.
+
 ## 0.0.88 (2026-12-30)
 
 Data

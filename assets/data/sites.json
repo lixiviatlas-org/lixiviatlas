@@ -1,14 +1,14 @@
 {
- "version": "0.0.88",
+ "version": "0.0.89",
  "generated": "2026-12-29",
  "counts": {
   "checked": 0,
-  "sources": 550,
-  "sites": 1212,
-  "samples": 4107,
-  "measurements": 89887,
+  "sources": 554,
+  "sites": 1215,
+  "samples": 4175,
+  "measurements": 90665,
   "parameters": 153,
-  "screening_log": 741
+  "screening_log": 744
  },
  "countries": [
   {
@@ -266,8 +266,8 @@
    "iso_n3": "840",
    "name": "United States",
    "continent": "North America",
-   "sites": 362,
-   "values": 22807,
+   "sites": 363,
+   "values": 23195,
    "regs": 0,
    "results": 0
   },
@@ -576,8 +576,8 @@
    "iso_n3": "578",
    "name": "Norway",
    "continent": "Europe",
-   "sites": 23,
-   "values": 511,
+   "sites": 24,
+   "values": 655,
    "regs": 0,
    "results": 0
   },
@@ -617,7 +617,7 @@
    "name": "France",
    "continent": "Europe",
    "sites": 12,
-   "values": 342,
+   "values": 493,
    "regs": 0,
    "results": 0
   },
@@ -696,8 +696,8 @@
    "iso_n3": "032",
    "name": "Argentina",
    "continent": "South America",
-   "sites": 1,
-   "values": 21,
+   "sites": 2,
+   "values": 116,
    "regs": 0,
    "results": 0
   },
@@ -4772,6 +4772,34 @@
    "doi": "",
    "url": "https://www.townofstmarys.com/media/qsecrz0d/23273-2025-03-31-status-report-2024.pdf",
    "year": 2025
+  },
+  "S0552": {
+   "short": "Grisey & Aleya 2016",
+   "citation": "Grisey & Aleya 2016, Prolonged aerobic degradation of shredded and pre-composted municipal solid waste: report from a 21-year study of leachate quality characteristics, Environmental Science and Pollution Research 23(1):800-815",
+   "doi": "10.1007/s11356-015-5315-8",
+   "url": "https://doi.org/10.1007/s11356-015-5315-8",
+   "year": 2016
+  },
+  "S0553": {
+   "short": "De Rosa et al. 1996",
+   "citation": "De Rosa, Rubel, Tudino, Viale & Lombardo 1996, The leachate composition of an old waste dump connected to groundwater: influence of the reclamation works, Environmental Monitoring and Assessment 40(3):239-252",
+   "doi": "10.1007/BF00398869",
+   "url": "https://doi.org/10.1007/BF00398869",
+   "year": 1996
+  },
+  "S0554": {
+   "short": "Øygard et al. 2011",
+   "citation": "Øygard, Maage & Gjengedal 2011, The effects of reduction of the deposited waste on short-term landfill leachate composition of a landfill: a case study in Norway, Water and Environment Journal 25(2):208-213",
+   "doi": "10.1111/j.1747-6593.2009.00212.x",
+   "url": "https://doi.org/10.1111/j.1747-6593.2009.00212.x",
+   "year": 2011
+  },
+  "S0555": {
+   "short": "Wang et al. 2023 (Griffin)",
+   "citation": "Wang, Ji, Tishchenko & Huang 2023, Removing per- and polyfluoroalkyl substances (PFAS) in water by foam fractionation, Chemosphere 311:137004",
+   "doi": "10.1016/j.chemosphere.2022.137004",
+   "url": "https://doi.org/10.1016/j.chemosphere.2022.137004",
+   "year": 2023
   }
  },
  "typical": {
@@ -4922,10 +4950,10 @@
   "tkn": {
    "unit": "mg/L",
    "all": [
-    124,
+    125,
     0,
-    1497.0,
-    1013.0,
+    1487.0,
+    997.0,
     false
    ],
    "active": [
@@ -4936,10 +4964,10 @@
     false
    ],
    "inactive": [
-    26,
+    27,
     0,
-    802.1,
-    324.5,
+    778.9,
+    304.0,
     false
    ]
   },
@@ -4955,15 +4983,15 @@
    "active": [
     389,
     0,
-    955.5,
+    955.4,
     674.5,
     false
    ],
    "inactive": [
-    127,
+    128,
     0,
-    731.8,
-    398.0,
+    726.5,
+    392.0,
     false
    ]
   },
@@ -4973,45 +5001,45 @@
     588,
     21,
     1734.0,
-    289.2,
+    283.9,
     false
    ],
    "active": [
     351,
     4,
-    2350.0,
+    2351.0,
     560.0,
     false
    ],
    "inactive": [
-    89,
+    91,
     3,
-    1014.0,
-    140.0,
+    993.6,
+    134.0,
     false
    ]
   },
   "cod": {
    "unit": "mg/L",
    "all": [
-    689,
+    690,
     1,
-    6055.0,
-    2260.0,
+    6068.0,
+    2262.0,
     false
    ],
    "active": [
     402,
     0,
-    7708.0,
+    7712.0,
     3516.0,
     false
    ],
    "inactive": [
-    159,
+    162,
     1,
-    2611.0,
-    836.5,
+    2667.0,
+    847.6,
     false
    ]
   },
@@ -5306,24 +5334,24 @@
   "ph": {
    "unit": "pH units",
    "all": [
-    833,
+    835,
     0,
-    7.655,
+    7.656,
     7.7,
     false
    ],
    "active": [
-    483,
+    484,
     0,
     7.668,
     7.76,
     false
    ],
    "inactive": [
-    182,
+    184,
     0,
-    7.7,
-    7.8,
+    7.693,
+    7.785,
     false
    ]
   }
@@ -31661,8 +31689,8 @@
    "lat": 28.1,
    "lon": -81.6,
    "coord": "area",
-   "samples": 6,
-   "values": 126,
+   "samples": 26,
+   "values": 326,
    "flagged": 2,
    "tier_c": false,
    "first": "2018-10-18",
@@ -31681,82 +31709,73 @@
    ],
    "key": {
     "ph": {
-     "n": 2,
-     "med": 8.025,
-     "lo": 8.02,
-     "hi": 8.03,
+     "n": 12,
+     "med": 8.05,
+     "lo": 7.4,
+     "hi": 8.4,
      "u": "pH units",
      "left_out": 0,
      "flagged_only": false
     },
     "cod": {
-     "n": 2,
-     "med": 4425.0,
-     "lo": 4200.0,
-     "hi": 4650.0,
+     "n": 12,
+     "med": 3800.0,
+     "lo": 2700.0,
+     "hi": 8500.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "bod5": {
-     "n": 2,
-     "med": 600.0,
-     "lo": 315.0,
-     "hi": 885.0,
+     "n": 12,
+     "med": 265.0,
+     "lo": 130.0,
+     "hi": 2300.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "nh3n": {
-     "n": 2,
-     "med": 637.5,
-     "lo": 620.0,
-     "hi": 655.0,
+     "n": 12,
+     "med": 605.0,
+     "lo": 240.0,
+     "hi": 1000.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ec": {
-     "n": 2,
-     "med": 9725.0,
-     "lo": 9717.0,
-     "hi": 9733.0,
+     "n": 12,
+     "med": 10950.0,
+     "lo": 4200.0,
+     "hi": 14000.0,
      "u": "uS/cm",
-     "left_out": 0,
-     "flagged_only": true
-    },
-    "alk": {
-     "n": 2,
-     "med": 4134.0,
-     "lo": 4050.0,
-     "hi": 4217.0,
-     "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
-    "na": {
-     "n": 2,
-     "med": 1330.0,
-     "lo": 1321.0,
-     "hi": 1340.0,
+    "alk": {
+     "n": 12,
+     "med": 4000.0,
+     "lo": 1900.0,
+     "hi": 6400.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "tds": {
-     "n": 2,
-     "med": 6816.0,
-     "lo": 6783.0,
-     "hi": 6850.0,
+     "n": 12,
+     "med": 6750.0,
+     "lo": 3100.0,
+     "hi": 9800.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "toc": {
-     "n": 2,
-     "med": 1401.0,
-     "lo": 1257.0,
-     "hi": 1545.0,
+     "n": 12,
+     "med": 1350.0,
+     "lo": 720.0,
+     "hi": 2400.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -69698,33 +69717,37 @@
    "region": "Bourgogne-Franche-Comte",
    "type": "landfill",
    "status": "inactive",
-   "opened": 1974,
-   "closed": 2000,
+   "opened": 1976,
+   "closed": 2002,
    "waste": "municipal, ground before landfilling",
    "operation": "drained; lagoon treatment; open to the air until covered in 2000",
    "lat": 47.72,
    "lon": 6.92,
    "coord": "locality",
-   "samples": 7,
-   "values": 118,
-   "flagged": 0,
+   "samples": 14,
+   "values": 269,
+   "flagged": 2,
    "tier_c": false,
-   "first": "1993",
-   "last": "2000",
-   "state": "active",
+   "first": "1989",
+   "last": "2010",
+   "state": "mixed",
    "first_waste": {
     "min": 0,
-    "max": 24,
+    "max": 31,
     "gt": false
    },
-   "last_waste": null,
+   "last_waste": {
+    "min": 4,
+    "max": 8
+   },
    "sources": [
-    "S0222"
+    "S0222",
+    "S0552"
    ],
    "key": {
     "ph": {
-     "n": 1,
-     "med": 7.09,
+     "n": 2,
+     "med": 7.245,
      "lo": 5.1,
      "hi": 8.2,
      "u": "pH units",
@@ -69732,19 +69755,19 @@
      "flagged_only": false
     },
     "cod": {
-     "n": 1,
-     "med": 868.0,
-     "lo": 313.0,
-     "hi": 1550.0,
+     "n": 4,
+     "med": 1849.0,
+     "lo": 172.0,
+     "hi": 12790.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "bod5": {
-     "n": 1,
-     "med": 62.0,
-     "lo": 25.0,
-     "hi": 187.0,
+     "n": 6,
+     "med": 58.5,
+     "lo": 3.0,
+     "hi": 2300.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -125109,103 +125132,97 @@
    "region": "Southern Florida",
    "type": "ash landfill",
    "status": "active",
-   "opened": null,
+   "opened": 1983,
    "closed": null,
    "waste": "ash from burning municipal waste",
    "operation": "",
    "lat": 28.1,
    "lon": -81.6,
    "coord": "area",
-   "samples": 1,
-   "values": 11,
+   "samples": 19,
+   "values": 191,
    "flagged": 1,
    "tier_c": false,
    "first": "2020-09-01",
    "last": "2021-01-12",
-   "state": "active",
+   "state": "mixed",
    "first_waste": null,
-   "last_waste": null,
+   "last_waste": {
+    "min": 7,
+    "max": 7
+   },
    "sources": [
     "S0502"
    ],
    "key": {
     "ph": {
-     "n": 1,
-     "med": 7.27,
-     "lo": 7.27,
-     "hi": 7.27,
+     "n": 18,
+     "med": 7.25,
+     "lo": 6.9,
+     "hi": 7.8,
      "u": "pH units",
      "left_out": 0,
      "flagged_only": false
     },
     "cod": {
-     "n": 1,
-     "med": 2120.0,
-     "lo": 2120.0,
-     "hi": 2120.0,
+     "n": 18,
+     "med": 2250.0,
+     "lo": 840.0,
+     "hi": 3600.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "bod5": {
-     "n": 1,
-     "med": 148.0,
-     "lo": 148.0,
-     "hi": 148.0,
+     "n": 18,
+     "med": 145.0,
+     "lo": 43.0,
+     "hi": 330.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "nh3n": {
-     "n": 1,
-     "med": 49.0,
-     "lo": 49.0,
-     "hi": 49.0,
+     "n": 18,
+     "med": 49.5,
+     "lo": 19.0,
+     "hi": 83.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "ec": {
-     "n": 1,
+     "n": 18,
      "med": 59000.0,
-     "lo": 59000.0,
-     "hi": 59000.0,
+     "lo": 18000.0,
+     "hi": 94000.0,
      "u": "uS/cm",
-     "left_out": 0,
-     "flagged_only": true
-    },
-    "alk": {
-     "n": 1,
-     "med": 379.0,
-     "lo": 379.0,
-     "hi": 379.0,
-     "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
-    "na": {
-     "n": 1,
-     "med": 10000.0,
-     "lo": 10000.0,
-     "hi": 10000.0,
+    "alk": {
+     "n": 18,
+     "med": 310.0,
+     "lo": 150.0,
+     "hi": 980.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "tds": {
-     "n": 1,
-     "med": 43500.0,
-     "lo": 43500.0,
-     "hi": 43500.0,
+     "n": 18,
+     "med": 47000.0,
+     "lo": 16000.0,
+     "hi": 62000.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "toc": {
-     "n": 1,
-     "med": 75.0,
-     "lo": 75.0,
-     "hi": 75.0,
+     "n": 18,
+     "med": 70.5,
+     "lo": 15.0,
+     "hi": 190.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -143463,6 +143480,239 @@
     "S0551"
    ],
    "key": {}
+  },
+  {
+   "id": "AR-B-0001",
+   "name": "Florencio Varela, Buenos Aires",
+   "country": "AR",
+   "region": "Buenos Aires",
+   "type": "dumpsite",
+   "status": "inactive",
+   "opened": 1974,
+   "closed": 1992,
+   "waste": "municipal, industrial and hospital",
+   "operation": "old quarry without liner; the waste lies in the groundwater; covered with earth in 1992",
+   "lat": -34.8,
+   "lon": -58.25,
+   "coord": "area",
+   "samples": 10,
+   "values": 95,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1991-11",
+   "last": "1992-08",
+   "state": "mixed",
+   "first_waste": {
+    "min": 17,
+    "max": 18,
+    "gt": false
+   },
+   "last_waste": {
+    "min": 0,
+    "max": 0
+   },
+   "sources": [
+    "S0553"
+   ],
+   "key": {
+    "ph": {
+     "n": 3,
+     "med": 7.0,
+     "lo": 7.0,
+     "hi": 7.2,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 14490.0,
+     "lo": 1422.0,
+     "hi": 27560.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cl": {
+     "n": 3,
+     "med": 196.0,
+     "lo": 116.0,
+     "hi": 1285.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 3,
+     "med": 2600.0,
+     "lo": 1850.0,
+     "hi": 6500.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 3,
+     "med": 1121.0,
+     "lo": 1090.0,
+     "hi": 5064.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "NO-46-0001",
+   "name": "Svartasmoget, Stord",
+   "country": "NO",
+   "region": "Vestland",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1993,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "no liner, on bedrock; drained; leachate went to the sea untreated",
+   "lat": 59.8,
+   "lon": 5.45,
+   "coord": "area",
+   "samples": 12,
+   "values": 144,
+   "flagged": 0,
+   "tier_c": true,
+   "first": "1997",
+   "last": "2008",
+   "state": "active",
+   "first_waste": {
+    "min": 4,
+    "max": 15,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0554"
+   ],
+   "key": {
+    "ph": {
+     "n": 12,
+     "med": 6.7,
+     "lo": 6.6,
+     "hi": 6.9,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "nh3n": {
+     "n": 12,
+     "med": 150.0,
+     "lo": 92.0,
+     "hi": 210.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "na": {
+     "n": 12,
+     "med": 165.0,
+     "lo": 110.0,
+     "hi": 300.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "k": {
+     "n": 12,
+     "med": 75.5,
+     "lo": 55.0,
+     "hi": 210.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "b": {
+     "n": 12,
+     "med": 1200.0,
+     "lo": 1000.0,
+     "hi": 4200.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-GA-0001",
+   "name": "Griffin, Georgia (Wang et al. 2023)",
+   "country": "US",
+   "region": "Georgia",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal",
+   "operation": "",
+   "lat": 33.25,
+   "lon": -84.26,
+   "coord": "locality",
+   "samples": 1,
+   "values": 8,
+   "flagged": 3,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "not stated",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0555"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.5,
+     "lo": 8.5,
+     "hi": 8.5,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 6060.0,
+     "lo": 6060.0,
+     "hi": 6060.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 130.8,
+     "lo": 130.8,
+     "hi": 130.8,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pfos": {
+     "n": 1,
+     "med": 9522.0,
+     "lo": 9522.0,
+     "hi": 9522.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "pfoa": {
+     "n": 1,
+     "med": 29020.0,
+     "lo": 29020.0,
+     "hi": 29020.0,
+     "u": "ng/L",
+     "left_out": 0,
+     "flagged_only": true
+    }
+   }
   }
  ]
 }

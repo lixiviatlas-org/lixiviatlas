@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.0.92 (2026-12-30)
+
+Data
+
+- Four sources had a link that no longer opens, or a printed DOI that was never registered. They now lead to a working copy: Aderemi et al. 2011 (whose issue and pages are corrected too), Ibezute & Erhunmwunse 2018, Madera-Parra 2020, and the EPA Ireland report of Brennan et al. 2017. Every other DOI was checked against its record.
+
 ## 0.0.91 (2026-12-30)
 
 Website

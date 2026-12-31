@@ -1,5 +1,5 @@
 {
- "version": "0.0.91",
+ "version": "0.0.92",
  "generated": "2026-12-29",
  "counts": {
   "checked": 0,
@@ -3229,7 +3229,7 @@
   "S0331": {
    "short": "Madera-Parra 2020",
    "citation": "Madera-Parra 2020, Ingeniería y Competitividad 22(2):9740",
-   "doi": "10.25100/iyc.v22i2.9740",
+   "doi": "",
    "url": "https://dialnet.unirioja.es/descarga/articulo/7453233.pdf",
    "year": 2020
   },
@@ -3244,7 +3244,7 @@
    "short": "Brennan et al. 2017 (EPA Ireland)",
    "citation": "Brennan, Healy, Morrison, Hynes, Norton & Clifford 2017, Suitability of municipal wastewater treatment plants for the treatment of landfill leachate, EPA Research Report 214, Environmental Protection Agency, Ireland",
    "doi": "",
-   "url": "https://www.epa.ie/publications/research/water/EPA-RR-214_web-Essentra.pdf",
+   "url": "https://www.epa.ie/publications/research/water/research-214-suitability-of-municipal-wastewater-treatment-plants-for-the-treatment-of-landfill-leachate.php",
    "year": 2017
   },
   "S0334": {
@@ -3348,8 +3348,8 @@
   "S0348": {
    "short": "Ibezute & Erhunmwunse 2018",
    "citation": "Ibezute & Erhunmwunse 2018, IOSR Journal of Environmental Science, Toxicology and Food Technology 12(6):38-44",
-   "doi": "10.9790/2402-1206013844",
-   "url": "https://doi.org/10.9790/2402-1206013844",
+   "doi": "",
+   "url": "https://www.iosrjournals.org/iosr-jestft/papers/Vol12-%20Issue%206/Version-1/F1206013844.pdf",
    "year": 2018
   },
   "S0349": {
@@ -3683,9 +3683,9 @@
   },
   "S0396": {
    "short": "Aderemi et al. 2011",
-   "citation": "Aderemi, Oriaku, Adewumi & Otitoloju 2011, African Journal of Environmental Science and Technology 5(10)",
-   "doi": "10.5897/ajest11.272",
-   "url": "https://doi.org/10.5897/ajest11.272",
+   "citation": "Aderemi, Oriaku, Adewumi & Otitoloju 2011, African Journal of Environmental Science and Technology 5(11):933-940",
+   "doi": "",
+   "url": "https://nru.uncst.go.ug/handle/123456789/3454",
    "year": 2011
   },
   "S0397": {

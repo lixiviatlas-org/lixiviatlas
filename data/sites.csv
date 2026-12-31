@@ -1253,3 +1253,40 @@ EE-79-0001,Aardlapalu,EE,EE-79,Tartu County,landfill,active,1971,,municipal,no b
 EE-52-0001,Väätsa,EE,EE-52,Järva County,lined landfill,active,2000,,municipal,drainage to a pumping station and a pond; activated sludge treatment since October 2002,"15 km from Paide; serves about 40,000 people",58.89,25.45,locality,"Väätsa, Järva County"
 PH-10-0001,"Pagalungan, Cagayan de Oro",PH,PH-10,Northern Mindanao,lined landfill,active,2017,,municipal,leachate pond,"45 ha, of which 5 ha were filled in 2019; it replaced a dumpsite closed in April 2017",8.4114,124.5540,locality,printed in the paper for Barangay Pagalungan
 LK-2-0001,"Gohagoda, Kandy",LK,LK-2,Central Province,dumpsite,active,,,municipal,leachate runs to the Mahaweli River,,7.314,80.622,locality,"Gohagoda, Kandy"
+JO-BA-0001,"Humra, Al-Salt",JO,JO-BA,Balqa Governorate,landfill,active,1989,,municipal,,"5 km west of Al-Salt, about 240,000 t a year on 31.8 ha",32.06,35.657,locality,printed for the landfill area
+EC-B-0002,San José de Chimbo,EC,EC-B,Bolívar Province,landfill,active,,,municipal,retention ponds,"2,448 m above sea level; serves about 15,000 people",-1.68,-79.02,area,the town of Chimbo
+EC-L-0001,Loja,EC,EC-L,Loja Province,landfill,active,,,municipal,,southern Ecuador,-4.00,-79.20,area,the city of Loja
+NP-P3-0003,"Bancharedada, Dhading and Nuwakot",NP,NP-P3,Bagmati Province,sanitary landfill,active,2022,,municipal,,"27 km northwest of Kathmandu, next to the Sisdole landfill",27.775,85.235,locality,"Banchare Danda, beside Sisdole"
+PK-SD-0001,"Jam Chakro, Karachi",PK,PK-SD,Sindh,landfill,active,,,municipal,leachate collects in open ponds,one of the two official landfills of Karachi,25.03,67.03,area,"Jam Chakro, Karachi"
+PK-SD-0002,"Gond Pass, Karachi",PK,PK-SD,Sindh,landfill,active,,,municipal,leachate collects in open ponds,one of the two official landfills of Karachi,25.01,66.92,area,"Gond Pass, Karachi"
+CH-XX-0001,"Swiss bottom ash landfill I (Ingold et al., not named)",CH,,Switzerland,ash landfill,not stated,,,"bottom ash of municipal waste incineration, wet extraction only",,landfills II to IV of the same study hold mixtures and are only given together,46.95,7.45,area,the study was made at the University of Bern; the landfills are not named
+TZ-03-0001,"Chidaya, Dodoma",TZ,TZ-03,Dodoma Region,sanitary landfill,active,2017,,municipal,,about 7 km west of the city centre,-6.19,35.67,area,"Chidaya, west of Dodoma"
+BA-SRP-0001,"Brijesnica, Bijeljina",BA,BA-SRP,Republika Srpska,sanitary landfill,active,2010,,municipal,geomembrane; leachate and biogas are collected,"regional landfill, two cells of about 4.5 ha",44.75,19.19,area,west of Bijeljina
+IQ-SU-0001,"Tanjaro, Sulaymaniyah",IQ,IQ-SU,Sulaymaniyah Governorate,dumpsite,active,1998,,municipal,,10 km south of the city,35.48,45.43,area,"Tanjaro, south of Sulaymaniyah"
+IQ-AR-0002,Shaqlawa,IQ,IQ-AR,Erbil Governorate,landfill,active,,,municipal,leachate forms lakes,,36.40,44.32,area,the town of Shaqlawa
+HR-06-0001,"Piskornica, Koprivnica",HR,HR-06,Koprivnica-Križevci County,sanitary landfill,active,,,municipal,leachate lagoons,,46.17,16.78,area,"Koprivnički Ivanec, near Koprivnica"
+LK-1-0002,"Meethotamulla, Kolonnawa",LK,LK-1,Western Province,dumpsite,active,,,municipal,,6.5 ha; collapsed in April 2017,6.9351,79.8872,paper,printed in Perera et al. 2014
+LK-2-0002,Matale,LK,LK-2,Central Province,dumpsite,active,,,municipal,,,7.47,80.62,area,the town of Matale
+LK-3-0001,Hambantota,LK,LK-3,Southern Province,dumpsite,active,,,municipal,,,6.13,81.12,area,the town of Hambantota
+LK-8-0001,Kataragama,LK,LK-8,Uva Province,dumpsite,active,,,municipal,,,6.41,81.33,area,the town of Kataragama
+LK-1-0003,Bandaragama,LK,LK-1,Western Province,dumpsite,active,,,municipal,,,6.71,79.99,area,the town of Bandaragama
+LK-2-0003,Gampola,LK,LK-2,Central Province,dumpsite,active,,,municipal,,,7.16,80.57,area,the town of Gampola
+LK-6-0001,Wennappuwa,LK,LK-6,North Western Province,dumpsite,active,,,municipal,,,7.35,79.84,area,the town of Wennappuwa
+LK-9-0001,Rathnapura,LK,LK-9,Sabaragamuwa Province,dumpsite,active,,,municipal,,,6.69,80.40,area,the town of Rathnapura
+LK-1-0004,Negombo,LK,LK-1,Western Province,dumpsite,active,,,municipal,,,7.21,79.84,area,the town of Negombo
+LK-3-0002,Matara,LK,LK-3,Southern Province,dumpsite,active,,,municipal,,,5.95,80.54,area,the town of Matara
+LK-3-0003,Galle,LK,LK-3,Southern Province,dumpsite,active,,,municipal,,,6.05,80.21,area,the town of Galle
+OM-MA-0002,"Al Amerat, older unlined landfill",OM,OM-MA,Muscat Governorate,unsanitary landfill,not stated,,,municipal,no liner,groundwater less than 10 m below ground; not the engineered landfill of Al Multaqa,23.52,58.50,area,"Al Amerat, Muscat"
+BD-C-0002,"Amin Bazar, Dhaka",BD,BD-C,Dhaka Division,sanitary landfill,active,2007,,municipal,leachate ponds,,23.797,90.302,locality,"Amin Bazar, Savar"
+VN-69-0001,"Da Mai, Thai Nguyen",VN,VN-69,Thai Nguyen Province,landfill,active,,,municipal,,,21.56,105.77,area,"Tan Cuong, near Thai Nguyen"
+PL-24-0005,Gliwice,PL,PL-24,Silesian Voivodeship,landfill,active,1978,,municipal,drains and ditches around the landfill also lead rainwater to the well,a new cell opened in 2000,50.27,18.63,area,the city of Gliwice
+US-WI-0005,"Oneida County landfill, Rhinelander",US,US-WI,Wisconsin,landfill,inactive,,2002,municipal,capped in 2002,6 km west of the Hugo Sauer Nursery; its leachate watered poplar trials,45.64,-89.50,locality,6 km west of the nursery at Rhinelander
+NA-KH-0001,"Kupferberg, Windhoek",NA,NA-KH,Khomas Region,hazardous waste landfill,active,1998,,"municipal, garden and commercial waste; tannery effluent, blood and other hazardous waste",a dam for leachate and a dam for storm water,the site has been used since the early 1990s,-22.66,17.02,area,"Kupferberg, southwest of Windhoek"
+MD-AN-0001,Ţînţăreni,MD,MD-AN,Anenii Noi District,landfill,inactive,1991,2010,municipal waste of Chişinău,leachate is pumped back on the waste,"18 to 22.5 ha in a former clay valley, waste 35 m high; deposition stopped in 2010",46.849,29.161,paper,printed in the table of the field survey
+GU-XX-0001,Ordot,GU,,Guam,unsanitary landfill,active,,,municipal,no liner and no leachate collection,about 24 ha and 90 m high; over capacity for at least 20 years in 2008,13.437,144.753,locality,"Ordot, central Guam"
+BE-WLG-0001,Montzen,BE,BE-WLG,Liège Province,landfill,not stated,,,,,chosen for the tests after a comparison with other leachates,50.71,5.96,area,"Montzen, Plombières"
+BJ-AQ-0001,"Ouèssè, Ouidah",BJ,BJ-AQ,Atlantique Department,sanitary landfill,active,,,municipal,,southern Benin,6.37,2.10,area,Ouidah
+DE-NW-0001,"Leppe, Lindlar",DE,DE-NW,North Rhine-Westphalia,landfill,not stated,,,,,,51.03,7.44,area,the town of Lindlar
+DE-HE-0001,Aßlar,DE,DE-HE,Hesse,landfill,not stated,,,,,,50.59,8.46,area,the town of Aßlar
+DE-HE-0002,Reiskirchen,DE,DE-HE,Hesse,landfill,not stated,,,,,,50.60,8.83,area,the town of Reiskirchen
+ET-TI-0001,Adigrat,ET,ET-TI,Tigray Region,sanitary landfill,active,2007,,municipal,leachate channels and a collection tank,about 4 ha of a 7 ha site,14.28,39.46,area,the town of Adigrat

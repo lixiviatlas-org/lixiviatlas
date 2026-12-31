@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.0.97 (2026-12-31)
+
+Data
+
+- 80 open papers from the search by country were read in full: 43 are entered, with 37 new landfills, 101 samples and 1,560 values.
+- First landfills in Namibia (Kupferberg, Windhoek), Moldova (Ţînţăreni), Guam (Ordot), Belgium (Montzen) and Benin (Ouèssè).
+- Sri Lanka gains eleven dumpsites (Sewwandi 2014, Perera et al. 2014). Germany gains three landfills, and Iraq, Ecuador and Pakistan two each.
+- Oneida County landfill in Wisconsin has eleven dated samples from 2001 to 2005, before and after it was closed in 2002 (Zalesny 2007).
+- Five landfills or data sets are kept out of the medians: Kupferberg, because the author filled missing values by extrapolation without marking them; Adigrat in Ethiopia and one paper on Matuail in Bangladesh, because their values contradict each other; nine PFAS at Kiteezi in Uganda; and Aßlar in Germany, whose leachate is mixed with water of a composting plant.
+- 86 values are flagged, among them the selenium and arsenic of the twelve dumpsites of Sri Lanka.
+- 37 papers were read and not entered. The screening log gives the reason for each.
+
 ## 0.0.96 (2026-12-31)
 
 Data

@@ -4268,3 +4268,104 @@ EE-52-0001-S0576-2003-09-02,EE-52-0001,S0576,"raw leachate, inlet of the treatme
 EE-52-0001-S0576-2003-09-11,EE-52-0001,S0576,"raw leachate, inlet of the treatment plant",single sample,11 September 2003,,2003-09-11,2003-09-11,3,,since opening (November 2000),active,0,landfill,B (provisional),the year follows from the start of the plant in October 2002
 PH-10-0001-S0577,PH-10-0001,S0577,"raw leachate, where it enters the pond",single sample,21 May 2019,,2019-05-21,2019-05-21,2,,printed (two years in operation),active,0,landfill,B (provisional),some results come from the environment office of the city
 LK-2-0001-S0578,LK-2-0001,S0578,raw leachate at four points,highest values,weekly in the wet season; rainfall shown for July 2010,,2010,2010,,,,active,0,landfill,B (provisional),only the highest value of each parameter is printed
+JO-BA-0001-S0579,JO-BA-0001,S0579,raw leachate,"mean, lowest and highest of four rounds","four rounds, May 2022 to April 2023",4,2022-05-29,2023-04-11,,,,active,0,landfill,B (provisional),the values of the single rounds are only drawn in figures
+EC-B-0002-S0580,EC-B-0002,S0580,raw leachate from the first retention pond,single sample,one sample,,not stated,not stated,1,,"age of the leachate, as printed",active,0,landfill,B (provisional),
+EC-L-0001-S0588,EC-L-0001,S0588,raw leachate,mean of 16 samples,mean of 16 samples,16,not stated,not stated,,,,active,0,landfill,B (provisional),
+NP-P3-0001-S0581,NP-P3-0001,S0581,leachate inside the landfill (site 3),single sample,20 February 2021,1,2021-02-20,2021-02-20,,,,active,0,landfill,B (provisional),the four other points are in the rivers around the landfill and are not entered
+NP-P3-0001-S0603-L1,NP-P3-0001,S0603,"raw leachate, discharge outlet",single sample,"13 February 2018, L1",1,2018-02-13,2018-02-13,,,,active,0,landfill,B (provisional),
+NP-P3-0001-S0603-L2,NP-P3-0001,S0603,leachate in the filter bed pond,single sample,"13 February 2018, L2",1,2018-02-13,2018-02-13,,,,active,0,landfill,C (provisional),"after the filter bed, so out of the medians"
+NP-P3-0003-S0600,NP-P3-0003,S0600,raw leachate,"mean, SD, median, lowest and highest","twelve samples, March 2023 to February 2024",12,2023-03,2024-02,1,,since opening in 2022,active,0,landfill,B (provisional),monthly samples over all seasons
+ET-AA-0001-S0582-W1,ET-AA-0001,S0582,leachate in the dump,"two samples, one value printed","W1, December 2009 to January 2010",2,2009-12-15,2010-01-10,,,,active,0,landfill,B (provisional),the points W2 to W5 are in the stream that takes up the leachate and are not entered
+PK-SD-0001-S0583-1,PK-SD-0001,S0583,leachate pond,single sample,pond sample 1,1,not stated,not stated,,,,active,0,landfill,B (provisional),
+PK-SD-0001-S0583-2,PK-SD-0001,S0583,leachate pond,single sample,pond sample 2,1,not stated,not stated,,,,active,0,landfill,B (provisional),
+PK-SD-0002-S0583-1,PK-SD-0002,S0583,leachate pond,single sample,pond sample 1,1,not stated,not stated,,,,active,0,landfill,B (provisional),
+PK-SD-0002-S0583-2,PK-SD-0002,S0583,leachate pond,single sample,pond sample 2,1,not stated,not stated,,,,active,0,landfill,B (provisional),
+CH-XX-0001-S0584,CH-XX-0001,S0584,raw leachate,"mean, SD, lowest and highest",regular sampling,,not stated,not stated,,,,not stated,,landfill,B (provisional),heavy rain events are printed apart and not entered
+TZ-03-0001-S0585,TZ-03-0001,S0585,"raw leachate, six points mixed",mean and SD,six points mixed,,not stated,not stated,,,,active,0,landfill,B (provisional),
+BA-SRP-0001-S0586-2010,BA-SRP-0001,S0586,raw leachate,mean of the year,mean of 2010,,2010,2010,0,,since opening in 2010,active,0,landfill,B (provisional),
+BA-SRP-0001-S0586-2011,BA-SRP-0001,S0586,raw leachate,mean of the year,mean of 2011,6,2011,2011,1,,since opening in 2010,active,0,landfill,B (provisional),
+BA-SRP-0001-S0586-2012,BA-SRP-0001,S0586,raw leachate,mean of the year,mean of 2012,9,2012,2012,2,,since opening in 2010,active,0,landfill,B (provisional),
+BA-SRP-0001-S0586-2013,BA-SRP-0001,S0586,raw leachate,mean of the year,mean of 2013,7,2013,2013,3,,since opening in 2010,active,0,landfill,B (provisional),
+CD-KN-0001-S0587,CD-KN-0001,S0587,raw leachate,single sample,one sample,1,not stated,not stated,,,,active,0,landfill,B (provisional),
+IQ-SU-0001-S0589-1,IQ-SU-0001,S0589,leachate pond,single sample,location 1,1,not stated,not stated,,,,active,0,landfill,B (provisional),
+IQ-SU-0001-S0589-2,IQ-SU-0001,S0589,leachate pond,single sample,location 2,1,not stated,not stated,,,,active,0,landfill,B (provisional),
+IQ-AR-0001-S0597,IQ-AR-0001,S0597,leachate lake,single sample,one sample,1,not stated,not stated,,,,active,0,landfill,B (provisional),
+IQ-AR-0002-S0597,IQ-AR-0002,S0597,leachate lake,single sample,one sample,1,not stated,not stated,,,,active,0,landfill,B (provisional),
+NG-LA-0004-S0590-active,NG-LA-0004,S0590,"raw leachate, active part",mean and SD of three,active part,3,not stated,not stated,,,,active,0,cell,B (provisional),
+NG-LA-0004-S0590-abandoned,NG-LA-0004,S0590,"raw leachate, abandoned part",mean and SD of three,abandoned part,3,not stated,not stated,,,,inactive,,cell,B (provisional),
+NG-LA-0004-S0590-dormant,NG-LA-0004,S0590,"raw leachate, dormant part",mean and SD of three,dormant part,3,not stated,not stated,,,,inactive,,cell,B (provisional),
+HR-06-0001-S0591,HR-06-0001,S0591,"raw leachate, first lagoon",single sample,September 2013,1,2013-09,2013-09,,,,active,0,landfill,B (provisional),
+LK-1-0002-S0592,LK-1-0002,S0592,raw leachate,"mean, SD, lowest and highest of twelve","twelve samples, May to June 2013",12,2013-05,2013-06,,,,active,0,landfill,B (provisional),
+LK-2-0002-S0602,LK-2-0002,S0602,raw leachate,single sample,November 2011 to August 2012,,2011-11,2012-08,,,,active,0,landfill,B (provisional),"the day of each sample is not printed; pH, EC and chloride are only drawn in figures"
+LK-3-0001-S0602,LK-3-0001,S0602,raw leachate,single sample,November 2011 to August 2012,,2011-11,2012-08,,,,active,0,landfill,B (provisional),"the day of each sample is not printed; pH, EC and chloride are only drawn in figures"
+LK-8-0001-S0602,LK-8-0001,S0602,raw leachate,single sample,November 2011 to August 2012,,2011-11,2012-08,,,,active,0,landfill,B (provisional),"the day of each sample is not printed; pH, EC and chloride are only drawn in figures"
+LK-1-0003-S0602,LK-1-0003,S0602,raw leachate,single sample,November 2011 to August 2012,,2011-11,2012-08,,,,active,0,landfill,B (provisional),"the day of each sample is not printed; pH, EC and chloride are only drawn in figures"
+LK-1-0002-S0602,LK-1-0002,S0602,raw leachate,single sample,November 2011 to August 2012,,2011-11,2012-08,,,,active,0,landfill,B (provisional),"the day of each sample is not printed; pH, EC and chloride are only drawn in figures"
+LK-2-0003-S0602,LK-2-0003,S0602,raw leachate,single sample,November 2011 to August 2012,,2011-11,2012-08,,,,active,0,landfill,B (provisional),"the day of each sample is not printed; pH, EC and chloride are only drawn in figures"
+LK-2-0001-S0602,LK-2-0001,S0602,raw leachate,single sample,November 2011 to August 2012,,2011-11,2012-08,,,,active,0,landfill,B (provisional),"the day of each sample is not printed; pH, EC and chloride are only drawn in figures"
+LK-6-0001-S0602,LK-6-0001,S0602,raw leachate,single sample,November 2011 to August 2012,,2011-11,2012-08,,,,active,0,landfill,B (provisional),"the day of each sample is not printed; pH, EC and chloride are only drawn in figures"
+LK-9-0001-S0602,LK-9-0001,S0602,raw leachate,single sample,November 2011 to August 2012,,2011-11,2012-08,,,,active,0,landfill,B (provisional),"the day of each sample is not printed; pH, EC and chloride are only drawn in figures"
+LK-1-0004-S0602,LK-1-0004,S0602,raw leachate,single sample,November 2011 to August 2012,,2011-11,2012-08,,,,active,0,landfill,B (provisional),"the day of each sample is not printed; pH, EC and chloride are only drawn in figures"
+LK-3-0002-S0602,LK-3-0002,S0602,raw leachate,single sample,November 2011 to August 2012,,2011-11,2012-08,,,,active,0,landfill,B (provisional),"the day of each sample is not printed; pH, EC and chloride are only drawn in figures"
+LK-3-0003-S0602,LK-3-0003,S0602,raw leachate,single sample,November 2011 to August 2012,,2011-11,2012-08,,,,active,0,landfill,B (provisional),"the day of each sample is not printed; pH, EC and chloride are only drawn in figures"
+OM-MA-0002-S0593,OM-MA-0002,S0593,raw leachate,"mean, SD, lowest and highest","four monthly samples, October 2012 to January 2013",4,2012-10,2013-01,,,,not stated,,landfill,B (provisional),
+OM-BJ-0001-S0594,OM-BJ-0001,S0594,raw leachate,single sample,one sample,,not stated,not stated,,,,active,0,landfill,B (provisional),four bottles
+OM-BJ-0001-S0599,OM-BJ-0001,S0599,leachate pond,single sample,one sample,,not stated,not stated,,,,active,0,landfill,B (provisional),
+BD-C-0002-S0595-L2,BD-C-0002,S0595,leachate pond,mean of five samples,young leachate,5,not stated,not stated,,,,active,0,landfill,B (provisional),a third leachate was made in the laboratory from fresh waste and is not entered
+BD-C-0002-S0595-L3,BD-C-0002,S0595,leachate pond,mean of five samples,mature leachate,5,not stated,not stated,,,,active,0,landfill,B (provisional),a third leachate was made in the laboratory from fresh waste and is not entered
+BD-C-0001-S0613,BD-C-0001,S0613,raw leachate,single sample,one sample,,not stated,not stated,,,,active,0,landfill,C (provisional),"kept out of the medians: 734 mg/L of dissolved solids stands beside 28,000 mg/L of bicarbonate and an EC of 10.9 mS/cm"
+LT-KU-0001-S0596,LT-KU-0001,S0596,"raw leachate, inlet of the treatment plant",mean,average quality,,not stated,not stated,,,,active,0,landfill,B (provisional),in operation since 1973; the conference paper is of 2003
+CI-AB-0001-S0598-L1,CI-AB-0001,S0598,"raw leachate, station L1","mean, lowest and highest","June 2013 to January 2014, L1",,2013-06,2014-01,,,,active,0,landfill,B (provisional),
+CI-AB-0001-S0598-L2,CI-AB-0001,S0598,"raw leachate, station L2","mean, lowest and highest","June 2013 to January 2014, L2",,2013-06,2014-01,,,,active,0,landfill,B (provisional),
+LB-JL-0001-S0601-win,LB-JL-0001,S0601,"raw leachate, five points",mean,winter 2014,5,2013-12,2014-02,,,,active,0,landfill,B (provisional),
+LB-JL-0001-S0601-spr,LB-JL-0001,S0601,"raw leachate, five points",mean,spring 2014,5,2014-03,2014-05,,,,active,0,landfill,B (provisional),
+LB-JL-0001-S0601-sum,LB-JL-0001,S0601,"raw leachate, five points",mean,summer 2014,5,2014-06,2014-08,,,,active,0,landfill,B (provisional),
+LB-JL-0001-S0601-fal,LB-JL-0001,S0601,"raw leachate, five points",mean,fall 2014,5,2014-09,2014-11,,,,active,0,landfill,B (provisional),
+LB-JL-0001-S0601-dec,LB-JL-0001,S0601,"raw leachate, five points","mean, lowest and highest",December 2014,5,2014-12,2014-12,,,,active,0,landfill,B (provisional),
+SA-03-0001-S0604,SA-03-0001,S0604,leachate collection pond,"mean, SD, lowest and highest",over three months,3,not stated,not stated,,,,active,0,landfill,B (provisional),
+VN-69-0001-S0605,VN-69-0001,S0605,raw leachate,lowest and highest,range,,not stated,not stated,,,,active,0,landfill,B (provisional),only ranges are printed
+PL-24-0004-S0606-I,PL-24-0004,S0606,raw leachate,mean,period I of the tests,,1999-04,1999-06,6,,since opening in 1993,active,0,landfill,B (provisional),
+PL-24-0004-S0606-II,PL-24-0004,S0606,raw leachate,mean,period II of the tests,,1999-12,2000-02,7,,since opening in 1993,active,0,landfill,B (provisional),
+PL-24-0004-S0606-III,PL-24-0004,S0606,raw leachate,mean,period III of the tests,,2000-02,2000-07,7,,since opening in 1993,active,0,landfill,B (provisional),
+PL-24-0004-S0606-met,PL-24-0004,S0606,raw leachate,"mean, lowest and highest",metals of the three periods,,1999-04,2000-07,6,,since opening in 1993,active,0,landfill,B (provisional),
+PL-24-0005-S0606,PL-24-0005,S0606,"raw leachate, central collection well",mean,October 2001 to May 2002,,2001-10,2002-05,,,,active,0,landfill,B (provisional),mostly from the closed cell; diluted by water of the ditches in rainy weather
+US-WI-0005-S0607-2001-04-19,US-WI-0005,S0607,raw leachate,single sample,19 April 2001,1,2001-04-19,2001-04-19,,,,not stated,,landfill,B (provisional),the landfill was closed and capped during 2002
+US-WI-0005-S0607-2002-04-09,US-WI-0005,S0607,raw leachate,single sample,9 April 2002,1,2002-04-09,2002-04-09,,,,not stated,,landfill,B (provisional),the landfill was closed and capped during 2002
+US-WI-0005-S0607-2002-10-10,US-WI-0005,S0607,raw leachate,single sample,10 October 2002,1,2002-10-10,2002-10-10,,,,not stated,,landfill,B (provisional),the landfill was closed and capped during 2002
+US-WI-0005-S0607-2003-04-30,US-WI-0005,S0607,raw leachate,single sample,30 April 2003,1,2003-04-30,2003-04-30,,,,inactive,1,landfill,B (provisional),
+US-WI-0005-S0607-2003-10-28,US-WI-0005,S0607,raw leachate,single sample,28 October 2003,1,2003-10-28,2003-10-28,,,,inactive,1,landfill,B (provisional),
+US-WI-0005-S0607-2004-04-06,US-WI-0005,S0607,raw leachate,single sample,6 April 2004,1,2004-04-06,2004-04-06,,,,inactive,2,landfill,B (provisional),
+US-WI-0005-S0607-2004-10-15,US-WI-0005,S0607,raw leachate,single sample,15 October 2004,1,2004-10-15,2004-10-15,,,,inactive,2,landfill,B (provisional),
+US-WI-0005-S0607-2005-01-25,US-WI-0005,S0607,raw leachate,single sample,25 January 2005,1,2005-01-25,2005-01-25,,,,inactive,3,landfill,B (provisional),
+US-WI-0005-S0607-2005-02-23,US-WI-0005,S0607,raw leachate,single sample,23 February 2005,1,2005-02-23,2005-02-23,,,,inactive,3,landfill,B (provisional),
+US-WI-0005-S0607-2005-04-28,US-WI-0005,S0607,raw leachate,single sample,28 April 2005,1,2005-04-28,2005-04-28,,,,inactive,3,landfill,B (provisional),
+US-WI-0005-S0607-2005-10-19,US-WI-0005,S0607,raw leachate,single sample,19 October 2005,1,2005-10-19,2005-10-19,,,,inactive,3,landfill,B (provisional),
+US-WI-0005-S0607-2005a,US-WI-0005,S0607,raw leachate,mean of two samples,January and February 2005,2,2005-01-25,2005-02-23,,,,inactive,3,landfill,B (provisional),metals and volatile compounds were not detected; no limits printed
+US-WI-0005-S0607-2005b,US-WI-0005,S0607,raw leachate,mean of two samples,growing season 2005,2,2005-04-28,2005-10-19,,,,inactive,3,landfill,B (provisional),the other values are the means of the two dated samples and are not entered twice
+US-WI-0005-S0607-2006,US-WI-0005,S0607,raw leachate,mean of two samples,growing season 2006,2,2006,2006,,,,inactive,4,landfill,B (provisional),
+NA-KH-0001-S0608-2017dry,NA-KH-0001,S0608,leachate dam,mean of the season,dry season 2017,,2017,2017,,,,active,0,landfill,C (provisional),"kept out of the medians: the author filled missing values by extrapolation and replaced values below the detection limit by half the limit, without marking which"
+NA-KH-0001-S0608-2018dry,NA-KH-0001,S0608,leachate dam,mean of the season,dry season 2018,,2018,2018,,,,active,0,landfill,C (provisional),"kept out of the medians: the author filled missing values by extrapolation and replaced values below the detection limit by half the limit, without marking which"
+NA-KH-0001-S0608-2018wet,NA-KH-0001,S0608,leachate dam,mean of the season,wet season 2018,,2018,2018,,,,active,0,landfill,C (provisional),"kept out of the medians: the author filled missing values by extrapolation and replaced values below the detection limit by half the limit, without marking which"
+NA-KH-0001-S0608-2019dry,NA-KH-0001,S0608,leachate dam,mean of the season,dry season 2019,,2019,2019,,,,active,0,landfill,C (provisional),"kept out of the medians: the author filled missing values by extrapolation and replaced values below the detection limit by half the limit, without marking which"
+NA-KH-0001-S0608-2020dry,NA-KH-0001,S0608,leachate dam,mean of the season,dry season 2020,,2020,2020,,,,active,0,landfill,C (provisional),"kept out of the medians: the author filled missing values by extrapolation and replaced values below the detection limit by half the limit, without marking which"
+NA-KH-0001-S0608-2020wet,NA-KH-0001,S0608,leachate dam,mean of the season,wet season 2020,,2020,2020,,,,active,0,landfill,C (provisional),"kept out of the medians: the author filled missing values by extrapolation and replaced values below the detection limit by half the limit, without marking which"
+NA-KH-0001-S0608-2021dry,NA-KH-0001,S0608,leachate dam,mean of the season,dry season 2021,,2021,2021,,,,active,0,landfill,C (provisional),"kept out of the medians: the author filled missing values by extrapolation and replaced values below the detection limit by half the limit, without marking which"
+NA-KH-0001-S0608-2021wet,NA-KH-0001,S0608,leachate dam,mean of the season,wet season 2021,,2021,2021,,,,active,0,landfill,C (provisional),"kept out of the medians: the author filled missing values by extrapolation and replaced values below the detection limit by half the limit, without marking which"
+NA-KH-0001-S0608-2022wet,NA-KH-0001,S0608,leachate dam,mean of the season,wet season 2022,,2022,2022,,,,active,0,landfill,C (provisional),"kept out of the medians: the author filled missing values by extrapolation and replaced values below the detection limit by half the limit, without marking which"
+MD-AN-0001-S0609-2012-03-14,MD-AN-0001,S0609,leachate well below the landfill,single sample,14 March 2012,1,2012-03-14,2012-03-14,,,,inactive,2,landfill,B (provisional),the landfill had received waste from 1991 to 2010
+MD-AN-0001-S0609-2012-03-28,MD-AN-0001,S0609,leachate well below the landfill,single sample,28 March 2012,1,2012-03-28,2012-03-28,,,,inactive,2,landfill,B (provisional),laboratory values are taken where field and laboratory values are printed
+EG-ALX-0001-S0610,EG-ALX-0001,S0610,"raw leachate, storage pond",mean and SD,one leachate,,not stated,not stated,,,,active,0,landfill,B (provisional),metals after filtration through 0.45 µm
+GU-XX-0001-S0611,GU-XX-0001,S0611,two leachate streams at the foot of the landfill,lowest and highest of two samples,December 2002,2,2002-12,2002-12,,,,active,0,landfill,B (provisional),not filtered
+UG-C-0001-S0612,UG-C-0001,S0612,raw leachate,"mean, median, SD, lowest and highest",30 samples over two seasons,30,not stated,not stated,,,,not stated,,landfill,C (provisional),"kept out of the medians: measured by gas chromatography; mean and median are printed identical for almost every compound, and three compounds are as high in Lake Victoria as in the leachate"
+BE-WLG-0001-S0614,BE-WLG-0001,S0614,raw leachate,single sample,11 January 2008,1,2008-01-11,2008-01-11,,,,not stated,,landfill,B (provisional),"the ranges printed for Nam Son, Hanoi, come without a source and are not entered"
+BJ-AQ-0001-S0615-1,BJ-AQ-0001,S0615,"raw leachate, point 1",mean and SD,point 1,,not stated,not stated,,,,active,0,landfill,B (provisional),
+BJ-AQ-0001-S0615-2,BJ-AQ-0001,S0615,"raw leachate, point 2",mean and SD,point 2,,not stated,not stated,,,,active,0,landfill,B (provisional),
+JO-IR-0001-S0616,JO-IR-0001,S0616,leachate,single sample,"one analysis, 2010 or later",,not stated,not stated,,,,active,0,landfill,B (provisional),"the site also takes liquid wastes, such as olive mill water and whey"
+UG-C-0001-S0617,UG-C-0001,S0617,raw leachate,single sample,field measurement,,not stated,not stated,,,,not stated,,landfill,B (provisional),the metals are printed only as masses held by the columns and are not entered
+NP-P4-0001-S0618,NP-P4-0001,S0618,leachate pond,single sample,monsoon 2016,,2016,2016,,,,active,0,landfill,B (provisional),
+DE-NW-0001-S0619-DA45,DE-NW-0001,S0619,"raw leachate, section DA 4/5",single sample,sample DA45,,not stated,not stated,,,,not stated,,landfill,B (provisional),
+DE-NW-0001-S0619-R1,DE-NW-0001,S0619,"mixed leachate, reservoir 1",single sample,sample R1,,not stated,not stated,,,,not stated,,landfill,B (provisional),
+DE-HE-0001-S0619,DE-HE-0001,S0619,leachate mixed with water of the composting plant,single sample,sample Aßlar,,not stated,not stated,,,,not stated,,landfill,C (provisional),kept out of the medians: mixed with waste water of the composting plant
+DE-HE-0002-S0619,DE-HE-0002,S0619,raw leachate,single sample,sample Reiskirchen,,not stated,not stated,,,,not stated,,landfill,B (provisional),
+ET-TI-0001-S0620,ET-TI-0001,S0620,"raw leachate, tank and channels","mean, SD, lowest and highest of five","five samples, May and June 2018",5,2018-05,2018-06,11,,since 2007,active,0,landfill,C (provisional),"kept out of the medians: 26,700 mg/L of COD stands beside 1,800 mg/L of dissolved solids, and a pH of 3.3 to 5.1 beside 377 mg/L of alkalinity"
+TN-11-0001-S0621,TN-11-0001,S0621,"raw leachate, inlet of the treatment plant",mean,September 2012,,2012-09,2012-09,,,,active,0,landfill,B (provisional),daily samples

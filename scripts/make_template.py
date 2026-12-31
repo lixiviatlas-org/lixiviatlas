@@ -82,7 +82,7 @@ def main():
     extra = 8
     heads = [c for c, _ in first] + [par[p]["name"] for p in PARAMETERS] + ["Other"] * extra
     head(r, 1, heads)
-    r.row_dimensions[1].height = 64
+    r.row_dimensions[1].height = 92
     n = len(first)
     for j, (_, w) in enumerate(first, 1):
         r.column_dimensions[L(j)].width = w

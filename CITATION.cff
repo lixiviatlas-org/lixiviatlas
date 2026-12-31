@@ -3,7 +3,7 @@ message: "If you use these data, please cite the version you used, and the origi
 type: dataset
 title: "LixiviATLAS: an open database of landfill leachate quality"
 version: "0.0.93"
-date-released: "2026-12-29"
+date-released: "2026-12-31"
 license: CC-BY-4.0
 authors:
   - family-names: "D'Aoust"

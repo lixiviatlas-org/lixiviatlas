@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.0.94 (2026-12-31)
+
+Data
+
+- USA: five landfills in Washington, Pennsylvania, Indiana, Tennessee and California, studied by the US EPA in 1975 (James 1977), with eight metals, COD and conductivity. None is named. The mercury of the Indiana landfill is flagged, because its printed mean is above its printed maximum.
+- Malaysia: Simpang Renggam, January to April 2017 (Zailani et al. 2018).
+- China: Gouzikeng, Zhongshan, a landfill closed in 1996 (Huang et al. 2003).
+- Akgul et al. 2018 was read and not entered: its nine samples are already in the atlas, from the thesis of Akgül 2012 and two earlier papers.
+
 ## 0.0.93 (2026-12-31)
 
 Data

@@ -1,14 +1,14 @@
 {
- "version": "0.0.93",
+ "version": "0.0.94",
  "generated": "2026-12-31",
  "counts": {
   "checked": 0,
-  "sources": 565,
-  "sites": 1224,
-  "samples": 4224,
-  "measurements": 92287,
+  "sources": 568,
+  "sites": 1230,
+  "samples": 4231,
+  "measurements": 92470,
   "parameters": 153,
-  "screening_log": 755
+  "screening_log": 759
  },
  "countries": [
   {
@@ -37,7 +37,7 @@
    "name": "Malaysia",
    "continent": "Asia",
    "sites": 26,
-   "values": 1755,
+   "values": 1770,
    "regs": 0,
    "results": 0
   },
@@ -146,8 +146,8 @@
    "iso_n3": "156",
    "name": "China",
    "continent": "Asia",
-   "sites": 85,
-   "values": 1975,
+   "sites": 86,
+   "values": 1993,
    "regs": 0,
    "results": 0
   },
@@ -266,8 +266,8 @@
    "iso_n3": "840",
    "name": "United States",
    "continent": "North America",
-   "sites": 365,
-   "values": 24083,
+   "sites": 370,
+   "values": 24233,
    "regs": 0,
    "results": 0
   },
@@ -4877,16 +4877,37 @@
    "doi": "10.1088/1755-1315/120/1/012003",
    "url": "https://doi.org/10.1088/1755-1315/120/1/012003",
    "year": 2018
+  },
+  "S0567": {
+   "short": "James 1977",
+   "citation": "James 1977, Metals in municipal landfill leachate and their health effects, American Journal of Public Health 67(5):429-432",
+   "doi": "10.2105/AJPH.67.5.429",
+   "url": "https://doi.org/10.2105/AJPH.67.5.429",
+   "year": 1977
+  },
+  "S0568": {
+   "short": "Zailani et al. 2018",
+   "citation": "Zailani, Amdan & Zin 2018, Characterization of leachate at Simpang Renggam landfill site, Johor, Malaysia, IOP Conference Series: Earth and Environmental Science 140:012053",
+   "doi": "10.1088/1755-1315/140/1/012053",
+   "url": "https://doi.org/10.1088/1755-1315/140/1/012053",
+   "year": 2018
+  },
+  "S0569": {
+   "short": "Huang et al. 2003",
+   "citation": "Huang, Chen, Zhou, Luo, Lan & Qu 2003, Characterization of methanogenic Archaea in the leachate of a closed municipal solid waste landfill, FEMS Microbiology Ecology 46(2):171-177",
+   "doi": "10.1016/S0168-6496(03)00218-6",
+   "url": "https://doi.org/10.1016/S0168-6496%2803%2900218-6",
+   "year": 2003
   }
  },
  "typical": {
   "zn": {
    "unit": "ug/L",
    "all": [
-    492,
+    497,
     22,
-    1899.0,
-    250.0,
+    1951.0,
+    258.5,
     false
    ],
    "active": [
@@ -4907,11 +4928,11 @@
   "cu": {
    "unit": "ug/L",
    "all": [
-    413,
+    418,
     38,
-    485.3,
-    50.0,
-    true
+    483.1,
+    51.04,
+    false
    ],
    "active": [
     251,
@@ -4955,23 +4976,23 @@
   "hg": {
    "unit": "ug/L",
    "all": [
-    134,
-    42,
-    10.76,
-    0.091,
-    false
+    139,
+    43,
+    10.88,
+    0.1,
+    true
    ],
    "active": [
-    66,
-    16,
-    19.52,
+    67,
+    17,
+    19.23,
     0.1,
     true
    ],
    "inactive": [
-    22,
-    12,
-    2.313,
+    23,
+    13,
+    2.218,
     0.1,
     true
    ]
@@ -4979,10 +5000,10 @@
   "cd": {
    "unit": "ug/L",
    "all": [
-    311,
+    316,
     80,
-    73.68,
-    2.6,
+    72.7,
+    3.0,
     false
    ],
    "active": [
@@ -5027,10 +5048,10 @@
   "tkn": {
    "unit": "mg/L",
    "all": [
-    127,
+    128,
     0,
-    1472.0,
-    991.0,
+    1470.0,
+    994.0,
     false
    ],
    "active": [
@@ -5041,10 +5062,10 @@
     false
    ],
    "inactive": [
-    29,
+    30,
     0,
-    761.6,
-    304.0,
+    777.1,
+    324.5,
     false
    ]
   },
@@ -5053,7 +5074,7 @@
    "all": [
     686,
     3,
-    868.5,
+    868.6,
     531.5,
     false
    ],
@@ -5099,10 +5120,10 @@
   "cod": {
    "unit": "mg/L",
    "all": [
-    694,
+    700,
     1,
-    6050.0,
-    2262.0,
+    6059.0,
+    2266.0,
     false
    ],
    "active": [
@@ -5113,10 +5134,10 @@
     false
    ],
    "inactive": [
-    164,
+    165,
     1,
-    2655.0,
-    861.4,
+    2646.0,
+    864.0,
     false
    ]
   },
@@ -5411,23 +5432,23 @@
   "ph": {
    "unit": "pH units",
    "all": [
-    844,
+    845,
     0,
-    7.657,
+    7.658,
     7.7,
     false
    ],
    "active": [
     491,
     0,
-    7.668,
+    7.669,
     7.75,
     false
    ],
    "inactive": [
-    187,
+    188,
     0,
-    7.699,
+    7.702,
     7.8,
     false
    ]
@@ -17518,56 +17539,61 @@
    "opened": null,
    "closed": null,
    "waste": "municipal",
-   "operation": "",
+   "operation": "aerated lagoon on site",
    "lat": 1.8949,
    "lon": 103.3763,
    "coord": "paper",
-   "samples": 2,
-   "values": 21,
+   "samples": 3,
+   "values": 36,
    "flagged": 2,
    "tier_c": false,
-   "first": "2021",
+   "first": "2017-01",
    "last": "not stated",
    "state": "active",
-   "first_waste": null,
+   "first_waste": {
+    "min": 12,
+    "max": 12,
+    "gt": true
+   },
    "last_waste": null,
    "sources": [
     "S0082",
-    "S0264"
+    "S0264",
+    "S0568"
    ],
    "key": {
     "ph": {
-     "n": 2,
-     "med": 7.245,
+     "n": 3,
+     "med": 7.61,
      "lo": 6.88,
-     "hi": 7.61,
+     "hi": 8.3,
      "u": "pH units",
      "left_out": 0,
      "flagged_only": false
     },
     "cod": {
-     "n": 2,
-     "med": 1478.0,
+     "n": 3,
+     "med": 1633.0,
      "lo": 1322.0,
-     "hi": 1633.0,
+     "hi": 2150.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "bod5": {
-     "n": 2,
-     "med": 124.7,
-     "lo": 112.0,
-     "hi": 137.4,
+     "n": 3,
+     "med": 137.4,
+     "lo": 110.0,
+     "hi": 230.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
     },
     "nh3n": {
-     "n": 2,
-     "med": 398.2,
+     "n": 3,
+     "med": 411.0,
      "lo": 385.4,
-     "hi": 411.0,
+     "hi": 1272.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -17591,10 +17617,10 @@
      "flagged_only": false
     },
     "tss": {
-     "n": 1,
-     "med": 359.8,
-     "lo": 359.8,
-     "hi": 359.8,
+     "n": 2,
+     "med": 344.9,
+     "lo": 78.0,
+     "hi": 582.0,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false
@@ -145289,6 +145315,605 @@
      "med": 72.33,
      "lo": 72.33,
      "hi": 72.33,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-WA-0019",
+   "name": "Washington landfill (James 1977, not named)",
+   "country": "US",
+   "region": "Washington",
+   "type": "sanitary landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "residential and commercial, no industrial waste or sewage sludge",
+   "operation": "",
+   "lat": 47.4,
+   "lon": -120.5,
+   "coord": "area",
+   "samples": 1,
+   "values": 30,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1975",
+   "last": "1975",
+   "state": "not stated",
+   "first_waste": {
+    "min": 2,
+    "max": 2,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0567"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 14260.0,
+     "lo": 4963.0,
+     "hi": 30930.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 4636.0,
+     "lo": 3350.0,
+     "hi": 13500.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 495.0,
+     "lo": 84.0,
+     "hi": 1126.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 13600.0,
+     "lo": 3200.0,
+     "hi": 33000.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 450.0,
+     "lo": 10.0,
+     "hi": 1130.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 150.0,
+     "lo": 70.0,
+     "hi": 310.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 73.0,
+     "lo": 25.0,
+     "hi": 220.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 7.0,
+     "lo": 1.0,
+     "hi": 12.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-PA-0006",
+   "name": "Pennsylvania landfill (James 1977, not named)",
+   "country": "US",
+   "region": "Pennsylvania",
+   "type": "sanitary landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "residential and commercial, no industrial waste or sewage sludge",
+   "operation": "",
+   "lat": 40.9,
+   "lon": -77.8,
+   "coord": "area",
+   "samples": 1,
+   "values": 30,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1975",
+   "last": "1975",
+   "state": "not stated",
+   "first_waste": {
+    "min": 2.5,
+    "max": 2.5,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0567"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 11270.0,
+     "lo": 7650.0,
+     "hi": 17650.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 5795.0,
+     "lo": 3780.0,
+     "hi": 8300.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 679.0,
+     "lo": 18.0,
+     "hi": 1500.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 9100.0,
+     "lo": 530.0,
+     "hi": 28200.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 200.0,
+     "lo": 10.0,
+     "hi": 650.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 180.0,
+     "lo": 17.0,
+     "hi": 310.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 190.0,
+     "lo": 90.0,
+     "hi": 290.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 20.0,
+     "lo": 1.0,
+     "hi": 73.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-IN-0002",
+   "name": "Indiana landfill (James 1977, not named)",
+   "country": "US",
+   "region": "Indiana",
+   "type": "sanitary landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "residential and commercial, no industrial waste or sewage sludge",
+   "operation": "",
+   "lat": 39.9,
+   "lon": -86.3,
+   "coord": "area",
+   "samples": 1,
+   "values": 30,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "1975",
+   "last": "1975",
+   "state": "not stated",
+   "first_waste": {
+    "min": 3.3,
+    "max": 3.3,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0567"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 12290.0,
+     "lo": 10340.0,
+     "hi": 16720.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 7148.0,
+     "lo": 5875.0,
+     "hi": 9300.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 618.0,
+     "lo": 208.0,
+     "hi": 1237.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 1620.0,
+     "lo": 880.0,
+     "hi": 2250.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 430.0,
+     "lo": 10.0,
+     "hi": 1540.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 260.0,
+     "lo": 200.0,
+     "hi": 330.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 110.0,
+     "lo": 10.0,
+     "hi": 175.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 15.0,
+     "lo": 6.0,
+     "hi": 38.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-TN-0001",
+   "name": "Tennessee landfill (James 1977, not named)",
+   "country": "US",
+   "region": "Tennessee",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "residential and commercial, no industrial waste or sewage sludge",
+   "operation": "a former dump, later covered as a landfill",
+   "lat": 35.86,
+   "lon": -86.35,
+   "coord": "area",
+   "samples": 1,
+   "values": 30,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1975",
+   "last": "1975",
+   "state": "not stated",
+   "first_waste": {
+    "min": 5,
+    "max": 5,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0567"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 2900.0,
+     "lo": 845.0,
+     "hi": 8669.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 8035.0,
+     "lo": 6550.0,
+     "hi": 10080.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 15.2,
+     "lo": 6.5,
+     "hi": 34.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 7200.0,
+     "lo": 540.0,
+     "hi": 27200.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 250.0,
+     "lo": 16.0,
+     "hi": 480.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 160.0,
+     "lo": 20.0,
+     "hi": 330.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 100.0,
+     "lo": 60.0,
+     "hi": 133.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 8.0,
+     "lo": 4.0,
+     "hi": 10.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "US-CA-0098",
+   "name": "California landfill (James 1977, not named)",
+   "country": "US",
+   "region": "California",
+   "type": "landfill",
+   "status": "not stated",
+   "opened": null,
+   "closed": null,
+   "waste": "residential and commercial, no industrial waste or sewage sludge",
+   "operation": "a former dump, later covered as a landfill",
+   "lat": 37.2,
+   "lon": -119.5,
+   "coord": "area",
+   "samples": 1,
+   "values": 30,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "1975",
+   "last": "1975",
+   "state": "not stated",
+   "first_waste": {
+    "min": 20,
+    "max": 20,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0567"
+   ],
+   "key": {
+    "cod": {
+     "n": 1,
+     "med": 168.0,
+     "lo": 79.0,
+     "hi": 420.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 2666.0,
+     "lo": 2050.0,
+     "hi": 6300.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "fe": {
+     "n": 1,
+     "med": 25.0,
+     "lo": 9.9,
+     "hi": 120.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "zn": {
+     "n": 1,
+     "med": 3700.0,
+     "lo": 70.0,
+     "hi": 20800.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cu": {
+     "n": 1,
+     "med": 190.0,
+     "lo": 4.0,
+     "hi": 380.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "pb": {
+     "n": 1,
+     "med": 100.0,
+     "lo": 10.0,
+     "hi": 160.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cr": {
+     "n": 1,
+     "med": 34.0,
+     "lo": 10.0,
+     "hi": 90.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cd": {
+     "n": 1,
+     "med": 8.0,
+     "lo": 1.3,
+     "hi": 10.0,
+     "u": "ug/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "CN-GD-0010",
+   "name": "Gouzikeng, Zhongshan",
+   "country": "CN",
+   "region": "Zhongshan, Guangdong",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1982,
+   "closed": 1996,
+   "waste": "municipal",
+   "operation": "simple cover of topsoil after closure",
+   "lat": 22.52,
+   "lon": 113.46,
+   "coord": "locality",
+   "samples": 1,
+   "values": 18,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0569"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.2,
+     "lo": 8.2,
+     "hi": 8.2,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 1086.0,
+     "lo": 1086.0,
+     "hi": 1086.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 9600.0,
+     "lo": 9600.0,
+     "hi": 9600.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "alk": {
+     "n": 1,
+     "med": 459.0,
+     "lo": 459.0,
+     "hi": 459.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "so4": {
+     "n": 1,
+     "med": 1.2,
+     "lo": 1.2,
+     "hi": 1.2,
      "u": "mg/L",
      "left_out": 0,
      "flagged_only": false

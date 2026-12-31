@@ -92469,3 +92469,113 @@ M92469,CN-GD-0010-S0569,S0569,tkn,mean,1226,mg/L,1226.0,mg/L,as N,,,Table 1,"LLM
 M92470,CN-GD-0010-S0569,S0569,tkn,SD,112,mg/L,112.0,mg/L,as N,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text), single extraction",unverified,
 M92471,CN-GD-0010-S0569,S0569,vfa,mean,147,mg/L,147.0,mg/L,as acetic acid,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text), single extraction",unverified,
 M92472,CN-GD-0010-S0569,S0569,vfa,SD,18,mg/L,18.0,mg/L,as acetic acid,,,Table 1,"LLM-assisted (PDF supplied by the project lead, table read from text), single extraction",unverified,
+M92473,JP-XX-0002-S0570,S0570,ph,single,7.6,-,7.6,pH units,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92474,JP-XX-0003-S0570,S0570,ph,single,12.6,-,12.6,pH units,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92475,JP-XX-0004-S0570,S0570,ph,single,12.7,-,12.7,pH units,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92476,JP-XX-0005-S0570,S0570,ph,single,12.4,-,12.4,pH units,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92477,JP-XX-0006-S0570,S0570,ph,single,6.9,-,6.9,pH units,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92478,JP-XX-0007-S0570-D3,S0570,ph,single,7.6,-,7.6,pH units,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92479,JP-XX-0007-S0570-D4,S0570,ph,single,8.0,-,8.0,pH units,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92480,JP-XX-0008-S0570,S0570,ph,single,8.2,-,8.2,pH units,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92481,JP-XX-0002-S0570,S0570,ec,single,5.2,mS/cm,5200.0,uS/cm,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,printed as mS; taken as mS/cm
+M92482,JP-XX-0003-S0570,S0570,ec,single,65,mS/cm,65000.0,uS/cm,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,printed as mS; taken as mS/cm
+M92483,JP-XX-0004-S0570,S0570,ec,single,37,mS/cm,37000.0,uS/cm,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,printed as mS; taken as mS/cm
+M92484,JP-XX-0005-S0570,S0570,ec,single,10,mS/cm,10000.0,uS/cm,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,printed as mS; taken as mS/cm
+M92485,JP-XX-0006-S0570,S0570,ec,single,17,mS/cm,17000.0,uS/cm,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,printed as mS; taken as mS/cm
+M92486,JP-XX-0007-S0570-D3,S0570,ec,single,8.0,mS/cm,8000.0,uS/cm,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,printed as mS; taken as mS/cm
+M92487,JP-XX-0007-S0570-D4,S0570,ec,single,15,mS/cm,15000.0,uS/cm,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,printed as mS; taken as mS/cm
+M92488,JP-XX-0008-S0570,S0570,ec,single,19,mS/cm,19000.0,uS/cm,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,printed as mS; taken as mS/cm
+M92489,JP-XX-0002-S0570,S0570,bod5,single,10,mg/L,10.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92490,JP-XX-0003-S0570,S0570,bod5,single,1000,mg/L,1000.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92491,JP-XX-0004-S0570,S0570,bod5,single,270,mg/L,270.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92492,JP-XX-0005-S0570,S0570,bod5,single,370,mg/L,370.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92493,JP-XX-0006-S0570,S0570,bod5,single,43,mg/L,43.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92494,JP-XX-0007-S0570-D3,S0570,bod5,single,23,mg/L,23.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92495,JP-XX-0007-S0570-D4,S0570,bod5,single,54,mg/L,54.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92496,JP-XX-0008-S0570,S0570,bod5,single,28,mg/L,28.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92497,JP-XX-0002-S0570,S0570,cod,single,23,mg/L,23.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",flagged,"most likely measured with permanganate, as is usual in Japan, which finds much less than dichromate: the BOD or the organic carbon of several of these samples is above their COD"
+M92498,JP-XX-0003-S0570,S0570,cod,single,220,mg/L,220.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",flagged,"most likely measured with permanganate, as is usual in Japan, which finds much less than dichromate: the BOD or the organic carbon of several of these samples is above their COD"
+M92499,JP-XX-0004-S0570,S0570,cod,single,78,mg/L,78.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",flagged,"most likely measured with permanganate, as is usual in Japan, which finds much less than dichromate: the BOD or the organic carbon of several of these samples is above their COD"
+M92500,JP-XX-0005-S0570,S0570,cod,single,64,mg/L,64.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",flagged,"most likely measured with permanganate, as is usual in Japan, which finds much less than dichromate: the BOD or the organic carbon of several of these samples is above their COD"
+M92501,JP-XX-0006-S0570,S0570,cod,single,31,mg/L,31.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",flagged,"most likely measured with permanganate, as is usual in Japan, which finds much less than dichromate: the BOD or the organic carbon of several of these samples is above their COD"
+M92502,JP-XX-0007-S0570-D3,S0570,cod,single,140,mg/L,140.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",flagged,"most likely measured with permanganate, as is usual in Japan, which finds much less than dichromate: the BOD or the organic carbon of several of these samples is above their COD"
+M92503,JP-XX-0007-S0570-D4,S0570,cod,single,580,mg/L,580.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",flagged,"most likely measured with permanganate, as is usual in Japan, which finds much less than dichromate: the BOD or the organic carbon of several of these samples is above their COD"
+M92504,JP-XX-0008-S0570,S0570,cod,single,180,mg/L,180.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",flagged,"most likely measured with permanganate, as is usual in Japan, which finds much less than dichromate: the BOD or the organic carbon of several of these samples is above their COD"
+M92505,JP-XX-0002-S0570,S0570,tss,single,18,mg/L,18.0,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92506,JP-XX-0003-S0570,S0570,tss,single,1.5,mg/L,1.5,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92507,JP-XX-0004-S0570,S0570,tss,single,1.3,mg/L,1.3,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92508,JP-XX-0005-S0570,S0570,tss,single,2.7,mg/L,2.7,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92509,JP-XX-0006-S0570,S0570,tss,single,50,mg/L,50.0,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92510,JP-XX-0007-S0570-D3,S0570,tss,single,25,mg/L,25.0,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92511,JP-XX-0007-S0570-D4,S0570,tss,single,12,mg/L,12.0,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92512,JP-XX-0008-S0570,S0570,tss,single,44,mg/L,44.0,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92513,JP-XX-0002-S0570,S0570,toc,single,21,mg/L,21.0,mg/L,as C,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92514,JP-XX-0003-S0570,S0570,toc,single,560,mg/L,560.0,mg/L,as C,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92515,JP-XX-0004-S0570,S0570,toc,single,240,mg/L,240.0,mg/L,as C,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92516,JP-XX-0005-S0570,S0570,toc,single,240,mg/L,240.0,mg/L,as C,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92517,JP-XX-0006-S0570,S0570,toc,single,55,mg/L,55.0,mg/L,as C,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92518,JP-XX-0007-S0570-D3,S0570,toc,single,130,mg/L,130.0,mg/L,as C,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92519,JP-XX-0007-S0570-D4,S0570,toc,single,540,mg/L,540.0,mg/L,as C,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92520,JP-XX-0008-S0570,S0570,doc,single,170,mg/L,170.0,mg/L,as C,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92521,JP-XX-0002-S0570,S0570,sb,single,0.0022,mg/L,2.2,ug/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92522,JP-XX-0003-S0570,S0570,sb,single,0.0048,mg/L,4.8,ug/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92523,JP-XX-0004-S0570,S0570,sb,single,0.0012,mg/L,1.2,ug/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92524,JP-XX-0005-S0570,S0570,sb,single,0.0096,mg/L,9.6,ug/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92525,JP-XX-0006-S0570,S0570,sb,single,0.0017,mg/L,1.7,ug/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92526,JP-XX-0007-S0570-D3,S0570,sb,single,0.0003,mg/L,0.3,ug/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92527,JP-XX-0007-S0570-D4,S0570,sb,single,0.0016,mg/L,1.6,ug/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92528,JP-XX-0008-S0570,S0570,sb,single,0.0130,mg/L,13.0,ug/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92529,JP-08-0001-S0571,S0571,ph,min,7.1,-,7.1,pH units,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92530,JP-08-0001-S0571,S0571,ph,max,10.5,-,10.5,pH units,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92531,JP-08-0001-S0571,S0571,color,min,14,CU,14.0,CU,"apparent colour, platinum-cobalt units",,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,printed in color units
+M92532,JP-08-0001-S0571,S0571,color,max,80,CU,80.0,CU,"apparent colour, platinum-cobalt units",,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,printed in color units
+M92533,JP-08-0001-S0571,S0571,ec,min,237,mS/m,2370.0,uS/cm,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92534,JP-08-0001-S0571,S0571,ec,max,2980,mS/m,29800.0,uS/cm,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92535,JP-08-0001-S0571,S0571,alk,min,30.1,mg/L,30.1,mg/L,as CaCO3,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92536,JP-08-0001-S0571,S0571,alk,max,101,mg/L,101.0,mg/L,as CaCO3,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92537,JP-08-0001-S0571,S0571,ca,min,232,mg/L,232.0,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92538,JP-08-0001-S0571,S0571,ca,max,3560,mg/L,3560.0,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92539,JP-08-0001-S0571,S0571,mg,min,2.5,mg/L,2.5,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92540,JP-08-0001-S0571,S0571,mg,max,78,mg/L,78.0,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92541,JP-08-0001-S0571,S0571,na,min,167,mg/L,167.0,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92542,JP-08-0001-S0571,S0571,na,max,2760,mg/L,2760.0,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92543,JP-08-0001-S0571,S0571,k,min,104,mg/L,104.0,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92544,JP-08-0001-S0571,S0571,k,max,2470,mg/L,2470.0,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92545,JP-08-0001-S0571,S0571,cl,min,655,mg/L,655.0,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92546,JP-08-0001-S0571,S0571,cl,max,11700,mg/L,11700.0,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92547,JP-08-0001-S0571,S0571,so4,min,31.1,mg/L,31.1,mg/L,as SO4,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92548,JP-08-0001-S0571,S0571,so4,max,207,mg/L,207.0,mg/L,as SO4,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92549,JP-08-0001-S0571,S0571,sio2,min,2.4,mg/L,2.4,mg/L,as SiO2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92550,JP-08-0001-S0571,S0571,sio2,max,26.3,mg/L,26.3,mg/L,as SiO2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92551,JP-08-0001-S0571,S0571,mn,min,0.6,mg/L,0.6,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92552,JP-08-0001-S0571,S0571,mn,max,4.77,mg/L,4.77,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92553,JP-08-0001-S0571,S0571,fe,min,0.01,mg/L,0.01,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92554,JP-08-0001-S0571,S0571,fe,max,5.3,mg/L,5.3,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92555,JP-08-0001-S0571,S0571,ba,min,0.18,mg/L,180.0,ug/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92556,JP-08-0001-S0571,S0571,ba,max,6.08,mg/L,6080.0,ug/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92557,JP-08-0001-S0571,S0571,sr,min,1.1,mg/L,1100.0,ug/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92558,JP-08-0001-S0571,S0571,sr,max,17.6,mg/L,17600.0,ug/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92559,JP-08-0001-S0571,S0571,b,min,0.06,mg/L,60.0,ug/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92560,JP-08-0001-S0571,S0571,b,max,0.8,mg/L,800.0,ug/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92561,JP-08-0001-S0571,S0571,bod5,min,<5,mg/L,,mg/L,as O2,<,5.0,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92562,JP-08-0001-S0571,S0571,bod5,max,155,mg/L,155.0,mg/L,as O2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92563,JP-08-0001-S0571,S0571,cod,min,7.9,mg/L,7.9,mg/L,as O2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",flagged,"measured with permanganate, which finds much less than the usual dichromate method"
+M92564,JP-08-0001-S0571,S0571,cod,max,97.4,mg/L,97.4,mg/L,as O2,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",flagged,"measured with permanganate, which finds much less than the usual dichromate method"
+M92565,JP-08-0001-S0571,S0571,tn,min,2.2,mg/L,2.2,mg/L,as N (form as printed),,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92566,JP-08-0001-S0571,S0571,tn,max,82,mg/L,82.0,mg/L,as N (form as printed),,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92567,JP-08-0001-S0571,S0571,nh3n,min,0.96,mg/L,0.96,mg/L,as N,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92568,JP-08-0001-S0571,S0571,nh3n,max,33.7,mg/L,33.7,mg/L,as N,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92569,JP-08-0001-S0571,S0571,tss,min,9,mg/L,9.0,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92570,JP-08-0001-S0571,S0571,tss,max,67,mg/L,67.0,mg/L,,,,Table 3,"LLM-assisted (PDF text checked against the page image), single extraction",unverified,
+M92571,JP-XX-0009-S0572,S0572,ph,min,7.4,-,7.4,pH units,,,,"text, page 615","LLM-assisted (PDF supplied by the project lead, table read from text), single extraction",unverified,from the landfill's own monitoring
+M92572,JP-XX-0009-S0572,S0572,ph,max,7.8,-,7.8,pH units,,,,"text, page 615","LLM-assisted (PDF supplied by the project lead, table read from text), single extraction",unverified,from the landfill's own monitoring
+M92573,JP-XX-0009-S0572,S0572,toc,min,243,mg/L,243.0,mg/L,as C,,,"text, pages 615 and 616","LLM-assisted (PDF supplied by the project lead, table read from text), single extraction",unverified,
+M92574,JP-XX-0009-S0572,S0572,toc,max,997,mg/L,997.0,mg/L,as C,,,"text, pages 615 and 616","LLM-assisted (PDF supplied by the project lead, table read from text), single extraction",unverified,
+M92575,JP-XX-0009-S0572,S0572,tss,min,11,mg/L,11.0,mg/L,,,,"text, pages 615 and 616","LLM-assisted (PDF supplied by the project lead, table read from text), single extraction",unverified,
+M92576,JP-XX-0009-S0572,S0572,tss,max,360,mg/L,360.0,mg/L,,,,"text, pages 615 and 616","LLM-assisted (PDF supplied by the project lead, table read from text), single extraction",unverified,
+M92577,JP-XX-0010-S0572,S0572,ph,min,6.6,-,6.6,pH units,,,,"text, page 615","LLM-assisted (PDF supplied by the project lead, table read from text), single extraction",unverified,
+M92578,JP-XX-0010-S0572,S0572,ph,max,7.6,-,7.6,pH units,,,,"text, page 615","LLM-assisted (PDF supplied by the project lead, table read from text), single extraction",unverified,
+M92579,JP-XX-0010-S0572,S0572,toc,min,17,mg/L,17.0,mg/L,as C,,,"text, page 615","LLM-assisted (PDF supplied by the project lead, table read from text), single extraction",unverified,
+M92580,JP-XX-0010-S0572,S0572,toc,max,353,mg/L,353.0,mg/L,as C,,,"text, page 615","LLM-assisted (PDF supplied by the project lead, table read from text), single extraction",unverified,
+M92581,JP-XX-0010-S0572,S0572,tss,min,17,mg/L,17.0,mg/L,,,,"text, pages 615 and 616","LLM-assisted (PDF supplied by the project lead, table read from text), single extraction",unverified,
+M92582,JP-XX-0010-S0572,S0572,tss,max,340,mg/L,340.0,mg/L,,,,"text, pages 615 and 616","LLM-assisted (PDF supplied by the project lead, table read from text), single extraction",unverified,

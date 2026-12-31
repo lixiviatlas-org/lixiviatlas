@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.0.95 (2026-12-31)
+
+Data
+
+- Japan goes from 2 to 12 landfills. Seven of them come from Osako et al. 2004, one sample each and two at one landfill. Clean Park Kinu in Yachiyo (Ushikoshi et al. 2002) and two landfills of Asakura et al. 2004 have ranges only. The COD of the first two papers is flagged, because it was measured with permanganate, or most likely so.
+- Two more papers on Japan were read and not entered: Kurata et al. 2008 and Behnisch et al. 2001 report only compounds that the atlas does not hold.
+
 ## 0.0.94 (2026-12-31)
 
 Data

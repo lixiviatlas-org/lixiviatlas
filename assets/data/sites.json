@@ -1,14 +1,14 @@
 {
- "version": "0.0.94",
+ "version": "0.0.95",
  "generated": "2026-12-31",
  "counts": {
   "checked": 0,
-  "sources": 568,
-  "sites": 1230,
-  "samples": 4231,
-  "measurements": 92470,
+  "sources": 571,
+  "sites": 1240,
+  "samples": 4242,
+  "measurements": 92580,
   "parameters": 153,
-  "screening_log": 759
+  "screening_log": 764
  },
  "countries": [
   {
@@ -426,8 +426,8 @@
    "iso_n3": "392",
    "name": "Japan",
    "continent": "Asia",
-   "sites": 2,
-   "values": 30,
+   "sites": 12,
+   "values": 140,
    "regs": 0,
    "results": 0
   },
@@ -4898,6 +4898,27 @@
    "doi": "10.1016/S0168-6496(03)00218-6",
    "url": "https://doi.org/10.1016/S0168-6496%2803%2900218-6",
    "year": 2003
+  },
+  "S0570": {
+   "short": "Osako et al. 2004",
+   "citation": "Osako, Kim & Sakai 2004, Leaching of brominated flame retardants in leachate from landfills in Japan, Chemosphere 57(10):1571-1579",
+   "doi": "10.1016/j.chemosphere.2004.08.076",
+   "url": "https://doi.org/10.1016/j.chemosphere.2004.08.076",
+   "year": 2004
+  },
+  "S0571": {
+   "short": "Ushikoshi et al. 2002",
+   "citation": "Ushikoshi, Kobayashi, Uematsu, Toji, Kojima & Matsumoto 2002, Leachate treatment by the reverse osmosis system, Desalination 150(2):121-129",
+   "doi": "10.1016/S0011-9164(02)00937-2",
+   "url": "https://doi.org/10.1016/S0011-9164%2802%2900937-2",
+   "year": 2002
+  },
+  "S0572": {
+   "short": "Asakura et al. 2004",
+   "citation": "Asakura, Matsuto & Tanaka 2004, Behavior of endocrine-disrupting chemicals in leachate from MSW landfill sites in Japan, Waste Management 24(6):613-622",
+   "doi": "10.1016/j.wasman.2004.02.004",
+   "url": "https://doi.org/10.1016/j.wasman.2004.02.004",
+   "year": 2004
   }
  },
  "typical": {
@@ -5096,24 +5117,24 @@
   "bod5": {
    "unit": "mg/L",
    "all": [
-    590,
+    597,
     21,
-    1737.0,
-    289.2,
+    1719.0,
+    279.0,
     false
    ],
    "active": [
-    352,
+    356,
     4,
-    2357.0,
-    561.8,
+    2331.0,
+    550.0,
     false
    ],
    "inactive": [
-    92,
+    95,
     3,
-    990.9,
-    137.0,
+    973.3,
+    140.0,
     false
    ]
   },
@@ -5432,23 +5453,23 @@
   "ph": {
    "unit": "pH units",
    "all": [
-    845,
+    852,
     0,
-    7.658,
+    7.675,
     7.7,
     false
    ],
    "active": [
-    491,
+    495,
     0,
-    7.669,
+    7.678,
     7.75,
     false
    ],
    "inactive": [
-    188,
+    191,
     0,
-    7.702,
+    7.754,
     7.8,
     false
    ]
@@ -145919,6 +145940,675 @@
      "flagged_only": false
     }
    }
+  },
+  {
+   "id": "JP-XX-0002",
+   "name": "Japanese landfill A (Osako et al. 2004, not named)",
+   "country": "JP",
+   "region": "Japan",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal: incineration residue and incombustible waste",
+   "operation": "semi-aerobic; leachate treated on site; lined",
+   "lat": 36.0,
+   "lon": 138.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 7,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0570"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 7.6,
+     "lo": 7.6,
+     "hi": 7.6,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 23.0,
+     "lo": 23.0,
+     "hi": 23.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "bod5": {
+     "n": 1,
+     "med": 10.0,
+     "lo": 10.0,
+     "hi": 10.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 5200.0,
+     "lo": 5200.0,
+     "hi": 5200.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 18.0,
+     "lo": 18.0,
+     "hi": 18.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 21.0,
+     "lo": 21.0,
+     "hi": 21.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "JP-XX-0003",
+   "name": "Japanese landfill B (Osako et al. 2004, not named)",
+   "country": "JP",
+   "region": "Japan",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal: incineration residue",
+   "operation": "semi-aerobic; closed system without effluent; lined",
+   "lat": 36.0,
+   "lon": 138.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 7,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": {
+    "min": 3,
+    "max": 3
+   },
+   "sources": [
+    "S0570"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 12.6,
+     "lo": 12.6,
+     "hi": 12.6,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 220.0,
+     "lo": 220.0,
+     "hi": 220.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "bod5": {
+     "n": 1,
+     "med": 1000.0,
+     "lo": 1000.0,
+     "hi": 1000.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 65000.0,
+     "lo": 65000.0,
+     "hi": 65000.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 1.5,
+     "lo": 1.5,
+     "hi": 1.5,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 560.0,
+     "lo": 560.0,
+     "hi": 560.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "JP-XX-0004",
+   "name": "Japanese landfill C (Osako et al. 2004, not named)",
+   "country": "JP",
+   "region": "Japan",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal: incineration residue, incombustible waste and crushed bulky waste",
+   "operation": "semi-aerobic; leachate treated elsewhere; lined",
+   "lat": 36.0,
+   "lon": 138.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 7,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": {
+    "min": 3,
+    "max": 3
+   },
+   "sources": [
+    "S0570"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 12.7,
+     "lo": 12.7,
+     "hi": 12.7,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 78.0,
+     "lo": 78.0,
+     "hi": 78.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "bod5": {
+     "n": 1,
+     "med": 270.0,
+     "lo": 270.0,
+     "hi": 270.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 37000.0,
+     "lo": 37000.0,
+     "hi": 37000.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 1.3,
+     "lo": 1.3,
+     "hi": 1.3,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 240.0,
+     "lo": 240.0,
+     "hi": 240.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "JP-XX-0005",
+   "name": "Japanese landfill D (Osako et al. 2004, not named)",
+   "country": "JP",
+   "region": "Japan",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal: incineration residue, incombustible waste, crushed bulky waste and melted slag",
+   "operation": "semi-aerobic; leachate treated on site; lined",
+   "lat": 36.0,
+   "lon": 138.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 7,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0570"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 12.4,
+     "lo": 12.4,
+     "hi": 12.4,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 64.0,
+     "lo": 64.0,
+     "hi": 64.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "bod5": {
+     "n": 1,
+     "med": 370.0,
+     "lo": 370.0,
+     "hi": 370.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 10000.0,
+     "lo": 10000.0,
+     "hi": 10000.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 2.7,
+     "lo": 2.7,
+     "hi": 2.7,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 240.0,
+     "lo": 240.0,
+     "hi": 240.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "JP-XX-0006",
+   "name": "Japanese landfill E (Osako et al. 2004, not named)",
+   "country": "JP",
+   "region": "Japan",
+   "type": "landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal: incineration residue, incombustible waste and crushed bulky waste",
+   "operation": "semi-aerobic; leachate treated on site; lined",
+   "lat": 36.0,
+   "lon": 138.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 7,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0570"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 6.9,
+     "lo": 6.9,
+     "hi": 6.9,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 31.0,
+     "lo": 31.0,
+     "hi": 31.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "bod5": {
+     "n": 1,
+     "med": 43.0,
+     "lo": 43.0,
+     "hi": 43.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 17000.0,
+     "lo": 17000.0,
+     "hi": 17000.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 50.0,
+     "lo": 50.0,
+     "hi": 50.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 1,
+     "med": 55.0,
+     "lo": 55.0,
+     "hi": 55.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "JP-XX-0007",
+   "name": "Japanese landfill F (Osako et al. 2004, not named)",
+   "country": "JP",
+   "region": "Japan",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": null,
+   "closed": null,
+   "waste": "municipal, burnable waste too, with sewage sludge and incineration residue",
+   "operation": "anaerobic; an old section (D3) and a new one (D4); lined",
+   "lat": 36.0,
+   "lon": 138.0,
+   "coord": "area",
+   "samples": 2,
+   "values": 14,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "inactive",
+   "first_waste": null,
+   "last_waste": {
+    "min": 1,
+    "max": 14
+   },
+   "sources": [
+    "S0570"
+   ],
+   "key": {
+    "ph": {
+     "n": 2,
+     "med": 7.8,
+     "lo": 7.6,
+     "hi": 8.0,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 2,
+     "med": 360.0,
+     "lo": 140.0,
+     "hi": 580.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "bod5": {
+     "n": 2,
+     "med": 38.5,
+     "lo": 23.0,
+     "hi": 54.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 2,
+     "med": 11500.0,
+     "lo": 8000.0,
+     "hi": 15000.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 2,
+     "med": 18.5,
+     "lo": 12.0,
+     "hi": 25.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "toc": {
+     "n": 2,
+     "med": 335.0,
+     "lo": 130.0,
+     "hi": 540.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "JP-XX-0008",
+   "name": "Japanese landfill G (Osako et al. 2004, not named)",
+   "country": "JP",
+   "region": "Japan",
+   "type": "industrial landfill",
+   "status": "active",
+   "opened": null,
+   "closed": null,
+   "waste": "industrial: sludge, incineration residue, waste plastics",
+   "operation": "semi-aerobic; leachate treated on site; lined",
+   "lat": 36.0,
+   "lon": 138.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 7,
+   "flagged": 1,
+   "tier_c": false,
+   "first": "not stated",
+   "last": "not stated",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0570"
+   ],
+   "key": {
+    "ph": {
+     "n": 1,
+     "med": 8.2,
+     "lo": 8.2,
+     "hi": 8.2,
+     "u": "pH units",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "cod": {
+     "n": 1,
+     "med": 180.0,
+     "lo": 180.0,
+     "hi": 180.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": true
+    },
+    "bod5": {
+     "n": 1,
+     "med": 28.0,
+     "lo": 28.0,
+     "hi": 28.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "ec": {
+     "n": 1,
+     "med": 19000.0,
+     "lo": 19000.0,
+     "hi": 19000.0,
+     "u": "uS/cm",
+     "left_out": 0,
+     "flagged_only": false
+    },
+    "tss": {
+     "n": 1,
+     "med": 44.0,
+     "lo": 44.0,
+     "hi": 44.0,
+     "u": "mg/L",
+     "left_out": 0,
+     "flagged_only": false
+    }
+   }
+  },
+  {
+   "id": "JP-08-0001",
+   "name": "Clean Park Kinu, Yachiyo",
+   "country": "JP",
+   "region": "Ibaraki",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1999,
+   "closed": null,
+   "waste": "municipal: incineration residue and incombustible waste",
+   "operation": "settling, sand filters and two stages of reverse osmosis",
+   "lat": 36.18,
+   "lon": 139.89,
+   "coord": "locality",
+   "samples": 1,
+   "values": 42,
+   "flagged": 2,
+   "tier_c": false,
+   "first": "1999-06-16",
+   "last": "2001-10-25",
+   "state": "active",
+   "first_waste": {
+    "min": 2,
+    "max": 2,
+    "gt": false
+   },
+   "last_waste": null,
+   "sources": [
+    "S0571"
+   ],
+   "key": {}
+  },
+  {
+   "id": "JP-XX-0009",
+   "name": "Japanese landfill A (Asakura et al. 2004, not named)",
+   "country": "JP",
+   "region": "Japan",
+   "type": "landfill",
+   "status": "inactive",
+   "opened": 1979,
+   "closed": 2001,
+   "waste": "municipal: a third food waste, a third paper; no incineration residue",
+   "operation": "leachate treated on site",
+   "lat": 36.0,
+   "lon": 138.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 6,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2000-05-30",
+   "last": "2001-10-26",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0572"
+   ],
+   "key": {}
+  },
+  {
+   "id": "JP-XX-0010",
+   "name": "Japanese landfill B (Asakura et al. 2004, not named)",
+   "country": "JP",
+   "region": "Japan",
+   "type": "landfill",
+   "status": "active",
+   "opened": 1984,
+   "closed": null,
+   "waste": "business and construction waste, incombustible waste and bottom ash",
+   "operation": "leachate treated on site",
+   "lat": 36.0,
+   "lon": 138.0,
+   "coord": "area",
+   "samples": 1,
+   "values": 6,
+   "flagged": 0,
+   "tier_c": false,
+   "first": "2000-09-14",
+   "last": "2001-11-14",
+   "state": "active",
+   "first_waste": null,
+   "last_waste": null,
+   "sources": [
+    "S0572"
+   ],
+   "key": {}
   }
  ]
 }
